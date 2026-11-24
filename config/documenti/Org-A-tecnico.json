@@ -1,0 +1,11 @@
+{
+  "nome": "Org-A-tecnico",
+  "descrizione": "Adattamento per documento tecnico dei font e colori del design system di account",
+  "font_titoli": "Roboto Slab",
+  "font_testo": "Lato",
+  "font_codice": "Consolas",
+  "colore_titoli": "2E4A7D",
+  "colore_testo": "0A0A0A",
+  "dimensioni": {"Title": 28, "Heading 1": 22, "Heading 2": 17, "Heading 3": 14, "Normal": 11, "Code": 9},
+  "colori_slide": {"dk1": "#0A0A0A", "lt1": "#FFFFFF", "accent1": "#2E4A7D", "accent2": "#8AA7CC", "accent3": "#3D5A8C", "hlink": "#2E4A7D"}
+}
