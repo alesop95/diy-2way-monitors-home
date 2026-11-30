@@ -1,0 +1,22 @@
+"""Avvia il collaudo con la GUI per salvare la vista nei file FCStd."""
+import os
+import sys
+from pathlib import Path
+
+import FreeCAD as App
+from PySide import QtCore, QtWidgets
+
+sys.path.insert(0, str(Path(os.environ['DIY_A24_BASE']).parent / 'tools'))
+from fianchi_a24_freecad import main
+
+
+def execute():
+    try:
+        main()
+    finally:
+        for name in App.listDocuments():
+            App.closeDocument(name)
+        QtWidgets.QApplication.instance().quit()
+
+
+QtCore.QTimer.singleShot(1000, execute)

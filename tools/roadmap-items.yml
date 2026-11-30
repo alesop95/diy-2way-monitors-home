@@ -204,7 +204,7 @@ voci:
     livello: 2
     dove: "CAD e confronto con il supporto artigiano"
     titolo: "06. Progetto 3D esecutivo e distinta per il legno"
-    stato: "Tre assiemi nominali verificati. Tavola e DXF delle prese laterali A24 riletti, con modello di sgancio e corridoio confermato dal proprietario. Supporto artigiano individuato, PA-037."
+    stato: "Tre assiemi nominali verificati. Tavola, DXF e assiemi FreeCAD/STEP delle prese laterali A24 riletti. Otto solidi per cassa e corridoio confermato dal proprietario. Supporto artigiano individuato, PA-037."
     passo: "Prova a secco con i componenti effettivi per confermare fissaggi, tenuta, tolleranze, appoggi e agibilità della spina prima di definire l'ordine di taglio."
     fonte: "docs/70-realizzazione-e-verifica.md"
   - id: 33

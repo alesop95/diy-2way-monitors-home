@@ -1,5 +1,15 @@
 # Snapshot di sincronizzazione
 
+## Assiemi A24 con prese laterali, MS-330
+
+MS-329 chiusa in 8b230e0.
+
+MS-330 riusa il nativo A24 verificato del 25 novembre e integra foro MDF e piastra sul fianco esterno. Due FCStd e due STEP in docs/figure/fianchi-a24-20261130/assieme, con 8 solidi ciascuno. Vista salvata nello stile personale. Il rapporto accanto ai file contiene impronte e risultati.
+
+FreeCAD 1.1.4 ha misurato volumi e sovrapposizioni, riaperto i nativi con gli otto solidi visibili e reimportato gli STEP. Inversione L/R respinta e quote del foro spostate di 5 mm con ricomputazione, poi ripristinate. La riserva della presa lascia 11,7 mm lungo la profondità davanti all'inviluppo dei driver. Il corridoio HF attraversa la finestra del rinforzo.
+
+Per A24 restano la prova a secco di innesto e sgancio, appoggio, ferramenta e tenuta, poi banco PC/Pi e misure per la taratura. ADR-055 governa la riapertura delle verifiche fisiche.
+
 ## Fianchi A24 e relazione, MS-329
 
 MS-329, 30 novembre. Il corridoio di circa 11 cm per lato sullo ST-120 orienta il progetto verso le prese sui fianchi esterni A24. Tavola PDF e DXF con 22 profili riletti da CADCraft. La diagonale M3 invertita sul solo fianco destro viene respinta. Il modello richiede 108 mm per lo sgancio. Appoggi, fissaggi, tenuta e manovra con presa e cavo effettivi restano nella prova a secco.

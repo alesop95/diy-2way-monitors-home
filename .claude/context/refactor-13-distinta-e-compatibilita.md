@@ -47,3 +47,9 @@ L'offset da 110 a 60 mm riduce di 25 mm la proiezione posteriore a 30°. Spostar
 La scheda di lavoro può contenere un export ben formato con origini temporali incompatibili. Conservare la sessione, l'offset e il filtro già in uso permette di decidere se le curve si possono sommare. In banco restano separati la tensione fra i poli, il limite di dissipazione del carico e il limite per il trasduttore. Un controllo su file non può misurare quei tre dati.
 
 Il caso di polarità invertita del capitolo66 ha integrità verde e `outside_bounds`. La procedura del capitolo70 usa questi due esiti distinti: il file integro autorizza la rilettura, il bersaglio fuori specifica trattiene la taratura. La scheda 70a resta vuota fino all'evidenza di una verifica sul sistema reale.
+
+## Un foro sul fianco sbagliato conserva il volume, MS-330
+
+Le casse L e R hanno la stessa quantità di legno e di metallo. Il volume totale risulta uguale anche se il foro è sul lato sbagliato. Il test calcola dove deve passare un cilindro più stretto del foro: nella cassa corretta passa libero sul fianco esterno e incontra legno sul fianco interno.
+
+La stessa misura si ripete alla riapertura del FCStd e sullo STEP reimportato. Il nativo si verifica anche spostando il centro nel foglio Quote e ricontrollando il foro dopo il ricalcolo. Volume, posizione e modifica parametrica rispondono a domande diverse.

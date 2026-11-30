@@ -77,3 +77,28 @@ Si usa il fianco esterno sinistro per la cassa L e quello destro per la R. Nella
 I centri M4 restano almeno a 16 mm dalle giunzioni del fianco. Fra foro centrale e fori M3 rimangono circa 1,5 mm di metallo. La prova con pezzo e guarnizione deve verificare tolleranza dei fori, tenuta, serraggio e appoggio del connettore.
 
 La coppia LF passa sotto il rinforzo. Per la HF si riserva un corridoio di raggio 8 mm nella finestra esistente, con centro a 70 mm dal fianco esterno e 130 mm dal frontale su entrambe le casse. Il modello lascia almeno 14 mm dal corridoio al bordo della finestra. La revisione del cablaggio deve lasciare un'ansa per estrarre la piastra mantenendo i capicorda scarichi da trazione.
+
+## Assiemi 3D dei due A24
+
+| Cassa | FreeCAD modificabile | STEP |
+|---|---|---|
+| Sinistra | [A24 L](figure/fianchi-a24-20261130/assieme/A24-L-fianco.FCStd) | [STEP L](figure/fianchi-a24-20261130/assieme/A24-L-fianco.step) |
+| Destra | [A24 R](figure/fianchi-a24-20261130/assieme/A24-R-fianco.FCStd) | [STEP R](figure/fianchi-a24-20261130/assieme/A24-R-fianco.step) |
+
+Ogni file contiene sette solidi in legno e la piastra forata sul fianco esterno. Nel foglio `Quote` si possono modificare centro e diametro del foro MDF e ingombro della piastra. La vista salvata mostra il fianco con la presa. Il pannello posteriore rimane pieno secondo la configurazione laterale. Il modello comprende le forature della piastra e lascia al provino la scelta degli inserti e la verifica della tenuta.
+
+FreeCAD 1.1.4 ha riaperto entrambi i nativi e reimportato entrambi gli STEP. Il controllo verifica solidi, volumi, assenza di sovrapposizioni e apertura sul lato corretto. L'inviluppo interno riservato alla presa resta a 11,7 mm dai driver lungo la profondità e il corridoio HF attraversa la finestra del rinforzo. Spostare il centro di 5 mm propaga la modifica al foro, poi il valore nominale viene ripristinato prima del salvataggio. Controllare ciascun modello come se fosse dell'altra cassa fa fallire la prova. [Riscontro e impronte](figure/fianchi-a24-20261130/assieme/riscontro-3d.json).
+
+Per verificare i file consegnati dalla postazione Windows:
+
+```powershell
+python -B tools/collauda_fianchi_a24.py --check --out docs/figure/fianchi-a24-20261130/assieme
+```
+
+Per rigenerare si usa il nativo A24 già verificato del kit del 25 novembre e una cartella di uscita nuova. Il seguente comando ha generato la consegna sul banco FreeCAD già configurato:
+
+```powershell
+python -B tools/collauda_fianchi_a24.py --host studio --out docs/figure/fianchi-a24-20261130/assieme
+```
+
+La cartella temporanea del banco viene eliminata al termine. La prova a secco verifica inserimento e sgancio della spina, fissaggi, guarnizione e stabilità dell'appoggio prima di autorizzare i tagli.

@@ -8,6 +8,7 @@ Radice locale: `E:\diy-2way-monitors-home`. I percorsi sotto sono relativi alla 
 |---|---|---|
 | Recap stampabile | `docs/pdf/recap-progetto.pdf` | `docs/STATO-PROGETTO.md`; copia di lettura WordCraft, navigazione nel Markdown. |
 | Relazione complessiva locale | `report/main.pdf` | Sorgenti locali in `report/`, prove e criteri per la convalida in opera. Compilazione in `docs/latex/README.md`. |
+| Assiemi dei fianchi A24 | [FreeCAD e STEP](../69a-discesa-cavi-st120.md#assiemi-3d-dei-due-a24) | Due casse con otto solidi per assieme, parametri e riscontro delle prove. |
 | Fianchi A24 | `docs/figure/fianchi-a24-20261130/` | PDF, DXF e impronte. Quote nel [capitolo 69a](../69a-discesa-cavi-st120.md). |
 | Relazione matematica | `docs/pdf/crossover-pc-pi-analogico.pdf` | `docs/62-confronto-crossover-e-verifica-matematica.md`, TeX in `docs/latex/`. |
 | Relazione tecnica corrente | `docs/pdf/sistema-autonomo-driver-e-collaudo.pdf` | `docs/63-sistema-autonomo-driver-e-collaudo.md`, TeX in `docs/latex/`. |
