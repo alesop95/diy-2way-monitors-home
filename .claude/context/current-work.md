@@ -11,6 +11,12 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Fascicolo nominale A24, MS-331
+
+MS-330 chiusa in 6482943. Il fascicolo in build/fascicolo-a24.zip contiene 31 file controllati con SHA-256. Comprende FreeCAD e STEP L/R, tavola e DXF, distinta dei pannelli e piastre, mappa delle quattro vie, report e scheda di collaudo. Ricostruzione identica da 64 file sorgente, senza intermedi di build.
+
+La guida Dayton EMM-6 è stata verificata per collegamento, phantom e file di calibrazione individuale. Il file dell’esemplare si acquisisce al collaudo. Aggiornati il recap in stile personale e la roadmap. Restano la prova a secco, il banco PC/Pi e le misure sul prototipo, differiti da ADR-055. L’avvio del pannello al login resta un gesto manuale.
+
 ## Assiemi A24 con prese laterali, MS-330
 
 MS-329 chiusa in 8b230e0.

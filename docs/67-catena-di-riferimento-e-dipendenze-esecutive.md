@@ -79,7 +79,7 @@ La protezione locale del tweeter non viene ridotta al condensatore47µF del conf
 
 Le fresature nominali dei frontali derivano già dai disegni e non cambiano in questa revisione. Le posizioni di fissaggio non sono il diametro del foro pilota. L'occupazione interna di connettori, cavi e accessori dovrà rientrare nel volume effettivo:1,5L resta l'ipotesi del modello acustico, non una misura nuova del CAD.
 
-Il [portale ufficiale Dayton](https://support.daytonaudio.com/MicrophoneCalibrationTool) è leggibile e richiede modello/seriale; non è stato scaricato un file individuale. Il PDF guida del sito ha restituito una pagina di verifica e rimane non letto. Il file di calibrazione non sostituisce da solo la qualificazione del livello assoluto e dell'origine temporale richiesta dal [modulo di somma](66-somma-acustica-e-crossover-su-file.md).
+Il [portale ufficiale Dayton](https://support.daytonaudio.com/MicrophoneCalibrationTool) è leggibile e richiede modello/seriale; non è stato scaricato un file individuale. La [guida Dayton EMM-6](https://daytonaudio.vortxhosting.com/images/resources/390-801-dayton-audio-emm-6-quick-reference-guide%282%29.pdf) specifica il collegamento XLR, l’alimentazione phantom da 15 a 48 V e il download del file di calibrazione .txt associato al numero di serie. Il file va caricato nel programma di analisi e registrato nella scheda 70a. Il file di calibrazione non sostituisce da solo la qualificazione del livello assoluto e dell'origine temporale richiesta dal [modulo di somma](66-somma-acustica-e-crossover-su-file.md).
 
 ## Revisione commerciale e budget
 

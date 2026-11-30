@@ -2,7 +2,7 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ricognizione del 2026-11-20: 230 identità nei 159 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ricognizione del 2026-11-20: 230 identità nei 160 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -86,7 +86,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-6EE018AAFD3AB1AD](#src-6ee018aafd3ab1ad) | dev.scaniverse.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-707FC728B7CA778F](#src-707fc728b7ca778f) | www.minidsp.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-728DC04502254CF7](#src-728dc04502254cf7) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
-| [SRC-7452AE3470D6DF68](#src-7452ae3470d6df68) | EMM-6 Quick Reference Guide, fonte non recuperata | manuale_produttore_non_letto | da_verificare | 1 |
+| [SRC-7452AE3470D6DF68](#src-7452ae3470d6df68) | EMM-6 Quick Reference Guide | manuale_produttore | verificata | 2 |
 | [SRC-74A4A45C25E5D2E0](#src-74a4a45c25e5d2e0) | ubuntustudio.org | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-7575484C9D5F58C7](#src-7575484c9d5f58c7) | www.kirstein.de | riferimento_storico_da_classificare | da_verificare | 3 |
 | [SRC-76785B7EC0211534](#src-76785b7ec0211534) | aes.org | riferimento_storico_da_classificare | da_verificare | 5 |
@@ -1785,25 +1785,31 @@ Contesto locale: Dove si revoca. Dal pannello dell'account su GitHub, alla pagin
 
 ## SRC-7452AE3470D6DF68
 
-EMM-6 Quick Reference Guide, fonte non recuperata
+EMM-6 Quick Reference Guide
 
-Puntatore rilevante, non prova tecnica: i recuperi hanno restituito HTML di verifica.
+Guida Dayton Audio al collegamento XLR, alimentazione phantom 15-48 V e calibrazione del singolo microfono.
 
-Fonte canonica: [https://www.daytonaudio.com/images/resources/390-801-dayton-audio-emm-6-quick-reference-guide%282%29.pdf](https://www.daytonaudio.com/images/resources/390-801-dayton-audio-emm-6-quick-reference-guide%282%29.pdf).
+Fonte canonica: [https://daytonaudio.vortxhosting.com/images/resources/390-801-dayton-audio-emm-6-quick-reference-guide%282%29.pdf](https://daytonaudio.vortxhosting.com/images/resources/390-801-dayton-audio-emm-6-quick-reference-guide%282%29.pdf).
+
+Alias dichiarati: [https://www.daytonaudio.com/images/resources/390-801-dayton-audio-emm-6-quick-reference-guide%282%29.pdf](https://www.daytonaudio.com/images/resources/390-801-dayton-audio-emm-6-quick-reference-guide%282%29.pdf).
 
 Responsabile: Dayton Audio.
 
-Versione: Versione non verificata sul documento originale.
+Versione: Revisione del 2019-02-28.
 
-Verifica: da_verificare, data 2026-11-26. Pagina/PDF non leggibili; HTTP200 con1157 byte HTML, copia pubblica e CDX non recuperati.
+Verifica: verificata, data 2026-11-30. PDF del produttore letto all’URL riportato. Seriale e file dell’esemplare da acquisire al collaudo.
 
-Lettura: non_letta. Soltanto URL e indizio nei risultati; nessun contenuto del PDF dichiarato letto.
+Lettura: parziale. Specifiche di alimentazione, collegamento e sezione Calibration, con download del file .txt per numero di serie.
 
-Usi progettuali dichiarati: MS-323, lacuna dichiarata nel percorso di misura.
+Usi progettuali dichiarati: Catena e scheda di collaudo A24, capitoli 67 e 70a, MS-331.
 
 Uso in [docs/55-proposta-sistema-home-recording.md](../../docs/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 140.
 
 Contesto locale: Per contenere la spesa non aggiungerei ora DSP hardware dedicato, DAC stereo separato, seconda coppia di casse, subwoofer, finali con ventole o licenze di programmi ridondanti. Il microfono di misura si compra con il suo file individuale: la sola sigla del modello non basta. La [guida Dayton](https://www.daytonaudio.co
+
+Uso in [docs/67-catena-di-riferimento-e-dipendenze-esecutive.md](../../docs/67-catena-di-riferimento-e-dipendenze-esecutive.md), sezione «Distinta prima dei dettagli esecutivi», riga 82.
+
+Contesto locale: Il portale ufficiale Dayton è leggibile e richiede modello/seriale; non è stato scaricato un file individuale. La guida Dayton EMM-6 specifica
 
 
 ## SRC-74A4A45C25E5D2E0
@@ -3494,7 +3500,7 @@ Contesto locale: "calibration_portal": "https://support.daytonaudio.com/Micropho
 
 Uso in [docs/67-catena-di-riferimento-e-dipendenze-esecutive.md](../../docs/67-catena-di-riferimento-e-dipendenze-esecutive.md), sezione «Distinta prima dei dettagli esecutivi», riga 82.
 
-Contesto locale: Il portale ufficiale Dayton è leggibile e richiede modello/seriale; non è stato scaricato un file individuale. Il PDF guida del sito ha restituito una pagina di verifica e rimane non letto. Il file di calibrazione non sostituisce da solo la qualificazione del
+Contesto locale: Il portale ufficiale Dayton è leggibile e richiede modello/seriale; non è stato scaricato un file individuale. La guida Dayton EMM-6 specifica
 
 
 ## SRC-DB3C40A023DFE27F

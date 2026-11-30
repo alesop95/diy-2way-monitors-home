@@ -53,3 +53,9 @@ Il caso di polarità invertita del capitolo66 ha integrità verde e `outside_bou
 Le casse L e R hanno la stessa quantità di legno e di metallo. Il volume totale risulta uguale anche se il foro è sul lato sbagliato. Il test calcola dove deve passare un cilindro più stretto del foro: nella cassa corretta passa libero sul fianco esterno e incontra legno sul fianco interno.
 
 La stessa misura si ripete alla riapertura del FCStd e sullo STEP reimportato. Il nativo si verifica anche spostando il centro nel foglio Quote e ricontrollando il foro dopo il ricalcolo. Volume, posizione e modifica parametrica rispondono a domande diverse.
+
+## Il fascicolo segue il mobile verificato, MS-331
+
+Un kit precedente può avere impronte integre e contenere ancora il mobile di base. Quando la presa va sul fianco esterno, il pannello da forare dipende dalla cassa L o R. Il fascicolo rilegge gli assiemi consegnati, verifica le impronte dei loro riscontri e deriva la distinta dalla geometria nominale. La mappa delle vie riusa i poli documentati per il connettore e le uscite della catena di riferimento.
+
+La prova sostituisce i byte dello STEP prima della generazione e quelli della distinta dopo la consegna. Entrambe le alterazioni vengono respinte. L’impronta serve a riprodurre il fascicolo corrente. Tenuta, appoggio e accesso al connettore si verificano sui componenti reali con la scheda 70a.

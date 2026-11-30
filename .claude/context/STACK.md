@@ -10,6 +10,8 @@ last-verified-commit: 0d95d2efec703c8605e398eca9de6403b941f441
 
 # Stack del progetto
 
+MS-331 usa tools/consegna_a24.py per ricostruire e verificare il fascicolo A24 dai file del progetto. tools/test_consegna_a24.py verifica assiemi, pannelli, pinout, indipendenza da build e alterazioni prima e dopo la consegna.
+
 MS-330 integra foro e piastra laterali nei due nativi A24 con tools/fianchi_a24_freecad.py e tools/fianchi_a24_vista.FCMacro. tools/collauda_fianchi_a24.py gestisce il banco FreeCAD, verifica provenienza e impronte e controlla i risultati locali con --check.
 
 MS-329 aggiunge tools/tavola_fianchi_a24.py, che genera il DXF delle piastre laterali e il relativo PDF. tools/test_tavola_fianchi_a24.py verifica i 22 profili in millimetri e il rifiuto della diagonale M3 destra invertita.

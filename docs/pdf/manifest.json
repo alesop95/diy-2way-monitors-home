@@ -4,11 +4,11 @@
   "documenti": [
     {
       "pdf": "docs/pdf/recap-progetto.pdf",
-      "sha256": "591db31415daaf4b24d1954b42dec70e87cf10ee06cb061a7767acbcebc120d7",
-      "bytes": 143906,
+      "sha256": "8fcbd152f059e0f9eae57710e617ca6bd8aa1a5a85c89cbe715cb9554de95557",
+      "bytes": 144019,
       "pagine": 7,
       "sorgenti": {
-        "docs/STATO-PROGETTO.md": "880095106c73b4aaacf81072f10122bf870ecfc29cfd724ec3769089c0f0022e",
+        "docs/STATO-PROGETTO.md": "bbb269f4cacf34700337241c9e3da4f4676bff57d3a25ac0309d58fd62937d90",
         "config/documenti/personale-tecnico.json": "fa0eb6fa69354a65f78862211857c1fd98914bf87a8f4a54a3d73bce7e6070c2",
         "tools/consegna_documenti.py": "503f38d0fed464df86b4f5545cc0739a81dc40a79ee9ffec908f621e9975c843"
       },
@@ -23,7 +23,7 @@
       },
       "ispezione_visiva": {
         "pagine_correnti": [
-          4,
+          1,
           7
         ],
         "esito": "Testo, formule e tabelle leggibili nelle pagine ispezionate; nessun taglio rilevato.",
