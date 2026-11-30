@@ -1,0 +1,7 @@
+{
+  "variante": "A24",
+  "riferimento_piastra": "config/cabinet/retro-a24.json",
+  "centro_dal_frontale_mm": 125,
+  "finestra_hf_dal_fianco_esterno_mm": 70,
+  "finestra_hf_dal_frontale_mm": 130
+}

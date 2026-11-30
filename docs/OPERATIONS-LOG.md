@@ -6115,6 +6115,14 @@ La sequenza rende disponibili le verifiche future in ordine. Il prossimo passo p
 
 Verificato con verifica-sequenza.py nel livello privato, eseguendo i tre comandi documentati e confrontando la scheda con data/catena-riferimento.json e config/cabinet/retro-a24.json. Conservate impronte dei rapporti e copia del recap precedente. Controllo integrale dopo le ultime scritture nel rapporto chiudi-finale.txt.
 
+## MS-329 - 2026-11-30 - Fianchi A24 e relazione in stile personale
+
+Perimetro fasi 4a, 4b e 6-8. Collegati modello del ripiano, piastra laterale, cablaggio, preparazione software e collaudo. Lo spazio laterale confermato guida la progettazione. Il rilascio costruttivo richiede prova a secco e riscontri della fase A.
+
+Tavola e DXF nominali con 22 profili riletti da CADCraft. La prova in python -B tools/test_tavola_fianchi_a24.py respinge la diagonale M3 invertita sul solo lato destro. Il modello richiede circa 108 mm per lo sgancio laterale.
+
+ADR-061 adotta lo stile personale per tavola e report. Georgia, Segoe UI e Consolas in blu ardesia e testo scuro. Rigenerati i quattro PDF correnti. Relazione complessiva locale di 17 pagine con LuaLaTeX e biber. La compilazione richiedeva una cache dei font scrivibile e un preambolo compatibile con report e article. Viste pagine di testo, tabelle, formule, piastre e bibliografia con PdfCraft. Controllati i PDF e le impronte con python -B tools/consegna_documenti.py --check. Il kit nominale locale è stato rigenerato e i suoi 55 file verificati.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

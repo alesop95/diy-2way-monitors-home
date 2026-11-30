@@ -1,0 +1,10 @@
+{
+  "nome": "personale-tecnico",
+  "descrizione": "Stile privato tecnico sobrio. Segoe UI sostituisce Inter sulla postazione, Georgia per il testo e Consolas per il codice.",
+  "font_titoli": "Segoe UI",
+  "font_testo": "Georgia",
+  "font_codice": "Consolas",
+  "colore_titoli": "1F3A5F",
+  "colore_testo": "1A1A1A",
+  "dimensioni": {"Title": 26, "Heading 1": 20, "Heading 2": 16, "Heading 3": 13, "Normal": 11, "Code": 10}
+}

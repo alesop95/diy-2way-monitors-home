@@ -204,15 +204,15 @@ voci:
     livello: 2
     dove: "CAD e confronto con il supporto artigiano"
     titolo: "06. Progetto 3D esecutivo e distinta per il legno"
-    stato: "Tre assiemi nominali dettagliati con sette solidi, tagli/incassi, centri di montaggio e rinforzo; FCStd/STEP/DXF, tavole e distinte per coppia verificati, MS-319. Supporto artigiano individuato, PA-037."
-    passo: "CAD nominale sviluppato; fissaggi, tolleranze di lavorazione, cablaggio, giunzioni esecutive, appoggi e ordine di taglio dipendono dai componenti definitivi e dalle verifiche sospese."
+    stato: "Tre assiemi nominali verificati. Tavola e DXF delle prese laterali A24 riletti, con modello di sgancio e corridoio confermato dal proprietario. Supporto artigiano individuato, PA-037."
+    passo: "Prova a secco con i componenti effettivi per confermare fissaggi, tenuta, tolleranze, appoggi e agibilità della spina prima di definire l'ordine di taglio."
     fonte: "docs/70-realizzazione-e-verifica.md"
   - id: 33
     livello: 3
     dove: "acquisti e realizzazione"
     titolo: "07. Acquisti mirati, prototipo e misure finali"
     stato: "Tavolo comprato; interfaccia, microfono, driver e amplificazione ancora da scegliere definitivamente e acquistare. Schermo differito."
-    passo: "Distinta e budget distinti fra osservazioni e stime, MS-323. Retro A24 sviluppato nel capitolo69. Discesa e riserve calcolate in docs/69a. Scegliere la variante in base allo spazio reale prima di fissare la piastra. Preventivi, costruzione e collaudo fisico differiti."
+    passo: "Usare capitoli 67-69a e la scheda 70a. Variante laterale sviluppata per il ripiano a filo parete. Preventivi, costruzione e collaudo fisico differiti."
     fonte: "docs/70-realizzazione-e-verifica.md"
   - id: 34
     livello: 4

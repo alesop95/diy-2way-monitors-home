@@ -1505,3 +1505,55 @@ Fonti 230/66 curate/164 storiche, 154 file e 414 usi. Catalogo 207 e didattica13
 La sequenza rende disponibili le verifiche future in ordine. Il prossimo passo pratico dipende dalla riapertura della fase A con spazio reale e revisione della tavola. Restano A24, V3, vincolo PC/Pi e soglie di discesa; scelta esecutiva, ordini, montaggio e taratura restano differiti ADR-055. Nessuna nuova richiesta fisica. Enable pannello al login e PA-042 manuali, gate pacchetti senza risposta, sette lezioni aperte, sicurezza non verificata. Due GRC riservati esclusi, zero subagenti e una sola radice di lavoro.
 
 File toccati: capitoli 70 e 70a, piano, stato e pendenze, fonti e mappa, catalogo, recap e manifesto, didattica, contesto, diario, registro operativo e ripresa.
+
+## 2026-11-27 - Riscontro sul bordo posteriore del ripiano ST-120
+
+**Template:** nessuna.
+
+Il proprietario riferisce che il ripiano superiore ST-120 tocca la parete. Al punto di contatto la luce utile è zero. Per il prossimo confronto si assume che il bordo posteriore sia privo di un varco praticabile. Le discese posteriori modellate nel capitolo 69a richiedono almeno 33 mm circa. Con gli A24 ai lati dello schermo, si può studiare la discesa dai bordi laterali esterni e verificare ingombro e accesso alla spina.
+
+File toccati: .claude/context/current-work.md, .claude/memory/index.md, .claude/memory/progress.md e note di ripresa.
+
+## 2026-11-27 - Posizionamento simmetrico degli A24
+
+**Template:** nessuna.
+
+ADR-060 fissa la simmetria degli A24 rispetto ai bordi dello ST-120 e lo schermo sulla mezzeria del ripiano. Base nominale a 30° verso l'interno, con la sagoma a 10 mm da ciascun bordo laterale esterno e a circa 13 mm dal bordo anteriore. Mezzeria a 590 mm da ogni lato. Tra gli inviluppi dei cabinet restano circa 589 mm. Con 10 mm per lato di riserva, la larghezza nominale massima dello schermo è circa 569 mm. Quote e limiti nel capitolo 69a.
+
+Controllate le coordinate dei quattro vertici ruotati e specchiati rispetto al modello. La soglia di larghezza rientra nel rettangolo nominale con i margini previsti. Aumentandola di 0,1 mm il modello rifiuta la stessa configurazione.
+
+File toccati: capitolo 69a, decisioni, contesto corrente, indice, diario, note di ripresa e messaggio di commit.
+
+## 2026-11-27 - Confronto nominale della discesa laterale A24
+
+**Template:** nessuna.
+
+Con il ripiano a filo parete, il capitolo 69a confronta la presa centrale con una presa sul fianco esterno di ciascun A24. Il modello speculare richiede circa 95 mm per il cavo in posizione e 108 mm per lo sgancio, misurati oltre il bordo laterale. Per il riscontro sul posto basta sapere se ci sono circa 11 cm liberi su ciascun lato, nella fascia dei primi 15 cm dal davanti, con via libera in verticale per il cavo. Spazio laterale reale, presa per lo sgancio e tenuta del pannello restano da verificare.
+
+Usate le dimensioni ST-120 e la disposizione ADR-060. Il percorso campiona 101 punti della curva e conserva la riserva di sgancio del confronto precedente. La curva termina 85,3 mm oltre il bordo e 47,2 mm dietro al bordo anteriore, a specchio fra i lati. Il corridoio ipotizzato arriva a 108 mm lateralmente e resta entro i primi 150 mm di profondità. Con la piastra centrale, solo l'asse alla fine della spina arriva già circa 12 mm oltre il piano della parete nel modello cautelativo.
+
+File toccati: capitolo 69a, registro pendenze, contesto corrente, indice, diario, note di ripresa e messaggio di commit.
+
+## 2026-11-30 - Corridoio laterale confermato e quote delle piastre A24
+
+**Template:** nessuna.
+
+Il 30 novembre il proprietario ha confermato il corridoio richiesto su entrambi i lati del ripiano ST-120, circa 11 cm e passaggio verso il basso. Il modello richiede circa 108 mm per lo sgancio. Il capitolo 69a quota la piastra sui fianchi esterni e il passaggio interno HF. La misura puntuale e la manovra con presa e spina montate rientrano nella futura prova a secco.
+
+Dai riferimenti nominali sono stati verificati centri M3 e M4, 16 mm fra centri M4 e giunzione più vicina, 1,5 mm di ponte nel metallo e 14 mm di margine alla finestra del rinforzo intorno al corridoio HF. La procedura e la scheda di collaudo portano lo sgancio L/R nella prova a secco.
+
+File toccati: capitoli 69a, 70 e 70a, pendenze, contesto corrente, indice, diario, note di ripresa e messaggio di commit.
+
+## 2026-11-30 - Tavola dei fianchi e reportistica personale, MS-329
+
+**Template:** nessuna.
+
+MS-329, 30 novembre. Il corridoio di circa 11 cm per lato sullo ST-120 orienta il progetto verso le prese sui fianchi esterni A24. Tavola PDF e DXF con 22 profili riletti da CADCraft. La diagonale M3 invertita sul solo fianco destro viene respinta. Il modello richiede 108 mm per lo sgancio. Appoggi, fissaggi, tenuta e manovra con presa e cavo effettivi restano nella prova a secco.
+
+ADR-061 adotta lo stile personale. Tavola e quattro PDF correnti in blu ardesia, Georgia per il corpo dei rapporti e Segoe UI per i titoli sulla postazione. La relazione complessiva locale report/main.pdf compila in 17 pagine con bibliografia. Comprende i sette capitoli completati con stato del rilievo, modello, percorso delle due vie e criteri per la verifica. Le figure tecniche integrate provengono dalle prove già registrate.
+
+Restano prototipo, misure della stanza e qualifica fisica PC/Pi con la distinta già definita. L'attivazione al login del pannello e il versionamento sono manuali. Pendenze, prove e dipendenze si consultano nel recap e nel registro unificato. Il risultato del software e dei modelli riguarda il banco disponibile.
+
+File toccati: sorgenti CAD e relative prove, tavola e DXF, procedura di montaggio, pendenze e recap, stile e generatori dei PDF, relazioni locali, indici, roadmap, decisioni, contesto e ripresa.
+
+La chiusura LaTeX e CAD ha incontrato il marcatore della consegna del 27 novembre su tre file. Il perimetro MS-329 contiene 41 file e lascia fuori le due skill GRC e la modifica locale a CLAUDE.md. La procedura LuaLaTeX rimane versionabile in docs/latex/README.md.

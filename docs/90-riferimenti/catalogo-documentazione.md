@@ -4,7 +4,7 @@
 
 Radice di questa postazione: `E:\diy-2way-monitors-home`. Ogni percorso relativo delle tabelle va aggiunto a questa radice. Il [CSV completo](../../data/catalogo-documentazione.csv) include anche il percorso assoluto Windows. L’elenco censisce i file pubblicabili presenti, compresi quelli ancora da aggiungere manualmente a git; esclude template, binari, appunti privati e fonti della biblioteca esterna.
 
-207 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
+209 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
 
 Per le prove binarie correnti, i manuali privati, i modelli CAD e gli archivi dei tentativi precedenti consultare la [mappa degli artefatti](artefatti-e-prove.md). Per fonti e punti d’uso consultare la [mappa del pedigree](fonti-progetto.md).
 
@@ -97,6 +97,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [docs/latex/README.md](../../docs/latex/README.md) |
 | [docs/latex/crossover-pc-pi-analogico.tex](../../docs/latex/crossover-pc-pi-analogico.tex) |
 | [docs/latex/Org-A-header.tex](../../docs/latex/Org-A-header.tex) |
+| [docs/latex/personale-header.tex](../../docs/latex/personale-header.tex) |
 | [docs/latex/reflex-direttivita-cabinet.tex](../../docs/latex/reflex-direttivita-cabinet.tex) |
 | [docs/latex/sistema-autonomo-driver-e-collaudo.tex](../../docs/latex/sistema-autonomo-driver-e-collaudo.tex) |
 | [docs/piani/2026-11-19-cabinet-parametrici.md](../../docs/piani/2026-11-19-cabinet-parametrici.md) |
@@ -112,6 +113,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [docs/piani/2026-11-27-discesa-cavi-st120.md](../../docs/piani/2026-11-27-discesa-cavi-st120.md) |
 | [docs/piani/2026-11-27-montaggio-e-collaudo.md](../../docs/piani/2026-11-27-montaggio-e-collaudo.md) |
 | [docs/piani/2026-11-27-retro-a24.md](../../docs/piani/2026-11-27-retro-a24.md) |
+| [docs/piani/2026-11-30-completamento-nominale.md](../../docs/piani/2026-11-30-completamento-nominale.md) |
 | [docs/separazione-ambienti/FONTI.md](../../docs/separazione-ambienti/FONTI.md) |
 | [docs/separazione-ambienti/GUIDA.md](../../docs/separazione-ambienti/GUIDA.md) |
 

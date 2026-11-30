@@ -1,16 +1,16 @@
 {
   "schema": "documenti-consegna-1",
-  "data": "2026-11-27",
+  "data": "2026-11-30",
   "documenti": [
     {
       "pdf": "docs/pdf/recap-progetto.pdf",
-      "sha256": "172ccf5d3184859886c8d4e4ed2748f3798066f2a99b992b12df873eca4abf6c",
-      "bytes": 145536,
+      "sha256": "16fd44bf0dad87b7b0a02b07dc4d959cfb3ad5aa09e95d5211b6318facaee753",
+      "bytes": 144297,
       "pagine": 7,
       "sorgenti": {
-        "docs/STATO-PROGETTO.md": "8e15468dfee7fe3ca4041c41d6ce9ee979c1fe3587a13aa12cb4d2cf9e2bb0db",
-        "config/documenti/Org-A-tecnico.json": "f1221bad44cfa2957b3e18191414025b3eb920a2c30297f2e47b67c6c71d149c",
-        "tools/consegna_documenti.py": "a10ed62f436df28de6ce3b1a0635fe5fca0ba983fb39987eba2d44fad0e76730"
+        "docs/STATO-PROGETTO.md": "d6403ae0814b0126a2d73871eb149901d28a3996993e0597fa035c403b30852f",
+        "config/documenti/personale-tecnico.json": "fa0eb6fa69354a65f78862211857c1fd98914bf87a8f4a54a3d73bce7e6070c2",
+        "tools/consegna_documenti.py": "503f38d0fed464df86b4f5545cc0739a81dc40a79ee9ffec908f621e9975c843"
       },
       "controllo_testo": {
         "strumento": "PdfCraft 0.22.0",
@@ -24,38 +24,34 @@
       "ispezione_visiva": {
         "pagine_correnti": [
           1,
-          2,
-          3,
           4,
-          5,
-          6,
           7
         ],
         "esito": "Testo, formule e tabelle leggibili nelle pagine ispezionate; nessun taglio rilevato.",
         "png_conservate": false,
-        "data": "2026-11-27"
+        "data": "2026-11-30"
       },
       "collegamenti_pdf": 0,
       "limiti": "Il recap è copia di lettura senza link; la navigazione completa resta nel Markdown.",
-      "rigenerazione": "2026-11-27"
+      "rigenerazione": "2026-11-30"
     },
     {
       "pdf": "docs/pdf/crossover-pc-pi-analogico.pdf",
-      "sha256": "d3195faaf609a3a91c21049ab7e14505ffeff9c9784055414c190e3da6244102",
-      "bytes": 143264,
-      "pagine": 6,
+      "sha256": "ccdc60baba76b6825a8d35aee365153ccecf9e0b96ce3e736b386fb713304313",
+      "bytes": 156811,
+      "pagine": 7,
       "sorgenti": {
         "docs/62-confronto-crossover-e-verifica-matematica.md": "f30bb1ea05659f3cc414fd6acef1ced4eaaacc513e054fcf64ae14a653d00363",
-        "docs/latex/crossover-pc-pi-analogico.tex": "c5f11a92bc42e15f568d62babd6ee8014578eba54baf9528947a7bcc90b78d92",
-        "docs/latex/converti.py": "e11e2f5c1ddaf5f3fc975329438b02a7250465f9254f1058192bb4307b4c7b0f",
-        "docs/latex/Org-A-header.tex": "ce6d6482081359ae7d0ba9f930a0efc4ad5c1d3e03a66c046934171ecdf8ad4e",
+        "docs/latex/crossover-pc-pi-analogico.tex": "667832008321988c5435841b4ebf11f7e459e3ec666302efe7b56c342d50fe61",
+        "docs/latex/converti.py": "5edc6beac5fec7f1bab404763ffdeab7fef7a4877b56ad85128b9a6fdeebe30b",
+        "docs/latex/personale-header.tex": "0079682129978af09b04cb8be84f4be79920d7e71ef40ca659616a61dab59e41",
         "docs/figure/crossover-20261120/lr4-modulo-fase.svg": "7759c1a2f7b90d17fd8b9d04f8cc0eb4d097ae521e1f6fc61f14e8d849bd7eb4",
         "docs/figure/crossover-20261120/cammino-e-somma.svg": "7d929ddbf8a9fa14aa4056f77e5393edbc4260506ad4b737ea966f7915435232",
         "research-vault/crossover-pc-pi-analogico/risultati-modello.json": "fe916f07d573a76fa1a1aac3dddf4822d6e0c9a125ceac24392db54dfab8d972",
         "build/studio-crossover-20261120-v2/lr4-modulo-fase.pdf": "bcd679e62dac471476b7a3d8b3b3373a23f35627c7a7c57a6c5bf5842d4212dd",
         "build/studio-crossover-20261120-v2/cammino-e-somma.pdf": "a3b2748b9fc9d6e95bd8812869a664b4268a2e4a8cfae21191f748eaa235da58",
         "tools/verifica-matematica-crossover.py": "78076b7dd79856abd220d5696e3768fbd4e788ff796fb2d8420468babd05621a",
-        "tools/consegna_documenti.py": "a10ed62f436df28de6ce3b1a0635fe5fca0ba983fb39987eba2d44fad0e76730"
+        "tools/consegna_documenti.py": "503f38d0fed464df86b4f5545cc0739a81dc40a79ee9ffec908f621e9975c843"
       },
       "controllo_testo": {
         "strumento": "PdfCraft 0.22.0",
@@ -67,26 +63,26 @@
       },
       "ispezione_visiva": {
         "pagine_correnti": [
-          2
+          4
         ],
         "esito": "Testo, formule e tabelle leggibili nelle pagine ispezionate; nessun taglio rilevato.",
         "png_conservate": false,
-        "data": "2026-11-25"
+        "data": "2026-11-30"
       },
-      "collegamenti_pdf": 15,
+      "collegamenti_pdf": 16,
       "limiti": "Non certifica diffusori o hardware.",
-      "rigenerazione": "2026-11-25"
+      "rigenerazione": "2026-11-30"
     },
     {
       "pdf": "docs/pdf/sistema-autonomo-driver-e-collaudo.pdf",
-      "sha256": "24021c58df315fc7fd14690833fe6b66e6142f340f250ad2ce00bb8a30ef76cb",
-      "bytes": 140813,
-      "pagine": 9,
+      "sha256": "406726db70af264a28174929fa15d3b432db639035bc7812417fef9f1c08e456",
+      "bytes": 150191,
+      "pagine": 10,
       "sorgenti": {
         "docs/63-sistema-autonomo-driver-e-collaudo.md": "213b165873476e1ff667985e32830b1e95d243b5519c3bf7fd1c0b1487571fbf",
-        "docs/latex/sistema-autonomo-driver-e-collaudo.tex": "4b4f8861533ccb97749920beb86667c7fcae10ee8c2bb58044df835492674d17",
-        "docs/latex/converti.py": "e11e2f5c1ddaf5f3fc975329438b02a7250465f9254f1058192bb4307b4c7b0f",
-        "docs/latex/Org-A-header.tex": "ce6d6482081359ae7d0ba9f930a0efc4ad5c1d3e03a66c046934171ecdf8ad4e",
+        "docs/latex/sistema-autonomo-driver-e-collaudo.tex": "6fbf82613f3106cd82c93f94415039bf51f801f4b5bcb729fc9cf8b72f7a5b2c",
+        "docs/latex/converti.py": "5edc6beac5fec7f1bab404763ffdeab7fef7a4877b56ad85128b9a6fdeebe30b",
+        "docs/latex/personale-header.tex": "0079682129978af09b04cb8be84f4be79920d7e71ef40ca659616a61dab59e41",
         "research-vault/sistema-autonomo-20261120/fattibilita-basso.json": "c5cc32b75d683b0c412c2adb66ec767d2cb672a5820823236e172fe12c05f8ec",
         "research-vault/sistema-autonomo-20261120/risultati-driver.json": "7994531600ca6884e851df7efd4399ecf9dacb97937d004962da724c147ffa81",
         "research-vault/sistema-autonomo-20261120/risultati-profili.json": "2864ded67016d02642b938262f563820ef6f538cf1f89c580b54e4d156ac72ca",
@@ -95,7 +91,7 @@
         "tools/fattibilita_basso.py": "a7b1d920a9ec0a47652ab5e51fd4d6677fed4a34e2389bf032b0bfeeebdfe453",
         "data/driver-candidati.json": "9eb2d3b543e05afb79ee7c83d69df4bf8bf07e2d1468616b454b7f0ffad61588",
         "config/cabinet/studio-st120.json": "f1b2af052d5c80692eb569e7f88ba97978045f0c4593722ebe85c66eb6c64b5a",
-        "tools/consegna_documenti.py": "a10ed62f436df28de6ce3b1a0635fe5fca0ba983fb39987eba2d44fad0e76730",
+        "tools/consegna_documenti.py": "503f38d0fed464df86b4f5545cc0739a81dc40a79ee9ffec908f621e9975c843",
         "research-vault/sistema-autonomo-20261120/risultati-controllo.json": "fcb59043bd4877ea78d86261db66d7dfbc6c48d09eeb8355ddba95d2f0818141"
       },
       "controllo_testo": {
@@ -118,39 +114,33 @@
           "WebSocket",
           "SIGTERM",
           "WebSocket",
+          "SIGTERM",
+          "WebSocket",
           "SIGTERM"
         ]
       },
       "ispezione_visiva": {
         "pagine_correnti": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
+          4
         ],
         "esito": "Testo, formule e tabelle leggibili nelle pagine ispezionate; nessun taglio rilevato.",
         "png_conservate": false,
-        "data": "2026-11-26"
+        "data": "2026-11-30"
       },
-      "collegamenti_pdf": 33,
+      "collegamenti_pdf": 36,
       "limiti": "Non certifica diffusori o hardware.",
-      "rigenerazione": "2026-11-26"
+      "rigenerazione": "2026-11-30"
     },
     {
       "pdf": "docs/pdf/reflex-direttivita-cabinet.pdf",
-      "sha256": "d07a9f38746cd1d36fee0631e775b11b8730a3e781e3fc3d297908a2f68791ea",
-      "bytes": 213727,
-      "pagine": 6,
+      "sha256": "9b30c59bccdf6e734f51d74b691d6b170b506cc79cb795a42fb98298df2c7ac9",
+      "bytes": 224110,
+      "pagine": 7,
       "sorgenti": {
         "docs/64-reflex-direttivita-e-cabinet-nominale.md": "d48732e792c501f5c2f4138d5bbc617cc083568f227332fba688473cf7cc6ad8",
-        "docs/latex/reflex-direttivita-cabinet.tex": "75e2ea3c562da8a3d4e54d59e0c6fe5ab57d1638eb27f8a630c841e3791ab8e1",
-        "docs/latex/converti.py": "e11e2f5c1ddaf5f3fc975329438b02a7250465f9254f1058192bb4307b4c7b0f",
-        "docs/latex/Org-A-header.tex": "ce6d6482081359ae7d0ba9f930a0efc4ad5c1d3e03a66c046934171ecdf8ad4e",
+        "docs/latex/reflex-direttivita-cabinet.tex": "f8bdc07d0135ba322c2d3dfe002cf546057543aeb9bc5ddec1dca479d3aef9c9",
+        "docs/latex/converti.py": "5edc6beac5fec7f1bab404763ffdeab7fef7a4877b56ad85128b9a6fdeebe30b",
+        "docs/latex/personale-header.tex": "0079682129978af09b04cb8be84f4be79920d7e71ef40ca659616a61dab59e41",
         "research-vault/completamento-20261125/risultati.json": "2114c443680627c29e3537c8bc11f4eab354d4a5fb63be7a71521601764ebbd9",
         "docs/figure/completamento-20261125/chiusa-reflex.svg": "a55ed6ce14c442cb5793d118735402fad6fbd9b2ede5c84e5925b6b3a3d2b4a5",
         "build/completamento-20261125-figure/chiusa-reflex.pdf": "49ee586d68d2c0dbe2e90501209770f0d4497d5df6025cea3889ee4a7dd029a4",
@@ -160,7 +150,7 @@
         "build/completamento-20261125-figure/direttivita-ideale.pdf": "c4f41798963a0f6c9fe27a92006c820a1b4ac2e6de625db8cb7a3f2c6311d7d3",
         "docs/figure/completamento-20261125/condensatore-e-livelli.svg": "23565d79ec008766a3926078c656b60dc54cea1240eef926abf3d7b424773882",
         "build/completamento-20261125-figure/condensatore-e-livelli.pdf": "8c745c0b2ce8575928032328da54b84cb87137cb3e9d1caae814fb29ad1b1232",
-        "tools/consegna_documenti.py": "a10ed62f436df28de6ce3b1a0635fe5fca0ba983fb39987eba2d44fad0e76730"
+        "tools/consegna_documenti.py": "503f38d0fed464df86b4f5545cc0739a81dc40a79ee9ffec908f621e9975c843"
       },
       "controllo_testo": {
         "strumento": "PdfCraft 0.22.0",
@@ -173,20 +163,15 @@
       },
       "ispezione_visiva": {
         "pagine_correnti": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
+          5
         ],
         "esito": "Testo, formule e tabelle leggibili nelle pagine ispezionate; nessun taglio rilevato.",
         "png_conservate": false,
-        "data": "2026-11-25"
+        "data": "2026-11-30"
       },
       "collegamenti_pdf": 12,
       "limiti": "Progetto nominale e modelli ideali; nessun rilascio costruttivo o qualifica hardware.",
-      "rigenerazione": "2026-11-25"
+      "rigenerazione": "2026-11-30"
     }
   ],
   "politica": "Sorgenti in docs, tre PDF correnti in docs/pdf, intermedi in build, PNG QA eliminate dopo ispezione."

@@ -11,6 +11,14 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Fianchi A24 e relazione, MS-329
+
+MS-329, 30 novembre. Il corridoio di circa 11 cm per lato sullo ST-120 orienta il progetto verso le prese sui fianchi esterni A24. Tavola PDF e DXF con 22 profili riletti da CADCraft. La diagonale M3 invertita sul solo fianco destro viene respinta. Il modello richiede 108 mm per lo sgancio. Appoggi, fissaggi, tenuta e manovra con presa e cavo effettivi restano nella prova a secco.
+
+ADR-061 adotta lo stile personale. Tavola e quattro PDF correnti in blu ardesia, Georgia per il corpo dei rapporti e Segoe UI per i titoli sulla postazione. La relazione complessiva locale report/main.pdf compila in 17 pagine con bibliografia. Comprende i sette capitoli completati con stato del rilievo, modello, percorso delle due vie e criteri per la verifica. Le figure tecniche integrate provengono dalle prove già registrate.
+
+Restano prototipo, misure della stanza e qualifica fisica PC/Pi con la distinta già definita. L'attivazione al login del pannello e il versionamento sono manuali. Pendenze, prove e dipendenze si consultano nel recap e nel registro unificato. Il risultato del software e dei modelli riguarda il banco disponibile.
+
 ## Montaggio e collaudo, MS-328
 
 MS-327 pubblicata in 124a454. MS-328 consolida la preparazione documentale dal preventivo alla taratura. Capitolo70, procedura con sei passi e criteri di avanzamento. Capitolo70a, scheda vuota per montaggio, cablaggio, banco, acquisizione e accettazione. Riscontri per esemplare e profili solo dopo riapertura delle verifiche. Il workflow storico rimane sotto, con marcatura esplicita.
@@ -19,4 +27,10 @@ Quattro vie confrontate con la distinta r4 e i contatti NL4MPXX. Prima continuit
 
 Fonti 230/66 curate/164 storiche, 154 file e 414 usi. Catalogo 207 e didattica13. Guida Dayton ancora non letta. Il taglio del contesto nella mappa lasciava uno spazio finale. Accorciata la frase dell'export nel sorgente, mappa rigenerata e diff pulito. Recap aggiornato con WordCraft/PdfCraft, pagine 1/7 viste e le altre cinque identiche per SHA. Quattordici render temporanei rimossi con impronte conservate. Nessun nuovo modulo, test, hardware, accesso a host o a foto. Il rapporto dopo la persistenza si legge in _notes/montaggio-collaudo-20261127/chiudi-finale.txt prima della proposta manuale.
 
-La sequenza rende disponibili le verifiche future in ordine. Il prossimo passo pratico dipende dalla riapertura della fase A con spazio reale e revisione della tavola. Restano A24, V3, vincolo PC/Pi e soglie di discesa; scelta esecutiva, ordini, montaggio e taratura restano differiti ADR-055. Nessuna nuova richiesta fisica. Enable pannello al login e PA-042 manuali, gate pacchetti senza risposta, sette lezioni aperte, sicurezza non verificata. Due GRC riservati esclusi, zero subagenti e una sola radice di lavoro.
+Il proprietario riferisce che il ripiano superiore ST-120 tocca la parete. Al punto di contatto la luce utile è zero. Per il prossimo confronto si assume che il bordo posteriore sia privo di un varco praticabile. Le discese posteriori modellate nel capitolo 69a richiedono almeno 33 mm circa. Con gli A24 ai lati dello schermo, si può studiare la discesa dai bordi laterali esterni e verificare ingombro e accesso alla spina.
+
+ADR-060 fissa la simmetria degli A24 rispetto ai bordi dello ST-120 e lo schermo sulla mezzeria del ripiano. Base nominale a 30° verso l'interno, con la sagoma a 10 mm da ciascun bordo laterale esterno e a circa 13 mm dal bordo anteriore. Mezzeria a 590 mm da ogni lato. Tra gli inviluppi dei cabinet restano circa 589 mm. Con 10 mm per lato di riserva, la larghezza nominale massima dello schermo è circa 569 mm. Quote e limiti nel capitolo 69a.
+
+Il 30 novembre il proprietario ha confermato il corridoio richiesto su entrambi i lati del ripiano ST-120, circa 11 cm e passaggio verso il basso. Il modello richiede circa 108 mm per lo sgancio. Il capitolo 69a quota la piastra sui fianchi esterni e il passaggio interno HF. La misura puntuale e la manovra con presa e spina montate rientrano nella futura prova a secco.
+
+Restano A24, V3 e vincolo PC/Pi. La revisione esecutiva della tavola, gli ordini, il montaggio e la taratura restano differiti secondo ADR-055. Enable pannello al login e PA-042 manuali, gate pacchetti senza risposta, sette lezioni aperte, sicurezza non verificata. Due GRC riservati esclusi, zero subagenti e una sola radice di lavoro.

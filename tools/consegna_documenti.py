@@ -36,12 +36,12 @@ def rebuild(record,cli,version):
     staged=BUILD/name
     if name=='recap-progetto.pdf':
         run([sys.executable,ROOT/'.claude/templates/craft-apps/tools/craft-documento.py','documento',
-             ROOT/'docs/STATO-PROGETTO.md','--out',staged,'--stile',ROOT/'config/documenti/Org-A-tecnico.json'])
+             ROOT/'docs/STATO-PROGETTO.md','--out',staged,'--stile',ROOT/'config/documenti/personale-tecnico.json'])
     else:
         chapter={'crossover-pc-pi-analogico.pdf':'62','sistema-autonomo-driver-e-collaudo.pdf':'63',
                  'reflex-direttivita-cabinet.pdf':'64'}[name]
         run([sys.executable,ROOT/'docs/latex/converti.py',chapter])
-        env=dict(os.environ,TEXMFCACHE=str(BUILD))
+        env=dict(os.environ,TEXMFCACHE=str(BUILD),TEXMFVAR=str(BUILD),TEXMFCONFIG=str(BUILD))
         run(['latexmk','-lualatex','-interaction=nonstopmode','-halt-on-error','-file-line-error',
              '-outdir='+str(BUILD),Path(name).with_suffix('.tex').name],cwd=ROOT/'docs/latex',env=env)
     info=json.loads(run([cli,'info',staged]))
@@ -54,7 +54,9 @@ def rebuild(record,cli,version):
     shutil.copyfile(staged,final)
     if sha(staged)!=sha(final): raise RuntimeError('Copia PDF diversa')
     staged.unlink()
-    sources=list(record['sorgenti'])
+    replacements={'config/documenti/Org-A-tecnico.json':'config/documenti/personale-tecnico.json',
+                  'docs/latex/Org-A-header.tex':'docs/latex/personale-header.tex'}
+    sources=[replacements.get(path,path) for path in record['sorgenti']]
     sources.append('tools/consegna_documenti.py')
     if name.startswith('sistema'): sources.append('research-vault/sistema-autonomo-20261120/risultati-controllo.json')
     record.update(sha256=sha(final),bytes=final.stat().st_size,pagine=info['pages'],

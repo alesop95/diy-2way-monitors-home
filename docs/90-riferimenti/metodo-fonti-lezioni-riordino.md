@@ -82,7 +82,7 @@ Il recap per il proprietario è `docs/STATO-PROGETTO.md`, una vista collegata al
 
 ```powershell
 cd E:\diy-2way-monitors-home
-python .claude/templates/craft-apps/tools/craft-documento.py documento docs/STATO-PROGETTO.md --out docs/pdf/recap-progetto.pdf --stile config/documenti/Org-A-tecnico.json
+python tools/consegna_documenti.py
 ```
 
 L'esportazione iniziale nella sandbox è fallita con accesso negato alla cartella temporanea di WordCraft; la ripetizione autorizzata fuori sandbox è riuscita. Non sono stati installati pacchetti o usata la rete. PdfCraft 0.21.1 legge metadati e testo; le eventuali anteprime sono temporanee e si eliminano subito dopo l'ispezione. Il manifesto `docs/pdf/manifest.json` lega i tre PDF ai sorgenti con SHA-256, pagine e controlli effettivi. I rapporti QA precedenti rimangono soltanto come storia nell'archivio privato. L'export PDF non conserva i collegamenti navigabili: è dichiarato copia di lettura, mentre per i rimandi si usa il Markdown con il catalogo.
