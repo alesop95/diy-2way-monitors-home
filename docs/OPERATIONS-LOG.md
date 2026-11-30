@@ -6131,6 +6131,14 @@ Verifica con python -B tools/collauda_fianchi_a24.py --host studio --out docs/fi
 
 Il primo collaudo in console ha verificato i solidi. La consegna finale salva la vista in FreeCAD e verifica anche la visibilità degli otto oggetti alla riapertura. La cartella temporanea remota viene rimossa. Impronte dei nativi, degli STEP e delle sorgenti nel riscontro accanto ai file. La prova a secco dei connettori, il fissaggio, la tenuta e le misure acustiche restano prove del prototipo.
 
+## MS-331 - 2026-11-30 - Fascicolo nominale A24 e chiusura dello sviluppo
+
+MS-330 pubblicata in 6482943. Il fascicolo corrente unisce assiemi speculari FreeCAD e STEP, tavola PDF e DXF, distinta di quattordici pannelli e due piastre, mappa delle quattro vie e scheda di collaudo. I quattro rapporti correnti entrano dopo il controllo del manifesto PDF. Il recap di sette pagine mantiene lo stile personale, con controllo visivo alle pagine 1 e 7.
+
+Consegna locale build/fascicolo-a24.zip. Generazione, confronto e verifica del manifesto con tools/consegna_a24.py. Da una copia isolata di 64 sorgenti, priva di build iniziale, si ottengono gli stessi 31 file e lo stesso SHA-256 5b918674bbb0afe0c65baee5b808a81248136891314ddea57ba6fa58df6c24fb. Le quattro prove includono uno STEP alterato prima dell’archivio e una distinta modificata dopo.
+
+Guida Dayton EMM-6 recuperata e verificata per alimentazione, ingresso XLR e file individuale. La fase E della scheda 70a registra il riscontro sullo strumento. La roadmap chiude l’OCR del perimetro verificato in MS-231 e identifica le prove sul prototipo che sbloccano taglio, banco e taratura. Le pendenze rimangono nel registro corrente e rispettano ADR-055.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

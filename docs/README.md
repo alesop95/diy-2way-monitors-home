@@ -4,7 +4,7 @@
 
 ## Come è organizzata
 
-Per capire dove siamo aprire prima [STATO-PROGETTO.md](STATO-PROGETTO.md), oppure il suo [PDF di riepilogo](pdf/recap-progetto.pdf). Riunisce stato della macchina e del progetto, scelte candidate, risultati, documenti disponibili e percorso di lettura. Le verifiche fisiche sono sospese su richiesta dell'utente; il lavoro teorico/software continua e non richiede adesso foto, misure o prove sull'hardware.
+Per capire dove siamo aprire prima [STATO-PROGETTO.md](STATO-PROGETTO.md), oppure il suo [PDF di riepilogo](pdf/recap-progetto.pdf). Riunisce stato della macchina e del progetto, scelte candidate, risultati, documenti disponibili e percorso di lettura. Le verifiche fisiche sono sospese su richiesta dell'utente. Lo sviluppo nominale dei monitor è raccolto nel [fascicolo A24](70b-fascicolo-a24.md), con disegni, distinta e scheda per le prove future.
 
 La documentazione segue la struttura del progetto reale invece della struttura del documento sorgente. Il workflow complessivo sta in una pagina sola, perché il suo valore è vedere le otto fasi insieme; l'ambiente Linux ha una cartella propria, perché è la parte che serve anche al progetto gemello di home recording e viene mantenuta in due copie sincronizzate; ogni fase del workflow ha poi la sua pagina, con gli strumenti che le appartengono.
 

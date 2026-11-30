@@ -68,9 +68,9 @@ voci:
   - id: 7
     livello: 2
     dove: questo repository e il gemello
-    titolo: PA-012, scegliere la catena di ingresso audio
+    titolo: PA-012, scelta definitiva e acquisto dell’interfaccia condivisa
     stato: "Base UMC1820 condivisa consolidata con distinta e mappa nel capitolo67, MS-323. Scelta di acquisto e qualifica dell’interfaccia restano aperte; nessuna disponibilità del dispositivo dedotta."
-    passo: "Proseguire il confronto documentale della catena condivisa. Scelta finale, acquisto e verifiche sull’esemplare restano differiti."
+    passo: "Il confronto è nel progetto gemello, MS-172. Confermare la scelta al momento del preventivo, poi qualificare l’esemplare."
     fonte: "docs/PENDING-ACTIONS.md"
 
   - id: 8
@@ -124,7 +124,7 @@ voci:
   - id: 18
     livello: 2
     dove: questo repository
-    titolo: PA-024, scegliere il modulo di amplificazione e processore per i cabinet attivi
+    titolo: PA-024, acquisto e qualifica dei finali V3
     stato: "V3 stereo confermati dal proprietario per priorità al costo, ADR-058. Catena PC/Pi, distinta e budget rivisti nel capitolo67; C-01 sviluppato in capitolo68 con pinout diretto e alternativa isolata. Qualifica di linea, guadagni e protezioni sospese."
     passo: "Distinta nominale, guadagni ipotetici, condensatore e limite ideale di tensione sviluppati in docs/64. Scelta di spesa ancora aperta; rumore, potenza reale e compatibilità misurata sono sospesi."
     fonte: "docs/PENDING-ACTIONS.md"
@@ -136,6 +136,7 @@ voci:
     stato: "OCR sul perimetro di ADR-041 finito il 2026-10-07 (MS-231): manifesto di 4288 voci, 208 sotto 50 parole, 6 scansioni del perimetro senza testo utile e 20 file noti in errore; fuori perimetro circa 200 scansioni, da fare solo se servono a un capitolo."
     passo: "Nessuno sul perimetro; le letture profonde seguono i capitoli della tesi (ADR-043), a partire da Toole per la curva target della fase 4a."
     fonte: "docs/PENDING-ACTIONS.md"
+    sonda: "assente:docs/OPERATIONS-LOG.md:MS-231 - L.OCR sul perimetro finito"
   - id: 20
     livello: 2
     dove: questo repository
@@ -182,7 +183,7 @@ voci:
   - id: 29
     livello: 2
     dove: "macchina Ubuntu e catena audio"
-    titolo: "03. Preparazione stabile di CamillaDSP e profili audio"
+    titolo: "03. Avvio al login e collaudo hardware di CamillaDSP"
     stato: "Ascolto autonomo obbligatorio ADR-051: sviluppati percorsi PC/Pi con interfaccia condivisa fra host, manuale e relazione LaTeX. Dodici profili su file verificati a 44,1/48 kHz, non calibrazione acustica o prova ARM/ALSA. Base driver SB16/SB26 in A24, finali due V3 proposti e alternativa SB15/B27 simulata; hardware e carico DAW da qualificare."
     passo: "Controllo API/ALSA/PipeWire e pannello completati, 46 test e banco file reale 44,1/48 kHz; pannello installato e verificato in MS-317, avvio al login da abilitare. Carico DAW e qualifica del routing fisico sospesi."
     fonte: "docs/63-sistema-autonomo-driver-e-collaudo.md"
@@ -194,18 +195,18 @@ voci:
     passo: "Foto, appoggi reali e posizione: sospesi. Continuare i confronti nominali senza presentarli come rilievi."
     fonte: "docs/55-proposta-sistema-home-recording.md"
   - id: 31
-    livello: 2
-    dove: "progetto dei monitor"
-    titolo: "05. Simulazione driver, cabinet e crossover"
+    livello: 4
+    dove: "prototipo A24 e stanza"
+    titolo: "05. Verifica acustica del prototipo e taratura"
     stato: "Modelli a piccoli segnali SB16/A24 e alternativa SB15/B27 sviluppati in docs/63, con risposte ed escursione ideali. Dodici profili elettrici su file verificati; aggiunti 486 scenari HP35/LT e dodici casi nel motore. Aggiunti 108 casi reflex con ingombro e velocità del condotto, 27 scenari angolari ideali e 18 elettrici, docs/64. Risposta acustica non dimostrata e scelta esecutiva non congelata."
-    passo: "Confronti teorici sviluppati e riproducibili, MS-319; aggiunta somma su file dei due driver con filtri, fase e riferimenti espliciti, docs/66. Mantenere A24 chiusa come base; scelta esecutiva e validazione acustica dipendono dalle verifiche sospese."
+    passo: "Dopo la costruzione acquisire curve con tempi e livelli riferiti, verificare la somma montata e tarare il profilo ai riscontri reali."
     fonte: "docs/50-progettazione-monitor.md"
   - id: 32
-    livello: 2
-    dove: "CAD e confronto con il supporto artigiano"
-    titolo: "06. Progetto 3D esecutivo e distinta per il legno"
-    stato: "Tre assiemi nominali verificati. Tavola, DXF e assiemi FreeCAD/STEP delle prese laterali A24 riletti. Otto solidi per cassa e corridoio confermato dal proprietario. Supporto artigiano individuato, PA-037."
-    passo: "Prova a secco con i componenti effettivi per confermare fissaggi, tenuta, tolleranze, appoggi e agibilità della spina prima di definire l'ordine di taglio."
+    livello: 4
+    dove: "postazione e supporto artigiano"
+    titolo: "06. Verifiche costruttive e prova a secco"
+    stato: "Tre assiemi nominali verificati. Tavola, DXF e assiemi FreeCAD/STEP delle prese laterali A24 riletti. Otto solidi per cassa e corridoio confermato dal proprietario. Fascicolo A24 rigenerabile nel capitolo 70b, supporto artigiano individuato in PA-037."
+    passo: "Verificare a secco fissaggi, tenuta, tolleranze, appoggi e sgancio con la spina effettiva prima dell’ordine di taglio."
     fonte: "docs/70-realizzazione-e-verifica.md"
   - id: 33
     livello: 3
@@ -229,11 +230,11 @@ voci:
     passo: "Targhette, revisioni e foto degli amplificatori: sospese. Manuali e studio documentale restano disponibili."
     fonte: "docs/80-strumenti-posseduti/README.md"
   - id: 36
-    livello: 2
-    dove: "studio dei combo e catena home recording"
-    titolo: "Reverse engineering e caratterizzazione dei combo"
+    livello: 4
+    dove: "combo posseduti"
+    titolo: "Identificazione e misure dei combo posseduti"
     stato: "Definito il percorso da schema e blocchi a misure elettriche e acustiche; corrette le ipotesi LTI e fase minima dello studio Fender. Nessuna misura degli esemplari eseguita."
-    passo: "Proseguire studio dei manuali, blocchi funzionali e protocolli. Targhette, schemi legati all’esemplare e misure fisiche sono sospesi."
+    passo: "Riscontrare prima targhetta e revisione. Usare poi manuali, schemi pertinenti e protocolli già raccolti per qualificare gli esemplari."
     fonte: "docs/80-strumenti-posseduti/fender-frontman-65r.md"
   - id: 37
     livello: 4

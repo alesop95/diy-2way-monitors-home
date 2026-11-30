@@ -125,3 +125,5 @@ L'utente dichiara nel giro del 18/19 novembre che lo stesso contatto lo aiuterà
 Il [capitolo 64](64-reflex-direttivita-e-cabinet-nominale.md) completa frontali, incassi, rinforzo e distinta per A24/B27/C24, con nativi FreeCAD, STEP e DXF effettivamente riletti. Il modello mantiene le battute incollate dei sei pannelli e aggiunge un rinforzo a finestra. I cerchi di fissaggio sono centri nominali, senza inventare il diametro pilota di una vite ancora da scegliere.
 
 La [consegna locale](../build/consegna-completamento-20261125/README.md) permette di aprire l'assieme e discutere quote e lavorazioni col supporto già individuato. Non è un ordine di taglio: restano da confermare processo, giochi, fissaggi, sigillatura, assorbente, connettori e appoggi reali. Il confronto fisico e la costruzione rimangono sospesi. Le verifiche numeriche dei solidi non dichiarano una verifica strutturale della colla o del mobile.
+
+Il [fascicolo A24](70b-fascicolo-a24.md) raccoglie la revisione nominale corrente dei due assiemi, i file di lavorazione, la distinta e la scheda da compilare.

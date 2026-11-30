@@ -1,0 +1,30 @@
+# Fascicolo nominale dei monitor A24
+
+La revisione corrente usa due cabinet A24 chiusi e speculari, con i driver SB16/SB26, i due finali Fosi V3 stereo e le prese a quattro poli sui fianchi esterni. Il fascicolo raccoglie gli artefatti per il preventivo e la prova a secco. Il manifesto mantiene disabilitate le autorizzazioni di spesa e fabbricazione e la qualifica hardware.
+
+## Composizione
+
+| Voce | Contenuto e uso |
+|---|---|
+| CAD | Due assiemi FreeCAD e due STEP, identificati L e R. Il PDF e il DXF definiscono il foro Ø50, gli ancoraggi e la piastra. I riscontri collegano i risultati alle impronte dei modelli. |
+| Distinta | La tabella CSV conta quattordici pannelli MDF e due piastre. Le dimensioni X, Y e Z seguono gli assi del mobile, con Y a partire dal frontale. Il foro A24 è riferito al fianco sinistro della cassa L e al fianco destro della R. |
+| Catena | La mappa CSV collega L05-L08 e P05-P08 ai poli. La [distinta componenti](67-catena-di-riferimento-e-dipendenze-esecutive.md) conserva quantità, candidati e prezzi datati. Il [capitolo 68](68-cablaggio-quattro-vie.md) descrive C-01 e le protezioni. |
+| Rapporti | Il [recap in PDF](pdf/recap-progetto.pdf) collega prova, metodo e limiti. Il fascicolo comprende anche le tre relazioni tecniche correnti. |
+| Collaudo | La [procedura](70-realizzazione-e-verifica.md) fissa sequenza e criteri. La [scheda](70a-scheda-collaudo-a24.md) è il modello da compilare nel livello privato per ogni esemplare. |
+
+## Riproduzione e controllo
+
+Eseguire dalla radice del repository. Il programma raccoglie artefatti e dati versionabili, controlla le impronte pubblicate per i CAD e i PDF e genera `build/fascicolo-a24.zip` in modo ripetibile. La verifica di un archivio estratto da un'altra copia richiede il suo percorso al posto di quello di esempio.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python tools/consegna_a24.py
+python tools/consegna_a24.py --check
+python tools/consegna_a24.py --verify build/fascicolo-a24.zip
+```
+
+`--check` confronta l'archivio locale con la ricostruzione corrente. `--verify` verifica elenco e SHA-256 dei file rispetto al manifesto interno. L'archivio riporta la propria impronta all'atto della generazione. Il PDF `recap-progetto.pdf` e gli altri report pubblicati sono già compilati nella sorgente del progetto, perciò la ricostruzione dello ZIP funziona anche senza gli intermedi di compilazione.
+
+## Passaggio agli esemplari
+
+Le casse vanno posizionate simmetricamente rispetto ai bordi laterali del ripiano ST-120. Lo schermo si centra dopo la sostituzione. Alla riapertura delle prove, verificare su entrambi i lati appoggio e spazio per innestare, sganciare e curvare il cavo reale. Usare la scheda per annotare l'esito prima di autorizzare i tagli. Seguono il banco elettrico e la misura acustica con i riferimenti richiesti nella procedura.

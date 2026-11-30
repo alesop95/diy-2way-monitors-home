@@ -25,8 +25,10 @@ MS-323 consolida la catena in docs/67 e data/catena-riferimento.json. V3 conferm
 
 MS-328 consolida il percorso dal preventivo alla taratura nei capitoli 70 e 70a. Il ripiano a filo parete e il corridoio laterale confermato orientano la costruzione verso le prese sui fianchi esterni. Il capitolo 69a consegna tavola, DXF e assiemi L/R con le piastre, verificati in FreeCAD e STEP. Restano i riscontri a secco e le prove elettriche e acustiche sui componenti reali.
 
+MS-331 raccoglie la revisione corrente nel fascicolo A24 del capitolo 70b. Il collaudo della consegna è riproducibile dai file versionati e la guida Dayton è verificata. Per CAD e acustica restano i passi sugli esemplari.
+
 ## Priorità e dipendenze
 
-PENDING-ACTIONS è il solo registro corrente e roadmap-items.yml fornisce i dati della vista generata. I blocchi software sviluppati non vanno riaperti come lavoro mancante a ogni ripresa. Restano scelte esecutive e di spesa, fonti e attività nei progetti competenti. Le otto voci interamente fisiche sono sospese per ADR-055; nessuna scadenza o richiesta automatica di misure.
+PENDING-ACTIONS è il solo registro corrente e roadmap-items.yml fornisce i dati della vista generata. I blocchi software sviluppati non vanno riaperti come lavoro mancante a ogni ripresa. Restano scelte esecutive e di spesa, fonti e attività nei progetti competenti. Le voci interamente fisiche sono sospese per ADR-055; nessuna scadenza o richiesta automatica di misure.
 
 Costruzione e collaudo dipendono dai componenti definitivi e dalla riapertura volontaria delle verifiche. La pipeline distingue coerenza del calcolo e rispetto del bersaglio sui campioni, e mantiene hardware_qualified falso. Commit, propagazione al template e valutazione della storia Git restano gesti manuali.

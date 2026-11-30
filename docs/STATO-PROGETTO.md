@@ -11,7 +11,7 @@ Aggiornamento del 2026-11-30. Il dossier riunisce lo stato, i report e le simula
 | Schema delle quattro vie e conversione di linea | [Capitolo 68](68-cablaggio-quattro-vie.md) |
 | Fianchi A24 e cablaggio | [Tavola dei fianchi](figure/fianchi-a24-20261130/fianchi-a24.pdf), [discesa sullo ST-120](69a-discesa-cavi-st120.md) |
 | Uso e controllo del DSP | [Manuale CamillaDSP](61-camilladsp-manuale-tecnico.md) |
-| Montaggio e collaudo | [Procedura 70](70-realizzazione-e-verifica.md), [scheda 70a](70a-scheda-collaudo-a24.md) |
+| Montaggio e collaudo | [Procedura 70](70-realizzazione-e-verifica.md), [scheda 70a](70a-scheda-collaudo-a24.md) e [fascicolo A24](70b-fascicolo-a24.md) |
 | Pendenze e verifiche sospese | [PENDING-ACTIONS.md](PENDING-ACTIONS.md) |
 | Decisioni e motivazioni | [Registro ADR](../.claude/memory/decisions.md) |
 | Cronologia, comandi, errori e prove | [OPERATIONS-LOG.md](OPERATIONS-LOG.md) |
@@ -27,7 +27,7 @@ Il catalogo è un elenco generato, la roadmap è una vista dell'agenda e le pagi
 
 Il progetto comprende una macchina Ubuntu Studio per progettare e fare home recording, una coppia di monitor attivi a due vie costruita su misura, la catena di ingresso e amplificazione, un percorso di ascolto a PC spento e lo studio degli amplificatori già posseduti. La documentazione deve permettere sia di realizzare il sistema sia di capire perché ogni scelta è stata presa.
 
-Lo stato complessivo è questo: la preparazione software ha superato i collaudi descritti nei registri; architettura, candidati, simulazioni e modelli 3D esplorativi sono disponibili. Restano da completare la progettazione esecutiva approvata, gli acquisti definitivi, la costruzione e la taratura acustica. Non esiste ancora una coppia di diffusori costruita e misurata.
+Lo stato complessivo è questo: la preparazione software ha superato i collaudi descritti nei registri; il fascicolo A24 riunisce assiemi verificati, distinta e prove. Restano la prova a secco, l’approvazione per il taglio, gli acquisti, il montaggio e la taratura acustica. Gli esemplari del progetto sono ancora da costruire e misurare.
 
 ## Stato dei sei fronti
 
@@ -158,13 +158,13 @@ La documentazione e il codice canonici sono nel repository Windows. Ubuntu conti
 
 I risultati correnti sono in `build/studio-crossover-20261120-v2/`, `build/sistema-autonomo-20261120-v5/` e `build/collaudo-profili-autonomi-20261120-finale-v5/`. I rapporti leggibili sono copiati nei due topic del vault. I tentativi precedenti, anche falliti, sono nel ZIP `_notes/archivio-prove/20261120/prove-superate.zip`, con 340 file e manifesto dei percorsi originali. La rimozione dei soli espansi ha ridotto di circa 190 MiB lordi le copie, conservando la prova delle correzioni.
 
-La mappa registra 230 riferimenti, con 66 schede curate e 164 riferimenti storici ancora da riconciliare. Una scheda curata è esplicitamente non letta: la guida Dayton non recuperata. Censire non equivale a leggere: copertura e verifica rimangono distinte. Linkwitz Lab e OpenCV sono prioritari per indicazione dell'utente. Sette lezioni per il template sono disponibili e ancora da recepire; il percorso didattico comprende tredici approfondimenti. Non sono stati importati contenuti aziendali; rimane PA-042 per la valutazione manuale dei vecchi identificatori nelle revisioni Git precedenti.
+La mappa registra 230 riferimenti, con 66 schede curate e 164 riferimenti storici ancora da riconciliare. La guida Dayton EMM-6 è stata recuperata e verificata per calibrazione e alimentazione. Il file individuale si acquisirà al collaudo. Linkwitz Lab e OpenCV sono prioritari per indicazione dell'utente. Sette lezioni per il template sono disponibili e ancora da recepire; il percorso didattico comprende tredici approfondimenti. Non sono stati importati contenuti aziendali; rimane PA-042 per la valutazione manuale dei vecchi identificatori nelle revisioni Git precedenti.
 
 ## Sviluppo e attività residue
 
 Il basso protetto e la trasformazione nominale sono calcolati e verificati nel motore su file. Il controllo comune comprende API reale, osservazione ALSA, percorso PC PipeWire, pannello e sorveglianza: il [manuale](61-camilladsp-manuale-tecnico.md) collega codice, prove e misure. Il pannello è installato e attivo; restano abilitazione al login e qualifica hardware. Il software non certifica diffusori, jack, clock o livelli acustici reali. Il modulo WebSocket già presente su Ubuntu viene riusato senza aggiungere dipendenze al Python Windows.
 
-La procedura di montaggio e collaudo collega tavola, cablaggio, protezioni e taratura. La scheda tecnica resta da compilare quando riprendono le verifiche fisiche.
+Il [fascicolo nominale A24](70b-fascicolo-a24.md) riunisce gli assiemi con il foro sul fianco esterno, la distinta dei pannelli, le quattro vie e i report. La scheda si compila con i componenti effettivi, dalla prova a secco al collaudo acustico.
 
 Le attività residue hanno una sola lista operativa: [PENDING-ACTIONS.md, pendenze correnti](PENDING-ACTIONS.md#pendenze-correnti-dopo-lo-sviluppo-autonomo). Il blocco teorico e software autorizzato è sviluppato: controllo DSP, reflex/direttività, livelli e cabinet nominali. Restano scelta esecutiva, spesa, fonti e versionamento, con lavorazione e qualifica fisica sospese. La roadmap generata legge gli stessi fronti dai dati di pianificazione, senza diventare un secondo registro di pendenze.
 

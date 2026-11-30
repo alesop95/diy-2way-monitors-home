@@ -1571,3 +1571,13 @@ FreeCAD 1.1.4 ha misurato volumi e sovrapposizioni, riaperto i nativi con gli ot
 Per A24 restano la prova a secco di innesto e sgancio, appoggio, ferramenta e tenuta, poi banco PC/Pi e misure per la taratura. ADR-055 governa la riapertura delle verifiche fisiche.
 
 File toccati: programma FreeCAD, macro e collaudo, nativi e STEP, riscontro, capitoli 69a e 70, recap, registro delle pendenze, schede, didattica, roadmap e ripresa.
+
+## 2026-11-30 - Fascicolo nominale A24 e chiusura sviluppo, MS-331
+
+**Template:** nessuna.
+
+MS-330 pubblicata in 6482943. Fascicolo A24 con 31 file, generato anche da una copia isolata di 64 sorgenti senza intermedi. Quattro prove automatiche su contenuto, riproducibilità, STEP alterato e distinta modificata. Recap di sette pagine aggiornato in stile personale, ispezionate le pagine 1 e 7.
+
+Guida EMM-6 verificata per il file di calibrazione individuale. Il file dello strumento va rilevato al collaudo. L’OCR del perimetro concluso in MS-231 risulta chiuso in roadmap. Esiti fisici ancora da acquisire quando si riaprono le attività di ADR-055.
+
+File toccati: generatore e test del fascicolo, scheda e procedura di collaudo, PDF e manifesto, catalogo e mappa delle fonti, stato, pendenze, roadmap, registro operativo, memoria e ripresa.

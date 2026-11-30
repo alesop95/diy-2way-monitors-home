@@ -67,6 +67,7 @@ Per ogni direzione o posizione riportare due curve acquisite con riferimenti com
 
 | Voce finale | Dato o prova |
 |---|---|
+| File di calibrazione individuale EMM-6, corrispondenza con lo strumento e caricamento verificato | |
 | Profilo approvato, hash, frequenza, latenza e margine per via | |
 | Destinazione dei due preset, limiti e protezione HF | |
 | Autonomia con PC spento e stati di arresto/ripartenza | |
