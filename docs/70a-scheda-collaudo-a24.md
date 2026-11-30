@@ -15,7 +15,8 @@ Modello da compilare nel livello privato dopo la riapertura delle verifiche fisi
 
 | Campo | Dato o prova |
 |---|---|
-| Variante del retro, luce fra bordo e parete, modalità di sgancio | |
+| Posizione della presa, spazio laterale al ripiano e discesa del cavo L/R | |
+| Innesto e sgancio a secco con spina e cavo in posizione, L/R | |
 | Spazio di appoggio reale, sagoma del ripiano, larghezza disponibile per lo schermo | |
 | Sigle effettive di driver, connettori, finali e alimentatori | |
 | Tavola approvata, revisione, data, tolleranze e autorizzazione | |

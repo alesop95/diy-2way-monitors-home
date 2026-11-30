@@ -34,9 +34,22 @@ Su un TinyTeX già installato ma non aggiornato di recente, `tlmgr install <pacc
 
 ## Capitoli tecnici del progetto
 
+La relazione complessiva si compila dai sorgenti locali in `report/`. Dalla radice del progetto, creare la cache dei font nel `build` e compilare con bibliografia e indice:
+
+```powershell
+$cacheTex = 'E:/diy-2way-monitors-home/build/cache-tex-personale'
+New-Item -ItemType Directory -Path $cacheTex -Force | Out-Null
+$env:TEXMFCACHE = $cacheTex
+$env:TEXMFVAR = $cacheTex
+$env:TEXMFCONFIG = $cacheTex
+latexmk -cd -g -lualatex -interaction=nonstopmode -halt-on-error -file-line-error 'report/main.tex'
+```
+
+Il PDF rimane in `report/main.pdf` con i suoi sorgenti locali. Per il recap e le tre relazioni tematiche, `python tools/consegna_documenti.py` salva invece i PDF correnti in `docs/pdf/` e aggiorna le impronte.
+
 Le fonti editoriali sono il [confronto fra crossover](../62-confronto-crossover-e-verifica-matematica.md) il [progetto delle modalità PC e autonoma](../63-sistema-autonomo-driver-e-collaudo.md) e il [completamento reflex e CAD](../64-reflex-direttivita-e-cabinet-nominale.md). Modificare il Markdown e rigenerare i rispettivi file TeX con [converti.py](converti.py). La rigenerazione sostituisce eventuali modifiche fatte direttamente ai TeX.
 
-Il preambolo comune usa i font Altro Serif Light e Altro Grotesk Book e Medium dal kit locale Intrawelt, Consolas installato nel sistema e Latin Modern Math per la matematica. `intrawelt-header.tex` indica la radice dei font Altro e accetta `\AltroFontPath` come sostituzione. Per compilare si usano TinyTeX e latexmk del pacchetto LaTeX già adottato dal progetto, con LuaLaTeX per questi capitoli. L'ambiente verificato comprende Pandoc 3.12, latexmk 4.88, LuaHBTeX 1.24.0 della distribuzione TeX Live 2026 e i pacchetti `amsmath`, `amsfonts`, `babel` con italiano, `bookmark`, `booktabs`, `caption`, `etoolbox`, `fontspec`, `geometry`, `graphics`, `hyperref`, `listings`, `lm`, `titlesec`, `tools`, `unicode-math` e `xcolor`.
+Il preambolo `personale-header.tex` usa lo stile tecnico privato. La postazione usa Georgia per il corpo, Segoe UI per i titoli, Consolas per il codice e Latin Modern Math per le formule. Per compilare si usano Pandoc, TinyTeX, latexmk e LuaLaTeX. I grafici incorporati provengono dalle simulazioni citate in ciascun capitolo.
 
 Il capitolo 62 incorpora `lr4-modulo-fase.pdf` e `cammino-e-somma.pdf` da `build/studio-crossover-20261120-v2/`. Il capitolo 63 incorpora `confronto-driver.pdf` da `build/sistema-autonomo-20261120-v5/`. Il capitolo 64 incorpora quattro grafici da build/completamento-20261125-figure. I comandi di riproduzione nei capitoli sorgente generano i grafici vettoriali con i dati dei modelli, quando le rispettive directory non sono ancora presenti.
 
@@ -67,4 +80,4 @@ Il comando corrente che orchestra anche la copia verificata e il manifesto è `p
 - `no writeable cache path` indica che LuaLaTeX richiede una cache font scrivibile. Il comando imposta `TEXMFCACHE` nella directory di build per la durata della compilazione.
 - Se latexmk tenta di aprire `../../build/` come directory di lavoro, controllare che l'intero argomento `'-outdir=…'` sia racchiuso tra apici. Windows PowerShell 5.1 altrimenti lo può dividere in due argomenti.
 
-La selezione dei font dei grafici e delle tavole usa tools/font_intrawelt.py, con risorsa esplicita, INTRAWELT_FONT_DIR oppure installazione di account/sistema; non richiede una copia nel vecchio kit build. tools/test_ricostruzione_sorgenti.py esercita il caso da sorgenti isolati. Il compilatore LuaLaTeX conserva il preambolo di account e la possibilità di sostituire AltroFontPath. Le prove autonome del manifesto usano byte costruiti; la produzione del kit richiede i file CAD e PDF realmente verificati.
+La selezione dei font dei grafici e delle tavole usa tools/font_intrawelt.py, con risorsa esplicita, INTRAWELT_FONT_DIR oppure installazione di account/sistema; non richiede una copia nel vecchio kit build. tools/test_ricostruzione_sorgenti.py esercita il caso da sorgenti isolati. I PDF correnti usano il preambolo personale. I generatori delle figure storiche conservano le risorse necessarie alla riproduzione delle prove. Le prove autonome del manifesto usano byte costruiti; la produzione del kit richiede i file CAD e PDF realmente verificati.

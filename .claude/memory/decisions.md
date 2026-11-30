@@ -721,3 +721,17 @@ Data: 2026-11-26. Stato: percorso di progetto in MS-324, qualifica degli esempla
 Resta valida la scelta del proprietario per due V3. Il progetto porta per prima al futuro banco la variante diretta con tip al centro RCA, sleeve alla corona e ring isolato. Il caso pubblicato su un esemplare UMC1820 orienta la prova. Behringer documenta le linee bilanciate e il livello massimo, con topologia e terminazione da verificare sull'hardware. Il capitolo68 definisce il confronto fra misure sui poli e sulla linea caricata.
 
 La riserva documentale è due convertitori passivi ART DTI con quattro primari differenziali e quattro secondari RCA. Il rapporto 1:1 richiede un bilancio di livello dedicato. Il ramo isolato aggiunge 154 euro di dispositivi ai prezzi osservati e può erodere il vantaggio economico originario. La scelta dell'isolatore e della spesa resta condizionata all'esito del diretto, alla qualifica del carico e al preventivo. Lo schema numerato e le coppie di potenza indipendenti valgono per entrambe le varianti. L'integrazione fisica resta sospesa.
+
+## ADR-060 - A24 simmetrici rispetto al ripiano
+
+Data: 2026-11-27. Stato: criterio di posizionamento richiesto dal proprietario.
+
+Gli A24 prendono come riferimento i due bordi laterali esterni dello ST-120. Le posizioni sono speculari rispetto alla mezzeria del ripiano. Quando lo schermo cambia, si centra quello nuovo sulla stessa mezzeria.
+
+La base nominale a 30° adotta 10 mm di margine esterno per ciascuna cassa. Il capitolo 69a contiene quote e ingombro disponibile. Il percorso dei cavi resta da verificare.
+
+## ADR-061 - Stile personale per il progetto privato
+
+Data: 2026-11-30. Stato: indicazione esplicita del proprietario.
+
+La reportistica dei monitor e le nuove tavole usano lo stile tecnico personale con accento blu ardesia. Il profilo della postazione usa Georgia per il corpo, Consolas per il codice e Segoe UI per i titoli, come sostituto di Inter. La configurazione WordCraft è in `config/documenti/personale-tecnico.json` e il preambolo LaTeX in `docs/latex/personale-header.tex`.

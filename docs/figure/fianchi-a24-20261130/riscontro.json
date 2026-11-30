@@ -1,0 +1,44 @@
+{
+  "profili_riletti": 22,
+  "unita_mm": true,
+  "fori_m3_qz_mm": {
+    "L": [
+      [
+        134.5,
+        87
+      ],
+      [
+        115.5,
+        63
+      ]
+    ],
+    "R": [
+      [
+        115.5,
+        87
+      ],
+      [
+        134.5,
+        63
+      ]
+    ]
+  },
+  "bordo_piastra_da_giunzione_mm": 7.0,
+  "rilascio_costruttivo": false,
+  "sorgenti_sha256": {
+    "config/cabinet/fianchi-a24.json": "7b0a1d578ebb74ec62f4b22e5e4b73c649f24dc19b1817592f71cdbdc6c6b8c9",
+    "config/documenti/personale-tecnico.json": "fa0eb6fa69354a65f78862211857c1fd98914bf87a8f4a54a3d73bce7e6070c2",
+    "config/cabinet/retro-a24.json": "fc42d39f71861e17501afbb9863330846b53d82fdd0d0bd09c9f9f2f21904380",
+    "config/cabinet/progetto-candidato.json": "6fa4e92e3614855465b405482259550ad25814bab5f422cebdb204b47e190b64",
+    "config/cabinet/studio-st120.json": "f1b2af052d5c80692eb569e7f88ba97978045f0c4593722ebe85c66eb6c64b5a",
+    "data/driver-geometria.json": "f1146daff032afc44c018ea3c7cb876e5a3d2f0af72be54c4781aad9c71821d6",
+    "tools/cabinet-dettagli-cadcraft.py": "caea35f97d792a5a973a5a49755f93a8d97445e3d286b12d86ea8d155f22ab8e",
+    "tools/progetto_cabinet.py": "124c2877237390c5b096ab354ab71abd16a14f4add76fc4eda8f214f5d0daf94",
+    "tools/studia_ingombri.py": "c043056fb8086cef36ca21fbd438dff80bf3986c7243832fc47804c43f11f173",
+    "tools/tavola_fianchi_a24.py": "5b0d5cc2e35929a252377ff5ee0b2e88d899e1e75f0ca71d6341dd6219a0dcdc"
+  },
+  "file_sha256": {
+    "fianchi-a24.dxf": "ff261d7067e11d5683981d175a5ca68c86394177e5cdabcc8b967c93e1983154",
+    "fianchi-a24.pdf": "f49419d7b3e98bfb67cc0163376d85790f3575da8fabbe7c154b499e7229faf1"
+  }
+}

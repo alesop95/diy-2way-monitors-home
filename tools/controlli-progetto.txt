@@ -33,6 +33,7 @@ test_acustica_cabinet.py
 test_progetto_cabinet.py
 test_studio_completamento.py
 test_consegna_cabinet.py
+test_tavola_fianchi_a24.py
 test_figure_completamento.py
 test_consegna_completamento.py
 studio_completamento.py --check

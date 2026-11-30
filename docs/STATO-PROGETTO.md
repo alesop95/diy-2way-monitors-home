@@ -1,16 +1,15 @@
 # Progetto audio domestico: stato e documenti
 
-Aggiornamento del 2026-11-27. Questo è il punto di lettura per il proprietario: riunisce stato, report e simulazioni dalle fonti canoniche. Controllo DSP, confronto reflex/direttività e cabinet nominali dettagliati sono sviluppati e verificati nei rispettivi perimetri. Le verifiche fisiche rimangono sospese; nessun risultato software certifica diffusori o interfaccia fisica.
+Aggiornamento del 2026-11-30. Il dossier riunisce lo stato, i report e le simulazioni. Controllo DSP, confronto reflex e direttività, cabinet nominali e tavola delle uscite laterali A24 sono sviluppati e verificati nel modello o su file. La costruzione, la taratura acustica e la qualifica dei dispositivi si completano sul prototipo secondo le prove già definite.
 
 ## Fonti di verità: una per funzione
 
 | Funzione | Fonte canonica |
 |---|---|
-| Stato e percorso di lettura | Questo documento, `docs/STATO-PROGETTO.md` |
 | Modelli e relazione tecnica | [Capitolo 63](63-sistema-autonomo-driver-e-collaudo.md) |
 | Catena di riferimento, distinta e budget | [Capitolo 67](67-catena-di-riferimento-e-dipendenze-esecutive.md) |
 | Schema delle quattro vie e conversione di linea | [Capitolo 68](68-cablaggio-quattro-vie.md) |
-| Retro A24 e cablaggio | [Tavola e piastra](69-retro-a24-e-passaggio-cavi.md), [discesa sullo ST-120](69a-discesa-cavi-st120.md) |
+| Fianchi A24 e cablaggio | [Tavola dei fianchi](figure/fianchi-a24-20261130/fianchi-a24.pdf), [discesa sullo ST-120](69a-discesa-cavi-st120.md) |
 | Uso e controllo del DSP | [Manuale CamillaDSP](61-camilladsp-manuale-tecnico.md) |
 | Montaggio e collaudo | [Procedura 70](70-realizzazione-e-verifica.md), [scheda 70a](70a-scheda-collaudo-a24.md) |
 | Pendenze e verifiche sospese | [PENDING-ACTIONS.md](PENDING-ACTIONS.md) |
@@ -20,6 +19,7 @@ Aggiornamento del 2026-11-27. Questo è il punto di lettura per il proprietario:
 | Provenienza delle fonti | [Pedigree e punti d'uso](90-riferimenti/fonti-progetto.md); bibliografia canonica `research-vault/fonti.json` |
 | Lezioni tecnico-didattiche | [Master didattico](../.claude/context/studio-didattico-master.md) |
 | PDF correnti | `docs/pdf/`, quattro documenti e manifesto di impronte; gli intermedi restano in `build/` |
+| Relazione complessiva locale | `report/main.pdf` |
 
 Il catalogo è un elenco generato, la roadmap è una vista dell'agenda e le pagine di memoria servono alla ripresa tecnica: non sono altre versioni del progetto da scegliere. `INDICE-RAGIONATO.md` è ritirato e conserva soltanto il rimando a questa pagina. I PNG di controllo e i PCM sintetici non sono documenti da conservare dopo la verifica. Le fonti originali, i risultati e le decisioni rimangono disponibili.
 
@@ -91,7 +91,7 @@ La [catena consolidata](67-catena-di-riferimento-e-dipendenze-esecutive.md) mant
 
 Il cabinet di riferimento A24 è largo 220 mm, profondo 190 mm e alto 430 mm, in MDF da 18 mm, chiuso. I driver candidati sono SB16PFCR25-8 e SB26STCN-C000-4. L'alternativa B27 è larga 190 mm, profonda 180 mm e alta 430 mm e usa il woofer SB15NRX2C30-8. C24 è il confronto di maggiore volume. I tre assiemi nominali dettagliati includono tagli, incassi e rinforzo; il kit conserva sette solidi modificabili per cassa e distinte per coppia. Fissaggi, lavorazione e tolleranze definitive dipendono dai riscontri sospesi.
 
-Il ripiano superiore Stagecaptain ST-120 è già documentato: 118 × 30 cm, quota 93 cm. Non viene richiesta una nuova misura di queste quote pubbliche. Nello scenario nominale studiato, A24 lascia circa 569 mm per la larghezza totale dello schermo; B27 circa 631 mm. Questo spiega perché un 27″ largo 61-62 cm e A24 non sono automaticamente compatibili. La scelta dello schermo resta differita: Full HD è il minimo proposto, QHD non è obbligatorio e il gaming non è un requisito. Il retro A24 ora ha una piastra rimovibile quotata. Il [confronto della discesa](69a-discesa-cavi-st120.md) include il raggio del cavo e la riserva per lo sgancio. Richiede circa 80 mm fra ripiano e parete con la piastra centrale, 54 mm con la presa centrale arretrata e 33 mm con la variante compatta. Lo spazio reale resta da riscontrare.
+Sul ripiano Stagecaptain ST-120 da 118 × 30 cm gli A24 sono a specchio, ruotati di 30° verso il centro. Il punto più esterno di ogni cassa è a 10 mm dal proprio lato. Lo schermo si centra a 590 mm da uno dei bordi, con larghezza nominale fino a circa 569 mm cornice inclusa. La base dello schermo resta da verificare sul modello scelto. Il ripiano tocca la parete e il proprietario ha confermato circa 11 cm liberi per ciascun lato. La [discesa laterale](69a-discesa-cavi-st120.md) richiede circa 108 mm per sganciare la spina nel modello. La tavola dei due fianchi è disponibile in PDF e DXF. Tenuta, fissaggi e manovra con i connettori reali si verificano a secco.
 
 L'obiettivo storico è circa 60 Hz-20 kHz entro ±2 dB al punto di ascolto, anche nel piccolo intervallo angolare previsto. Non è una prestazione raggiunta. Nel modello chiuso ideale SB16/A24 il volume netto assunto è 9,664 L, la frequenza a -3 dB circa 68 Hz e il livello a 60 Hz circa -4,4 dB: includendo il passa alto protettivo a 35 Hz il risultato è -5,391 dB. La trasformazione nominale sviluppata recupera +3,391 dB a 60 Hz per arrivare a -2 dB, con circa 2,18 volte la potenza a quella frequenza. Dodici casi sono stati collaudati nel motore e 486 scenari mostrano la sensibilità ai parametri: non è una garanzia sugli esemplari non misurati. Le scelte possono cambiare in base al confronto tra volume, emissione, equalizzazione e costo.
 

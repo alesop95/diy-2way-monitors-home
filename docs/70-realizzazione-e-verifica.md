@@ -6,7 +6,7 @@ Procedura di progetto aggiornata il 27 novembre 2026, MS-328. Riunisce acquisto,
 
 | Fase | Che cosa si approva per avanzare | Dove si registra |
 |---|---|---|
-| A. Scelta e preventivo | Variante del retro compatibile con spazio e manutenzione, sigle effettive, proposta di spesa approvata | Scheda A e distinta 67-69a |
+| A. Scelta e preventivo | Variante di montaggio della presa compatibile con spazio e manutenzione, sigle effettive, proposta di spesa approvata | Scheda A e distinta 67-69a |
 | B. Prova a secco e montaggio | Incastri e appoggi conformi alla tavola esecutiva, tenuta e percorso accessibile | Scheda B e quote riscontrate |
 | C. Cablaggio scollegato | Continuità e isolamento delle quattro vie, sigle e polarità coerenti | Scheda C e continuità |
 | D. Banco con carichi fittizi | Routing, protezione, guadagno e limiti verificati in PC e Pi | Scheda D, tracce ed esito del pannello |
@@ -19,11 +19,11 @@ Si avanza con evidenza registrata e firma di chi ha eseguito o revisionato la ve
 
 Usare quantità e sigle del [capitolo67](67-catena-di-riferimento-e-dipendenze-esecutive.md). Verificare apertura, flange e fissaggi contro i disegni della variante esatta. Confrontare stock, prezzo e resi prima dell'approvazione. Una sostituzione di driver riapre geometria, modello e filtro. Annotare ordine e lavorazioni soltanto dopo decisione del proprietario.
 
-Il [confronto 69a](69a-discesa-cavi-st120.md) distingue circa 80 mm con la piastra centrale, 54 mm con centrale arretrata e 33 mm con la compatta per la manovra modellata. La scelta richiede luce effettiva dal bordo del ripiano alla parete, sagoma di appoggio e possibilità di innesto e sgancio. Tenere la piastra centrale se questi riscontri la ammettono. Una variante arretrata richiede tavola ed esame della tenuta del vano prima dei tagli. Per la prequalifica si può usare un provino e una sagoma, con revisione e acquisti autorizzati separatamente dal lotto definitivo.
+Per lo ST-120 a filo parete si sviluppa la variante con prese sui fianchi esterni del [capitolo 69a](69a-discesa-cavi-st120.md). Il proprietario ha confermato la disponibilità di circa 11 cm per lato. Nella prova a secco, mettere il cabinet nella posizione prevista e provare fino in fondo innesto e sgancio della spina con il cavo effettivo in posizione di discesa. Questo passaggio distingue lo spazio libero osservato dalla possibilità di manovrare la ghiera con la mano. Registrare l'esito per L e R. Le soglie delle piastre posteriori nel capitolo 69a restano riferimenti per una postazione con spazio dietro al ripiano.
 
 ### B. Prova a secco, poi montaggio
 
-Presentare al supporto il [modello nominale](64-reflex-direttivita-e-cabinet-nominale.md), la [tavola del retro](69-retro-a24-e-passaggio-cavi.md) e l'elenco dei punti ancora da verificare. Il disegno per la lavorazione porta revisione, facce di riferimento, spessori, giochi, fissaggi, giunzioni e passaggio posteriore. Registrare le tolleranze concordate dal supporto prima del pezzo definitivo.
+Presentare al supporto il [modello nominale](64-reflex-direttivita-e-cabinet-nominale.md), le [quote della piastra laterale](69a-discesa-cavi-st120.md#quote-nominali-per-la-tavola-dei-fianchi) e l'elenco dei punti ancora da verificare. Il disegno per la lavorazione porta revisione, facce di riferimento, spessori, giochi, fissaggi, giunzioni e passaggio laterale del cavo. Registrare le tolleranze concordate dal supporto prima del pezzo definitivo.
 
 Montare a secco sei pannelli e rinforzo a finestra. Riscontrare diagonali e profondità dell'assieme, appoggio dei telai e della piastra, accesso agli inserti e corridoio HF. Saggiare tenuta, fissaggio e possibilità di estrarre la piastra senza tirare i faston. Approvare il percorso dell'ansa prima di chiudere il cabinet. Dopo l'incollaggio e la sigillatura ricontrollare giunzioni, guarnizioni e appoggio. Conservare revisione del mobile e riscontro di tenuta con metodo e condizioni. Una perdita cambia la risposta di un cabinet chiuso e va risolta prima della taratura.
 
