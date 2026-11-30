@@ -10,6 +10,8 @@ last-verified-commit: 0d95d2efec703c8605e398eca9de6403b941f441
 
 # Stack del progetto
 
+MS-330 integra foro e piastra laterali nei due nativi A24 con tools/fianchi_a24_freecad.py e tools/fianchi_a24_vista.FCMacro. tools/collauda_fianchi_a24.py gestisce il banco FreeCAD, verifica provenienza e impronte e controlla i risultati locali con --check.
+
 MS-329 aggiunge tools/tavola_fianchi_a24.py, che genera il DXF delle piastre laterali e il relativo PDF. tools/test_tavola_fianchi_a24.py verifica i 22 profili in millimetri e il rifiuto della diagonale M3 destra invertita.
 
 Sviluppo MS-300 e successivi: `tools/fattibilita_basso.py` riusa i dati esistenti e il modello di corsa per calcolare HP35, Linkwitz Transform e 486 scenari; collauda dodici casi nel motore 4.1.3 su PCM temporanei eliminati. `tools/test_fattibilita_basso.py` ha cinque test indipendenti delle equazioni. `tools/controllo_ascolto.py` implementa il nucleo di qualificazione/volume/mute su soli profili di laboratorio; `tools/test_controllo_ascolto.py` ha dieci regressioni, comprese riletture e istanza estranea. Adapter ALSA e interfaccia quotidiana restano da integrare, non hardware collaudato. `tools/Pulisci-Artefatti.ps1` elimina derivati consentiti e archivia sessioni con verifica SHA-256; ricevuta unica sotto _notes/archivio-prove. I tre PDF consegnati sono in docs/pdf; PNG QA eliminati dopo il controllo. `tools/verifica_documenti.py` controlla le impronte di PDF e sorgenti e l’assenza di QA/copie PDF/temporanei rimasti; `tools/test_verifica_documenti.py` dimostra il rifiuto di sorgenti cambiate anche quando il PDF è identico.

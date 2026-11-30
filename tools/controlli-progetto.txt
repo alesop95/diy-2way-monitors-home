@@ -34,6 +34,7 @@ test_progetto_cabinet.py
 test_studio_completamento.py
 test_consegna_cabinet.py
 test_tavola_fianchi_a24.py
+collauda_fianchi_a24.py --check --out docs/figure/fianchi-a24-20261130/assieme
 test_figure_completamento.py
 test_consegna_completamento.py
 studio_completamento.py --check

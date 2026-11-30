@@ -23,7 +23,7 @@ Per lo ST-120 a filo parete si sviluppa la variante con prese sui fianchi estern
 
 ### B. Prova a secco, poi montaggio
 
-Presentare al supporto il [modello nominale](64-reflex-direttivita-e-cabinet-nominale.md), le [quote della piastra laterale](69a-discesa-cavi-st120.md#quote-nominali-per-la-tavola-dei-fianchi) e l'elenco dei punti ancora da verificare. Il disegno per la lavorazione porta revisione, facce di riferimento, spessori, giochi, fissaggi, giunzioni e passaggio laterale del cavo. Registrare le tolleranze concordate dal supporto prima del pezzo definitivo.
+Presentare al supporto il [modello nominale](64-reflex-direttivita-e-cabinet-nominale.md), gli [assiemi A24 con piastra laterale](69a-discesa-cavi-st120.md#assiemi-3d-dei-due-a24), la relativa tavola e l'elenco dei punti ancora da verificare. Il disegno per la lavorazione porta revisione, facce di riferimento, spessori, giochi, fissaggi, giunzioni e passaggio laterale del cavo. Registrare le tolleranze concordate dal supporto prima del pezzo definitivo.
 
 Montare a secco sei pannelli e rinforzo a finestra. Riscontrare diagonali e profondità dell'assieme, appoggio dei telai e della piastra, accesso agli inserti e corridoio HF. Saggiare tenuta, fissaggio e possibilità di estrarre la piastra senza tirare i faston. Approvare il percorso dell'ansa prima di chiudere il cabinet. Dopo l'incollaggio e la sigillatura ricontrollare giunzioni, guarnizioni e appoggio. Conservare revisione del mobile e riscontro di tenuta con metodo e condizioni. Una perdita cambia la risposta di un cabinet chiuso e va risolta prima della taratura.
 

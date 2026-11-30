@@ -4,11 +4,11 @@
   "documenti": [
     {
       "pdf": "docs/pdf/recap-progetto.pdf",
-      "sha256": "16fd44bf0dad87b7b0a02b07dc4d959cfb3ad5aa09e95d5211b6318facaee753",
-      "bytes": 144297,
+      "sha256": "591db31415daaf4b24d1954b42dec70e87cf10ee06cb061a7767acbcebc120d7",
+      "bytes": 143906,
       "pagine": 7,
       "sorgenti": {
-        "docs/STATO-PROGETTO.md": "d6403ae0814b0126a2d73871eb149901d28a3996993e0597fa035c403b30852f",
+        "docs/STATO-PROGETTO.md": "880095106c73b4aaacf81072f10122bf870ecfc29cfd724ec3769089c0f0022e",
         "config/documenti/personale-tecnico.json": "fa0eb6fa69354a65f78862211857c1fd98914bf87a8f4a54a3d73bce7e6070c2",
         "tools/consegna_documenti.py": "503f38d0fed464df86b4f5545cc0739a81dc40a79ee9ffec908f621e9975c843"
       },
@@ -23,7 +23,6 @@
       },
       "ispezione_visiva": {
         "pagine_correnti": [
-          1,
           4,
           7
         ],

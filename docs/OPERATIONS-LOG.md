@@ -6123,6 +6123,14 @@ Tavola e DXF nominali con 22 profili riletti da CADCraft. La prova in python -B 
 
 ADR-061 adotta lo stile personale per tavola e report. Georgia, Segoe UI e Consolas in blu ardesia e testo scuro. Rigenerati i quattro PDF correnti. Relazione complessiva locale di 17 pagine con LuaLaTeX e biber. La compilazione richiedeva una cache dei font scrivibile e un preambolo compatibile con report e article. Viste pagine di testo, tabelle, formule, piastre e bibliografia con PdfCraft. Controllati i PDF e le impronte con python -B tools/consegna_documenti.py --check. Il kit nominale locale è stato rigenerato e i suoi 55 file verificati.
 
+## MS-330 - 2026-11-30 - Assiemi FreeCAD e STEP con prese laterali A24
+
+Perimetro fasi 4b e 6-8. La tavola dei fianchi di MS-329, chiusa in 8b230e0, entra nel modello A24 riusando il nativo verificato del 25 novembre. L e R hanno foro MDF e piastra sul fianco esterno, con posteriori pieni e otto solidi validi per cassa.
+
+Verifica con python -B tools/collauda_fianchi_a24.py --host studio --out docs/figure/fianchi-a24-20261130/assieme. FreeCAD 1.1.4 ha ricalcolato il foro dopo uno spostamento di 5 mm del centro, ripristinato il valore nominale, riaperto i nativi e reimportato gli STEP. Controllati volumi, assenza di sovrapposizioni e apertura sul solo lato previsto. Una cassa letta come se fosse l'altra viene respinta. Il corridoio HF attraversa la finestra senza intersecare il rinforzo. Il modello conserva 11,7 mm lungo la profondità fra riserva della presa e inviluppo dei driver.
+
+Il primo collaudo in console ha verificato i solidi. La consegna finale salva la vista in FreeCAD e verifica anche la visibilità degli otto oggetti alla riapertura. La cartella temporanea remota viene rimossa. Impronte dei nativi, degli STEP e delle sorgenti nel riscontro accanto ai file. La prova a secco dei connettori, il fissaggio, la tenuta e le misure acustiche restano prove del prototipo.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

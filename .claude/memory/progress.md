@@ -1557,3 +1557,17 @@ Restano prototipo, misure della stanza e qualifica fisica PC/Pi con la distinta 
 File toccati: sorgenti CAD e relative prove, tavola e DXF, procedura di montaggio, pendenze e recap, stile e generatori dei PDF, relazioni locali, indici, roadmap, decisioni, contesto e ripresa.
 
 La chiusura LaTeX e CAD ha incontrato il marcatore della consegna del 27 novembre su tre file. Il perimetro MS-329 contiene 41 file e lascia fuori le due skill GRC e la modifica locale a CLAUDE.md. La procedura LuaLaTeX rimane versionabile in docs/latex/README.md.
+
+## 2026-11-30 - Assiemi con presa laterale collaudati, MS-330
+
+**Template:** nessuna.
+
+MS-329 chiusa in 8b230e0.
+
+MS-330 riusa il nativo A24 verificato del 25 novembre e integra foro MDF e piastra sul fianco esterno. Due FCStd e due STEP in docs/figure/fianchi-a24-20261130/assieme, con 8 solidi ciascuno. Vista salvata nello stile personale. Il rapporto accanto ai file contiene impronte e risultati.
+
+FreeCAD 1.1.4 ha misurato volumi e sovrapposizioni, riaperto i nativi con gli otto solidi visibili e reimportato gli STEP. Inversione L/R respinta e quote del foro spostate di 5 mm con ricomputazione, poi ripristinate. La riserva della presa lascia 11,7 mm lungo la profondità davanti all'inviluppo dei driver. Il corridoio HF attraversa la finestra del rinforzo.
+
+Per A24 restano la prova a secco di innesto e sgancio, appoggio, ferramenta e tenuta, poi banco PC/Pi e misure per la taratura. ADR-055 governa la riapertura delle verifiche fisiche.
+
+File toccati: programma FreeCAD, macro e collaudo, nativi e STEP, riscontro, capitoli 69a e 70, recap, registro delle pendenze, schede, didattica, roadmap e ripresa.
