@@ -11,6 +11,12 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Registrazione, mixing e monitor nello stesso progetto, MS-339
+
+Base 0e4978d. Importato per intero lo studio della catena di ingresso, comprese le fonti e lo stato delle letture. Ambiente, ingresso, ascolto e misura condividono la stessa documentazione operativa. In Obsidian si parte da docs/home-recording/README.md. Il comando ordinario di verifica dell’ambiente lavora dalla radice di questo repository.
+
+Roadmap aggiornata su PA-012, PA-021, PA-033, PA-034 e PA-043. La prossima parte eseguibile per home recording è il metodo di gain staging in LaTeX. L’archivio privato della copia precedente è stato ripristinato in prova con 97 commit e 12 modifiche locali. Il ritiro della vecchia cartella e del repository GitHub segue la pubblicazione e la verifica separata.
+
 ## Struttura documentale e sottoprogetto di registrazione, MS-338
 
 Base a39320c. L’indice tecnico apre i capitoli di stanza, progettazione, DSP e realizzazione dalle rispettive cartelle. L’impianto LaTeX contiene sorgenti tematici, PDF pubblicati, manifesto e relazione complessiva locale. I percorsi di pubblicazione sono aggiornati nei generatori. Il fascicolo A24 v2 e il kit di ascolto v3 conservano la verifica delle copie precedenti.

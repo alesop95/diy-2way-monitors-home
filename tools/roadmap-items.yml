@@ -32,7 +32,7 @@ controlli:
   - nome: catena tipografica
     chiave: tipografia
     comando: python tools/test-tipografia.py
-  - nome: blocco ambiente propagato al gemello
+  - nome: documentazione locale per ambiente e home recording
     chiave: ambiente
     comando: python tools/sync-ambiente.py --check
   - nome: copie dei modelli
@@ -67,11 +67,11 @@ livelli:
 voci:
   - id: 7
     livello: 2
-    dove: questo repository e il gemello
+    dove: catena condivisa di registrazione, ascolto e misura
     titolo: PA-012, scelta definitiva e acquisto dell’interfaccia condivisa
     stato: "Base UMC1820 condivisa consolidata con distinta e mappa nel capitolo67, MS-323. Scelta di acquisto e qualifica dell’interfaccia restano aperte; nessuna disponibilità del dispositivo dedotta."
-    passo: "Il confronto è nel progetto gemello, MS-172. Confermare la scelta al momento del preventivo, poi qualificare l’esemplare."
-    fonte: "docs/PENDING-ACTIONS.md"
+    passo: "Rileggere studio e distinta corrente prima del preventivo. Qualificare insieme ingressi mic/Hi-Z, clock, monitoraggio e quattro uscite."
+    fonte: "docs/home-recording/20-catena-di-ingresso.md"
 
   - id: 8
     livello: 2
@@ -114,11 +114,11 @@ voci:
     fonte: "docs/PENDING-ACTIONS.md"
 
   - id: 16
-    livello: 3
-    dove: home-recording-training-mixing-setup
+    livello: 1
+    dove: docs/home-recording e docs/latex
     titolo: PA-021, studio della catena di ingresso e report sul gain staging
-    stato: Appartiene in massima parte al progetto gemello.
-    passo: Proseguire nel gemello.
+    stato: "Confronto degli ingressi con fonti trasferito in MS-339. Report sul gain staging da sviluppare nell'impianto LaTeX esistente."
+    passo: "Definire calcoli ripetibili per livelli, impedenze, headroom, rumore e dBu/dBFS. Usare dati dichiarati e annotare le misure richieste per completarlo dopo PA-012."
     fonte: "docs/PENDING-ACTIONS.md"
 
   - id: 18
@@ -256,4 +256,25 @@ voci:
     titolo: "PA-042, riferimenti identificanti nella storia precedente"
     stato: "Tre vecchi riferimenti a un percorso esterno anonimizzati nei documenti correnti. Riferimenti ancora presenti in HEAD, storia Git non riscritta; nessun documento aziendale importato."
     passo: "Con l'utente definire ambito e copie prima di preparare l'eventuale bonifica delle revisioni e del remoto; operazioni Git manuali."
+    fonte: "docs/PENDING-ACTIONS.md"
+  - id: 41
+    livello: 2
+    dove: biblioteca della produzione musicale e vault del progetto
+    titolo: "PA-033, fonti di registrazione, produzione e mixing"
+    stato: "Inventario storico disponibile. Il corpus e le future letture si gestiscono da questo progetto."
+    passo: "Preparare i lotti di documenti ammessi secondo il protocollo del vault. Conservare edizione, pagine lette, copertura e uso. La cartella degli acquisti resta esclusa."
+    fonte: "docs/PENDING-ACTIONS.md"
+  - id: 42
+    livello: 2
+    dove: ambiente Ubuntu e formazione al mixing
+    titolo: "PA-034, valutare SoundCraft per esercizi e bounce"
+    stato: "Ricerca storica trasferita. Ardour resta il percorso di registrazione previsto. Rilascio ufficiale o fork di SoundCraft ancora da decidere."
+    passo: "Definire un esercizio riproducibile di mixing e il criterio per valutare l'eventuale fork."
+    fonte: "docs/PENDING-ACTIONS.md"
+  - id: 43
+    livello: 2
+    dove: home recording e laboratorio di elettronica
+    titolo: "PA-043, proposta di analizzatore con Raspberry Pi Pico"
+    stato: "Valutazione PA-004 del repository precedente trasferita. Articolo Futuranet letto, pagina Elektor del software da leggere."
+    passo: "Confermare l'uso didattico o da banco. Se si procede, verificare licenza, formato dati e limiti del prototipo."
     fonte: "docs/PENDING-ACTIONS.md"

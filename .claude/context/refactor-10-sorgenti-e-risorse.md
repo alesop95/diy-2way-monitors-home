@@ -41,3 +41,7 @@ Si possono ripetere i casi con [test_consegna_a24.py](../../tools/test_consegna_
 Una figura si risolve dalla cartella dei file TeX durante la compilazione. Un link del lettore si risolve dalla cartella dove finisce il PDF. Quando le relazioni e i PDF sono confluiti sotto `docs/latex`, [converti.py](../../docs/latex/converti.py) ha separato le due basi. Per le immagini mantiene i PDF vettoriali degli intermedi. Nei link tra capitoli usa il nome del PDF compagno.
 
 La verifica di migrazione confronta le destinazioni dei link Markdown con quelle del commit precedente. La verifica del pubblicato apre invece i PDF e risolve i rimandi locali a partire dalla cartella di consegna. L’ispezione visiva copre formule, tabelle e figure a campione.
+
+## Ripristinare anche le modifiche locali di un repository
+
+Il passaggio a un unico progetto ha verificato la storia e l’albero di lavoro del precedente repository. Copiare l’ultimo commit avrebbe lasciato fuori i documenti locali e le note di progetto. Lo ZIP privato conserva entrambi. La prova rilegge le impronte dell’originale, estrae lo ZIP in una cartella di prova e controlla oggetti Git, ref e stato del lavoro. Il comando ordinario di verifica legge i documenti dalla radice unificata.

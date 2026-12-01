@@ -1497,6 +1497,1356 @@
         "stato": "parziale",
         "copertura": "Prerequisito del backup a livello di volume per recuperare un volume completo."
       }
+    },
+    {
+      "id": "SRC-4344BE7CD44EE70E",
+      "url": "https://manuals.plus/behringer/umc1820-24-bit-18x20-audiophile-manual",
+      "aliases": [],
+      "titolo": "manuale UMC1820, copia",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata, 403. Oggetto: manuale UMC1820, copia."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-496297DB21288C3F",
+      "url": "https://www.amazon.com/Behringer-UMC1820-Audiophile-Interface-Preamplifiers/dp/B01EXI8Y9S",
+      "aliases": [],
+      "titolo": "rivenditore che dichiara la classe",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: rivenditore che dichiara la classe."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-5819A24C58339C92",
+      "url": "https://www.bhphotovideo.com/c/product/1821217-REG/behringer_umc1820_audiophile_18x20_24_bit_96khz_usb.html",
+      "aliases": [],
+      "titolo": "rivenditore che dichiara la classe",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: rivenditore che dichiara la classe."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-DFECD9B194E6114C",
+      "url": "https://focusrite.com/products/scarlett-18i20",
+      "aliases": [],
+      "titolo": "specifiche 18i20 4th Gen",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: specifiche 18i20 4th Gen."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-4AEE84033202EA23",
+      "url": "https://support.focusrite.com/hc/en-gb/articles/208530735-Is-my-Focusrite-Product-compatible-with-Linux",
+      "aliases": [],
+      "titolo": "posizione Focusrite su classe e Linux",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata, 403. Oggetto: posizione Focusrite su classe e Linux."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-77107B9A34C92A4B",
+      "url": "https://github.com/geoffreybennett/alsa-scarlett-gui",
+      "aliases": [],
+      "titolo": "dispositivi supportati dall'interfaccia di controllo",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: dispositivi supportati dall'interfaccia di controllo."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-493FF102B2D28F36",
+      "url": "https://github.com/geoffreybennett/alsa-scarlett-gui/blob/master/docs/INSTALL.md",
+      "aliases": [],
+      "titolo": "kernel 6.14, fcp-support, firmware",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: kernel 6.14, fcp-support, firmware."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-6DF55CD9073433F7",
+      "url": "https://github.com/geoffreybennett/linux-fcp",
+      "aliases": [],
+      "titolo": "driver FCP",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: driver FCP."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-04BA1304BC665D49",
+      "url": "https://www.thomann.it/focusrite_scarlett_18i20_4th_gen.htm",
+      "aliases": [],
+      "titolo": "prezzo 18i20",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: prezzo 18i20."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-53C68E9DCB2BA2CC",
+      "url": "https://www.presonus.com/products/Studio-1824c/tech-specs",
+      "aliases": [],
+      "titolo": "specifiche 1824c, esaurita",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: specifiche 1824c, esaurita."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-E5476F536B5F4E81",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_s1810c.c",
+      "aliases": [],
+      "titolo": "driver del kernel per 1810c, 1824 e 1824c",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: driver del kernel per 1810c, 1824 e 1824c."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-08A54BBAB371FDA0",
+      "url": "https://ratatoskr.run/linux-sound/2026/03/11364382/t",
+      "aliases": [],
+      "titolo": "patch per la Studio 1824",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: patch per la Studio 1824."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-D19831452F6FB44B",
+      "url": "https://lore-kernel.gnuweeb.org/linux-sound/87ecr27trj.wl-tiwai@suse.de/T/",
+      "aliases": [],
+      "titolo": "difetto del firmware 3.11 della 1824c",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata, 502. Oggetto: difetto del firmware 3.11 della 1824c."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-A80A7680D3BC29B9",
+      "url": "https://www.sweetwater.com/store/detail/Studio1824C--presonus-studio-1824c-usb-c-audio-interface",
+      "aliases": [],
+      "titolo": "disponibilità 1824c",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: disponibilità 1824c."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-0230108F29E33A92",
+      "url": "https://motu.com/en-us/products/gen5/ultralite-mk5/",
+      "aliases": [],
+      "titolo": "classe per iOS e CueMix solo Mac, Windows e iOS",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: classe per iOS e CueMix solo Mac, Windows e iOS."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-397FC4F7495D19DF",
+      "url": "https://www.thomann.it/motu_ultralite_mk5.htm",
+      "aliases": [],
+      "titolo": "prezzo e frequenza mk5",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: prezzo e frequenza mk5."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-80209533629E7375",
+      "url": "https://rme-audio.de/fireface-ucx-ii.html",
+      "aliases": [],
+      "titolo": "specifiche UCX II",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: specifiche UCX II."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-7AE1871A9DD812E0",
+      "url": "https://www.rme-usa.com/fireface-ucx-ii.html",
+      "aliases": [],
+      "titolo": "frase su classe e Linux, prezzo in USD",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: frase su classe e Linux, prezzo in USD."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-1328252E1AD9AC4A",
+      "url": "https://rme-audio.de/downloads/fface_ucx2_e.pdf",
+      "aliases": [],
+      "titolo": "manuale UCX II: modalità conforme, Linux, 96 kHz, phantom",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta, capitoli 31-36. Oggetto: manuale UCX II: modalità conforme, Linux, 96 kHz, phantom."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-402D403D053D6A3C",
+      "url": "https://github.com/yonie/rme-ucx2-linux",
+      "aliases": [],
+      "titolo": "driver in spazio utente di terze parti",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: driver in spazio utente di terze parti."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-3791839944EFFDA3",
+      "url": "https://www.thomann.it/rme_fireface_ucx_ii.htm",
+      "aliases": [],
+      "titolo": "prezzo UCX II",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: prezzo UCX II."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-69DAE117499B54C7",
+      "url": "https://archiv.rme-audio.de/en/support/techinfo/cc_mode.php",
+      "aliases": [],
+      "titolo": "modalità conforme della UCX di prima serie",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: modalità conforme della UCX di prima serie."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-E25DD6981F0117D3",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_quirks.c",
+      "aliases": [],
+      "titolo": "mixer dedicati del kernel",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: mixer dedicati del kernel."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-AF56F6BDD3EC7479",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks-table.h",
+      "aliases": [],
+      "titolo": "voci per interi produttori, Roland compresa",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: voci per interi produttori, Roland compresa."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-557AFEBCAA4D9E9D",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks.c",
+      "aliases": [],
+      "titolo": "streaming Roland e Yamaha",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: streaming Roland e Yamaha."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-9F0B034576B7D4A7",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/card.c",
+      "aliases": [],
+      "titolo": "gestione UAC1, UAC2 e UAC3 nel driver generico",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: gestione UAC1, UAC2 e UAC3 nel driver generico."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-34C50EFFB7B99A91",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/Kconfig",
+      "aliases": [],
+      "titolo": "opzione SND_USB_AUDIO",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: opzione SND_USB_AUDIO."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-1BF23F483EB65EB9",
+      "url": "https://data.musicdata.cz/Data/Yamaha/DataSheets/MG10XU.pdf",
+      "aliases": [],
+      "titolo": "scheda Yamaha MG10XU, UAC2",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta, copia ospitata da terzi. Oggetto: scheda Yamaha MG10XU, UAC2."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-CC9468765819ECF1",
+      "url": "https://usa.yamaha.com/products/proaudio/mixers/mg_series_xu_model/specs.html",
+      "aliases": [],
+      "titolo": "fonte Yamaha originale",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata, 403. Oggetto: fonte Yamaha originale."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-E45FB36FAF2DE3B7",
+      "url": "https://usa.yamaha.com/files/download/other_assets/2/1507032/MG10XU_technical_specifications_En_B0.pdf",
+      "aliases": [],
+      "titolo": "fonte Yamaha originale",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata, 403. Oggetto: fonte Yamaha originale."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-ECB23F8679E02BEF",
+      "url": "https://usa.yamaha.com/products/contents/proaudio/musicianspa/products_usb_daw.html",
+      "aliases": [],
+      "titolo": "fonte Yamaha originale",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata, 403. Oggetto: fonte Yamaha originale."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-C44206AF735A304D",
+      "url": "https://www.thomann.it/yamaha_mg10_xu.htm",
+      "aliases": [],
+      "titolo": "prezzo MG10XU",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: prezzo MG10XU."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-953A7C16BC34555A",
+      "url": "https://mackie.com/en/products/mixers/profxv3-series/ProFX10v3plus.html",
+      "aliases": [],
+      "titolo": "specifiche ProFX10v3+",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: specifiche ProFX10v3+."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-174466096E033EEF",
+      "url": "https://mackie.com/img/file_resources/PROFXV3+_MIXER_SERIES_OM.pdf",
+      "aliases": [],
+      "titolo": "manuale Mackie",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "non letta, troppo grande. Oggetto: manuale Mackie."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-61776CEE5B8F9D4C",
+      "url": "https://www.thomann.it/mackie_profx10v3.htm",
+      "aliases": [],
+      "titolo": "prezzo e classe dichiarata dal rivenditore",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: prezzo e classe dichiarata dal rivenditore."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-AC0EE8FE11E24DF9",
+      "url": "https://tascam.com/us/product/model_12",
+      "aliases": [],
+      "titolo": "UAC2, sistemi supportati, Hi-Z, software",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: UAC2, sistemi supportati, Hi-Z, software."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-9C5FFA437B53552A",
+      "url": "https://www.tascam.eu/en/model12",
+      "aliases": [],
+      "titolo": "Model 12, sito europeo",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata, 403. Oggetto: Model 12, sito europeo."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-DF2F01485B4EA4A9",
+      "url": "https://www.thomann.it/tascam_model_12.htm",
+      "aliases": [],
+      "titolo": "prezzo Model 12",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: prezzo Model 12."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-18E5A475096DE953",
+      "url": "https://discourse.ardour.org/t/tascam-model-12-as-daw-controller/113297",
+      "aliases": [],
+      "titolo": "Model 12 su Linux Mint e Ardour, forum",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: Model 12 su Linux Mint e Ardour, forum."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-3A024086C013DD7C",
+      "url": "https://forum.maboxlinux.org/t/solved-tascam-model-12-usb-issues/1391",
+      "aliases": [],
+      "titolo": "problema del cavo USB, forum",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: problema del cavo USB, forum."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-68FD881782828F16",
+      "url": "https://www.tascamforums.com/threads/using-a-model-12-with-linux.8831/",
+      "aliases": [],
+      "titolo": "Model 12 su Linux",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: Model 12 su Linux."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-3C3C9083972A981B",
+      "url": "https://zoomcorp.com/en/jp/digital-mixer-multi-track-recorders/digital-mixer-recorders/livetrak-l-12/",
+      "aliases": [],
+      "titolo": "specifiche L-12, classe per iOS",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: specifiche L-12, classe per iOS."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-8AF9A955EAF55A5A",
+      "url": "https://www.soundonsound.com/reviews/zoom-livetrak-l12",
+      "aliases": [],
+      "titolo": "recensione L-12",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: recensione L-12."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-6C4B899EACC5D7E3",
+      "url": "https://linuxmusicians.com/viewtopic.php?t=19580",
+      "aliases": [],
+      "titolo": "L-12 su Linux",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: L-12 su Linux."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-00754F3282551E4C",
+      "url": "https://discourse.ardour.org/t/zoom-l-20-works-great-in-ardour-on-linux/106081",
+      "aliases": [],
+      "titolo": "L-20 su Linux",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: L-20 su Linux."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-3A7460DD4E3E5AB1",
+      "url": "https://www.behringer.com/en/products/0605-AAD",
+      "aliases": [],
+      "titolo": "XR18, X AIR EDIT per Linux",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: XR18, X AIR EDIT per Linux."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-4810CC6C6E1EFB3D",
+      "url": "http://warehousesound.com/r/behringerX18-XR18manual.pdf",
+      "aliases": [],
+      "titolo": "guida rapida Behringer X18/XR18",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta, copia ospitata da terzi. Oggetto: guida rapida Behringer X18/XR18."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-0E2E3A6A270B976C",
+      "url": "https://behringerwiki.musictribe.com/index.php?title=X-Air_Edit_with_Ubuntu_64_bit",
+      "aliases": [],
+      "titolo": "X-Air Edit su Ubuntu",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: X-Air Edit su Ubuntu."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-E2BF9C62207C6C51",
+      "url": "https://www.thomann.it/behringer_x_air_xr18.htm",
+      "aliases": [],
+      "titolo": "prezzo XR18",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: prezzo XR18."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-53A4C4EAA1F0967D",
+      "url": "https://www.behringer.com/en/products/0606-ABV",
+      "aliases": [],
+      "titolo": "scheda X-USB, nessuna dichiarazione di classe",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: scheda X-USB, nessuna dichiarazione di classe."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-6F937220895A99CD",
+      "url": "https://www.behringer.com/en/products/0603-ADP",
+      "aliases": [],
+      "titolo": "X32 Producer",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: X32 Producer."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-F67F8D8838B4D874",
+      "url": "https://www.presonus.com/products/StudioLive-AR12c",
+      "aliases": [],
+      "titolo": "specifiche AR12c, esaurita",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: specifiche AR12c, esaurita."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-A4A6317BBC922433",
+      "url": "https://www.allen-heath.com/content/uploads/2024/06/CQ-18T-Tech-Datasheet_Iss3.pdf",
+      "aliases": [],
+      "titolo": "scheda CQ-18T",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: scheda CQ-18T."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-387549CF9B918693",
+      "url": "https://www.allen-heath.com/hardware/cq/cq-18t/",
+      "aliases": [],
+      "titolo": "pagina CQ-18T",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata, 403. Oggetto: pagina CQ-18T."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-6A60610530223AFA",
+      "url": "https://forums.allen-heath.com/forums/topic/cq-18t-and-linux-mint-21-pulseaudio-jack",
+      "aliases": [],
+      "titolo": "CQ-18T su Linux, forum",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: CQ-18T su Linux, forum."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-7DD3D4A2C287445A",
+      "url": "https://www.trovaprezzi.it/prezzo_mixer-audio_allen_$26_heath_cq-18t.aspx",
+      "aliases": [],
+      "titolo": "prezzo CQ-18T",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: prezzo CQ-18T."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-F3FDD7F658367DE0",
+      "url": "https://www.roland.com/global/products/v71/specifications/",
+      "aliases": [],
+      "titolo": "USB del V71, Vendor e Generic",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: USB del V71, Vendor e Generic."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-8716670BFA578979",
+      "url": "https://www.roland.com/global/products/td-27/specifications/",
+      "aliases": [],
+      "titolo": "USB del TD-27, driver Vendor",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: USB del TD-27, driver Vendor."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-5700A7E56779BCE6",
+      "url": "https://support.roland.com/hc/en-us/articles/360061473351-TD-27-Setup-for-sending-receiving-audio-and-MIDI-via-USB-to-the-computer",
+      "aliases": [],
+      "titolo": "supporto Roland",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata, 403. Oggetto: supporto Roland."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-766BEF648AA6A865",
+      "url": "https://support.roland.com/hc/en-us/articles/360042006852-TD-27-Does-USB-audio-support-parallel-output",
+      "aliases": [],
+      "titolo": "supporto Roland",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata, 403. Oggetto: supporto Roland."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-DE834E789A7E7DC2",
+      "url": "https://www.vdrums.com/forum/performance/in-the-studio/1291261-td27-usb-multitrack-recording-with-linux",
+      "aliases": [],
+      "titolo": "TD-27 su Linux, forum",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata, 403. Oggetto: TD-27 su Linux, forum."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-8396504DBEEE33D3",
+      "url": "https://linuxmusicians.com/viewtopic.php?t=25248",
+      "aliases": [],
+      "titolo": "TD-50 su Ubuntu Studio, forum",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "non letta, contenuto non caricato. Oggetto: TD-50 su Ubuntu Studio, forum."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-474972DEE9F72A3F",
+      "url": "https://support.alesis.com/support/solutions/articles/69000852876-alesis-strata-prime-kit-frequently-asked-questions",
+      "aliases": [],
+      "titolo": "classe del Prime, MIDI",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: classe del Prime, MIDI."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-572BD6FE729C2EDD",
+      "url": "https://cdn.inmusicbrands.com/alesis/products/strata-prime/PRIME%20Drum%20Module%20-%20User%20Guide%20-%20v1.0.2.pdf",
+      "aliases": [],
+      "titolo": "guida PRIME, USB solo MIDI",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: guida PRIME, USB solo MIDI."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-0E1330324516034C",
+      "url": "https://cdn.inmusicbrands.com/Software/Drum/133/PRIME%20Drum%20Module%20-%20Firmware%20Update%20Guide%20-%20v1.3.3-1.pdf",
+      "aliases": [],
+      "titolo": "firmware 1.3.3",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: firmware 1.3.3."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-7CA41567B01945DF",
+      "url": "https://www.alesisdrums.com/electronic-drum-kits/strata-prime/",
+      "aliases": [],
+      "titolo": "pagina prodotto",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "non letta, contenuto non leggibile. Oggetto: pagina prodotto."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-1746752EAB07721B",
+      "url": "https://ef-note.com/products/drums/EFNOTEPRO/efnotepro.html",
+      "aliases": [],
+      "titolo": "USB EFNOTE PRO, 12 canali",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: USB EFNOTE PRO, 12 canali."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-E6F3B17D1B1A028B",
+      "url": "https://www.ef-note.com/products/drums/common357/EFNOTE_3_5_7_RG_en04.pdf",
+      "aliases": [],
+      "titolo": "USB EFNOTE 3/5/7, 8 canali",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: USB EFNOTE 3/5/7, 8 canali."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-913D129A23DFECB9",
+      "url": "https://uk.yamaha.com/en/musical-instruments/drums/products/electronic-trigger-modules/dtxprox/",
+      "aliases": [],
+      "titolo": "classe e uscite del DTX-PROX",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: classe e uscite del DTX-PROX."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-3C20F6CCCF61F3D2",
+      "url": "https://www.drum-tec.com/blog/news/yamaha-dtx-prox-sound-module-now-available",
+      "aliases": [],
+      "titolo": "classe del DTX-PROX, rivenditore",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "letta. Oggetto: classe del DTX-PROX, rivenditore."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-30B63540598B6C30",
+      "url": "https://www.spinics.net/lists/alsa-devel/msg125243.html",
+      "aliases": [],
+      "titolo": "patch del 2021 sul feedback implicito Roland",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: patch del 2021 sul feedback implicito Roland."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-67BB5CCCC44C999A",
+      "url": "https://mailman.alsa-project.org/pipermail/alsa-devel/2021-March/183044.html",
+      "aliases": [],
+      "titolo": "stessa patch",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: stessa patch."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-9E6412E91DB66FEE",
+      "url": "https://wiki.archlinux.org/title/Professional_audio/Hardware",
+      "aliases": [],
+      "titolo": "compatibilità hardware",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-09-30",
+        "nota": "Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "solo elencata. Oggetto: compatibilità hardware."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md."
+    },
+    {
+      "id": "SRC-E717936027620C36",
+      "url": "https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/",
+      "aliases": [],
+      "titolo": "Analizzatore di spettro con Raspberry Pi Pico",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-10-26",
+        "nota": "Esito storico in docs/PENDING-ACTIONS.md, PA-043. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "integrale",
+        "copertura": "letta integralmente. Oggetto: Analizzatore di spettro con Raspberry Pi Pico."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/PENDING-ACTIONS.md, PA-043."
+    },
+    {
+      "id": "SRC-1993CF689FB0CAD7",
+      "url": "https://www.elektormagazine.com/magazine/elektor-312/62150",
+      "aliases": [],
+      "titolo": "Pagina del software dell’analizzatore Pico",
+      "tipo": "fonte_del_confronto_storico",
+      "spiegazione": "Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.",
+      "verifica": {
+        "stato": "registrata",
+        "data": "2026-10-26",
+        "nota": "Esito storico in docs/PENDING-ACTIONS.md, PA-043. Nessun nuovo accesso durante la migrazione."
+      },
+      "lettura": {
+        "stato": "non_letta",
+        "copertura": "non letta. Oggetto: Pagina del software dell’analizzatore Pico."
+      },
+      "usi_progettuali": "Home recording. Riferimento riportato in docs/PENDING-ACTIONS.md, PA-043."
     }
   ]
 }

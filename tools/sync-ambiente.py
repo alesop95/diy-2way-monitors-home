@@ -1,19 +1,12 @@
 #!/usr/bin/env python3
-"""Sincronizza il blocco documentale dell'ambiente fra i due progetti che lo condividono.
+"""Verifica ambiente e home recording nell'albero unificato.
 
-Il blocco `docs/10-ambiente/` descrive la macchina Ubuntu Studio e lo strato Wine che
-ci gira sopra. La stessa macchina serve alla progettazione elettroacustica e all'home
-recording, quindi il blocco vive in due repository. La copia canonica sta in
-`diy-2way-monitors-home`; questo strumento la replica nel gemello senza toccare nulla
-d'altro, e in modalità `--check` si limita a segnalare la deriva senza scrivere.
-
-La direzione e' deliberatamente unidirezionale. Una sincronizzazione bidirezionale
-richiederebbe una risoluzione dei conflitti che a due copie non vale il costo: si
-modifica la canonica e si propaga, mai il contrario.
+L'uso ordinario controlla i documenti locali. L'opzione esplicita `--gemello`
+mantiene la verifica e la sincronizzazione delle copie storiche ancora disponibili.
 
 Uso:
-    python tools/sync-ambiente.py --check      segnala la deriva, esce 1 se la trova
-    python tools/sync-ambiente.py              propaga la canonica sul gemello
+    python tools/sync-ambiente.py --check
+    python tools/sync-ambiente.py --check --gemello <percorso>
     python tools/sync-ambiente.py --gemello <percorso>
 """
 
@@ -27,7 +20,12 @@ import sys
 from pathlib import Path
 
 BLOCCO = Path("docs") / "10-ambiente"
-GEMELLO_DEFAULT = Path("E:/home-recording-training-mixing-setup")
+DOCUMENTI_UNIFICATI = (
+    BLOCCO / "README.md",
+    Path("docs/home-recording/README.md"),
+    Path("docs/home-recording/20-catena-di-ingresso.md"),
+    Path("docs/latex/README.md"),
+)
 
 INTESTAZIONE_COPIA = """<!-- COPIA SINCRONIZZATA. Non modificare qui.
      La copia canonica di questo blocco vive in diy-2way-monitors-home/docs/10-ambiente/
@@ -74,12 +72,22 @@ def contenuto_atteso(percorso: Path) -> bytes:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--check", action="store_true", help="segnala la deriva senza scrivere")
-    ap.add_argument("--gemello", type=Path, default=GEMELLO_DEFAULT, help="radice del progetto gemello")
+    ap.add_argument("--check", action="store_true", help="verifica senza scrivere")
+    ap.add_argument("--gemello", type=Path, help="radice esplicita del repository storico")
     args = ap.parse_args()
 
     canonica = Path(__file__).resolve().parent.parent
-    gemello = args.gemello.resolve() if args.gemello.exists() else args.gemello
+    if args.gemello is None:
+        missing = [path for path in DOCUMENTI_UNIFICATI
+                   if not (canonica / path).is_file()
+                   or not (canonica / path).resolve().is_relative_to(canonica)]
+        if missing:
+            print("Documenti locali mancanti: " + ", ".join(path.as_posix() for path in missing))
+            return 1
+        print("Ambiente Ubuntu, home recording e LaTeX sono nello stesso repository.")
+        return 0
+
+    gemello = args.gemello.resolve()
 
     if not (canonica / BLOCCO).is_dir():
         print(f"ERRORE: blocco canonico non trovato: {canonica / BLOCCO}", file=sys.stderr)

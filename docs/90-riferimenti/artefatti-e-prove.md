@@ -89,6 +89,7 @@ Il manuale originale del tavolo è `_notes/fonti-postazione/Stagecaptain-ST-120-
 | Sessioni e script ad uso singolo | `_notes/archivio-prove/sessioni-storiche.zip` | Percorsi originali _notes nel ZIP; elenco e SHA-256 nella ricevuta corrente. Comprende i vecchi censimenti e le copie degli snapshot prima del consolidamento. |
 | Pulizia corrente | `_notes/archivio-prove/riordino-corrente.json` | File eliminati o archiviati, byte e hash; la ricevuta precedente incorporata conserva le prime 81 rimozioni. |
 | Intermedi CAD e figure del 25 novembre | `_notes/archivio-prove/completamento-20261125-intermedi.zip` | Dieci cartelle e 150 file. Il manifesto interno conserva percorso, byte e SHA-256. Tutti i membri sono stati verificati prima di rimuovere i corrispondenti espansi in `build/`. |
+| Repository home recording precedente | `_notes/archivio-prove/home-recording-5ab3261.zip` | Archivio privato con albero di lavoro e Git. Ripristino verificato in MS-339. Per consultare il progetto attuale partire da [Home recording](../home-recording/README.md). |
 | Ultimo controllo completo | `_notes/chiudi-autonomia-20261120.txt` | Uscita effettiva di chiudi in sola verifica; nessun commit eseguito. |
 | Ripresa locale | `_notes/RESUME-PROMPT.md` | Puntatore allo snapshot versionato, senza una seconda cronologia. |
 

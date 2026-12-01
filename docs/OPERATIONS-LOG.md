@@ -6197,6 +6197,14 @@ Verifica: 324 destinazioni Markdown del commit precedente ritrovate dopo lo spos
 
 Verificati gli ZIP prodotti con il layout precedente e rigenerate le consegne A24, ascolto e cabinet nominale. Il vault apre anche la documentazione di home recording tramite una giunzione. Il controllo del blocco condiviso passa su 26 file in entrambi i repository dopo la propagazione dei tre documenti con percorsi aggiornati.
 
+## MS-339 - 2026-12-01 - Registrazione e mixing nel progetto dei monitor
+
+Base 0e4978d. Fase: unificare la postazione per registrazione, mixing, ascolto e misura. Il proprietario ha chiesto di assorbire home recording in questo repository, con le decisioni e la ricerca precedenti. Portato lo studio dei candidati byte per byte in docs/home-recording. I 26 documenti ambiente coincidevano prima dell’unificazione e ora hanno una sede operativa unica. Il vault apre la pagina locale.
+
+Verifica: 2673 file del repository precedente confrontati per SHA-256 con lo ZIP privato. Ripristino su cartella di prova verificato con git fsck, HEAD 5ab3261, 97 commit e 12 voci locali. Il remoto esponeva la sola main sullo stesso commit. La prova espansa è stata rimossa. L’archivio privato rimane disponibile per il recupero.
+
+Il confronto conserva 76 voci di fonte, 47 con lettura registrata e 29 non lette o soltanto elencate. Lo stato storico accompagna i punti d’uso nel vault. PA-012 riunisce la decisione sull’interfaccia, PA-021 ospita il gain staging, PA-033 le fonti di produzione e PA-034 il confronto SoundCraft. La proposta Pico è importata in PA-043. La cartella originaria e il remoto restano disponibili fino alla conferma del ritiro.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

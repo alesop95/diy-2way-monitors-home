@@ -14,7 +14,7 @@ Apri il [report di progetto](STATO-PROGETTO.md) per lo stato attuale, i risultat
 | Ripetere un calcolo e capire che cosa dimostra | [Risultati, metodi ed evidenze](90-riferimenti/artefatti-e-prove.md#risultati-numerici-e-pipeline) |
 | Consultare le relazioni o rigenerare il PDF | [Sorgenti e compilazione LaTeX](latex/README.md#capitoli-tecnici-del-progetto), [PDF correnti](latex/pdf/manifest.json) |
 | Ritrovare un paper o una lettura | [Vault di ricerca](../research-vault/00-START.md), [mappa delle fonti effettivamente usate](90-riferimenti/fonti-progetto.md) |
-| Registrare e produrre sulla stessa postazione | [Sistema condiviso e accesso al sottoprogetto](home-recording/55-proposta-sistema-home-recording.md#accesso-al-sottoprogetto) |
+| Registrare e mixare sulla stessa postazione | [Home recording](home-recording/README.md), [catena di ingresso](home-recording/20-catena-di-ingresso.md) |
 | Seguire lo storico | [Timeline](TIMELINE.html), [registro operativo](OPERATIONS-LOG.md), [piani datati](piani/) |
 | Vedere le decisioni ancora aperte | [Registro delle pendenze](PENDING-ACTIONS.md), [roadmap operativa](../tools/roadmap-items.yml) |
 
@@ -28,7 +28,7 @@ Il [collaudo offline](60-dsp/56-collaudo-dsp-offline.md) e la [specifica del DSP
 
 La tesi parte dalla postazione. La domanda è come progettare e verificare una coppia di monitor attivi a due vie per l’ascolto ravvicinato sulla scrivania ST-120, derivando cabinet, crossover e posizionamento da dati della stanza e verificandoli sulla catena reale. Oggi sono disponibili calcoli ripetibili, un progetto nominale A24, verifiche CAD e collaudi DSP su segnali noti. La validazione al punto di ascolto richiede ancora il prototipo e le misure della stanza. La relazione complessiva vive in `docs/latex/relazione/` e la bibliografia si consulta dal vault. [Compilazione della tesi](latex/README.md#relazione-complessiva) · [Domanda e perimetro di ricerca](../research-vault/scope.md).
 
-L’home recording condivide macchina e flusso di ascolto con i monitor. Il sottoprogetto cura registrazione multitraccia, Ardour, catena di ingresso e produzione. Le sue procedure e fonti si consultano dal vault o dal repository adiacente. [Sistema condiviso e accesso al sottoprogetto](home-recording/55-proposta-sistema-home-recording.md#accesso-al-sottoprogetto).
+Lo stesso progetto comprende registrazione multitraccia, ascolto e misura. I requisiti degli ingressi, la formazione in Ardour e le pendenze sul mixing si aprono dalla sezione [Home recording](home-recording/README.md).
 
 ## Consultazione e manutenzione
 

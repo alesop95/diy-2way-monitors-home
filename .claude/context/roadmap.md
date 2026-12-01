@@ -11,7 +11,9 @@ last-verified-commit: 0d95d2efec703c8605e398eca9de6403b941f441
 
 ## Direzione corrente
 
-Realizzare due monitor attivi per home recording e ascolto autonomo a PC spento. Il target storico al punto di ascolto è 60 Hz-20 kHz entro ±2 dB, ancora da dimostrare sugli esemplari. Architettura in docs/63, nominale in docs/64, controllo dei dati in docs/65; ingresso del proprietario docs/STATO-PROGETTO.md.
+Realizzare una postazione per registrazione multitraccia, formazione al mixing, misura e ascolto autonomo a PC spento con due monitor attivi A24. Il target storico al punto di ascolto è 60 Hz-20 kHz entro ±2 dB, da dimostrare sugli esemplari. L’[indice home recording](../../docs/home-recording/README.md) porta agli ingressi e alla produzione. Lo [stato tecnico](../../docs/STATO-PROGETTO.md) collega modelli numerici, macchina e backup.
+
+Il prossimo sviluppo documentale di registrazione è PA-021. Il metodo per calcolare il gain staging parte dai dati di targa. La scelta e le misure degli apparecchi seguono PA-012. Per le letture di produzione vale PA-033. SoundCraft per la formazione e il Pico da banco hanno criteri e decisioni propri, PA-034 e PA-043.
 
 ## Stato del percorso
 

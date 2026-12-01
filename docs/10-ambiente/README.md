@@ -1,6 +1,6 @@
 # Ambiente Linux: Ubuntu Studio e Wine
 
-> Blocco documentale condiviso. Descrive la macchina di lavoro e lo strato di compatibilità Windows che ci gira sopra. Questo blocco esiste in due copie identiche, una in questo progetto e una nel progetto `home-recording-training-mixing-setup`, perché la stessa macchina serve sia alla progettazione elettroacustica sia all'home recording. La copia canonica è quella di `diy-2way-monitors-home`; la sincronizzazione è meccanica e si esegue con `tools/sync-ambiente.py`.
+Questa sezione documenta la macchina Ubuntu Studio, la compatibilità Windows e il backup per la progettazione elettroacustica, la registrazione e il mixing. Le procedure audio per gli ingressi si aprono dalla sezione [Home recording](../home-recording/README.md).
 
 ## La macchina
 

@@ -1653,3 +1653,13 @@ Commit di base: a39320c, chiusura confermata. Spostati 26 capitoli, conservati n
 Fascicolo A24 schema 2 e kit di ascolto schema 3 adottano la nuova struttura. Verificate le copie precedenti degli ZIP. Home recording è raggiungibile da Obsidian. Propagati tre file con nuovi rimandi nel blocco comune, 26 su 26 verificati. La mappa dei punti d’uso continua a leggere i capitoli di ricerca sotto docs/latex/sorgenti.
 
 File toccati: capitoli e rimandi in docs, relazioni TeX e PDF, dati e catalogo dei percorsi, manifesti e generatori in tools, istruzioni dei kit, roadmap, inventari e punti d’uso della ricerca, registro e timeline, memoria, contesto e ripresa. Nel sottoprogetto, aggiornati esclusivamente tre documenti sincronizzati.
+
+## 2026-12-01 - Registrazione e mixing nel progetto dei monitor, MS-339
+
+**Template:** nessuna propagazione. L’unificazione riguarda il contenuto applicativo.
+
+Commit di base: 0e4978d, pubblicato. Il proprietario ha unificato lo scopo del progetto. Importato lo studio dei candidati byte per byte e registrati gli esiti di consultazione delle 76 fonti. I 26 documenti ambiente coincidevano prima dell’unificazione. Tolto il collegamento esterno da Obsidian, l’indice di registrazione e mixing si apre nel percorso interno.
+
+Verificati 2673 file del repository originario nell’archivio privato e provato il ripristino con 97 commit e 12 voci locali. Il remoto espone la sola main su 5ab3261. Le voci applicative del repository precedente sono raccordate a PA-012, PA-034 e PA-043. La PA-002 del vecchio template resta storica. PA-021 e PA-033 ora si svolgono qui.
+
+File toccati: indice radice, workflow, docs/home-recording, pagine di ambiente, DSP e LaTeX, registro delle pendenze, mappa delle fonti, catalogo, registro operativo, timeline, roadmap e strumenti di verifica, contesto, memoria e ripresa.
