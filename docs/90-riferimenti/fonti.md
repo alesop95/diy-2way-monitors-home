@@ -36,7 +36,7 @@ Elenco delle estensioni dei file Veeam sul sito della comunità Veeam: `https://
 
 ## Catena di ingresso audio
 
-Le settantasei fonti, quarantasette delle quali lette, della valutazione di PA-012 del 2026-09-30, fra pagine dei produttori, sorgenti del kernel Linux, manuali, rivenditori e forum, ciascuna con ciò per cui è autorevole e con lo stato di lettura, sono registrate in fondo alla pagina `docs/20-catena-di-ingresso.md` del progetto gemello `home-recording-training-mixing-setup`, a cui la valutazione appartiene. Non si duplicano qui, perché due copie di un registro divergono.
+La [tabella delle fonti della catena di ingresso](../home-recording/20-catena-di-ingresso.md#fonti) conserva i riferimenti di PA-012 del 30 settembre 2026 e indica per ciascuno che cosa è stato consultato. Include fonti dei produttori, sorgenti del kernel, documentazione del software, prezzi e riscontri della comunità.
 
 ## Crossover
 
@@ -132,7 +132,7 @@ Sorgente della scelta del dispositivo, letto per estratti: scelta per macchina d
 
 Registro delle lacune dichiarate da upstream, letto per estratti. È la fonte di G-01, che come blocco dell'alpha elenca la mancanza di JACK e della verifica su macOS e Linux, con il mix a blocchi fissi di 512 campioni, e di G-14, secondo cui Linux è esercitato poco a runtime. `https://github.com/storytold/soundcraft/blob/main/docs/gaps.md`
 
-Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT con N da 1024 a 16384, e trasmette i dati al PC in seriale a 115200 baud. Il software si scarica dalla pagina Elektor dell'articolo, non letta. È valutato come sottoprogetto in PA-004 del gemello. `https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`, software alla pagina `https://www.elektormagazine.com/magazine/elektor-312/62150`
+Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT con N da 1024 a 16384, e trasmette i dati al PC in seriale a 115200 baud. Il software si scarica dalla pagina Elektor dell'articolo, non letta. La valutazione è riportata nella [PA-043](../PENDING-ACTIONS.md#pa-043---analizzatore-di-spettro-con-raspberry-pi-pico). `https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`, software alla pagina `https://www.elektormagazine.com/magazine/elektor-312/62150`
 
 ## Materiale non pubblico
 

@@ -44,9 +44,9 @@ Gli installer dei programmi Windows, il pacchetto degli esempi di Akabak e il do
 
 Il documento sorgente `full_electroacoustics.docx`, da cui proviene la maggior parte di questa documentazione, è stato convertito integralmente e archiviato fuori dal versionamento. La prova che la copertura è completa, sezione per sezione, è in [docs/90-riferimenti/copertura-sorgente.md](docs/90-riferimenti/copertura-sorgente.md).
 
-## Progetto gemello
+## Registrazione e mixing
 
-Il blocco di documentazione sull'ambiente, cioè [docs/10-ambiente/](docs/10-ambiente/README.md), è condiviso con `home-recording-training-mixing-setup`, perché la stessa macchina serve a entrambi i progetti. La copia canonica è quella di questo repository e la propagazione è unidirezionale, con `tools/sync-ambiente.py`.
+Registrazione multitraccia e mixing fanno parte del progetto, insieme ai monitor e alla verifica acustica. La valutazione della catena di ingresso, le fonti e le voci di sviluppo si aprono dall’[indice home recording](docs/home-recording/README.md). La manutenzione e il backup della stessa macchina sono documentati in [Ambiente Ubuntu Studio](docs/10-ambiente/README.md).
 
 ## Stato
 

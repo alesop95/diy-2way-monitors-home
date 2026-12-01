@@ -361,16 +361,16 @@ def controlla_pa010_pa011() -> None:
     print("  dell'inventario completo, per impronta e non per dimensione occupata.")
     print("  Riguarda anche l'apribilita' dei formati, non i soli file. Vedi PA-010.")
 
-    print("\nPA-012  Scegliere l'interfaccia audio, che serve a due progetti")
+    print("\nPA-012  Scegliere l'interfaccia per registrazione, ascolto e misura")
     riga("? ", "vincolo 1: dispositivo di classe audio senza driver proprietari")
     riga("? ", "vincolo 2: deve reggere anche le misure, quindi phantom a 48 V")
     riga("ok", "ingressi simultanei: otto, dichiarati dall'utente il 2026-09-21")
     riga("ok", "tetto di spesa: nessuno, dichiarato dall'utente il 2026-09-21")
-    gemello = Path("E:/home-recording-training-mixing-setup/docs/20-catena-di-ingresso.md")
-    riga("ok" if gemello.is_file() else "  ", "valutazione dei candidati scritta nel gemello, MS-172")
+    candidati = Path(__file__).resolve().parents[1] / "docs/home-recording/20-catena-di-ingresso.md"
+    riga("ok" if candidati.is_file() else "  ", "valutazione dei candidati importata in MS-339")
     print("  APERTA sulla scelta dell'utente, che compera alla fine tutti gli acquisti")
-    print("  insieme (decisione del 2026-10-01, MS-176). La valutazione vive nel gemello, la scelta vincola")
-    print("  anche la fase 8 di questo. La scelta del microfono dipende da questa")
+    print("  insieme (decisione del 2026-10-01, MS-176). Vedi studio di ingresso e distinta corrente.")
+    print("  La scelta del microfono dipende dall'interfaccia")
     print("  e l'ordine non e' invertibile: vedi docs/30-stanza/20-misura-stanza.md e MS-079.")
 
     print("\nPA-011  Backup Veeam della macchina, a ricostruzione finita")
@@ -481,15 +481,9 @@ def controlla_voci_recenti() -> None:
     print("  fuori portata. Il modello si valida quando la misura della fase 1 esistera'.")
 
     print("\nPA-021  Studio della catena di ingresso e report sul gain staging in LaTeX")
-    riga("  ", "pacchetto latex: ereditato dal template, NON istanziato in alcun progetto")
-    riga("  ", "decisione su quale progetto ospiti il report: NON presa")
-    riga("? ", "parte di metodo eseguibile subito, parte di scelta ferma su PA-012")
-    gemello = Path("E:/home-recording-training-mixing-setup")
-    riga("ok" if gemello.exists() else "  ",
-         "progetto gemello raggiungibile, dove il contenuto appartiene")
-    print("  APERTA. Il contenuto appartiene a home-recording-training-mixing-setup;")
-    print("  qui resta la voce della roadmap per il report dei monitor, con innesco")
-    print("  dichiarato alle fasi 4 e 5, che non va anticipato.")
+    riga("ok", "impianto del report in docs/latex e confronto in docs/home-recording")
+    riga("? ", "calcoli di metodo eseguibili; dati dell'esemplare subordinati a PA-012")
+    print("  APERTA: documentare livelli, impedenze, headroom, rumore e allineamento dBu/dBFS.")
 
     print("\nPA-019  Verificare la catena audio da una sessione grafica attiva sulla console")
     riga("ok", "profilo analogico disponibile dopo il collegamento delle cuffie, MS-154")
@@ -599,9 +593,15 @@ def controlla_voci_recenti() -> None:
     riga("? ", "si sblocca quando l'utente ha sistemato i mobili; poi protocollo misure, SSH su studio, Blender (MS-226)")
     print("  APERTA: in attesa dell'utente.")
 
-    print("\nPA-033  Fonti di produzione musicale per il progetto gemello")
-    riga("? ", "3074 file, 15,90 GB, documenti circa 400; da fare in una sessione del gemello; chiedere della cartella [ACQUISTI] (MS-228)")
-    print("  APERTA: in attesa di una sessione nel gemello.")
+    print("\nPA-033  Fonti di registrazione, produzione e mixing")
+    riga("? ", "inventario storico MS-228; lotti di documenti secondo il protocollo del vault")
+    print("  APERTA: disponibilita' del corpus e autorizzazione del lotto, con [ACQUISTI] esclusa.")
+
+    print("\nPA-034  SoundCraft per la formazione al mixing")
+    riga("? ", "definire l'esercizio da usare nel confronto fra rilascio ufficiale e fork")
+
+    print("\nPA-043  Analizzatore con Raspberry Pi Pico")
+    riga("? ", "valutazione importata; l'eventuale avvio richiede la scelta del perimetro")
 
 
 def main() -> int:

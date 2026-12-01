@@ -751,3 +751,11 @@ Data: 2026-12-01. Stato: adottata in MS-338.
 Capitoli operativi per argomento, relazioni sotto docs/latex, originali e letture sotto research-vault, derivati riproducibili sotto build. I numeri dei capitoli conservano i riferimenti di progetto. I PDF pubblicati hanno un solo manifesto. La relazione complessiva segue ADR-062.
 
 Home recording rimane un sottoprogetto della postazione e conserva il proprio repository. La vista Obsidian collega la sua documentazione per giunzione. Il blocco ambiente viene sincronizzato secondo ADR-005.
+
+## ADR-064 - Registrazione e mixing nella postazione unificata
+
+Data: 2026-12-01. Stato: adottata su richiesta del proprietario, MS-339.
+
+Il perimetro del repository comprende i monitor, la misura, l’ascolto autonomo, la registrazione e la formazione al mixing. I documenti di home recording e la ricerca sulla catena di ingresso sono gestiti da questo progetto. Il gain staging usa il LaTeX comune. Questa collocazione supersede la separazione decisa in ADR-005 e ADR-022 e la giunzione esterna introdotta in ADR-063.
+
+Lo storico del precedente repository è conservato con file Git, appunti locali e modifiche in corso in un archivio privato con ripristino verificato. Il ritiro delle copie precedenti resta da eseguire dopo la pubblicazione del contenuto operativo migrato.

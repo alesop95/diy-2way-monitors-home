@@ -36,6 +36,8 @@ Su un TinyTeX già installato ma non aggiornato di recente, `tlmgr install <pacc
 
 `sorgenti/` raccoglie i tre capitoli Markdown. Qui si trovano i TeX che li impaginano. `pdf/` contiene i quattro PDF pubblicati e il manifesto di verifica. La relazione complessiva ha la propria cartella `relazione/`, con bibliografia e capitoli.
 
+Il report sul gain staging di PA-021 userà lo stesso impianto. Requisiti degli ingressi, confronto storico e conferme richieste sul banco partono da [Home recording](../home-recording/README.md).
+
 | Documento | Sorgente | PDF |
 |---|---|---|
 | Confronto crossover | [Capitolo 62](sorgenti/62-confronto-crossover-e-verifica-matematica.md) | [PDF](pdf/crossover-pc-pi-analogico.pdf) |

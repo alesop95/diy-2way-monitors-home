@@ -93,7 +93,7 @@ I file `tools/fix-accents.py`, `tools/fix-missing-accents.py` e `tools/fix-dashe
 
 Su questi tre strumenti valeva una doppia avvertenza, diagnosticata con casi minimi in MS-014, e va letta con la sua data. L'incoerenza fra le regole di prudenza di `fix-accents.py` e `fix-missing-accents.py` sulle forme elise, che lasciava un apostrofo orfano su `c'e'` producendo `c'è'`, è stata chiusa nel template e adottata qui il 2026-09-12 con MS-091, e dal 2026-09-17 una guardia impedisce agli strumenti di scrivere sotto `.claude/templates/` (PA-015); la catena si lancia quindi anche in controllo su `.`, come fa `chiudi`. La gestione dei percorsi su un'altra lettera di unità resta invece non verificata in nessuno dei due versi, ed è una voce di PA-003.
 
-Il file `tools/sync-ambiente.py` propaga il blocco `docs/10-ambiente/` al progetto gemello di home recording, in una sola direzione, marcando le copie e segnalando gli orfani senza rimuoverli.
+Il comando `tools/sync-ambiente.py --check` verifica la presenza locale di ambiente, home recording e LaTeX. L’opzione esplicita per una copia storica conserva la procedura di sincronizzazione unidirezionale.
 
 I file `tools/transfer-to-studio.sh` e `tools/transfer-to-studio.ps1` eseguono il trasferimento dei materiali pesanti verso la macchina di lavoro, con verifica delle impronte, secondo `docs/TRANSFER-MANIFEST.md`. I due non hanno lo stesso perimetro, e la differenza è dichiarata nell'intestazione del secondo: la versione bash copre sia gli otto file piatti del manifest sia gli alberi del corredo software, con confronto ricorsivo delle impronte; la versione PowerShell copre i soli file piatti.
 
@@ -129,7 +129,7 @@ La biblioteca completa delle fonti e il vault su `J:`, arrivati il 2026-10-05 co
 
 ## Rapporto con gli altri progetti
 
-Il blocco `docs/10-ambiente/` è condiviso con `home-recording-training-mixing-setup`, perché la macchina Ubuntu Studio serve a entrambi. La copia canonica è quella di questo progetto e la propagazione è unidirezionale.
+Il blocco `docs/10-ambiente/` serve la stessa macchina Ubuntu Studio per registrazione, mixing, ascolto e misura. Dal consolidamento MS-339 l’intero percorso operativo vive qui. Il confronto ingressi è in `docs/home-recording/` e il report sul gain staging usa l’impianto in `docs/latex/`.
 
 Il sistema sotto `.claude/` è istanziato da `template-claude-developing`, che è la sua sorgente, e si riallinea con lo strumento `allinea-tutti.ps1` del template, che registra l'ultimo allineamento in `.claude/allineamento-template.json`. Le due divergenze che questa scheda dichiarava fino al 2026-09-12 non esistono più: la negazione nel `.gitignore` sui modelli `_notes` è stata portata al template il 2026-09-17, e gli strumenti tipografici sono identici ai modelli, come misura `check-copie-modelli.py`. Le copie che divergono per mestiere sono dichiarate in quello strumento, cioè `tools/dashes-exclude.txt` e `tools/lint-memoria.py`.
 

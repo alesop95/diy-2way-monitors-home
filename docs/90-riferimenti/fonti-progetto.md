@@ -2,7 +2,7 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ricognizione del 2026-11-20: 233 identità nei 158 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ricognizione del 2026-11-20: 303 identità nei 160 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -12,24 +12,35 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 |---|---|---|---|---|
 | [SRC-LINKWITZ-ACTIVE-FILTERS](#src-linkwitz-active-filters) | Active Filters | fonte_tecnica_primaria | verificata | 5 |
 | [SRC-OPENCV-HOMOGRAPHY-4-13](#src-opencv-homography-4-13) | Basic concepts of the homography explained with code | documentazione_primaria | verificata | 2 |
+| [SRC-00754F3282551E4C](#src-00754f3282551e4c) | L-20 su Linux | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-0078744AC219F0D5](#src-0078744ac219f0d5) | www.aes.org | riferimento_storico_da_classificare | da_verificare | 4 |
 | [SRC-01638A97A2E9A8C2](#src-01638a97a2e9a8c2) | github.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-01A691CED0FD8F72](#src-01a691ced0fd8f72) | leachlegacy.ece.gatech.edu | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-01DDCA9CA11C5CE3](#src-01ddca9ca11c5ce3) | www.costruireaudio.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-0230108F29E33A92](#src-0230108f29e33a92) | classe per iOS e CueMix solo Mac, Windows e iOS | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-03E4D6E0583030D3](#src-03e4d6e0583030d3) | pcfarina.eng.unipr.it | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-04BA1304BC665D49](#src-04ba1304bc665d49) | prezzo 18i20 | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-04D461FC97A1E7B7](#src-04d461fc97a1e7b7) | docs.minidsp.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-068B9E9FB6464E3C](#src-068b9e9fb6464e3c) | focusrite.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-0899EF9570C295F9](#src-0899ef9570c295f9) | www.thomann.it | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-08A54BBAB371FDA0](#src-08a54bbab371fda0) | patch per la Studio 1824 | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-0B16A1D04B5ADE5C](#src-0b16a1d04b5ade5c) | www.hypex.nl | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-0D5C96F01DAAFC04](#src-0d5c96f01daafc04) | www.audiophonics.fr | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-0E1330324516034C](#src-0e1330324516034c) | firmware 1.3.3 | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-0E2DA17677FB02D5](#src-0e2da17677fb02d5) | linuxgamecast.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-0E2E3A6A270B976C](#src-0e2e3a6a270b976c) | X-Air Edit su Ubuntu | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-0E7E7E80C87B55F2](#src-0e7e7e80c87b55f2) | aes.org | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-10CCADAB7BA927D5](#src-10ccadab7ba927d5) | ubuntustudio.org | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-118884797BB9E665](#src-118884797bb9e665) | www.manualslib.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-1192BA5C06F19EB1](#src-1192ba5c06f19eb1) | www.thomann.it | riferimento_storico_da_classificare | da_verificare | 3 |
 | [SRC-11DF7C6075B62940](#src-11df7c6075b62940) | forum.arturia.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-1328252E1AD9AC4A](#src-1328252e1ad9ac4a) | manuale UCX II: modalità conforme, Linux, 96 kHz, phantom | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-174466096E033EEF](#src-174466096e033eef) | manuale Mackie | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-1746752EAB07721B](#src-1746752eab07721b) | USB EFNOTE PRO, 12 canali | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-1749304317C1B8D7](#src-1749304317c1b8d7) | docs.kernel.org | riferimento_storico_da_classificare | da_verificare | 2 |
-| [SRC-1993CF689FB0CAD7](#src-1993cf689fb0cad7) | www.elektormagazine.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-18E5A475096DE953](#src-18e5a475096de953) | Model 12 su Linux Mint e Ardour, forum | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-1993CF689FB0CAD7](#src-1993cf689fb0cad7) | Pagina del software dell’analizzatore Pico | fonte_del_confronto_storico | registrata | 2 |
+| [SRC-1BF23F483EB65EB9](#src-1bf23f483eb65eb9) | scheda Yamaha MG10XU, UAC2 | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-1D43D50DF26CFC89](#src-1d43d50df26cfc89) | discourse.ubuntu.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-1E64BCA3F77728E0](#src-1e64bca3f77728e0) | manuals.plus | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-272C2DDA8ECFE3EF](#src-272c2dda8ecfe3ef) | www.daytonaudio.com | riferimento_storico_da_classificare | da_verificare | 2 |
@@ -37,6 +48,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-2AFD8DC105BFCA8A](#src-2afd8dc105bfca8a) | pw-dump | documentazione_software_primaria | verificata | 3 |
 | [SRC-2E243ED2B5FD8CCC](#src-2e243ed2b5fd8ccc) | helpcenter.veeam.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-2F1354CB5CA013C3](#src-2f1354cb5ca013c3) | ubuntustudio.org | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-30B63540598B6C30](#src-30b63540598b6c30) | patch del 2021 sul feedback implicito Roland | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-31AAE5A3F9C84980](#src-31aae5a3f9c84980) | www.behringer.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-321AB4F065ABC963](#src-321ab4f065abc963) | www.hypex.nl | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-32FCE3F5F7A1338B](#src-32fce3f5f7a1338b) | A800, offerta Thomann Italia | offerta_commerciale | verificata | 3 |
@@ -45,22 +57,41 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-3441262650778E8B](#src-3441262650778e8b) | websockets 15.0.1 | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-347E506F5BD68EBE](#src-347e506f5bd68ebe) | ez.analog.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-349153798D250EBE](#src-349153798d250ebe) | www.steinberg.net | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-34C50EFFB7B99A91](#src-34c50effb7b99a91) | opzione SND_USB_AUDIO | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-3743C9C102536711](#src-3743c9c102536711) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-3791839944EFFDA3](#src-3791839944effda3) | prezzo UCX II | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-37B1CEF675A49458](#src-37b1cef675a49458) | www.documents.philips.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-387549CF9B918693](#src-387549cf9b918693) | pagina CQ-18T | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-397FC4F7495D19DF](#src-397fc4f7495d19df) | prezzo e frequenza mk5 | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-3A024086C013DD7C](#src-3a024086c013dd7c) | problema del cavo USB, forum | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-3A7460DD4E3E5AB1](#src-3a7460dd4e3e5ab1) | XR18, X AIR EDIT per Linux | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-3BBDDDCA51ECD9DA](#src-3bbdddca51ecd9da) | www.audiophonics.fr | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-3C20F6CCCF61F3D2](#src-3c20f6cccf61f3d2) | classe del DTX-PROX, rivenditore | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-3C3C9083972A981B](#src-3c3c9083972a981b) | specifiche L-12, classe per iOS | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-3E61FF39F58EF6CD](#src-3e61ff39f58ef6cd) | www.randteam.de | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-402D403D053D6A3C](#src-402d403d053d6a3c) | driver in spazio utente di terze parti | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-413B97F5F89E57EB](#src-413b97f5f89e57eb) | www.hifiberry.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-4208729800E14044](#src-4208729800e14044) | aes.org | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-4344BE7CD44EE70E](#src-4344be7cd44ee70e) | manuale UMC1820, copia | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-45A8958BADCB3ADD](#src-45a8958badcb3add) | www.audiophonics.fr | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-470647C346EF4C2D](#src-470647c346ef4c2d) | www.randteam.de | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-474972DEE9F72A3F](#src-474972dee9f72a3f) | classe del Prime, MIDI | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-47982513793088AA](#src-47982513793088aa) | sorgente ufficiale pw-cat 1.6.2 | riferimento_storico_da_classificare | da_verificare | 2 |
-| [SRC-493FF102B2D28F36](#src-493ff102b2d28f36) | github.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-4810CC6C6E1EFB3D](#src-4810cc6c6e1efb3d) | guida rapida Behringer X18/XR18 | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-493FF102B2D28F36](#src-493ff102b2d28f36) | kernel 6.14, fcp-support, firmware | fonte_del_confronto_storico | registrata | 3 |
+| [SRC-496297DB21288C3F](#src-496297db21288c3f) | rivenditore che dichiara la classe | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-4AEE84033202EA23](#src-4aee84033202ea23) | posizione Focusrite su classe e Linux | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-4C8B81D6212783D1](#src-4c8b81d6212783d1) | audient.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-4ECA3962F459BCF8](#src-4eca3962f459bcf8) | fael-downloads-prod.focusrite.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-53A4C4EAA1F0967D](#src-53a4c4eaa1f0967d) | scheda X-USB, nessuna dichiarazione di classe | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-53C68E9DCB2BA2CC](#src-53c68e9dcb2ba2cc) | specifiche 1824c, esaurita | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-54E0E5CBBE8D1B91](#src-54e0e5cbbe8d1b91) | README ufficiale CADCraft, sezione Fonts | riferimento_storico_da_classificare | da_verificare | 1 |
-| [SRC-557AFEBCAA4D9E9D](#src-557afebcaa4d9e9d) | raw.githubusercontent.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-557AFEBCAA4D9E9D](#src-557afebcaa4d9e9d) | streaming Roland e Yamaha | fonte_del_confronto_storico | registrata | 3 |
 | [SRC-56E23E111084B200](#src-56e23e111084b200) | diyaudioprojects.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-5700A7E56779BCE6](#src-5700a7e56779bce6) | supporto Roland | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-572BD6FE729C2EDD](#src-572bd6fe729c2edd) | guida PRIME, USB solo MIDI | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-57B9D5E0D5A13AE8](#src-57b9d5e0d5a13ae8) | ubuntustudio.org | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-5819A24C58339C92](#src-5819a24c58339c92) | rivenditore che dichiara la classe | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-5D7D7A4878B121F2](#src-5d7d7a4878b121f2) | www.thomann.it | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-5DF473E2037417C6](#src-5df473e2037417c6) | raw.githubusercontent.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-5E5C8885E8C146B9](#src-5e5c8885e8c146b9) | ramsete.com | riferimento_storico_da_classificare | da_verificare | 1 |
@@ -69,6 +100,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-5F78285213A7BA96](#src-5f78285213a7ba96) | www.manualslib.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-5FB89660752B768F](#src-5fb89660752b768f) | github.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-6066533327585D68](#src-6066533327585d68) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-61776CEE5B8F9D4C](#src-61776cee5b8f9d4c) | prezzo e classe dichiarata dal rivenditore | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-62755E1F75BE4A28](#src-62755e1f75be4a28) | www.linkwitzlab.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-627DAC6CBC541F47](#src-627dac6cbc541f47) | www.diyaudio.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-62FAB1F90FDFDB63](#src-62fab1f90fdfdb63) | www.hifiberry.com | riferimento_storico_da_classificare | da_verificare | 2 |
@@ -76,62 +108,86 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-654261862AFF3D48](#src-654261862aff3d48) | www.costruireaudio.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-65B9780C024097DA](#src-65b9780c024097da) | www.raspberrypi.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-67638E56DCD481F3](#src-67638e56dcd481f3) | github.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-67BB5CCCC44C999A](#src-67bb5cccc44c999a) | stessa patch | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-67BD8DE1B5270227](#src-67bd8de1b5270227) | www.dell.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-681C2BD439C79616](#src-681c2bd439c79616) | www.parts-express.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-68FD881782828F16](#src-68fd881782828f16) | Model 12 su Linux | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-69D414F753E12C46](#src-69d414f753e12c46) | audient.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-69DAE117499B54C7](#src-69dae117499b54c7) | modalità conforme della UCX di prima serie | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-6A60610530223AFA](#src-6a60610530223afa) | CQ-18T su Linux, forum | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-6C4B899EACC5D7E3](#src-6c4b899eacc5d7e3) | L-12 su Linux | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-6CB9BD7FF2F9EA6E](#src-6cb9bd7ff2f9ea6e) | www.audiophonics.fr | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-6D02F85079DC9245](#src-6d02f85079dc9245) | www.jameco.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-6D05335392EA8430](#src-6d05335392ea8430) | minidsp-rs.pages.dev | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-6DF55CD9073433F7](#src-6df55cd9073433f7) | driver FCP | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-6E2399769B8039E0](#src-6e2399769b8039e0) | Minimum-Phase Filters | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-6EE018AAFD3AB1AD](#src-6ee018aafd3ab1ad) | dev.scaniverse.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-6F937220895A99CD](#src-6f937220895a99cd) | X32 Producer | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-707FC728B7CA778F](#src-707fc728b7ca778f) | www.minidsp.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-728DC04502254CF7](#src-728dc04502254cf7) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-7452AE3470D6DF68](#src-7452ae3470d6df68) | EMM-6 Quick Reference Guide | manuale_produttore | verificata | 2 |
 | [SRC-74A4A45C25E5D2E0](#src-74a4a45c25e5d2e0) | ubuntustudio.org | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-750CD33C2E011BDE](#src-750cd33c2e011bde) | Volume-Level Restore | manuale_produttore | verificata | 1 |
 | [SRC-7575484C9D5F58C7](#src-7575484c9d5f58c7) | www.kirstein.de | riferimento_storico_da_classificare | da_verificare | 3 |
+| [SRC-766BEF648AA6A865](#src-766bef648aa6a865) | supporto Roland | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-76785B7EC0211534](#src-76785b7ec0211534) | aes.org | riferimento_storico_da_classificare | da_verificare | 5 |
-| [SRC-77107B9A34C92A4B](#src-77107b9a34c92a4b) | github.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-77107B9A34C92A4B](#src-77107b9a34c92a4b) | dispositivi supportati dall'interfaccia di controllo | fonte_del_confronto_storico | registrata | 3 |
 | [SRC-777BC2D6137E5046](#src-777bc2d6137e5046) | www.hypex.nl | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-79A463AFA89BAA4B](#src-79a463afa89baa4b) | cdimage.ubuntu.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-79F5C548C88F30A7](#src-79f5c548c88f30a7) | www.audiophonics.fr | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-7AE1871A9DD812E0](#src-7ae1871a9dd812e0) | frase su classe e Linux, prezzo in USD | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-7C73408D22C56636](#src-7c73408d22c56636) | www.ti.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-7CA41567B01945DF](#src-7ca41567b01945df) | pagina prodotto | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-7DD3D4A2C287445A](#src-7dd3d4a2c287445a) | prezzo CQ-18T | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-7E426029EF155B01](#src-7e426029ef155b01) | VituixCAD User Manual | documentazione_tecnica_primaria | verificata | 4 |
+| [SRC-80209533629E7375](#src-80209533629e7375) | specifiche UCX II | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-8240722BE55E9CFD](#src-8240722be55e9cfd) | sourceforge.net | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-82ADECD798F05650](#src-82adecd798f05650) | cdimage.ubuntu.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-8396504DBEEE33D3](#src-8396504dbeee33d3) | TD-50 su Ubuntu Studio, forum | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-8716670BFA578979](#src-8716670bfa578979) | USB del TD-27, driver Vendor | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-877C355DF7546769](#src-877c355df7546769) | manuale ufficiale Fender | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-882FDF6F0C7C1160](#src-882fdf6f0c7c1160) | www.minidsp.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-88C013940D746991](#src-88c013940d746991) | www.spectra.it | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-8AC2A5672D03EB53](#src-8ac2a5672d03eb53) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-8AF9A955EAF55A5A](#src-8af9a955eaf55a5a) | recensione L-12 | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-8C65AF79947AF593](#src-8c65af79947af593) | play.google.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-9105A5E9B9012C0E](#src-9105a5e9b9012c0e) | aes2.org | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-91280A0A11BB81E2](#src-91280a0a11bb81e2) | www.skyebrowse.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-912A2BCC6863A5BF](#src-912a2bcc6863a5bf) | www.dell.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-913D129A23DFECB9](#src-913d129a23dfecb9) | classe e uscite del DTX-PROX | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-91E42ACB8FDC820C](#src-91e42acb8fdc820c) | www.randteam.de | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-9208DEDF2B64FEBC](#src-9208dedf2b64febc) | motu.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-93F465BC1BB76728](#src-93f465bc1bb76728) | cdn.hypex.nl | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-952FCEDADA52AA79](#src-952fcedada52aa79) | repository.veeam.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-953A7C16BC34555A](#src-953a7c16bc34555a) | specifiche ProFX10v3+ | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-972D80111CA59782](#src-972d80111ca59782) | www.arturia.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-983E67E12E67A54B](#src-983e67e12e67a54b) | git.rwth-aachen.de | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-9BDAEFC5CBA14E9E](#src-9bdaefc5cba14e9e) | MATAA | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-9C012B68265F1833](#src-9c012b68265f1833) | www.ibselectronics.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-9C5FFA437B53552A](#src-9c5ffa437b53552a) | Model 12, sito europeo | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-9D9182A3A0398CE5](#src-9d9182a3a0398ce5) | documentazione Ubuntu su AppArmor | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-9E6412E91DB66FEE](#src-9e6412e91db66fee) | compatibilità hardware | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-9E659D20A390D730](#src-9e659d20a390d730) | www.thomann.it | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-9F0B034576B7D4A7](#src-9f0b034576b7d4a7) | gestione UAC1, UAC2 e UAC3 nel driver generico | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-9FB3D6B66794A06F](#src-9fb3d6b66794a06f) | pypi.org | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-A1061D785DE49B6F](#src-a1061d785de49b6f) | www.audioclub.ro | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-A4A6317BBC922433](#src-a4a6317bbc922433) | scheda CQ-18T | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-A561BACC12C5BF66](#src-a561bacc12c5bf66) | pagina ufficiale pw-cli | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-A5B79BD8EB9E426C](#src-a5b79bd8eb9e426c) | EMM-6, offerta SoundImports | offerta_commerciale | verificata | 3 |
 | [SRC-A7057EF1FBAD2294](#src-a7057ef1fbad2294) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-A7842FFBD745C845](#src-a7842ffbd745c845) | www.audiosciencereview.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-A7C740CDAAEA025B](#src-a7c740cdaaea025b) | www.hifiberry.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-A800-QSG-V4](#src-a800-qsg-v4) | A800 Quick Start Guide | manuale_produttore | verificata | 1 |
+| [SRC-A80A7680D3BC29B9](#src-a80a7680d3bc29b9) | disponibilità 1824c | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-AA96602179BB39F8](#src-aa96602179bb39f8) | panther.kapsi.fi | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-AC0E9DD53D123EFB](#src-ac0e9dd53d123efb) | www.hifiberry.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-AC0EE8FE11E24DF9](#src-ac0ee8fe11e24df9) | UAC2, sistemi supportati, Hi-Z, software | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-ACCA8D5FD302DF98](#src-acca8d5fd302df98) | cdn-data.motu.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-AD2D5898AF4727CC](#src-ad2d5898af4727cc) | crystalmark.info | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-ADF730F89F23D89F](#src-adf730f89f23d89f) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-ADFF2EBF07AC0863](#src-adff2ebf07ac0863) | File-Level Restore | manuale_produttore | verificata | 1 |
 | [SRC-AES-CROSSOVER-REVIEW-2023](#src-aes-crossover-review-2023) | Crossover Networks: A Review | articolo_review | verificata | 1 |
+| [SRC-AF56F6BDD3EC7479](#src-af56f6bdd3ec7479) | voci per interi produttori, Roland compresa | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-AFMG-FOCUS-GLL-AUTH](#src-afmg-focus-gll-auth) | Installer EASE Focus e autorizzazione dei propri GLL | documentazione_tecnica_primaria | verificata | 2 |
 | [SRC-AFMG-SPEAKERLAB-20261126](#src-afmg-speakerlab-20261126) | EASE SpeakerLab | documentazione_tecnica_primaria | verificata | 2 |
 | [SRC-ALSAUTILS-AMIXER-1-2-14](#src-alsautils-amixer-1-2-14) | amixer manual | documentazione_software_primaria | verificata | 2 |
@@ -149,12 +205,13 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-C1FA6E0E94A1FDC9](#src-c1fa6e0e94a1fdc9) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-C3756445F2033A2C](#src-c3756445f2033a2c) | audiocenter.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-C3B5C9A7C0832225](#src-c3b5c9a7c0832225) | cdimage.ubuntu.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-C44206AF735A304D](#src-c44206af735a304d) | prezzo MG10XU | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-C49877694B8C7632](#src-c49877694b8c7632) | www.musik-produktiv.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-C4FCD6505189C3C2](#src-c4fcd6505189c3c2) | www.skyebrowse.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-C59834617C046BEE](#src-c59834617c046bee) | www.randteam.de | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-C9F8ECAD2B6C8401](#src-c9f8ecad2b6c8401) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-CABF349B78E211DE](#src-cabf349b78e211de) | ramsete.com | riferimento_storico_da_classificare | da_verificare | 1 |
-| [SRC-CAMERATIM-UMC1820](#src-cameratim-umc1820) | Review of Behringer U-PHORIA UMC1820 | osservazione_originale | verificata | 1 |
+| [SRC-CAMERATIM-UMC1820](#src-cameratim-umc1820) | Review of Behringer U-PHORIA UMC1820 | osservazione_originale | verificata | 2 |
 | [SRC-CAMILLADSP-ALSA-4-1-3](#src-camilladsp-alsa-4-1-3) | CamillaDSP ALSA backend | documentazione_software_primaria | verificata | 2 |
 | [SRC-CAMILLADSP-PIPEWIRE-4-1-3](#src-camilladsp-pipewire-4-1-3) | CamillaDSP PipeWire backend | documentazione_software | verificata | 5 |
 | [SRC-CAMILLADSP-README-4-1-3](#src-camilladsp-readme-4-1-3) | CamillaDSP README | documentazione_software | verificata | 8 |
@@ -162,7 +219,9 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-CAMILLADSP-WEBSOCKET-4-1-3](#src-camilladsp-websocket-4-1-3) | CamillaDSP WebSocket protocol | documentazione_software | verificata | 5 |
 | [SRC-CB54AF485AE5625A](#src-cb54af485ae5625a) | www.analog.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-CC7401027E5D4E4E](#src-cc7401027e5d4e4e) | www.behringer.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-CC9468765819ECF1](#src-cc9468765819ecf1) | fonte Yamaha originale | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-CE06EB496CEDDADA](#src-ce06eb496ceddada) | ubuntustudio.org | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-D19831452F6FB44B](#src-d19831452f6fb44b) | difetto del firmware 3.11 della 1824c | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-D20936F2417ED73B](#src-d20936f2417ed73b) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-D2D59820D89F0037](#src-d2d59820d89f0037) | forums.steinberg.net | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-D35F9872CA99261B](#src-d35f9872ca99261b) | rilascio CamillaDSP 4.1.3 | riferimento_storico_da_classificare | da_verificare | 3 |
@@ -173,27 +232,38 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-DD57F2727CECF568](#src-dd57f2727cecf568) | www.dell.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-DE170BAC11367AC0](#src-de170bac11367ac0) | www.thomann.it | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-DE433CBCFB407CD1](#src-de433cbcfb407cd1) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-DE834E789A7E7DC2](#src-de834e789a7e7dc2) | TD-27 su Linux, forum | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-DE8BF78A4D61F172](#src-de8bf78a4d61f172) | www.analog.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-DE916B6DEF38F1BD](#src-de916b6def38f1bd) | www.thomann.co.uk | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-DELOCK-87482](#src-delock-87482) | Delock USB2.0 Sharing Switch 2-1, 87482 | datasheet_accessorio | verificata | 2 |
+| [SRC-DF2F01485B4EA4A9](#src-df2f01485b4ea4a9) | prezzo Model 12 | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-DFECD9B194E6114C](#src-dfecd9b194e6114c) | specifiche 18i20 4th Gen | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-E05EDC95BBEF8980](#src-e05edc95bbef8980) | github.com | riferimento_storico_da_classificare | da_verificare | 3 |
 | [SRC-E12EA1BFE3BF5A9B](#src-e12ea1bfe3bf5a9b) | www.raspberrypi.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-E25DD6981F0117D3](#src-e25dd6981f0117d3) | mixer dedicati del kernel | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-E2A3F220B320DCB6](#src-e2a3f220b320dcb6) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-E2BF9C62207C6C51](#src-e2bf9c62207c6c51) | prezzo XR18 | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-E3EB0ADC4AF14A72](#src-e3eb0adc4af14a72) | www.diyaudio.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-E45FB36FAF2DE3B7](#src-e45fb36faf2de3b7) | fonte Yamaha originale | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-E5476F536B5F4E81](#src-e5476f536b5f4e81) | driver del kernel per 1810c, 1824 e 1824c | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-E58C7CB9739C6522](#src-e58c7cb9739c6522) | eprel.ec.europa.eu | riferimento_storico_da_classificare | da_verificare | 2 |
-| [SRC-E717936027620C36](#src-e717936027620c36) | futuranet.it | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-E6F3B17D1B1A028B](#src-e6f3b17d1b1a028b) | USB EFNOTE 3/5/7, 8 canali | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-E717936027620C36](#src-e717936027620c36) | Analizzatore di spettro con Raspberry Pi Pico | fonte_del_confronto_storico | registrata | 2 |
 | [SRC-E79EBC4DFC33F26B](#src-e79ebc4dfc33f26b) | www.thomann.it | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-E7F0967B89CB3576](#src-e7f0967b89cb3576) | auverdion.de | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-E87C94B21640C6FA](#src-e87c94b21640c6fa) | www.manualslib.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-EC63B8F664A1018E](#src-ec63b8f664a1018e) | www.kiriengine.app | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-ECB23F8679E02BEF](#src-ecb23f8679e02bef) | fonte Yamaha originale | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-ED2D0EEA28C51188](#src-ed2d0eea28c51188) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-EFAE5B2CE4D06819](#src-efae5b2ce4d06819) | documentation.ubuntu.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-EFFB59BC6576E7BF](#src-effb59bc6576e7bf) | support.arturia.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-EKO-XL-XB-USER-PDF](#src-eko-xl-xb-user-pdf) | XL, XB-Series Amplifications Operating Instructions | manuale_locale_fornito | verificata | 2 |
 | [SRC-F188F9D10967D8C7](#src-f188f9d10967d8c7) | oalib.hlsresearch.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-F24E79B661278617](#src-f24e79b661278617) | mcp.openalex.org | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-F3FDD7F658367DE0](#src-f3fdd7f658367de0) | USB del V71, Vendor e Generic | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-F5078198525D1342](#src-f5078198525d1342) | www.diyaudio.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-F6489F680938A008](#src-f6489f680938a008) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-F67F8D8838B4D874](#src-f67f8d8838b4d874) | specifiche AR12c, esaurita | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-F76D539A38C56585](#src-f76d539a38c56585) | www.afmg.eu | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-F89A383016D35EAF](#src-f89a383016d35eaf) | File-Level Backup | manuale_produttore | verificata | 1 |
 | [SRC-F8AF1EB59952D5FE](#src-f8af1eb59952d5fe) | cdimage.ubuntu.com | riferimento_storico_da_classificare | da_verificare | 1 |
@@ -227,7 +297,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-PRICE-SB15-SOUNDIMPORTS](#src-price-sb15-soundimports) | SB15NRX2C30-8, prezzo SoundImports | prezzo_venditore | verificata | 1 |
 | [SRC-PRICE-SB16-SOUNDIMPORTS](#src-price-sb16-soundimports) | SB16PFCR25-8, offerta SoundImports | offerta_commerciale | verificata | 5 |
 | [SRC-PRICE-SB26-SOUNDIMPORTS](#src-price-sb26-soundimports) | SB26STCN-C000-4, offerta SoundImports | offerta_commerciale | verificata | 5 |
-| [SRC-PRICE-UMC1820-THOMANN](#src-price-umc1820-thomann) | UMC1820, offerta Thomann Italia | offerta_commerciale | verificata | 5 |
+| [SRC-PRICE-UMC1820-THOMANN](#src-price-umc1820-thomann) | UMC1820, offerta Thomann Italia | offerta_commerciale | verificata | 6 |
 | [SRC-REW-FILE-MENU](#src-rew-file-menu) | File Menu | manuale_produttore | verificata | 1 |
 | [SRC-REW-MAKING-MEASUREMENTS](#src-rew-making-measurements) | Making Measurements | manuale_produttore | verificata | 1 |
 | [SRC-RUSSELL-BAFFLED-PISTON](#src-russell-baffled-piston) | Radiation from a Circular Baffled Piston | pagina_didattica_autore | verificata | 1 |
@@ -240,7 +310,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-TI-SLOA049D](#src-ti-sloa049d) | Active Low-Pass Filter Design, SLOA049D | nota_applicativa | verificata | 1 |
 | [SRC-TI-SLOA068A](#src-ti-sloa068a) | Guidelines for Measuring Audio Power Amplifier Performance | nota_applicativa_produttore | verificata | 1 |
 | [SRC-TI-TPA3255](#src-ti-tpa3255) | TPA3255 datasheet | datasheet_componente | verificata | 2 |
-| [SRC-UMC1820-PRODUCT](#src-umc1820-product) | UMC1820, pagina e specifiche del produttore | scheda_prodotto | verificata | 5 |
+| [SRC-UMC1820-PRODUCT](#src-umc1820-product) | UMC1820, pagina e specifiche del produttore | scheda_prodotto | verificata | 6 |
 | [SRC-UMC1820-QSG](#src-umc1820-qsg) | UMC1820 Quick Start Guide multilingue | manuale_produttore | verificata | 4 |
 | [SRC-W3C-EQ-2021](#src-w3c-eq-2021) | Audio EQ Cookbook | nota_tecnica | verificata | 1 |
 
@@ -310,6 +380,25 @@ Contesto locale: Una foto con il tavolo intero può fornire una prima stima di i
 Uso in [research-vault/sistema-autonomo-20261120/sources.md](../../research-vault/sistema-autonomo-20261120/sources.md), sezione «Fonti dello sviluppo autonomo e dei componenti», riga 16.
 
 Contesto locale: / OpenCV 4.13, omografia / Teoria, punti coplanari e rettifica prospettica, sezioni iniziali; non lettura dei libri collegati. Limiti della stima da foto. /
+
+
+## SRC-00754F3282551E4C
+
+L-20 su Linux
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://discourse.ardour.org/t/zoom-l-20-works-great-in-ardour-on-linux/106081](https://discourse.ardour.org/t/zoom-l-20-works-great-in-ardour-on-linux/106081).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: L-20 su Linux.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 124.
+
+Contesto locale: / https://discourse.ardour.org/t/zoom-l-20-works-great-in-ardour-on-linux/106081 / L-20 su Linux / solo elencata /
 
 
 ## SRC-0078744AC219F0D5
@@ -400,6 +489,25 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: MiniDSP UMIK-1, microfono USB omnidirezionale calibrato: `https://www.costruireaudio.com/minidsp-umik-1-microfono-usb-omnidirezionale-calibrato-per-misurazione.html`
 
 
+## SRC-0230108F29E33A92
+
+classe per iOS e CueMix solo Mac, Windows e iOS
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://motu.com/en-us/products/gen5/ultralite-mk5/](https://motu.com/en-us/products/gen5/ultralite-mk5/).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: classe per iOS e CueMix solo Mac, Windows e iOS.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 94.
+
+Contesto locale: / https://motu.com/en-us/products/gen5/ultralite-mk5/ / classe per iOS e CueMix solo Mac, Windows e iOS / letta /
+
+
 ## SRC-03E4D6E0583030D3
 
 pcfarina.eng.unipr.it
@@ -415,6 +523,25 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «Acustica della stanza», riga 27.
 
 Contesto locale: Pagina di Ramsete presso l'Università di Parma: `http://pcfarina.eng.unipr.it/ramsete/`. Elencata dalla ricerca e non letta, perché lo strumento di lettura impone HTTPS e il server rifiuta la connessione sulla porta 443.
+
+
+## SRC-04BA1304BC665D49
+
+prezzo 18i20
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.thomann.it/focusrite_scarlett_18i20_4th_gen.htm](https://www.thomann.it/focusrite_scarlett_18i20_4th_gen.htm).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: prezzo 18i20.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 88.
+
+Contesto locale: / https://www.thomann.it/focusrite_scarlett_18i20_4th_gen.htm / prezzo 18i20 / letta /
 
 
 ## SRC-04D461FC97A1E7B7
@@ -476,6 +603,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.thomann.it/behringer_umc404hd.htm`, `https://www.thomann.it/behringer_u_phoria_umc204hd.htm`, `https://www.thomann.it/motu_m4.htm`, `https://www.thomann.it/arturia_minifuse_4_black.htm` e `https://www.thomann.it/audient_evo_8.htm` (rivenditore, fonte secondaria, prezzi letti il 2026-10-06)
 
 
+## SRC-08A54BBAB371FDA0
+
+patch per la Studio 1824
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://ratatoskr.run/linux-sound/2026/03/11364382/t](https://ratatoskr.run/linux-sound/2026/03/11364382/t).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: patch per la Studio 1824.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 91.
+
+Contesto locale: / https://ratatoskr.run/linux-sound/2026/03/11364382/t / patch per la Studio 1824 / letta /
+
+
 ## SRC-0B16A1D04B5ADE5C
 
 www.hypex.nl
@@ -518,6 +664,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.audiophonics.fr/en/amplifier-boards/3e-audio-pffb-balanced-class-d-amplifier-module-tpa3255-btl-2x260w-p-17252.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-board-class-d-tpa3255-2x160w-4-ohm-p-16657.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-module-with-volume-
 
 
+## SRC-0E1330324516034C
+
+firmware 1.3.3
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://cdn.inmusicbrands.com/Software/Drum/133/PRIME%20Drum%20Module%20-%20Firmware%20Update%20Guide%20-%20v1.3.3-1.pdf](https://cdn.inmusicbrands.com/Software/Drum/133/PRIME%20Drum%20Module%20-%20Firmware%20Update%20Guide%20-%20v1.3.3-1.pdf).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: firmware 1.3.3.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 144.
+
+Contesto locale: / https://cdn.inmusicbrands.com/Software/Drum/133/PRIME%20Drum%20Module%20-%20Firmware%20Update%20Guide%20-%20v1.3.3-1.pdf / firmware 1.3.3 / letta /
+
+
 ## SRC-0E2DA17677FB02D5
 
 linuxgamecast.com
@@ -533,6 +698,25 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Fonti non lette», riga 287.
 
 Contesto locale: - `https://cdn-data.motu.com/downloads/audio/m-series/docs/M4_User_Guide.pdf`, `https://linuxgamecast.com/2022/01/interfacing-linux-motu-m4/` e `https://support.audient.com/hc/en-us/articles/360049973972-How-do-the-Smart-Muting-Outputs-on-EVO-8-work`: non lette, risposta 403; il manuale del M4 e la pagina di assistenza
+
+
+## SRC-0E2E3A6A270B976C
+
+X-Air Edit su Ubuntu
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://behringerwiki.musictribe.com/index.php?title=X-Air_Edit_with_Ubuntu_64_bit](https://behringerwiki.musictribe.com/index.php?title=X-Air_Edit_with_Ubuntu_64_bit).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: X-Air Edit su Ubuntu.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 127.
+
+Contesto locale: / https://behringerwiki.musictribe.com/index.php?title=X-Air_Edit_with_Ubuntu_64_bit / X-Air Edit su Ubuntu / solo elencata /
 
 
 ## SRC-0E7E7E80C87B55F2
@@ -616,7 +800,7 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 
 Contesto locale: - `https://www.thomann.it/behringer_umc404hd.htm`, `https://www.thomann.it/behringer_u_phoria_umc204hd.htm`, `https://www.thomann.it/motu_m4.htm`, `https://www.thomann.it/arturia_minifuse_4_black.htm` e `https://www.thomann.it/audient_evo_8.htm` (rivenditore, fonte secondaria, prezzi letti il 2026-10-06)
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Interfaccia: risolvere la contraddizione fra quattro e otto ingressi», riga 97.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Interfaccia: risolvere la contraddizione fra quattro e otto ingressi», riga 95.
 
 Contesto locale: Propongo per il sistema completo la Behringer UMC1820, con otto ingressi e uscite di linea bilanciate 3-10 oltre alle principali. Il prezzo osservato su Thomann Italia è 175 €, disponibile; la [UMC404HD](https://www.thomann.it
 
@@ -642,6 +826,63 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.arturia.com/products/audio/minifuse/minifuse-4` (pagina del produttore) e `https://forum.arturia.com/t/feature-request-linux-minifuse-control-center/3976` (forum, segnalazione di un utente), lette il 2026-10-06
 
 
+## SRC-1328252E1AD9AC4A
+
+manuale UCX II: modalità conforme, Linux, 96 kHz, phantom
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://rme-audio.de/downloads/fface_ucx2_e.pdf](https://rme-audio.de/downloads/fface_ucx2_e.pdf).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta, capitoli 31-36. Oggetto: manuale UCX II: modalità conforme, Linux, 96 kHz, phantom.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 98.
+
+Contesto locale: / https://rme-audio.de/downloads/fface_ucx2_e.pdf / manuale UCX II: modalità conforme, Linux, 96 kHz, phantom / letta, capitoli 31-36 /
+
+
+## SRC-174466096E033EEF
+
+manuale Mackie
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://mackie.com/img/file_resources/PROFXV3+_MIXER_SERIES_OM.pdf](https://mackie.com/img/file_resources/PROFXV3+_MIXER_SERIES_OM.pdf).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. non letta, troppo grande. Oggetto: manuale Mackie.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 113.
+
+Contesto locale: / https://mackie.com/img/file_resources/PROFXV3+_MIXER_SERIES_OM.pdf / manuale Mackie / non letta, troppo grande /
+
+
+## SRC-1746752EAB07721B
+
+USB EFNOTE PRO, 12 canali
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://ef-note.com/products/drums/EFNOTEPRO/efnotepro.html](https://ef-note.com/products/drums/EFNOTEPRO/efnotepro.html).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: USB EFNOTE PRO, 12 canali.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 146.
+
+Contesto locale: / https://ef-note.com/products/drums/EFNOTEPRO/efnotepro.html / USB EFNOTE PRO, 12 canali / letta /
+
+
 ## SRC-1749304317C1B8D7
 
 docs.kernel.org
@@ -658,26 +899,70 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Ubuntu Studio: ottimizzare il lavoro completo», riga 156.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Ubuntu Studio: ottimizzare il lavoro completo», riga 154.
 
 Contesto locale: La CPU usa `intel_pstate` con policy `powersave` e turbo disponibile. Il nome non prova che la CPU sia bloccata alla frequenza minima: la documentazione del kernel distingue le politiche di quel driver. La proposta è un profilo bilanciato per CAD e ascolto, e
 
 
+## SRC-18E5A475096DE953
+
+Model 12 su Linux Mint e Ardour, forum
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://discourse.ardour.org/t/tascam-model-12-as-daw-controller/113297](https://discourse.ardour.org/t/tascam-model-12-as-daw-controller/113297).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: Model 12 su Linux Mint e Ardour, forum.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 118.
+
+Contesto locale: / https://discourse.ardour.org/t/tascam-model-12-as-daw-controller/113297 / Model 12 su Linux Mint e Ardour, forum / letta /
+
+
 ## SRC-1993CF689FB0CAD7
 
-www.elektormagazine.com
+Pagina del software dell’analizzatore Pico
 
-Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
 
 Fonte canonica: [https://www.elektormagazine.com/magazine/elektor-312/62150](https://www.elektormagazine.com/magazine/elektor-312/62150).
 
-Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i riscontri storici a verifiche correnti.
+Verifica: registrata, data 2026-10-26. Esito storico in docs/PENDING-ACTIONS.md, PA-043. Nessun nuovo accesso durante la migrazione.
 
-Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
+Lettura: non_letta. non letta. Oggetto: Pagina del software dell’analizzatore Pico.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/PENDING-ACTIONS.md, PA-043.
 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «DAW pilotabile dall'agente: SoundCraft», riga 135.
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
+
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 843.
+
+Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
+
+
+## SRC-1BF23F483EB65EB9
+
+scheda Yamaha MG10XU, UAC2
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://data.musicdata.cz/Data/Yamaha/DataSheets/MG10XU.pdf](https://data.musicdata.cz/Data/Yamaha/DataSheets/MG10XU.pdf).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta, copia ospitata da terzi. Oggetto: scheda Yamaha MG10XU, UAC2.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 107.
+
+Contesto locale: / https://data.musicdata.cz/Data/Yamaha/DataSheets/MG10XU.pdf / scheda Yamaha MG10XU, UAC2 / letta, copia ospitata da terzi /
 
 
 ## SRC-1D43D50DF26CFC89
@@ -819,6 +1104,25 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: Panoramica delle funzionalità audio della distribuzione: `https://ubuntustudio.org/tour/audio/`
 
 
+## SRC-30B63540598B6C30
+
+patch del 2021 sul feedback implicito Roland
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.spinics.net/lists/alsa-devel/msg125243.html](https://www.spinics.net/lists/alsa-devel/msg125243.html).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: patch del 2021 sul feedback implicito Roland.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 150.
+
+Contesto locale: / https://www.spinics.net/lists/alsa-devel/msg125243.html / patch del 2021 sul feedback implicito Roland / solo elencata /
+
+
 ## SRC-31AAE5A3F9C84980
 
 www.behringer.com
@@ -887,7 +1191,7 @@ Uso in [docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md
 
 Contesto locale: Il confronto non scelto è due A800: 179€ ciascuno, disponibilità indicata entro 2-3 settimane, ingressi bilanciati secondo QSG V4. La sostituzione aggiungerebbe 160€ e porterebbe il budge
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 146.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 144.
 
 Contesto locale: Un riferimento concreto per confrontare l'autocostruzione degli amplificatori è costituito da due Behringer A800, 179 € ciascuno e disponibilità indicata in 3-4 settimane: quattro canali completi a 358 €. Il produttore dichia
 
@@ -908,7 +1212,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Fonti primarie lette: Dell P2425H (`https://www.dell.com/en-gb/shop/dell-24-monitor-p2425h/apd/210-bmff/`), Dell P2725D (`https://www.dell.com/en-us/shop/Monitors/apd/Dell-Pro-P-27-QHD-Monitor---P2725D/p2725d_monitor/-`) e P3223DE (`https://www.dell.com/en-gb/shop/p3223de-monitor/apd/210-bdgb/`) per formato, risoluzion
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Schermo da acquistare: specifiche minime e richiesta al fornitore», riga 62.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Schermo da acquistare: specifiche minime e richiesta al fornitore», riga 60.
 
 Contesto locale: Due codici per un preventivo confrontabile sono Philips 24E1N1100A/00 come esempio essenziale e Dell P2425H come esempio con maggiore regolabilità. Il manuale Philips riporta 542 × 417 × 180 mm con base e inclinazione, senza una r
 
@@ -997,6 +1301,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://forums.steinberg.net/t/ur44-multichannel-i-o-in-windows-and-linux/654182` (forum, messaggio del 2015 sul modello UR44, letto il 2026-10-06) e `https://www.steinberg.net/audio-interfaces/ur44c/` (aperta senza specifiche)
 
 
+## SRC-34C50EFFB7B99A91
+
+opzione SND_USB_AUDIO
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/Kconfig](https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/Kconfig).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: opzione SND_USB_AUDIO.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 106.
+
+Contesto locale: / https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/Kconfig / opzione SND_USB_AUDIO / letta /
+
+
 ## SRC-3743C9C102536711
 
 github.com
@@ -1014,6 +1337,25 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: Registro delle lacune dichiarate da upstream, letto per estratti. È la fonte di G-01, che come blocco dell'alpha elenca la mancanza di JACK e della verifica su macOS e Linux, con il mix a blocchi fissi di 512 campioni, e di G-14, secondo cui Linux è esercitato poco a runtime. `https://github.com/storytold/soundcraft/bl
 
 
+## SRC-3791839944EFFDA3
+
+prezzo UCX II
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.thomann.it/rme_fireface_ucx_ii.htm](https://www.thomann.it/rme_fireface_ucx_ii.htm).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: prezzo UCX II.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 100.
+
+Contesto locale: / https://www.thomann.it/rme_fireface_ucx_ii.htm / prezzo UCX II / letta /
+
+
 ## SRC-37B1CEF675A49458
 
 www.documents.philips.com
@@ -1029,6 +1371,82 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «Scelta dello schermo, 2026-11-17», riga 155.
 
 Contesto locale: Fonti primarie lette: Dell P2425H (`https://www.dell.com/en-gb/shop/dell-24-monitor-p2425h/apd/210-bmff/`), Dell P2725D (`https://www.dell.com/en-us/shop/Monitors/apd/Dell-Pro-P-27-QHD-Monitor---P2725D/p2725d_monitor/-`) e P3223DE (`https://www.dell.com/en-gb/shop/p3223de-monitor/apd/210-bdgb/`) per formato, risoluzion
+
+
+## SRC-387549CF9B918693
+
+pagina CQ-18T
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.allen-heath.com/hardware/cq/cq-18t/](https://www.allen-heath.com/hardware/cq/cq-18t/).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata, 403. Oggetto: pagina CQ-18T.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 133.
+
+Contesto locale: / https://www.allen-heath.com/hardware/cq/cq-18t/ / pagina CQ-18T / solo elencata, 403 /
+
+
+## SRC-397FC4F7495D19DF
+
+prezzo e frequenza mk5
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.thomann.it/motu_ultralite_mk5.htm](https://www.thomann.it/motu_ultralite_mk5.htm).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: prezzo e frequenza mk5.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 95.
+
+Contesto locale: / https://www.thomann.it/motu_ultralite_mk5.htm / prezzo e frequenza mk5 / letta /
+
+
+## SRC-3A024086C013DD7C
+
+problema del cavo USB, forum
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://forum.maboxlinux.org/t/solved-tascam-model-12-usb-issues/1391](https://forum.maboxlinux.org/t/solved-tascam-model-12-usb-issues/1391).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: problema del cavo USB, forum.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 119.
+
+Contesto locale: / https://forum.maboxlinux.org/t/solved-tascam-model-12-usb-issues/1391 / problema del cavo USB, forum / letta /
+
+
+## SRC-3A7460DD4E3E5AB1
+
+XR18, X AIR EDIT per Linux
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.behringer.com/en/products/0605-AAD](https://www.behringer.com/en/products/0605-AAD).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: XR18, X AIR EDIT per Linux.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 125.
+
+Contesto locale: / https://www.behringer.com/en/products/0605-AAD / XR18, X AIR EDIT per Linux / letta /
 
 
 ## SRC-3BBDDDCA51ECD9DA
@@ -1052,6 +1470,44 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.audiophonics.fr/en/amplifier-boards/3e-audio-pffb-balanced-class-d-amplifier-module-tpa3255-btl-2x260w-p-17252.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-board-class-d-tpa3255-2x160w-4-ohm-p-16657.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-module-with-volume-
 
 
+## SRC-3C20F6CCCF61F3D2
+
+classe del DTX-PROX, rivenditore
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.drum-tec.com/blog/news/yamaha-dtx-prox-sound-module-now-available](https://www.drum-tec.com/blog/news/yamaha-dtx-prox-sound-module-now-available).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: classe del DTX-PROX, rivenditore.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 149.
+
+Contesto locale: / https://www.drum-tec.com/blog/news/yamaha-dtx-prox-sound-module-now-available / classe del DTX-PROX, rivenditore / letta /
+
+
+## SRC-3C3C9083972A981B
+
+specifiche L-12, classe per iOS
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://zoomcorp.com/en/jp/digital-mixer-multi-track-recorders/digital-mixer-recorders/livetrak-l-12/](https://zoomcorp.com/en/jp/digital-mixer-multi-track-recorders/digital-mixer-recorders/livetrak-l-12/).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: specifiche L-12, classe per iOS.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 121.
+
+Contesto locale: / https://zoomcorp.com/en/jp/digital-mixer-multi-track-recorders/digital-mixer-recorders/livetrak-l-12/ / specifiche L-12, classe per iOS / letta /
+
+
 ## SRC-3E61FF39F58EF6CD
 
 www.randteam.de
@@ -1067,6 +1523,25 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «Akabak e VACS», riga 69.
 
 Contesto locale: Pagina di download e registrazione: `https://www.randteam.de/AKABAK3/Ak21.html`
+
+
+## SRC-402D403D053D6A3C
+
+driver in spazio utente di terze parti
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://github.com/yonie/rme-ucx2-linux](https://github.com/yonie/rme-ucx2-linux).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: driver in spazio utente di terze parti.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 99.
+
+Contesto locale: / https://github.com/yonie/rme-ucx2-linux / driver in spazio utente di terze parti / letta /
 
 
 ## SRC-413B97F5F89E57EB
@@ -1111,6 +1586,25 @@ Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», ri
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025 e quindi tutti i capitoli della tesi che citano quei lavori. Da questo microstep dipende la lettura dei paper e la loro promozione a verificati. *La ripresa.* Il computer si è spento a metà della sessione. La verifica di ripresa ha trovato 19 file modificati e 18 non tr
 
 
+## SRC-4344BE7CD44EE70E
+
+manuale UMC1820, copia
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://manuals.plus/behringer/umc1820-24-bit-18x20-audiophile-manual](https://manuals.plus/behringer/umc1820-24-bit-18x20-audiophile-manual).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata, 403. Oggetto: manuale UMC1820, copia.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 80.
+
+Contesto locale: / https://manuals.plus/behringer/umc1820-24-bit-18x20-audiophile-manual / manuale UMC1820, copia / solo elencata, 403 /
+
+
 ## SRC-45A8958BADCB3ADD
 
 www.audiophonics.fr
@@ -1149,6 +1643,25 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: Download della versione professionale, dai link forniti dall'autore con la student license: `https://www.randteam.de/_Software/Akabak_Pro/Download-AKABAK3.html` e `https://www.randteam.de/_Software/VACS2/Download-VACS.html`
 
 
+## SRC-474972DEE9F72A3F
+
+classe del Prime, MIDI
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://support.alesis.com/support/solutions/articles/69000852876-alesis-strata-prime-kit-frequently-asked-questions](https://support.alesis.com/support/solutions/articles/69000852876-alesis-strata-prime-kit-frequently-asked-questions).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: classe del Prime, MIDI.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 142.
+
+Contesto locale: / https://support.alesis.com/support/solutions/articles/69000852876-alesis-strata-prime-kit-frequently-asked-questions / classe del Prime, MIDI / letta /
+
+
 ## SRC-47982513793088AA
 
 sorgente ufficiale pw-cat 1.6.2
@@ -1170,17 +1683,38 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: La API sincrona websockets 15.0.1 sostiene connessione locale, proxy disattivato e timeout; la dipendenza era già presente. Il sorgente ufficiale pw-cat 1.6.2, rami on_process
 
 
+## SRC-4810CC6C6E1EFB3D
+
+guida rapida Behringer X18/XR18
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [http://warehousesound.com/r/behringerX18-XR18manual.pdf](http://warehousesound.com/r/behringerX18-XR18manual.pdf).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta, copia ospitata da terzi. Oggetto: guida rapida Behringer X18/XR18.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 126.
+
+Contesto locale: / http://warehousesound.com/r/behringerX18-XR18manual.pdf / guida rapida Behringer X18/XR18 / letta, copia ospitata da terzi /
+
+
 ## SRC-493FF102B2D28F36
 
-github.com
+kernel 6.14, fcp-support, firmware
 
-Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
 
 Fonte canonica: [https://github.com/geoffreybennett/alsa-scarlett-gui/blob/master/docs/INSTALL.md](https://github.com/geoffreybennett/alsa-scarlett-gui/blob/master/docs/INSTALL.md).
 
-Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i riscontri storici a verifiche correnti.
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
 
-Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
+Lettura: parziale. letta. Oggetto: kernel 6.14, fcp-support, firmware.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
 
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Focusrite Scarlett 4i4 di quarta generazione», riga 191.
 
@@ -1189,6 +1723,48 @@ Contesto locale: Per Linux la via è documentata e aperta, ma richiede component
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Fonti lette», riga 266.
 
 Contesto locale: - `https://focusrite.com/products/scarlett-4i4`, `https://github.com/geoffreybennett/alsa-scarlett-gui` e `https://github.com/geoffreybennett/alsa-scarlett-gui/blob/master/docs/INSTALL.md` (4i4 di quarta generazione, lette il 2026-10-06)
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 86.
+
+Contesto locale: / https://github.com/geoffreybennett/alsa-scarlett-gui/blob/master/docs/INSTALL.md / kernel 6.14, fcp-support, firmware / letta /
+
+
+## SRC-496297DB21288C3F
+
+rivenditore che dichiara la classe
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.amazon.com/Behringer-UMC1820-Audiophile-Interface-Preamplifiers/dp/B01EXI8Y9S](https://www.amazon.com/Behringer-UMC1820-Audiophile-Interface-Preamplifiers/dp/B01EXI8Y9S).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: rivenditore che dichiara la classe.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 81.
+
+Contesto locale: / https://www.amazon.com/Behringer-UMC1820-Audiophile-Interface-Preamplifiers/dp/B01EXI8Y9S / rivenditore che dichiara la classe / solo elencata /
+
+
+## SRC-4AEE84033202EA23
+
+posizione Focusrite su classe e Linux
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://support.focusrite.com/hc/en-gb/articles/208530735-Is-my-Focusrite-Product-compatible-with-Linux](https://support.focusrite.com/hc/en-gb/articles/208530735-Is-my-Focusrite-Product-compatible-with-Linux).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata, 403. Oggetto: posizione Focusrite su classe e Linux.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 84.
+
+Contesto locale: / https://support.focusrite.com/hc/en-gb/articles/208530735-Is-my-Focusrite-Product-compatible-with-Linux / posizione Focusrite su classe e Linux / solo elencata, 403 /
 
 
 ## SRC-4C8B81D6212783D1
@@ -1229,6 +1805,44 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: Guida utente della Scarlett 2i2 di seconda generazione: `https://fael-downloads-prod.focusrite.com/customer/prod/downloads/Scarlett%202i2%202nd%20Gen%20User%20Guide%20v1.1%20English%20-%20EN.pdf`
 
 
+## SRC-53A4C4EAA1F0967D
+
+scheda X-USB, nessuna dichiarazione di classe
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.behringer.com/en/products/0606-ABV](https://www.behringer.com/en/products/0606-ABV).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: scheda X-USB, nessuna dichiarazione di classe.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 129.
+
+Contesto locale: / https://www.behringer.com/en/products/0606-ABV / scheda X-USB, nessuna dichiarazione di classe / letta /
+
+
+## SRC-53C68E9DCB2BA2CC
+
+specifiche 1824c, esaurita
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.presonus.com/products/Studio-1824c/tech-specs](https://www.presonus.com/products/Studio-1824c/tech-specs).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: specifiche 1824c, esaurita.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 89.
+
+Contesto locale: / https://www.presonus.com/products/Studio-1824c/tech-specs / specifiche 1824c, esaurita / letta /
+
+
 ## SRC-54E0E5CBBE8D1B91
 
 README ufficiale CADCraft, sezione Fonts
@@ -1248,15 +1862,17 @@ Contesto locale: Per i profili del cabinet è stato letto il README ufficiale CA
 
 ## SRC-557AFEBCAA4D9E9D
 
-raw.githubusercontent.com
+streaming Roland e Yamaha
 
-Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
 
 Fonte canonica: [https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks.c](https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks.c).
 
-Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i riscontri storici a verifiche correnti.
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
 
-Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
+Lettura: parziale. letta. Oggetto: streaming Roland e Yamaha.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
 
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Behringer UMC404HD», riga 181.
 
@@ -1265,6 +1881,10 @@ Contesto locale: Su Linux nessuna pagina del produttore letta dichiara la confor
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Fonti lette», riga 265.
 
 Contesto locale: - `https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks.c` e `https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_scarlett2.c` (kernel, ramo principale, lette il 2026-10-06 solo nella parte restituita dallo strumento, i primi 100000 caratteri)
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 104.
+
+Contesto locale: / https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks.c / streaming Roland e Yamaha / letta /
 
 
 ## SRC-56E23E111084B200
@@ -1288,6 +1908,44 @@ Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», ri
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025. Da questo microstep dipende lo scaricamento dei 20 lavori AES rimasti. *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato
 
 
+## SRC-5700A7E56779BCE6
+
+supporto Roland
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://support.roland.com/hc/en-us/articles/360061473351-TD-27-Setup-for-sending-receiving-audio-and-MIDI-via-USB-to-the-computer](https://support.roland.com/hc/en-us/articles/360061473351-TD-27-Setup-for-sending-receiving-audio-and-MIDI-via-USB-to-the-computer).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata, 403. Oggetto: supporto Roland.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 138.
+
+Contesto locale: / https://support.roland.com/hc/en-us/articles/360061473351-TD-27-Setup-for-sending-receiving-audio-and-MIDI-via-USB-to-the-computer / supporto Roland / solo elencata, 403 /
+
+
+## SRC-572BD6FE729C2EDD
+
+guida PRIME, USB solo MIDI
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://cdn.inmusicbrands.com/alesis/products/strata-prime/PRIME%20Drum%20Module%20-%20User%20Guide%20-%20v1.0.2.pdf](https://cdn.inmusicbrands.com/alesis/products/strata-prime/PRIME%20Drum%20Module%20-%20User%20Guide%20-%20v1.0.2.pdf).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: guida PRIME, USB solo MIDI.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 143.
+
+Contesto locale: / https://cdn.inmusicbrands.com/alesis/products/strata-prime/PRIME%20Drum%20Module%20-%20User%20Guide%20-%20v1.0.2.pdf / guida PRIME, USB solo MIDI / letta /
+
+
 ## SRC-57B9D5E0D5A13AE8
 
 ubuntustudio.org
@@ -1307,6 +1965,25 @@ Contesto locale: Annuncio del rilascio di Ubuntu Studio 26.04 LTS, letto il 2026
 Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-168 - Il supporto di Ubuntu Studio 26.04 LTS finisce ad aprile 2029, non nel 2031», riga 3592.
 
 Contesto locale: Verificato con: ricerca web sul periodo di supporto, e lettura della pagina `https://ubuntustudio.org/2026/04/ubuntu-studio-26-04-lts-released/`, da cui viene la frase citata; `Test-Allineamento.py` dopo la modifica, con la scadenza contata e nessuna voce rotta.
+
+
+## SRC-5819A24C58339C92
+
+rivenditore che dichiara la classe
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.bhphotovideo.com/c/product/1821217-REG/behringer_umc1820_audiophile_18x20_24_bit_96khz_usb.html](https://www.bhphotovideo.com/c/product/1821217-REG/behringer_umc1820_audiophile_18x20_24_bit_96khz_usb.html).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: rivenditore che dichiara la classe.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 82.
+
+Contesto locale: / https://www.bhphotovideo.com/c/product/1821217-REG/behringer_umc1820_audiophile_18x20_24_bit_96khz_usb.html / rivenditore che dichiara la classe / solo elencata /
 
 
 ## SRC-5D7D7A4878B121F2
@@ -1465,6 +2142,25 @@ Uso in [docs/10-ambiente/freecad-collaudo-native.md](../../docs/10-ambiente/free
 Contesto locale: curl --fail --location --retry 2 --output FreeCAD_1.1.4-Linux-x86_64-py311.AppImage https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Linux-x86_64-py311.AppImage
 
 
+## SRC-61776CEE5B8F9D4C
+
+prezzo e classe dichiarata dal rivenditore
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.thomann.it/mackie_profx10v3.htm](https://www.thomann.it/mackie_profx10v3.htm).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: prezzo e classe dichiarata dal rivenditore.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 114.
+
+Contesto locale: / https://www.thomann.it/mackie_profx10v3.htm / prezzo e classe dichiarata dal rivenditore / letta /
+
+
 ## SRC-62755E1F75BE4A28
 
 www.linkwitzlab.com
@@ -1596,6 +2292,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://github.com/hifiberry/hifiberry-dsp` (README, letto il 2026-10-06)
 
 
+## SRC-67BB5CCCC44C999A
+
+stessa patch
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://mailman.alsa-project.org/pipermail/alsa-devel/2021-March/183044.html](https://mailman.alsa-project.org/pipermail/alsa-devel/2021-March/183044.html).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: stessa patch.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 151.
+
+Contesto locale: / https://mailman.alsa-project.org/pipermail/alsa-devel/2021-March/183044.html / stessa patch / solo elencata /
+
+
 ## SRC-67BD8DE1B5270227
 
 www.dell.com
@@ -1612,7 +2327,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Fonti primarie lette: Dell P2425H (`https://www.dell.com/en-gb/shop/dell-24-monitor-p2425h/apd/210-bmff/`), Dell P2725D (`https://www.dell.com/en-us/shop/Monitors/apd/Dell-Pro-P-27-QHD-Monitor---P2725D/p2725d_monitor/-`) e P3223DE (`https://www.dell.com/en-gb/shop/p3223de-monitor/apd/210-bdgb/`) per formato, risoluzion
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Schermo da acquistare: specifiche minime e richiesta al fornitore», riga 62.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Schermo da acquistare: specifiche minime e richiesta al fornitore», riga 60.
 
 Contesto locale: Due codici per un preventivo confrontabile sono Philips 24E1N1100A/00 come esempio essenziale e Dell P2425H come esempio con maggiore regolabilità. Il manuale Philips riporta 542 × 417 × 180 mm con base e inclinazione, senza una r
 
@@ -1634,6 +2349,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.parts-express.com/Hypex-Direct-FusionAmp-FA122-Mono-2-Way-Plate-Amplifier-250W-221-006` e le pagine dei rivenditori dei FusionAmp: non lette, quindi nessun prezzo dei moduli Hypex
 
 
+## SRC-68FD881782828F16
+
+Model 12 su Linux
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.tascamforums.com/threads/using-a-model-12-with-linux.8831/](https://www.tascamforums.com/threads/using-a-model-12-with-linux.8831/).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: Model 12 su Linux.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 120.
+
+Contesto locale: / https://www.tascamforums.com/threads/using-a-model-12-with-linux.8831/ / Model 12 su Linux / solo elencata /
+
+
 ## SRC-69D414F753E12C46
 
 audient.com
@@ -1653,6 +2387,63 @@ Contesto locale: La pagina delle specifiche dichiara quattro canali digitali di 
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Fonti lette», riga 269.
 
 Contesto locale: - `https://audient.com/products/audio-interfaces/evo-8/tech-specs/` e `https://audient.com/products/audio-interfaces/evo-8/overview/` (pagine del produttore, lette il 2026-10-06)
+
+
+## SRC-69DAE117499B54C7
+
+modalità conforme della UCX di prima serie
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://archiv.rme-audio.de/en/support/techinfo/cc_mode.php](https://archiv.rme-audio.de/en/support/techinfo/cc_mode.php).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: modalità conforme della UCX di prima serie.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 101.
+
+Contesto locale: / https://archiv.rme-audio.de/en/support/techinfo/cc_mode.php / modalità conforme della UCX di prima serie / solo elencata /
+
+
+## SRC-6A60610530223AFA
+
+CQ-18T su Linux, forum
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://forums.allen-heath.com/forums/topic/cq-18t-and-linux-mint-21-pulseaudio-jack](https://forums.allen-heath.com/forums/topic/cq-18t-and-linux-mint-21-pulseaudio-jack).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: CQ-18T su Linux, forum.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 134.
+
+Contesto locale: / https://forums.allen-heath.com/forums/topic/cq-18t-and-linux-mint-21-pulseaudio-jack / CQ-18T su Linux, forum / letta /
+
+
+## SRC-6C4B899EACC5D7E3
+
+L-12 su Linux
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://linuxmusicians.com/viewtopic.php?t=19580](https://linuxmusicians.com/viewtopic.php?t=19580).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: L-12 su Linux.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 123.
+
+Contesto locale: / https://linuxmusicians.com/viewtopic.php?t=19580 / L-12 su Linux / solo elencata /
 
 
 ## SRC-6CB9BD7FF2F9EA6E
@@ -1714,6 +2505,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://minidsp-rs.pages.dev/` (letta in parte il 2026-10-06)
 
 
+## SRC-6DF55CD9073433F7
+
+driver FCP
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://github.com/geoffreybennett/linux-fcp](https://github.com/geoffreybennett/linux-fcp).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: driver FCP.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 87.
+
+Contesto locale: / https://github.com/geoffreybennett/linux-fcp / driver FCP / solo elencata /
+
+
 ## SRC-6E2399769B8039E0
 
 Minimum-Phase Filters
@@ -1750,6 +2560,25 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «Rilievo tridimensionale della stanza», riga 109.
 
 Contesto locale: Documentazione e supporto di Scaniverse, da cui provengono i requisiti su Android, cioè Android 7 o superiore, almeno 4 GB di memoria e il supporto ad ARCore con l'interfaccia di profondità, la dichiarazione che i dispositivi privi di sensore di profondità possono usare la modalità fotogrammetrica, e l'elenco dei forma
+
+
+## SRC-6F937220895A99CD
+
+X32 Producer
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.behringer.com/en/products/0603-ADP](https://www.behringer.com/en/products/0603-ADP).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: X32 Producer.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 130.
+
+Contesto locale: / https://www.behringer.com/en/products/0603-ADP / X32 Producer / solo elencata /
 
 
 ## SRC-707FC728B7CA778F
@@ -1810,7 +2639,7 @@ Uso in [docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md
 
 Contesto locale: Il portale ufficiale Dayton è leggibile e richiede modello/seriale; non è stato scaricato un file individuale. La guida Dayton EMM-6 specifica
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 148.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 146.
 
 Contesto locale: Per contenere la spesa non aggiungerei ora DSP hardware dedicato, DAC stereo separato, seconda coppia di casse, subwoofer, finali con ventole o licenze di programmi ridondanti. Il microfono di misura si compra con il suo file individuale: la sola sigla del modello non basta. La [guida Dayton](https://www.daytonaudio.co
 
@@ -1880,6 +2709,25 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: Letti il manuale ufficiale versione 01.2025 (`https://www.kirstein.de/docs/manuals/00106799/manual_EN.pdf?h=1ecf4368fd8ab20c3c92818e95c8e66c`) e la pagina prodotto con la sua immagine quotata (`https://www.kirstein.de/Studiomoebel/Stagecaptain-ST-120-Studiotisch.html`). Il PDF è stato scaricato via curl dopo il fallime
 
 
+## SRC-766BEF648AA6A865
+
+supporto Roland
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://support.roland.com/hc/en-us/articles/360042006852-TD-27-Does-USB-audio-support-parallel-output](https://support.roland.com/hc/en-us/articles/360042006852-TD-27-Does-USB-audio-support-parallel-output).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata, 403. Oggetto: supporto Roland.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 139.
+
+Contesto locale: / https://support.roland.com/hc/en-us/articles/360042006852-TD-27-Does-USB-audio-support-parallel-output / supporto Roland / solo elencata, 403 /
+
+
 ## SRC-76785B7EC0211534
 
 aes.org
@@ -1900,7 +2748,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 653.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 654.
 
 Contesto locale: Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato
 
@@ -1915,15 +2763,17 @@ Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025. Da questo 
 
 ## SRC-77107B9A34C92A4B
 
-github.com
+dispositivi supportati dall'interfaccia di controllo
 
-Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
 
 Fonte canonica: [https://github.com/geoffreybennett/alsa-scarlett-gui](https://github.com/geoffreybennett/alsa-scarlett-gui).
 
-Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i riscontri storici a verifiche correnti.
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
 
-Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
+Lettura: parziale. letta. Oggetto: dispositivi supportati dall'interfaccia di controllo.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
 
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Focusrite Scarlett 4i4 di quarta generazione», riga 191.
 
@@ -1932,6 +2782,10 @@ Contesto locale: Per Linux la via è documentata e aperta, ma richiede component
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Fonti lette», riga 266.
 
 Contesto locale: - `https://focusrite.com/products/scarlett-4i4`, `https://github.com/geoffreybennett/alsa-scarlett-gui` e `https://github.com/geoffreybennett/alsa-scarlett-gui/blob/master/docs/INSTALL.md` (4i4 di quarta generazione, lette il 2026-10-06)
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 85.
+
+Contesto locale: / https://github.com/geoffreybennett/alsa-scarlett-gui / dispositivi supportati dall'interfaccia di controllo / letta /
 
 
 ## SRC-777BC2D6137E5046
@@ -1993,6 +2847,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.audiophonics.fr/en/amplifier-boards/3e-audio-pffb-balanced-class-d-amplifier-module-tpa3255-btl-2x260w-p-17252.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-board-class-d-tpa3255-2x160w-4-ohm-p-16657.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-module-with-volume-
 
 
+## SRC-7AE1871A9DD812E0
+
+frase su classe e Linux, prezzo in USD
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.rme-usa.com/fireface-ucx-ii.html](https://www.rme-usa.com/fireface-ucx-ii.html).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: frase su classe e Linux, prezzo in USD.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 97.
+
+Contesto locale: / https://www.rme-usa.com/fireface-ucx-ii.html / frase su classe e Linux, prezzo in USD / letta /
+
+
 ## SRC-7C73408D22C56636
 
 www.ti.com
@@ -2012,6 +2885,44 @@ Contesto locale: Un conto parziale, fatto qui e non letto da una pagina: le voci
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Fonti lette», riga 260.
 
 Contesto locale: - `https://www.ti.com/product/TPA3255` (pagina del chip, letta il 2026-10-06; nessun prezzo)
+
+
+## SRC-7CA41567B01945DF
+
+pagina prodotto
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.alesisdrums.com/electronic-drum-kits/strata-prime/](https://www.alesisdrums.com/electronic-drum-kits/strata-prime/).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. non letta, contenuto non leggibile. Oggetto: pagina prodotto.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 145.
+
+Contesto locale: / https://www.alesisdrums.com/electronic-drum-kits/strata-prime/ / pagina prodotto / non letta, contenuto non leggibile /
+
+
+## SRC-7DD3D4A2C287445A
+
+prezzo CQ-18T
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.trovaprezzi.it/prezzo_mixer-audio_allen_$26_heath_cq-18t.aspx](https://www.trovaprezzi.it/prezzo_mixer-audio_allen_$26_heath_cq-18t.aspx).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: prezzo CQ-18T.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 135.
+
+Contesto locale: / https://www.trovaprezzi.it/prezzo_mixer-audio_allen_$26_heath_cq-18t.aspx / prezzo CQ-18T / solo elencata /
 
 
 ## SRC-7E426029EF155B01
@@ -2049,6 +2960,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://kimmosaunisto.net/Software/VituixCAD/VituixCAD_help_20.html` (manuale di VituixCAD, letto il 2026-10-06)
 
 
+## SRC-80209533629E7375
+
+specifiche UCX II
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://rme-audio.de/fireface-ucx-ii.html](https://rme-audio.de/fireface-ucx-ii.html).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: specifiche UCX II.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 96.
+
+Contesto locale: / https://rme-audio.de/fireface-ucx-ii.html / specifiche UCX II / letta /
+
+
 ## SRC-8240722BE55E9CFD
 
 sourceforge.net
@@ -2081,6 +3011,44 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/10-ambiente/installazione-pulita-26-04.md](../../docs/10-ambiente/installazione-pulita-26-04.md), sezione «2.1 Scaricare l'immagine», riga 210.
 
 Contesto locale: Il nome esatto è `ubuntustudio-26.04.1-desktop-amd64.iso`, pesa 6,6 GB, e sta sotto `https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/`. Nella stessa cartella stanno il file delle somme di controllo e la sua firma, che si scaricano insieme all'immagine e non dopo, perché servono a decidere se l'immagine è
+
+
+## SRC-8396504DBEEE33D3
+
+TD-50 su Ubuntu Studio, forum
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://linuxmusicians.com/viewtopic.php?t=25248](https://linuxmusicians.com/viewtopic.php?t=25248).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. non letta, contenuto non caricato. Oggetto: TD-50 su Ubuntu Studio, forum.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 141.
+
+Contesto locale: / https://linuxmusicians.com/viewtopic.php?t=25248 / TD-50 su Ubuntu Studio, forum / non letta, contenuto non caricato /
+
+
+## SRC-8716670BFA578979
+
+USB del TD-27, driver Vendor
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.roland.com/global/products/td-27/specifications/](https://www.roland.com/global/products/td-27/specifications/).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: USB del TD-27, driver Vendor.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 137.
+
+Contesto locale: / https://www.roland.com/global/products/td-27/specifications/ / USB del TD-27, driver Vendor / letta /
 
 
 ## SRC-877C355DF7546769
@@ -2159,6 +3127,25 @@ Uso in [docs/10-ambiente/freecad-collaudo-native.md](../../docs/10-ambiente/free
 Contesto locale: curl --fail --location --retry 2 --output FreeCAD_1.1.4-Linux-x86_64-py311.AppImage-SHA256.txt https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Linux-x86_64-py311.AppImage-SHA256.txt
 
 
+## SRC-8AF9A955EAF55A5A
+
+recensione L-12
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.soundonsound.com/reviews/zoom-livetrak-l12](https://www.soundonsound.com/reviews/zoom-livetrak-l12).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: recensione L-12.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 122.
+
+Contesto locale: / https://www.soundonsound.com/reviews/zoom-livetrak-l12 / recensione L-12 / solo elencata /
+
+
 ## SRC-8C65AF79947AF593
 
 play.google.com
@@ -2229,6 +3216,25 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «Scelta dello schermo, 2026-11-17», riga 155.
 
 Contesto locale: Fonti primarie lette: Dell P2425H (`https://www.dell.com/en-gb/shop/dell-24-monitor-p2425h/apd/210-bmff/`), Dell P2725D (`https://www.dell.com/en-us/shop/Monitors/apd/Dell-Pro-P-27-QHD-Monitor---P2725D/p2725d_monitor/-`) e P3223DE (`https://www.dell.com/en-gb/shop/p3223de-monitor/apd/210-bdgb/`) per formato, risoluzion
+
+
+## SRC-913D129A23DFECB9
+
+classe e uscite del DTX-PROX
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://uk.yamaha.com/en/musical-instruments/drums/products/electronic-trigger-modules/dtxprox/](https://uk.yamaha.com/en/musical-instruments/drums/products/electronic-trigger-modules/dtxprox/).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: classe e uscite del DTX-PROX.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 148.
+
+Contesto locale: / https://uk.yamaha.com/en/musical-instruments/drums/products/electronic-trigger-modules/dtxprox/ / classe e uscite del DTX-PROX / letta /
 
 
 ## SRC-91E42ACB8FDC820C
@@ -2311,6 +3317,25 @@ Uso in [docs/10-ambiente/veeam-agent-linux.md](../../docs/10-ambiente/veeam-agen
 Contesto locale: curl -sSL -o /tmp/veeam-release-deb.deb https://repository.veeam.com/backup/linux/agent/dpkg/debian/public/pool/veeam/v/veeam-release-deb/veeam-release-deb_1.0.11_amd64.deb
 
 
+## SRC-953A7C16BC34555A
+
+specifiche ProFX10v3+
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://mackie.com/en/products/mixers/profxv3-series/ProFX10v3plus.html](https://mackie.com/en/products/mixers/profxv3-series/ProFX10v3plus.html).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: specifiche ProFX10v3+.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 112.
+
+Contesto locale: / https://mackie.com/en/products/mixers/profxv3-series/ProFX10v3plus.html / specifiche ProFX10v3+ / letta /
+
+
 ## SRC-972D80111CA59782
 
 www.arturia.com
@@ -2383,6 +3408,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.jameco.com/z/LRS-350-48-MEAN-WELL-350W-48V-7-3A-Single-Output-Enclosed-Switching-Power-Supply_2219840.html` e `https://www.ibselectronics.com/part/mean-well/lrs-350-48/155582/`: non lette, risposta 403
 
 
+## SRC-9C5FFA437B53552A
+
+Model 12, sito europeo
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.tascam.eu/en/model12](https://www.tascam.eu/en/model12).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata, 403. Oggetto: Model 12, sito europeo.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 116.
+
+Contesto locale: / https://www.tascam.eu/en/model12 / Model 12, sito europeo / solo elencata, 403 /
+
+
 ## SRC-9D9182A3A0398CE5
 
 documentazione Ubuntu su AppArmor
@@ -2398,6 +3442,25 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/10-ambiente/fluidsynth-diagnosi-e-collaudo.md](../../docs/10-ambiente/fluidsynth-diagnosi-e-collaudo.md), sezione «Causa misurata», riga 25.
 
 Contesto locale: Il manuale systemd 259 conferma che le due opzioni intervengono anche sull'insieme delle capability. La documentazione Ubuntu su AppArmor descrive le r
+
+
+## SRC-9E6412E91DB66FEE
+
+compatibilità hardware
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://wiki.archlinux.org/title/Professional_audio/Hardware](https://wiki.archlinux.org/title/Professional_audio/Hardware).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: compatibilità hardware.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 152.
+
+Contesto locale: / https://wiki.archlinux.org/title/Professional_audio/Hardware / compatibilità hardware / solo elencata /
 
 
 ## SRC-9E659D20A390D730
@@ -2419,6 +3482,25 @@ Contesto locale: Il manuale descrive due uscite principali su jack TRS e "4 x RC
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Fonti lette», riga 271.
 
 Contesto locale: - `https://www.thomann.it/behringer_umc404hd.htm`, `https://www.thomann.it/behringer_u_phoria_umc204hd.htm`, `https://www.thomann.it/motu_m4.htm`, `https://www.thomann.it/arturia_minifuse_4_black.htm` e `https://www.thomann.it/audient_evo_8.htm` (rivenditore, fonte secondaria, prezzi letti il 2026-10-06)
+
+
+## SRC-9F0B034576B7D4A7
+
+gestione UAC1, UAC2 e UAC3 nel driver generico
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/card.c](https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/card.c).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: gestione UAC1, UAC2 e UAC3 nel driver generico.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 105.
+
+Contesto locale: / https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/card.c / gestione UAC1, UAC2 e UAC3 nel driver generico / letta /
 
 
 ## SRC-9FB3D6B66794A06F
@@ -2453,6 +3535,25 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Fonti non lette», riga 278.
 
 Contesto locale: - `https://www.audioclub.ro/cs-content/cs-docs/12706-1630661491.pdf`: non letta, risposta 403
+
+
+## SRC-A4A6317BBC922433
+
+scheda CQ-18T
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.allen-heath.com/content/uploads/2024/06/CQ-18T-Tech-Datasheet_Iss3.pdf](https://www.allen-heath.com/content/uploads/2024/06/CQ-18T-Tech-Datasheet_Iss3.pdf).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: scheda CQ-18T.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 132.
+
+Contesto locale: / https://www.allen-heath.com/content/uploads/2024/06/CQ-18T-Tech-Datasheet_Iss3.pdf / scheda CQ-18T / letta /
 
 
 ## SRC-A561BACC12C5BF66
@@ -2498,7 +3599,7 @@ Uso in [docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md
 
 Contesto locale: / EMM-6, SoundImports /1 /78,45€ lordo;64,83€ netto /78,45€ / Preordine; arrivo stimato18 dicembre /
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 135.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 133.
 
 Contesto locale: / Microfono XLR calibrato EMM-6 / 1 / 78,45 € osservati / Esaurito, rientro indicato 18 dicembre; non promettere consegna immediata /
 
@@ -2581,6 +3682,25 @@ Uso in [docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md
 Contesto locale: Il confronto non scelto è due A800: 179€ ciascuno, disponibilità indicata entro 2-3 settimane, ingressi bilanciati secondo QSG V4. La sostituzione aggiungerebbe 160€ e porterebbe il budge
 
 
+## SRC-A80A7680D3BC29B9
+
+disponibilità 1824c
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.sweetwater.com/store/detail/Studio1824C--presonus-studio-1824c-usb-c-audio-interface](https://www.sweetwater.com/store/detail/Studio1824C--presonus-studio-1824c-usb-c-audio-interface).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata. Oggetto: disponibilità 1824c.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 93.
+
+Contesto locale: / https://www.sweetwater.com/store/detail/Studio1824C--presonus-studio-1824c-usb-c-audio-interface / disponibilità 1824c / solo elencata /
+
+
 ## SRC-AA96602179BB39F8
 
 panther.kapsi.fi
@@ -2621,6 +3741,25 @@ Contesto locale: Il DAC+ DSP è una scheda per Raspberry Pi con un convertitore 
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Fonti lette», riga 248.
 
 Contesto locale: - `https://www.hifiberry.com/dacplus-dsp/` (pagina del prodotto, letta il 2026-10-06)
+
+
+## SRC-AC0EE8FE11E24DF9
+
+UAC2, sistemi supportati, Hi-Z, software
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://tascam.com/us/product/model_12](https://tascam.com/us/product/model_12).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: UAC2, sistemi supportati, Hi-Z, software.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 115.
+
+Contesto locale: / https://tascam.com/us/product/model_12 / UAC2, sistemi supportati, Hi-Z, software / letta /
 
 
 ## SRC-ACCA8D5FD302DF98
@@ -2720,6 +3859,25 @@ Usi progettuali dichiarati: Confronto62 e review del topic crossover; requisiti 
 Uso in [research-vault/crossover-pc-pi-analogico/sources.md](../../research-vault/crossover-pc-pi-analogico/sources.md), sezione «Fonti dello studio», riga 13.
 
 Contesto locale: / S7 / S. Cecchi, V. Bruschi, S. Nobili, A. Terenzi, V. Välimäki, Crossover Networks: A Review, JAES 71(9), 526-551, settembre 2023, DOI 10.17743/jaes.2022.0100 / PDF letto parzialmente: abstract, requisiti/formalismo
+
+
+## SRC-AF56F6BDD3EC7479
+
+voci per interi produttori, Roland compresa
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks-table.h](https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks-table.h).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: voci per interi produttori, Roland compresa.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 103.
+
+Contesto locale: / https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks-table.h / voci per interi produttori, Roland compresa / letta /
 
 
 ## SRC-AFMG-FOCUS-GLL-AUTH
@@ -2865,7 +4023,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Fonti primarie lette: Dell P2425H (`https://www.dell.com/en-gb/shop/dell-24-monitor-p2425h/apd/210-bmff/`), Dell P2725D (`https://www.dell.com/en-us/shop/Monitors/apd/Dell-Pro-P-27-QHD-Monitor---P2725D/p2725d_monitor/-`) e P3223DE (`https://www.dell.com/en-gb/shop/p3223de-monitor/apd/210-bdgb/`) per formato, risoluzion
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Schermo da acquistare: specifiche minime e richiesta al fornitore», riga 64.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Schermo da acquistare: specifiche minime e richiesta al fornitore», riga 62.
 
 Contesto locale: Per l'energia il registro EPREL P2425H riporta 11,7 W in SDR, 0,3 W in standby e classe C; il P2725D riporta 18,8 W in SDR, 0,3 W in standby e classe E. È un confront
 
@@ -3006,7 +4164,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Ubuntu Studio: ottimizzare il lavoro completo», riga 154.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Ubuntu Studio: ottimizzare il lavoro completo», riga 152.
 
 Contesto locale: La prima correzione ha una causa osservata: `cpupower-gui.service` avvia `cpupower-gui config`, senza applicare il profilo, e fallisce con `cannot open display`. Il pacchetto installato è 1.0.0-6; il catalogo APT locale offre 1.0.0-6ubuntu0.26.04.3. Il [changelog Ubuntu](https://lists.ubuntu.com/archives/resolute-chang
 
@@ -3089,6 +4247,25 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/10-ambiente/installazione-pulita-26-04.md](../../docs/10-ambiente/installazione-pulita-26-04.md), sezione «2.1 Scaricare l'immagine», riga 213.
 
 Contesto locale: curl -O "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/SHA256SUMS" -O "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/SHA256SUMS.gpg"
+
+
+## SRC-C44206AF735A304D
+
+prezzo MG10XU
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.thomann.it/yamaha_mg10_xu.htm](https://www.thomann.it/yamaha_mg10_xu.htm).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: prezzo MG10XU.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 111.
+
+Contesto locale: / https://www.thomann.it/yamaha_mg10_xu.htm / prezzo MG10XU / letta /
 
 
 ## SRC-C49877694B8C7632
@@ -3197,6 +4374,10 @@ Usi progettuali dichiarati: Schema e bilancio C-01, MS-324, capitolo68.
 Uso in [docs/70-realizzazione/68-cablaggio-quattro-vie.md](../../docs/70-realizzazione/68-cablaggio-quattro-vie.md), sezione «Variante D, collegamento diretto da qualificare per primo», riga 31.
 
 Contesto locale: Behringer dichiara TRS bilanciato e massimo +16 dBu. Il resoconto su un esemplare con solo tip pilotato rende il diretto plausibile. Va ancora accertato il comportamento delle uscite effettive fra tip, ring e sleeve sotto carico di linea. Un'uscita flottante può richiedere un ricevitore differenziale per chiudere il pe
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 79.
+
+Contesto locale: / https://www.cameratim.com/reviews/audio/behringer-u-phoria-umc1820-audio-interface/ / uso su Linux e Hi-Z a circa 750 kΩ, recensione / letta /
 
 
 ## SRC-CAMILLADSP-ALSA-4-1-3
@@ -3424,6 +4605,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.behringer.com/en/products/0805-AAT` e `https://www.behringer.com/en/products/0805-AAS` (pagine del produttore di UMC404HD e UMC204HD, lette il 2026-10-06; senza dinamica, classe, Linux né prezzo)
 
 
+## SRC-CC9468765819ECF1
+
+fonte Yamaha originale
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://usa.yamaha.com/products/proaudio/mixers/mg_series_xu_model/specs.html](https://usa.yamaha.com/products/proaudio/mixers/mg_series_xu_model/specs.html).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata, 403. Oggetto: fonte Yamaha originale.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 108.
+
+Contesto locale: / https://usa.yamaha.com/products/proaudio/mixers/mg_series_xu_model/specs.html / fonte Yamaha originale / solo elencata, 403 /
+
+
 ## SRC-CE06EB496CEDDADA
 
 ubuntustudio.org
@@ -3440,9 +4640,28 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Ubuntu Studio: ottimizzare il lavoro completo», riga 158.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Ubuntu Studio: ottimizzare il lavoro completo», riga 156.
 
 Contesto locale: PipeWire è forzato oggi a 48 kHz e quantum 1024, cioè 21,33 ms per quantum: il rapporto non è una misura della latenza completa. Per ascolto va confrontato con 512; per registrare si provano 256 e poi 128, rispettivamente 5,33 e 2,67 ms per quantum, mantenendo solo il valore stabile. Il [pannello ufficiale Ubuntu Studi
+
+
+## SRC-D19831452F6FB44B
+
+difetto del firmware 3.11 della 1824c
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://lore-kernel.gnuweeb.org/linux-sound/87ecr27trj.wl-tiwai@suse.de/T/](https://lore-kernel.gnuweeb.org/linux-sound/87ecr27trj.wl-tiwai@suse.de/T/).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata, 502. Oggetto: difetto del firmware 3.11 della 1824c.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 92.
+
+Contesto locale: / https://lore-kernel.gnuweeb.org/linux-sound/87ecr27trj.wl-tiwai@suse.de/T/ / difetto del firmware 3.11 della 1824c / solo elencata, 502 /
 
 
 ## SRC-D20936F2417ED73B
@@ -3637,6 +4856,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://github.com/hifiberry/hifiberry-dsp/blob/master/doc/dsptoolkit.md` (letto il 2026-10-06)
 
 
+## SRC-DE834E789A7E7DC2
+
+TD-27 su Linux, forum
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.vdrums.com/forum/performance/in-the-studio/1291261-td27-usb-multitrack-recording-with-linux](https://www.vdrums.com/forum/performance/in-the-studio/1291261-td27-usb-multitrack-recording-with-linux).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata, 403. Oggetto: TD-27 su Linux, forum.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 140.
+
+Contesto locale: / https://www.vdrums.com/forum/performance/in-the-studio/1291261-td27-usb-multitrack-recording-with-linux / TD-27 su Linux, forum / solo elencata, 403 /
+
+
 ## SRC-DE8BF78A4D61F172
 
 www.analog.com
@@ -3698,6 +4936,44 @@ Uso in [research-vault/sistema-autonomo-20261120/sources.md](../../research-vaul
 Contesto locale: / Delock 87482 datasheet / Topologia due host/un dispositivo e alimentazione; HTML rifiutato, PDF diretto leggibile. Nessuna garanzia isocrona con UMC1820. /
 
 
+## SRC-DF2F01485B4EA4A9
+
+prezzo Model 12
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.thomann.it/tascam_model_12.htm](https://www.thomann.it/tascam_model_12.htm).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: prezzo Model 12.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 117.
+
+Contesto locale: / https://www.thomann.it/tascam_model_12.htm / prezzo Model 12 / letta /
+
+
+## SRC-DFECD9B194E6114C
+
+specifiche 18i20 4th Gen
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://focusrite.com/products/scarlett-18i20](https://focusrite.com/products/scarlett-18i20).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: specifiche 18i20 4th Gen.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 83.
+
+Contesto locale: / https://focusrite.com/products/scarlett-18i20 / specifiche 18i20 4th Gen / letta /
+
+
 ## SRC-E05EDC95BBEF8980
 
 github.com
@@ -3744,6 +5020,25 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.raspberrypi.com/products/raspberry-pi-5/` e `https://www.raspberrypi.com/products/27w-power-supply/` (lette il 2026-10-06; il prezzo dell'alimentatore non compare)
 
 
+## SRC-E25DD6981F0117D3
+
+mixer dedicati del kernel
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_quirks.c](https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_quirks.c).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: mixer dedicati del kernel.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 102.
+
+Contesto locale: / https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_quirks.c / mixer dedicati del kernel / letta /
+
+
 ## SRC-E2A3F220B320DCB6
 
 github.com
@@ -3759,6 +5054,25 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «Strumenti di ricerca», riga 47.
 
 Contesto locale: Dal 2026-10-01 i tre strumenti non sono più nel progetto, per ADR-031; le fonti restano registrate perché sono quelle su cui la scelta è stata presa. Le fonti operative dei tre strumenti, elencate dal runbook `INTEGRAZIONI-TOOL.md` del pacchetto `academic-researcher` e non lette: il server MCP ufficiale di OpenAlex, `h
+
+
+## SRC-E2BF9C62207C6C51
+
+prezzo XR18
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.thomann.it/behringer_x_air_xr18.htm](https://www.thomann.it/behringer_x_air_xr18.htm).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: prezzo XR18.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 128.
+
+Contesto locale: / https://www.thomann.it/behringer_x_air_xr18.htm / prezzo XR18 / letta /
 
 
 ## SRC-E3EB0ADC4AF14A72
@@ -3782,6 +5096,44 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.diyaudio.com/community/threads/sigmastudio-usb.353054/` e `https://ez.analog.com/dsp/sigmadsp/f/q-a/64237/adau1701-tcp-ip-info-and-implementation`: note solo come estratti di ricerca, non lette come pagine
 
 
+## SRC-E45FB36FAF2DE3B7
+
+fonte Yamaha originale
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://usa.yamaha.com/files/download/other_assets/2/1507032/MG10XU_technical_specifications_En_B0.pdf](https://usa.yamaha.com/files/download/other_assets/2/1507032/MG10XU_technical_specifications_En_B0.pdf).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata, 403. Oggetto: fonte Yamaha originale.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 109.
+
+Contesto locale: / https://usa.yamaha.com/files/download/other_assets/2/1507032/MG10XU_technical_specifications_En_B0.pdf / fonte Yamaha originale / solo elencata, 403 /
+
+
+## SRC-E5476F536B5F4E81
+
+driver del kernel per 1810c, 1824 e 1824c
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_s1810c.c](https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_s1810c.c).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: driver del kernel per 1810c, 1824 e 1824c.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 90.
+
+Contesto locale: / https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_s1810c.c / driver del kernel per 1810c, 1824 e 1824c / letta /
+
+
 ## SRC-E58C7CB9739C6522
 
 eprel.ec.europa.eu
@@ -3798,26 +5150,51 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Fonti primarie lette: Dell P2425H (`https://www.dell.com/en-gb/shop/dell-24-monitor-p2425h/apd/210-bmff/`), Dell P2725D (`https://www.dell.com/en-us/shop/Monitors/apd/Dell-Pro-P-27-QHD-Monitor---P2725D/p2725d_monitor/-`) e P3223DE (`https://www.dell.com/en-gb/shop/p3223de-monitor/apd/210-bdgb/`) per formato, risoluzion
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Schermo da acquistare: specifiche minime e richiesta al fornitore», riga 64.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Schermo da acquistare: specifiche minime e richiesta al fornitore», riga 62.
 
 Contesto locale: Per l'energia il registro EPREL P2425H riporta 11,7 W in SDR, 0,3 W in standby e classe C; il P2725D riporta 18,8 W in SDR, 0,3 W in standby e classe E. È un confront
 
 
+## SRC-E6F3B17D1B1A028B
+
+USB EFNOTE 3/5/7, 8 canali
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.ef-note.com/products/drums/common357/EFNOTE_3_5_7_RG_en04.pdf](https://www.ef-note.com/products/drums/common357/EFNOTE_3_5_7_RG_en04.pdf).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: USB EFNOTE 3/5/7, 8 canali.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 147.
+
+Contesto locale: / https://www.ef-note.com/products/drums/common357/EFNOTE_3_5_7_RG_en04.pdf / USB EFNOTE 3/5/7, 8 canali / letta /
+
+
 ## SRC-E717936027620C36
 
-futuranet.it
+Analizzatore di spettro con Raspberry Pi Pico
 
-Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
 
 Fonte canonica: [https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/](https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/).
 
-Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i riscontri storici a verifiche correnti.
+Verifica: registrata, data 2026-10-26. Esito storico in docs/PENDING-ACTIONS.md, PA-043. Nessun nuovo accesso durante la migrazione.
 
-Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
+Lettura: integrale. letta integralmente. Oggetto: Analizzatore di spettro con Raspberry Pi Pico.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/PENDING-ACTIONS.md, PA-043.
 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «DAW pilotabile dall'agente: SoundCraft», riga 135.
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
+
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 843.
+
+Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
 
 ## SRC-E79EBC4DFC33F26B
@@ -3894,6 +5271,25 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «Rilievo tridimensionale della stanza», riga 113.
 
 Contesto locale: Confronto fra le applicazioni gratuite e la questione dei limiti di esportazione, da cui viene il dato che il piano gratuito di Polycam esporta soltanto in GLTF: `https://www.kiriengine.app/blog/Best_Free_3D_Scanner_Apps_2026` e `https://www.skyebrowse.com/news/posts/polycam-review`
+
+
+## SRC-ECB23F8679E02BEF
+
+fonte Yamaha originale
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://usa.yamaha.com/products/contents/proaudio/musicianspa/products_usb_daw.html](https://usa.yamaha.com/products/contents/proaudio/musicianspa/products_usb_daw.html).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: non_letta. solo elencata, 403. Oggetto: fonte Yamaha originale.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 110.
+
+Contesto locale: / https://usa.yamaha.com/products/contents/proaudio/musicianspa/products_usb_daw.html / fonte Yamaha originale / solo elencata, 403 /
 
 
 ## SRC-ED2D0EEA28C51188
@@ -4004,6 +5400,25 @@ Uso in [.claude/memory/decisions.md](../../.claude/memory/decisions.md), sezione
 Contesto locale: Decisione. `.mcp.json` in radice dichiara il server ufficiale `openalex` su `https://mcp.openalex.org/mcp`, e `.codex/config.toml` lo stesso per Codex. Nessun token nei file: il login OAuth si fa nello store privato del client.
 
 
+## SRC-F3FDD7F658367DE0
+
+USB del V71, Vendor e Generic
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.roland.com/global/products/v71/specifications/](https://www.roland.com/global/products/v71/specifications/).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: USB del V71, Vendor e Generic.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 136.
+
+Contesto locale: / https://www.roland.com/global/products/v71/specifications/ / USB del V71, Vendor e Generic / letta /
+
+
 ## SRC-F5078198525D1342
 
 www.diyaudio.com
@@ -4036,6 +5451,25 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «DAW pilotabile dall'agente: SoundCraft», riga 127.
 
 Contesto locale: README del repository ufficiale, letto per intero insieme ai metadati dell'API GitHub dello stesso giorno: licenza rilevata Apache-2.0, ultimo push il 2026-10-26, 2351 fork. È la fonte dei formati di rilascio per Linux, dei dispositivi audio supportati, cioè CoreAudio, WASAPI, ALSA e WebAudio senza nessuna menzione di
+
+
+## SRC-F67F8D8838B4D874
+
+specifiche AR12c, esaurita
+
+Riferimento importato dal dossier home recording. Funzione e stato di consultazione provengono dallo studio datato.
+
+Fonte canonica: [https://www.presonus.com/products/StudioLive-AR12c](https://www.presonus.com/products/StudioLive-AR12c).
+
+Verifica: registrata, data 2026-09-30. Esito storico in docs/home-recording/20-catena-di-ingresso.md. Nessun nuovo accesso durante la migrazione.
+
+Lettura: parziale. letta. Oggetto: specifiche AR12c, esaurita.
+
+Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-recording/20-catena-di-ingresso.md.
+
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 131.
+
+Contesto locale: / https://www.presonus.com/products/StudioLive-AR12c / specifiche AR12c, esaurita / letta /
 
 
 ## SRC-F76D539A38C56585
@@ -4141,7 +5575,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 146.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 144.
 
 Contesto locale: Un riferimento concreto per confrontare l'autocostruzione degli amplificatori è costituito da due Behringer A800, 179 € ciascuno e disponibilità indicata in 3-4 settimane: quattro canali completi a 358 €. Il produttore dichia
 
@@ -4801,7 +6235,7 @@ Uso in [docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md
 
 Contesto locale: / SB16, SoundImports /2 /31,45€ lordo;25,99€ netto /62,90€ /10+ indicati /
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 133.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 131.
 
 Contesto locale: / SB16PFCR25-8 / 2 / 62,90 € osservati / 31,45 € ciascuno, disponibile; da simulare /
 
@@ -4840,7 +6274,7 @@ Uso in [docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md
 
 Contesto locale: / SB26, SoundImports /2 /36,45€ lordo;30,12€ netto /72,90€ / Esaurito/backorder /
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 134.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Lista della spesa residua», riga 132.
 
 Contesto locale: / SB26STCN-C000-4 / 2 / 72,90 € osservati / 36,45 € ciascuno, esaurito; reperire o confrontare alternativa /
 
@@ -4879,7 +6313,11 @@ Uso in [docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md
 
 Contesto locale: / UMC1820, Thomann Italia /1 /175,00€ IVA inclusa /175,00€ / Disponibile /
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Interfaccia: risolvere la contraddizione fra quattro e otto ingressi», riga 97.
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 78.
+
+Contesto locale: / https://www.thomann.it/behringer_umc1820.htm / prezzo e disponibilità UMC1820 / letta /
+
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Interfaccia: risolvere la contraddizione fra quattro e otto ingressi», riga 95.
 
 Contesto locale: Propongo per il sistema completo la Behringer UMC1820, con otto ingressi e uscite di linea bilanciate 3-10 oltre alle principali. Il prezzo osservato su Thomann Italia è 175 €, disponibile; la [UMC404HD](https://www.thomann.it
 
@@ -5034,7 +6472,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Cabinet e legno: un ingombro calcolato da cui partire», riga 115.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Cabinet e legno: un ingombro calcolato da cui partire», riga 113.
 
 Contesto locale: La rosa iniziale comprende il woofer SB16PFCR25-8 e il tweeter SB26STCN-C000-4. Il primo dichiara Fs 38 Hz, Qts 0,40, Vas 27 litri, Sd 124 cm² e corsa lineare totale 9 mm:
 
@@ -5085,7 +6523,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Cabinet e legno: un ingombro calcolato da cui partire», riga 115.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Cabinet e legno: un ingombro calcolato da cui partire», riga 113.
 
 Contesto locale: La rosa iniziale comprende il woofer SB16PFCR25-8 e il tweeter SB26STCN-C000-4. Il primo dichiara Fs 38 Hz, Qts 0,40, Vas 27 litri, Sd 124 cm² e corsa lineare totale 9 mm:
 
@@ -5153,7 +6591,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Letti il manuale ufficiale versione 01.2025 (`https://www.kirstein.de/docs/manuals/00106799/manual_EN.pdf?h=1ecf4368fd8ab20c3c92818e95c8e66c`) e la pagina prodotto con la sua immagine quotata (`https://www.kirstein.de/Studiomoebel/Stagecaptain-ST-120-Studiotisch.html`). Il PDF è stato scaricato via curl dopo il fallime
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Quote pubbliche verificate e primo vincolo geometrico», riga 32.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Quote pubbliche verificate e primo vincolo geometrico», riga 30.
 
 Contesto locale: Correzione del 2026-11-17, MS-234. Le tre quote del tavolo sopra erano pubbliche e la richiesta di farle rimisurare dall'utente è ritirata. Il manuale ufficiale, versione 01.2025, pagina 7, identifica il pannello superiore
 
@@ -5186,7 +6624,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Letti il manuale ufficiale versione 01.2025 (`https://www.kirstein.de/docs/manuals/00106799/manual_EN.pdf?h=1ecf4368fd8ab20c3c92818e95c8e66c`) e la pagina prodotto con la sua immagine quotata (`https://www.kirstein.de/Studiomoebel/Stagecaptain-ST-120-Studiotisch.html`). Il PDF è stato scaricato via curl dopo il fallime
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Quote pubbliche verificate e primo vincolo geometrico», riga 32.
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Quote pubbliche verificate e primo vincolo geometrico», riga 30.
 
 Contesto locale: Correzione del 2026-11-17, MS-234. Le tre quote del tavolo sopra erano pubbliche e la richiesta di farle rimisurare dall'utente è ritirata. Il manuale ufficiale, versione 01.2025, pagina 7, identifica il pannello superiore
 
@@ -5292,7 +6730,11 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https
 
-Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Interfaccia: risolvere la contraddizione fra quattro e otto ingressi», riga 97.
+Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 77.
+
+Contesto locale: / https://www.behringer.com/en/products/0805-AAN / specifiche UMC1820 del produttore / letta /
+
+Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/home-recording/55-proposta-sistema-home-recording.md), sezione «Interfaccia: risolvere la contraddizione fra quattro e otto ingressi», riga 95.
 
 Contesto locale: Propongo per il sistema completo la Behringer UMC1820, con otto ingressi e uscite di linea bilanciate 3-10 oltre alle principali. Il prezzo osservato su Thomann Italia è 175 €, disponibile; la [UMC404HD](https://www.thomann.it
 

@@ -2,11 +2,9 @@
 
 Stato documentale aggiornato il 2026-11-20: questa è la proposta iniziale del 17 novembre, conservata per ricostruire requisiti e ragioni. Componenti, autonomia, simulazioni e budget correnti hanno una sola fonte: [capitolo 63](../latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md). Le verifiche fisiche sono sospese come stabilito nel [registro delle pendenze](../PENDING-ACTIONS.md); le richieste storiche sotto non sono azioni immediate.
 
-## Accesso al sottoprogetto
+## Stato corrente
 
-Nella vista Obsidian del progetto apri `home-recording/README.md`. Il collegamento punta alla documentazione del repository adiacente `home-recording-training-mixing-setup`. Lì trovi [l’indice di registrazione e produzione](../../../home-recording-training-mixing-setup/docs/README.md) e le fonti della catena di ingresso. Nel progetto dei monitor trovi il [sistema Ubuntu condiviso](../10-ambiente/README.md), il [controllo di ascolto](../60-dsp/61-camilladsp-manuale-tecnico.md) e lo [stato del backup](../STATO-PROGETTO.md#macchina-e-backup-verifica-del-30-novembre-2026).
-
-`tools/sync-ambiente.py` aggiorna il blocco comune nel repository di registrazione. Il resto della catena di ingresso e della produzione ha la sua fonte nel sottoprogetto.
+Registrazione e mixing si seguono dallo stesso repository. L’[indice home recording](README.md) collega il confronto degli ingressi, le scelte correnti e le pendenze. La proposta qui sotto resta il documento datato del 17 novembre.
 
 ## Proposta del 17 novembre
 

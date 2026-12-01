@@ -2,6 +2,8 @@
 
 > Inquadramento architetturale dell'intero progetto. Descrive che cosa entra e che cosa esce da ogni fase, con quale strumento, e perché quella fase esiste. Le pagine numerate successive entrano nel dettaglio operativo di ciascuna.
 
+Le otto fasi riguardano il percorso elettroacustico. La [registrazione e il mixing](home-recording/README.md) condividono la macchina e la catena audio. I requisiti degli ingressi, il gain staging e il monitoraggio in Ardour si studiano insieme alla scelta dell’interfaccia. Le verifiche sui livelli, la latenza e la stabilità del carico usano poi la postazione reale.
+
 ## L'idea di fondo
 
 Il progetto non parte dal diffusore ma dalla stanza, e questa è la scelta che ne determina tutta la forma. Un monitor da studio commerciale è progettato per essere neutro in campo libero e poi subisce la stanza dell'utente; qui l'ordine si inverte, perché la stanza è nota, non è trattabile acusticamente e non è modificabile nell'arredo, quindi diventa un vincolo di progetto invece di un disturbo. Si misura la stanza, si costruisce un modello geometrico che riproduce le misure reali, si progetta il diffusore in campo libero, e solo alla fine si rimettono insieme i due blocchi per ottimizzare il posizionamento.
