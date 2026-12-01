@@ -23,7 +23,7 @@ python tools/consegna_a24.py --check
 python tools/consegna_a24.py --verify build/fascicolo-a24.zip
 ```
 
-`--check` confronta l'archivio locale con la ricostruzione corrente. `--verify` verifica elenco e SHA-256 dei file rispetto al manifesto interno. L'archivio riporta la propria impronta all'atto della generazione. Il PDF `recap-progetto.pdf` e gli altri report pubblicati sono già compilati nella sorgente del progetto, perciò la ricostruzione dello ZIP funziona anche senza gli intermedi di compilazione.
+`--check` ricostruisce lo ZIP dai sorgenti correnti e lo confronta byte per byte con quello locale. Per controllare una copia ricevuta, `--verify` richiede tutti i 31 file previsti per la revisione A24, confronta l’elenco con il manifesto interno e ricalcola ogni SHA-256. Se mancano la distinta o uno STEP, il messaggio indica il percorso da recuperare anche quando il manifesto omette la stessa voce. Il generatore stampa anche l’impronta dell’intero ZIP, da confrontare con quella registrata alla consegna. Per ricostruirlo bastano i sorgenti versionati, che comprendono i quattro PDF già compilati.
 
 ## Passaggio agli esemplari
 

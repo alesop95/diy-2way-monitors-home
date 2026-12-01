@@ -11,6 +11,12 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Audit software e avvio autonomo, MS-337
+
+Il controllo su ac7f66e ha trovato il pannello ALSA già implementato e la sua unità di sistema per il Pi mancante dal kit. Il kit v2 include motore e pannello di sistema, con configurazione qualificata richiesta e ascolto abilitato soltanto a comando. Le copie precedenti restano verificabili. La verifica del fascicolo A24 richiede tutti i 31 file della revisione. Il kit v2 usa lo stesso elenco di 29 file per costruire la consegna e controllare il ripristino. Una configurazione privata accanto agli esempi resta fuori dal kit.
+
+La sintassi delle unità è stata verificata con systemd-analyze su Ubuntu WSL usando eseguibili sostitutivi. Avvio su ARM, clock USB, assegnazione dei jack, taratura e ripristino integrale restano da qualificare sulla catena reale.
+
 ## Riordino, fonti e prove della tesi, MS-336
 
 [Indice documentale](../../docs/README.md), [prove e metodo](../../docs/90-riferimenti/artefatti-e-prove.md) e [ingresso del vault](../../research-vault/00-START.md) sono i tre accessi correnti. Il vault locale usa il pacchetto del template e cinque giunzioni. La biblioteca su J conserva i suoi originali. Nel registro web sono distinte 69 letture parziali documentate e 164 voci da riconciliare. I dieci PDF del manifesto sono stati verificati per impronta.

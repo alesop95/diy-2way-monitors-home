@@ -23,3 +23,15 @@ Questo permette di eseguire quei contratti senza i prodotti del collaudo precede
 [test_ricostruzione_sorgenti.py](../../tools/test_ricostruzione_sorgenti.py) copia i sorgenti in una cartella priva del vecchio build, passa la risorsa di account come input ed esegue processi Python e CADCraft reali. Ricostruisce quattro PDF scientifici, confronta gli SVG con le figure correnti e ricrea la figura del basso. Legge dodici profili per ciascuna delle tre varianti e lancia i contratti del kit senza CAD o PDF preesistenti. Il caso negativo imposta una directory font assente e verifica che il generatore fallisca prima di creare la destinazione.
 
 La prima esecuzione ha trovato la figura del basso da rigenerare per la nuova provenienza. La modifica del suo percorso di scrittura ha poi esposto un import sys dimenticato, corretto prima del verde; la prova ora esegue anche la scrittura e non soltanto il check. Le diciassette prove mirate sono passate insieme. La ricostruibilità misurata riguarda il progetto su un ambiente con i programmi e il design system dichiarati, senza installazioni o verifiche fisiche implicite.
+
+## Un manifesto coerente può descrivere una consegna incompleta
+
+Il fascicolo A24 confrontava l’elenco dello ZIP con l’elenco scritto nel manifesto. Se una copia perdeva lo STEP destro e la sua voce, quel confronto continuava a passare. Il verificatore ora parte dall’inventario della revisione e segnala i percorsi obbligatori assenti prima di calcolare le impronte.
+
+```python
+missing = REQUIRED_FILES.difference(record['file'])
+```
+
+Il generatore del kit di ascolto raccoglieva ogni file accanto agli esempi. Ora costruisce lo ZIP a partire da `PROJECT_FILES` e usa lo stesso insieme, più i font, per verificare il kit v2 estratto. La qualifica compilata dopo l’installazione appartiene al backup dell’host. Le prove rimuovono un membro e la sua voce dal manifesto. Una prova aggiunge anche un file di sessione alla sorgente e verifica che lo ZIP distribuito lo ometta.
+
+Si possono ripetere i casi con [test_consegna_a24.py](../../tools/test_consegna_a24.py) e [test_consegna_controllo.py](../../tools/test_consegna_controllo.py).

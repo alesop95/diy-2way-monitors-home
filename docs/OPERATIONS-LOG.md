@@ -6177,6 +6177,18 @@ Commit di base: 2cf14b6. L’ingresso della documentazione collega il report, le
 
 Accorpati 150 elaborati intermedi da dieci cartelle in un archivio con manifesto. Ogni membro è stato verificato per dimensione e hash prima della rimozione dell’espanso. Aggiornati domanda della tesi, criteri di prova e riferimenti CAD. Il progetto di home recording è collegato alla postazione e mantiene la propria storia Git. Il controllo dei documenti comuni conta 26 corrispondenze e zero orfani.
 
+## MS-337 - 2026-12-01 - Audit software e kit di ascolto autonomo
+
+Commit di base: ac7f66e. I controlli generali sono passati. La verifica del percorso di avvio ha rilevato che il Raspberry Pi aveva il modello di unità del motore ALSA e il pannello condiviso, ma mancava l'unità di sistema del pannello nel kit. Il kit corrente comprende entrambi i modelli. Il motore parte in mute e l'ascolto richiede la mappa qualificata e un comando esplicito.
+
+Le prove hanno riprodotto l'omissione prima della correzione, rigenerato il kit da una copia pulita e verificato il rifiuto di un manifesto v2 privo del servizio Pi. La prova del formato v1 conserva la verifica delle copie PC esistenti. Systemd-analyze ha confermato la sintassi delle due unità su Ubuntu WSL, con eseguibili sostitutivi. La prova ARM, ALSA e USB richiede la catena reale.
+
+La chiusura dell’utente si è fermata su md-unwrap.py. La riga aggiunta al file di ripresa dopo il controllo apparteneva al paragrafo precedente. Il formatter ha unito le due righe. Due cartelle vuote prodotte dalla prova tipografica nel sandbox sono state rimosse dopo verifica. La stessa prova è passata con i permessi della postazione.
+
+Il controllo di ripristino accettava una copia del fascicolo A24 senza distinta o STEP destro quando anche il manifesto ometteva la voce. Lo stesso accadeva con la mappa PC del kit di ascolto. Il generatore del kit includeva inoltre una configurazione locale di prova adiacente agli esempi. Le regressioni hanno riprodotto questi casi. Il manifesto A24 viene confrontato con i 31 percorsi richiesti. Il kit v2 usa una sola lista di 29 file sia per generare sia per verificare la copia.
+
+Verifica: sei test sul kit di ascolto, cinque sul fascicolo e 45 sul controllo audio. I due ZIP sono stati ricostruiti. La verifica del kit estratto ha controllato 29 impronte e quella del fascicolo 31. Le procedure aggiornate si aprono dall’indice di docs. Il lavoro riguarda il rilascio riproducibile di CAD e controllo audio, a supporto della preparazione del prototipo e del recupero software.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

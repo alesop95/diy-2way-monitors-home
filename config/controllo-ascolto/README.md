@@ -33,7 +33,7 @@ La prova via SSH usa Python e il motore già presenti sulla macchina: invia un b
 
 ## Installazione persistente preparata, da eseguire manualmente
 
-Il kit locale viene prodotto e verificato con `python tools/consegna_controllo.py`; contiene runtime, configurazioni, pagina, font locali e unità utente. Nessun binario DSP e nessuna prova privata di identità. La destinazione deve essere nuova: se esiste già, fermarsi e confrontare prima di aggiornare. Dalla radice del progetto su Windows:
+Il kit locale viene prodotto e verificato con `python tools/consegna_controllo.py`. Contiene runtime, configurazioni, pagina, font locali, unità utente del PC e modelli delle due unità di sistema del Pi. Il binario DSP e le prove private di identità si preparano sul destinatario. La destinazione deve essere nuova: se esiste già, fermarsi e confrontare prima di aggiornare. Dalla radice del progetto su Windows:
 
 ```powershell
 python tools/consegna_controllo.py
@@ -42,7 +42,9 @@ scp build/controllo-ascolto/controllo-ascolto.zip studio:controllo-ascolto.zip
 ssh -t studio
 ```
 
-La generazione parte dai sorgenti e dai due font Altro già disponibili. Se il risolutore non li trova, indicare la loro cartella con `--font-dir` o `INTRAWELT_FONT_DIR`. La verifica dopo l’estrazione usa il manifesto del kit e richiede anche servizio, profili di laboratorio e font.
+La generazione parte dai sorgenti e dai due font Altro già disponibili. Se il risolutore non li trova, indicare la loro cartella con `--font-dir` o `INTRAWELT_FONT_DIR`. Il kit v2 distribuisce i 29 file elencati dal generatore, tra cui i servizi, le mappe di esempio PC/Pi e i profili di laboratorio. Una sessione compilata per la propria macchina va salvata con il backup della macchina. Aggiungerla alla cartella degli esempi la lascia fuori dallo ZIP.
+
+Dopo l’estrazione, `--verify-installed` richiede tutti i file previsti per il kit v2 e ne controlla le impronte. Se manca la mappa PC anche dal manifesto, il comando indica il nome del file mancante. Per verificare una vecchia installazione v1 si può eseguire il verificatore corrente passando il percorso della cartella estratta.
 
 Nella shell Ubuntu aperta con SSH, questi sono i comandi di installazione proposti, non dichiarati eseguiti:
 
@@ -65,7 +67,7 @@ systemctl --user status diy-listening-control.service --no-pager
 
 Non serve sudo. Il servizio preparato avvia soltanto il pannello di laboratorio: nessun profilo viene preparato o abilitato al boot. La validazione systemd è una precondizione sul computer destinatario, non una prova di funzionamento dei diffusori. L'abilitazione permanente al login, dopo la verifica manuale, è `systemctl --user enable diy-listening-control.service`. Per arrestarlo: `systemctl --user stop diy-listening-control.service`; prova a lasciare muta la sola configurazione gestita. In assenza di RPC il silenzio non è garantito dal software.
 
-Il percorso qualificato si avvia con lo stesso comando Python e un file di sessione proprio, mode pipewire-qualified sul PC oppure alsa sul Pi. Quel file punta a profili normalizzati, manifest e prova della relativa macchina. L'unità di laboratorio non viene convertita cambiando solo un flag: dopo la qualifica si prepara un override ExecStart verso il file di sessione effettivo. Sul Pi si usa il servizio DSP ALSA previsto in config/pi, senza dipendenza dal desktop PipeWire; pannello e API rimangono su loopback e l'accesso avviene sul Pi o tramite SSH. Finché mancano le prove fisiche, gli esempi qualificati sono deliberatamente respinti.
+Il percorso qualificato si avvia con lo stesso comando Python e un file di sessione proprio, mode pipewire-qualified sul PC oppure alsa sul Pi. Quel file punta a profili normalizzati, manifest e prova della relativa macchina. Dopo la qualifica del PC si prepara un override ExecStart verso il file di sessione effettivo. Per l'avvio senza desktop sul Pi si usano i [due servizi di sistema](../pi/README.md#servizi-di-sistema). Pannello e API rimangono su loopback. Finché mancano le prove fisiche, gli esempi qualificati sono deliberatamente respinti.
 
 ## Accesso e uso quotidiano
 

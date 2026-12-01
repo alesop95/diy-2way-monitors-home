@@ -32,6 +32,13 @@ INPUTS = (
     'config/cabinet/retro-a24.json', 'config/cabinet/studio-st120.json', 'data/driver-geometria.json',
 )
 FLAGS = ('rilascio_costruttivo', 'hardware_qualificato', 'acquisti_autorizzati')
+DRAWING_FILES = ('fianchi-a24.pdf', 'fianchi-a24.dxf')
+ASSEMBLY_FILES = ASSEMBLY_OUTPUTS | {'riscontro-3d.json'}
+REQUIRED_FILES = {
+    *DOCUMENTS, *INPUTS, *REPORTS, PDF_MANIFEST, 'README.md', 'distinta-pannelli.csv', 'mappa-quattro-vie.csv',
+    *(f'{DRAWING}/{name}' for name in (*DRAWING_FILES, 'riscontro.json')),
+    *(f'{ASSEMBLY}/{name}' for name in ASSEMBLY_FILES),
+}
 
 
 def sha(raw):
@@ -58,7 +65,7 @@ def check_sources(digests):
 
 
 def cad_artifacts():
-    models = {name: read(ASSEMBLY + '/' + name) for name in ASSEMBLY_OUTPUTS | {'riscontro-3d.json'}}
+    models = {name: read(ASSEMBLY + '/' + name) for name in ASSEMBLY_FILES}
     record = verify_assembly(models)
     check_sources(record['sorgenti_sha256'])
     files = {ASSEMBLY + '/' + name: raw for name, raw in models.items()}
@@ -68,7 +75,7 @@ def cad_artifacts():
     if drawing['rilascio_costruttivo'] is not False or drawing['unita_mm'] is not True:
         raise ValueError('Stato della tavola A24 inatteso')
     check_sources(drawing['sorgenti_sha256'])
-    for name in ('fianchi-a24.pdf', 'fianchi-a24.dxf'):
+    for name in DRAWING_FILES:
         path = DRAWING + '/' + name
         files[path] = read(path)
         if sha(files[path]) != drawing['file_sha256'][name]:
@@ -135,6 +142,9 @@ def verify_bundle(raw):
             raise ValueError('Stato di verifica del fascicolo inatteso')
         if set(names) != set(record['file']) | {'manifest.json'}:
             raise ValueError('Elenco dei file diverso dal manifesto')
+        missing = REQUIRED_FILES.difference(record['file'])
+        if missing:
+            raise ValueError('File richiesti assenti dal fascicolo: ' + ', '.join(sorted(missing)))
         for name, digest in record['file'].items():
             if sha(archive.read(name)) != digest:
                 raise ValueError('File diverso dalle impronte: ' + name)
