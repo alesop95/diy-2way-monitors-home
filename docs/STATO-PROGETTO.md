@@ -10,6 +10,7 @@ Aggiornamento del 2026-11-30. Il dossier riunisce lo stato, i report e le simula
 | Catena di riferimento, distinta e budget | [Capitolo 67](67-catena-di-riferimento-e-dipendenze-esecutive.md) |
 | Schema delle quattro vie e conversione di linea | [Capitolo 68](68-cablaggio-quattro-vie.md) |
 | Fianchi A24 e cablaggio | [Tavola dei fianchi](figure/fianchi-a24-20261130/fianchi-a24.pdf), [discesa sullo ST-120](69a-discesa-cavi-st120.md) |
+| Stato Ubuntu e backup | [Ricognizione corrente](#macchina-e-backup-verifica-del-30-novembre-2026) |
 | Uso e controllo del DSP | [Manuale CamillaDSP](61-camilladsp-manuale-tecnico.md) |
 | Montaggio e collaudo | [Procedura 70](70-realizzazione-e-verifica.md), [scheda 70a](70a-scheda-collaudo-a24.md) e [fascicolo A24](70b-fascicolo-a24.md) |
 | Pendenze e verifiche sospese | [PENDING-ACTIONS.md](PENDING-ACTIONS.md) |
@@ -19,9 +20,9 @@ Aggiornamento del 2026-11-30. Il dossier riunisce lo stato, i report e le simula
 | Provenienza delle fonti | [Pedigree e punti d'uso](90-riferimenti/fonti-progetto.md); bibliografia canonica `research-vault/fonti.json` |
 | Lezioni tecnico-didattiche | [Master didattico](../.claude/context/studio-didattico-master.md) |
 | PDF correnti | `docs/pdf/`, quattro documenti e manifesto di impronte; gli intermedi restano in `build/` |
-| Relazione complessiva locale | `report/main.pdf` |
+| Relazione complessiva locale | `docs/latex/relazione/main.pdf` e [procedura LaTeX](latex/README.md) |
 
-Il catalogo è un elenco generato, la roadmap è una vista dell'agenda e le pagine di memoria servono alla ripresa tecnica: non sono altre versioni del progetto da scegliere. `INDICE-RAGIONATO.md` è ritirato e conserva soltanto il rimando a questa pagina. I PNG di controllo e i PCM sintetici non sono documenti da conservare dopo la verifica. Le fonti originali, i risultati e le decisioni rimangono disponibili.
+Il catalogo è un elenco generato, la roadmap è una vista dell'agenda e le pagine di memoria servono alla ripresa tecnica: non sono altre versioni del progetto da scegliere. I PNG di controllo e i PCM sintetici non sono documenti da conservare dopo la verifica. Le fonti originali, i risultati e le decisioni rimangono disponibili.
 
 ## Che cosa stiamo realizzando
 
@@ -34,13 +35,50 @@ Lo stato complessivo è questo: la preparazione software ha superato i collaudi 
 | Fronte | Risultato disponibile | Limite attuale |
 |---|---|---|
 | Ubuntu Studio | Ambiente di lavoro ricostruito, programmi di progettazione e CAD collaudati, profilo CPU corretto, DSP e MIDI verificati anche dopo riavvio/accesso. | Prestazioni con la futura interfaccia e il carico reale di registrazione da qualificare. |
-| Protezione del setup | Backup finale riletto, copia esterna verificata e vecchie copie autorizzate ruotate; quattro punti locali conservati nell'ultima verifica. | È un backup a livello di file, non un'immagine avviabile. Qui si riporta la prova conservata, non una nuova verifica del disco. |
+| Protezione del setup | Quattro Full rilevati il 30 novembre. Ricalcolate con esito positivo le due impronte del Full del 19 novembre su J:. | Recupero a livello di file. Il pannello installato il 23 novembre si ricostruisce dal kit versionato. |
 | Monitor a due vie | Confronto chiusa/reflex, direttività ideale e livelli; tre assiemi nominali con frontali, incassi e rinforzo, nativi/STEP/DXF e distinte. | Giochi di lavorazione, fissaggi, ingombri reali, giunzioni, appoggi e risposta acustica restano da approvare sul prototipo. |
 | DSP sul PC | CamillaDSP 4.1.3 persistente e banco virtuale verificati; filtri, volume, mute, separazione delle vie e ripartenza controllata. | Il servizio è intenzionalmente in attesa silenziata senza profilo finale; il banco non è il crossover calibrato dei diffusori. |
 | Ascolto autonomo e controllo comune | Pannello Mix/Ascolto, WebSocket reale, volume/mute, osservazione ALSA/clock, grafo PC PipeWire e sorveglianza sviluppati; prova audio su file a 44,1/48 kHz e browser desktop/mobile. | Pannello installato e attivo in laboratorio; avvio automatico ancora disabilitato. Identità, jack, clock e percorso fisico PC/Pi restano da qualificare. |
 | Amplificatori posseduti | Schede Marshall MG15, Fender Frontman 65R ed EKO basso da 30 W, manuali e studio precedente acquisiti. | Nessuna caratterizzazione completa degli esemplari o diagnosi del guasto EKO eseguita. |
 
 Le prove sulla macchina sono descritte in [collaudo dopo riavvio](10-ambiente/collaudo-dopo-riavvio-2026-11.md), [servizio DSP](10-ambiente/camilladsp-servizio-utente.md), [MIDI](10-ambiente/fluidsynth-diagnosi-e-collaudo.md) e [backup finale](10-ambiente/backup-finale-setup-2026-11.md). Non occorre ripetere installazioni, riavvio o backup per poter continuare il progetto teorico.
+
+## Macchina e backup, verifica del 30 novembre 2026
+
+### Stato letto su Ubuntu Studio
+
+Ubuntu 26.04.1 LTS, kernel 7.0.0-43-generic, in funzione da circa undici giorni al momento della verifica SSH. La radice aveva 49 GiB liberi e /home 264 GiB. Sono due partizioni dello stesso SSD NVMe. La RAM disponibile era circa 13 GiB. Questi dati descrivono il momento della lettura.
+
+| Area | Esito verificato | Uso pratico |
+|---|---|---|
+| CPU e audio di base | Il servizio CPU è abilitato e ha terminato regolarmente con codice 0. PipeWire, WirePlumber e FluidSynth erano attivi. | Usare la postazione per studio, simulazione, MIDI e preparazione di sessioni. Il carico della DAW e la latenza di registrazione vanno misurati con l’interfaccia scelta. |
+| CAD e software Windows | Launcher FreeCAD 1.1.4 eseguibile e pacchetti Wine 10.0, incluso i386, presenti. Apertura e salvataggio CAD già collaudati. | Aprire i modelli A24 e continuare a lavorare con il corredo già installato. Vincoli di licenza e import dei GLL sono nella documentazione dei programmi. |
+| DSP e pannello | Entrambe le unità attive, con zero riavvii contati. Motore abilitato al login, pannello ancora disabilitato al login. API in laboratorio, Inactive, mute attivo e livello -60 dB. | Aprire il pannello per il banco virtuale. Per l’avvio futuro al login è disponibile il comando manuale del [manuale CamillaDSP](61-camilladsp-manuale-tecnico.md). Jack, clock e autonomia del Pi richiedono la qualifica fisica. |
+
+### Che cosa si può recuperare
+
+Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux/userguide/file_backup.html) descrive il recupero di file e directory inclusi. Per riportare in servizio un SSD vuoto occorrono un sistema installabile e una procedura di ricostruzione, oppure un’immagine di volume predisposta a parte. [Ripristino di volume Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_volume.html)
+
+| Copia o risorsa | Riscontro | Copertura |
+|---|---|---|
+| Deposito Veeam su Ubuntu | Quattro Full del 17 e 21 settembre e del 18 e 19 novembre. Ognuno risulta completato e con Is corrupt false nell’elenco attuale. Limite quattro, avvio automatico e health check disabilitati. | Recupero locale di un file o di una configurazione precedente se il disco è leggibile. |
+| Full esterno su J: | Coppia del 19 novembre riletta oggi per intero. Archivio da 20 995 842 048 byte e descrittore da 35 790 byte, con SHA-256 corrispondenti alla ricevuta. | Recupero dei file inclusi anche in caso di guasto dell’SSD interno. Il punto locale è stato montato il 19 novembre e verificato con otto file del setup e 82 voci CAD. Il montaggio diretto della copia esterna resta da provare. |
+| Sorgenti Git | Codice, configurazioni, CAD e kit di controllo. | Reinstallazione del pannello del 23 novembre e rigenerazione A24. |
+
+### Come procedere
+
+- **Per usare la macchina oggi.** Lavora su CAD, preparazione delle sessioni e banco DSP con i programmi già disponibili. Il pannello si consulta su Ubuntu all’indirizzo http://127.0.0.1:12342. Se lo vuoi a ogni login, abilita manualmente diy-listening-control.service come indicato nel manuale e controlla che il pannello apra ancora silenziato al successivo accesso.
+- **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la [procedura già provata](10-ambiente/veeam-agent-linux.md). Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_file.html)
+- **Per ripartire dopo un guasto dell’SSD.** Prepara Ubuntu Studio e Veeam su un disco di prova o in una VM. Rendi leggibile la copia esterna, ripristina i file in una destinazione separata e ricostruisci pacchetti e unità seguendo la [scheda di reinstallazione](10-ambiente/scheda-reinstallazione.md). Riapplica il [kit di controllo](../config/controllo-ascolto/README.md) e verifica accesso, apertura CAD, MIDI e API DSP in stato silenziato. Un ripristino completo avviato e il tempo necessario restano da misurare.
+- **Per avere un punto che includa il pannello installato.** Programma un nuovo Full dopo aver deciso quali punti locali conservare. Il limite è già raggiunto. Conserva la copia esterna del 19 novembre finché quella nuova non abbia esito Success, sia stata riletta a campione e le due impronte coincidano fuori macchina. Lo spazio libero osservato permette di valutare la corsa. Per i dati privati della postazione verifica a parte cosa salvare e su quale supporto.
+
+Dalla postazione Windows il controllo da ricevuta si ripete indicando il file accanto a VBK e VBM. Con SHA-256 si legge tutto l’archivio. Per una verifica rapida delle sole dimensioni si può omettere l’ultimo argomento.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+$ricevuta = Read-Host "Percorso completo di verifica-copia.json"
+python tools/check-pending-actions.py --ricevuta-backup "$ricevuta" --sha256
+```
 
 ## Report dettagliati: come ricostruire il lavoro
 
@@ -158,7 +196,7 @@ La documentazione e il codice canonici sono nel repository Windows. Ubuntu conti
 
 I risultati correnti sono in `build/studio-crossover-20261120-v2/`, `build/sistema-autonomo-20261120-v5/` e `build/collaudo-profili-autonomi-20261120-finale-v5/`. I rapporti leggibili sono copiati nei due topic del vault. I tentativi precedenti, anche falliti, sono nel ZIP `_notes/archivio-prove/20261120/prove-superate.zip`, con 340 file e manifesto dei percorsi originali. La rimozione dei soli espansi ha ridotto di circa 190 MiB lordi le copie, conservando la prova delle correzioni.
 
-La mappa registra 230 riferimenti, con 66 schede curate e 164 riferimenti storici ancora da riconciliare. La guida Dayton EMM-6 è stata recuperata e verificata per calibrazione e alimentazione. Il file individuale si acquisirà al collaudo. Linkwitz Lab e OpenCV sono prioritari per indicazione dell'utente. Sette lezioni per il template sono disponibili e ancora da recepire; il percorso didattico comprende tredici approfondimenti. Non sono stati importati contenuti aziendali; rimane PA-042 per la valutazione manuale dei vecchi identificatori nelle revisioni Git precedenti.
+La mappa registra 233 riferimenti, con 69 schede curate e 164 riferimenti storici ancora da riconciliare. La guida Dayton EMM-6 è stata recuperata e verificata per calibrazione e alimentazione. Il file individuale si acquisirà al collaudo. Linkwitz Lab e OpenCV sono prioritari per indicazione dell'utente. Sette lezioni per il template sono disponibili e ancora da recepire; il percorso didattico comprende tredici approfondimenti. Non sono stati importati contenuti aziendali; rimane PA-042 per la valutazione manuale dei vecchi identificatori nelle revisioni Git precedenti.
 
 ## Sviluppo e attività residue
 

@@ -18,6 +18,8 @@ def records():
     paths = subprocess.check_output(['git','ls-files','--cached','--others','--exclude-standard','-z'],cwd=ROOT).decode('utf-8').split('\0')
     result = []
     for path in sorted(set(paths)):
+        if not path or not (ROOT / path).is_file():
+            continue
         suffix = Path(path).suffix.lower()
         for prefix, group in GROUPS:
             if path.startswith(prefix) and (suffix == '.md' or

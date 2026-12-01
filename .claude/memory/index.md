@@ -1,5 +1,23 @@
 # Snapshot di sincronizzazione
 
+## Chiusura e parità dei client, MS-334
+
+Il 1 dicembre il commit di allineamento 49b41bf ha aggiornato i due script di chiusura. Il controllo di parità è passato nel tentativo dell’utente. Il perimetro di 46 file è stato verificato sul nuovo HEAD, con i tre percorsi del template già riservati.
+
+## Riordino documenti e timeline, MS-333
+
+Il commit di allineamento b860d48 ha reso obsoleto il perimetro preparato su 850b5cc. I 18 file MS-332 erano ancora locali. Il perimetro nuovo li include insieme alle correzioni documentali verificate. I tre file della consegna separata restano sotto il marcatore esistente.
+
+La relazione complessiva ora vive in docs/latex/relazione. Compilata in 17 pagine con pdfLaTeX e Biber, con la precedente dipendenza dallo stile personale rimossa. I capitoli pubblicati recuperano il preambolo precedente e il recap WordCraft conserva lo stile personale. In harmony-book, il preambolo editoriale risale a e0fca8c. Nessuna scrittura su quel repository.
+
+Timeline aggiornata con le intestazioni datate del registro e controllo in chiusura. Il piano DSP eseguito è in docs/piani. L’ingresso alla documentazione è docs/README.md, con stato, percorso tecnico, timeline e relazioni. Le due cartelle vuote della suite tipografica sono state rimosse.
+
+## Stato Ubuntu e backuppabilità, MS-332
+
+MS-331 chiusa in 850b5cc. Il 30 novembre Ubuntu risponde via SSH: 49 GiB liberi sulla radice e 264 su home, CPU riuscita, PipeWire, FluidSynth e DSP attivi. L’API del pannello di laboratorio legge Inactive, mute attivo e -60 dB. Il pannello resta disabled al login.
+
+Quattro Full locali, stesso SSD, copia esterna del 19 novembre su J: riletta integralmente dal controllo della ricevuta. Il Full precede il pannello del 23 novembre. Il kit del pannello è ricostruibile dal repository. Report e sequenza per il recupero in docs/STATO-PROGETTO.md. Un nuovo Full richiede scelta di conservazione. La ripartenza da disco sostitutivo resta da provare.
+
 ## Fascicolo nominale A24, MS-331
 
 MS-330 chiusa in 6482943. Il fascicolo in build/fascicolo-a24.zip contiene 31 file controllati con SHA-256. Comprende FreeCAD e STEP L/R, tavola e DXF, distinta dei pannelli e piastre, mappa delle quattro vie, report e scheda di collaudo. Ricostruzione identica da 64 file sorgente, senza intermedi di build.

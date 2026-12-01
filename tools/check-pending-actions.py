@@ -12,6 +12,7 @@ Non cancella e non modifica nulla: e' uno strumento di sola lettura e di segnala
 Uso:
     python tools/check-pending-actions.py              stato delle azioni differite
     python tools/check-pending-actions.py --confronta  confronta le due copie del corredo
+    python tools/check-pending-actions.py --ricevuta-backup PERCORSO --sha256
 """
 
 from __future__ import annotations
@@ -19,6 +20,8 @@ from __future__ import annotations
 import argparse
 import json
 import hashlib
+import os
+import re
 import sys
 from pathlib import Path
 
@@ -41,6 +44,52 @@ BACKUP_HOME_CANDIDATI = [
     Path(r"E:\_backup-ubuntu-studio") / BACKUP_HOME_NOME,
 ]
 BACKUP_HOME_BYTE = 4_662_927_360
+
+
+def verifica_copia_veeam(ricevuta: Path, *, impronte: bool = False) -> list[str]:
+    """Verifica i due file accanto alla ricevuta, senza aprire Veeam."""
+    righe = json.loads(ricevuta.read_text(encoding='utf-8-sig'))
+    if not isinstance(righe, list) or len(righe) != 2 or not all(isinstance(r, dict) for r in righe):
+        raise ValueError('La ricevuta deve contenere un archivio e un descrittore')
+
+    cartella = ricevuta.absolute().parent.resolve()
+    file_attesi = {}
+    for riga in righe:
+        nome = riga.get('file')
+        if not isinstance(nome, str) or not nome or nome != nome.strip() or any(c in nome for c in '/\\:\0'):
+            raise ValueError('Nome di file non valido nella ricevuta')
+        percorso = cartella / nome
+        if percorso.resolve().parent != cartella:
+            raise ValueError('Nome di file fuori cartella nella ricevuta')
+        dimensione, impronta = riga.get('byte'), riga.get('sha256')
+        if type(dimensione) is not int or dimensione <= 0:
+            raise ValueError('Dimensione non valida nella ricevuta: ' + nome)
+        if not isinstance(impronta, str) or not re.fullmatch('[a-fA-F0-9]{64}', impronta):
+            raise ValueError('SHA-256 non valido nella ricevuta: ' + nome)
+        file_attesi[percorso] = (dimensione, impronta.lower())
+    if sorted(p.suffix.lower() for p in file_attesi) != ['.vbk', '.vbm']:
+        raise ValueError('La ricevuta deve contenere un archivio e un descrittore')
+
+    for percorso, (dimensione, impronta) in file_attesi.items():
+        if not percorso.is_file():
+            raise ValueError('File assente: ' + percorso.name)
+        stato = percorso.stat()
+        if stato.st_size != dimensione:
+            raise ValueError('Dimensione diversa dalla ricevuta: ' + percorso.name)
+        if impronte:
+            def stesso_file(attuale):
+                return (os.path.samestat(stato, attuale) and attuale.st_size == stato.st_size
+                        and attuale.st_mtime_ns == stato.st_mtime_ns)
+
+            with percorso.open('rb') as handle:
+                if not stesso_file(os.fstat(handle.fileno())):
+                    raise ValueError('File cambiato prima della lettura: ' + percorso.name)
+                ottenuta = hashlib.file_digest(handle, 'sha256').hexdigest()
+                if not stesso_file(percorso.stat()):
+                    raise ValueError('File cambiato durante la lettura: ' + percorso.name)
+            if ottenuta != impronta:
+                raise ValueError('SHA-256 diverso dalla ricevuta: ' + percorso.name)
+    return [p.name for p in file_attesi]
 
 
 def trova_backup_home() -> Path | None:
@@ -341,19 +390,8 @@ def controlla_pa010_pa011() -> None:
     dest_presente = Path("J:/").exists()
     riga("ok" if dest_presente else "  ",
          "destinazione J: collegata, scelta il 2026-09-15 come copia di cautela")
-    if not dest_presente:
-        print("  IN ATTESA DEL DISCO: J: non e' collegato, quindi il backup non si")
-        print("  puo' scrivere dove e' stato deciso. Ricollegarlo e rilanciare.")
-    archivio = Path("J:/backup-macchine/alessio-ubuntustudio/"
-                    "2026-11-18/backup-file-sistema_2026-11-18T121315.vbk")
-    descrittore = archivio.with_name("backup-file-sistema.vbm")
-    copia_presente = (dest_presente and archivio.is_file() and descrittore.is_file()
-                     and archivio.stat().st_size == 19909320704
-                     and descrittore.stat().st_size == 27362)
-    riga("ok" if copia_presente else "  ",
-         "copia esterna corrente del 2026-11-18 presente con descrittore e dimensioni attese")
-    print("  Vecchie copie esterne sostituite dopo verifica SHA-256, MS-241.")
-    print("  Questo controllo misura la presenza, non ricalcola le impronte.")
+    print("  Copia esterna corrente e ricevuta: docs/10-ambiente/backup-finale-setup-2026-11.md.")
+    print("  Usare --ricevuta-backup con il percorso scelto. Con --sha256 si leggono entrambi i file.")
     print("  COMPIUTA il 2026-09-17. Prodotto scelto: Veeam Agent for Linux,")
     print("  variante senza modulo del kernel, a livello di file, perche' su")
     print("  partizioni semplici il livello di volume non e' disponibile:")
@@ -413,17 +451,7 @@ def controlla_voci_recenti() -> None:
     riga("ok", "decisione presa: copia piena indipendente, non incrementale, MS-149")
     riga("ok", "secondo punto prodotto: 18214821888 byte, esito Success, tipo Full")
     riga("ok", "rilettura eseguita: tredici impronte e quattro conteggi coincidenti")
-    dest_presente = Path("J:/").exists()
-    riga("ok" if dest_presente else "  ",
-         "destinazione J: collegata, necessaria per rileggere la copia esterna")
-    archivio2 = Path("J:/backup-macchine/alessio-ubuntustudio/"
-                     "2026-11-18/backup-file-sistema_2026-11-18T121315.vbk")
-    descrittore2 = archivio2.with_name("backup-file-sistema.vbm")
-    copia2_presente = (dest_presente and archivio2.is_file() and descrittore2.is_file()
-                      and archivio2.stat().st_size == 19909320704
-                      and descrittore2.stat().st_size == 27362)
-    riga("ok" if copia2_presente else "  ",
-         "copia esterna corrente presente; punti di settembre conservati nel deposito Ubuntu")
+    print("  Per la copia esterna corrente vale la verifica della ricevuta di PA-011.")
     print("  COMPIUTA il 2026-09-21. Restano dichiarate le tre cose gia' rinviate da")
     print("  PA-011: la destinazione J: e' provvisoria in attesa del NAS, la cifratura")
     print("  va ripresa quando la destinazione sara' definitiva, e un backup a livello")
@@ -579,9 +607,25 @@ def controlla_voci_recenti() -> None:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--confronta", action="store_true",
-                    help="confronta per impronta le due copie del corredo software")
+    azione = ap.add_mutually_exclusive_group()
+    azione.add_argument("--confronta", action="store_true",
+                        help="confronta per impronta le due copie del corredo software")
+    azione.add_argument("--ricevuta-backup", type=Path,
+                        help="verifica archivio Veeam e descrittore elencati nella ricevuta")
+    ap.add_argument("--sha256", action="store_true", help="legge integralmente i file della ricevuta")
     args = ap.parse_args()
+
+    if args.sha256 and args.ricevuta_backup is None:
+        ap.error('--sha256 richiede --ricevuta-backup')
+    if args.ricevuta_backup is not None:
+        try:
+            file_verificati = verifica_copia_veeam(args.ricevuta_backup, impronte=args.sha256)
+        except (OSError, ValueError) as exc:
+            print('Verifica della copia Veeam fallita: ' + str(exc), file=sys.stderr)
+            return 1
+        verifica = 'dimensioni e SHA-256' if args.sha256 else 'dimensioni'
+        print(f'Copia Veeam verificata per {verifica}: {", ".join(file_verificati)}.')
+        return 0
 
     if args.confronta:
         return confronta()

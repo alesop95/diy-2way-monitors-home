@@ -87,7 +87,7 @@ _notes/
 # Report LaTeX dei monitor (ADR-029): resta fuori dal versionamento finche' non e' completo,
 # per decisione dell'utente del 2026-10-01 (ADR-032). Vive sotto E:\ ed e' quindi nella copia
 # giornaliera di sync-dev; quando sara' completo si toglie questa riga e si versiona.
-/report/
+/docs/latex/relazione/
 
 # Paper scaricati dall'utente con i suoi accessi istituzionali (AES, IEEE, ASA) o open access
 # (ADR-034, 2026-10-02): i PDF restano locali, perche' molti sono sotto diritti dell'editore e il

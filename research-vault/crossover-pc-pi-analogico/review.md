@@ -26,4 +26,4 @@ La lettura della review AES è parziale; i lavori citati al suo interno rimangon
 
 ## Dove proseguire
 
-[Manuale operativo](../../docs/61-camilladsp-manuale-tecnico.md), [dossier ingegneristico](../../docs/62-confronto-crossover-e-verifica-matematica.md), [indice della documentazione](../../docs/INDICE-RAGIONATO.md) e [scheda prioritaria Linkwitz Lab](../web/linkwitzlab-active-filters.md) sono i punti d'ingresso. La bibliografia tecnica e gli URL di questa review restano nel registro del topic; l'aggiornamento del .bib segue i controlli canonici del progetto.
+[Manuale operativo](../../docs/61-camilladsp-manuale-tecnico.md), [dossier ingegneristico](../../docs/62-confronto-crossover-e-verifica-matematica.md), [stato del progetto](../../docs/STATO-PROGETTO.md) e [scheda prioritaria Linkwitz Lab](../web/linkwitzlab-active-filters.md) sono i punti d'ingresso. La bibliografia tecnica e gli URL di questa review restano nel registro del topic; l'aggiornamento del .bib segue i controlli canonici del progetto.

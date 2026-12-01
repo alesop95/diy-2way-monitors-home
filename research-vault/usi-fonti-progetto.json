@@ -2,7 +2,7 @@
   "schema": "fonti-usi-audio-1",
   "data": "2026-11-20",
   "perimetro": {
-    "file": 160,
+    "file": 159,
     "radici": [
       "docs",
       ".claude/context",
@@ -1008,7 +1008,7 @@
           "file": "docs/57-dsp-persistente.md",
           "riga": 30,
           "sezione": "Implementazione e fonti",
-          "contesto": "Il piano è in [58-piano-dsp-persistente.md](58-piano-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/v4"
+          "contesto": "Il piano è in [piano del 19 novembre](piani/2026-11-19-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/"
         },
         {
           "file": "docs/90-riferimenti/fonti.md",
@@ -2272,6 +2272,34 @@
       }
     },
     {
+      "id": "SRC-750CD33C2E011BDE",
+      "url": "https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_volume.html",
+      "aliases": [],
+      "titolo": "Volume-Level Restore",
+      "ente": "Veeam",
+      "tipo": "manuale_produttore",
+      "versione": "Veeam Agent for Linux 13, consultata il 2026-11-30",
+      "spiegazione": "Prerequisito del backup a livello di volume per recuperare un volume completo.",
+      "usi_progettuali": "MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-11-30",
+        "nota": "Guida del produttore. Comandi dell’installazione locale riletti con Veeam 6.3."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Prerequisito del backup a livello di volume per recuperare un volume completo."
+      },
+      "usi": [
+        {
+          "file": "docs/STATO-PROGETTO.md",
+          "riga": 60,
+          "sezione": "Che cosa si può recuperare",
+          "contesto": "Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux"
+        }
+      ]
+    },
+    {
       "id": "SRC-7575484C9D5F58C7",
       "url": "https://www.kirstein.de/Studiomoebel/Stagecaptain-ST-120-Studiotisch.html",
       "aliases": [],
@@ -2326,7 +2354,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 652,
+          "riga": 653,
           "sezione": "PA-025 - Scaricare i PDF delle fonti selezionate per la tesi",
           "contesto": "Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato "
         },
@@ -3424,6 +3452,34 @@
       }
     },
     {
+      "id": "SRC-ADFF2EBF07AC0863",
+      "url": "https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_file.html",
+      "aliases": [],
+      "titolo": "File-Level Restore",
+      "ente": "Veeam",
+      "tipo": "manuale_produttore",
+      "versione": "Veeam Agent for Linux 13, consultata il 2026-11-30",
+      "spiegazione": "Montaggio del punto e recupero di file in una destinazione separata.",
+      "usi_progettuali": "MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-11-30",
+        "nota": "Guida del produttore. Comandi dell’installazione locale riletti con Veeam 6.3."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Montaggio del punto e recupero di file in una destinazione separata."
+      },
+      "usi": [
+        {
+          "file": "docs/STATO-PROGETTO.md",
+          "riga": 71,
+          "sezione": "Come procedere",
+          "contesto": "- **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la [procedura già provata](10-ambiente/veeam-agent-linux.md). Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restor"
+        }
+      ]
+    },
+    {
       "id": "SRC-AES-CROSSOVER-REVIEW-2023",
       "url": "https://www.aes.org/publications/elibrary-page/22230.pdf",
       "aliases": [
@@ -4181,7 +4237,7 @@
           "file": "docs/57-dsp-persistente.md",
           "riga": 30,
           "sezione": "Implementazione e fonti",
-          "contesto": "Il piano è in [58-piano-dsp-persistente.md](58-piano-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/v4"
+          "contesto": "Il piano è in [piano del 19 novembre](piani/2026-11-19-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/"
         },
         {
           "file": "docs/61-camilladsp-manuale-tecnico.md",
@@ -4343,7 +4399,7 @@
           "file": "docs/57-dsp-persistente.md",
           "riga": 30,
           "sezione": "Implementazione e fonti",
-          "contesto": "Il piano è in [58-piano-dsp-persistente.md](58-piano-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/v4"
+          "contesto": "Il piano è in [piano del 19 novembre](piani/2026-11-19-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/"
         },
         {
           "file": "docs/61-camilladsp-manuale-tecnico.md",
@@ -5323,6 +5379,34 @@
         "stato": "da_riconciliare",
         "copertura": "Consultare i microstep e la scheda della fonte per le eventuali letture precedenti."
       }
+    },
+    {
+      "id": "SRC-F89A383016D35EAF",
+      "url": "https://helpcenter.veeam.com/docs/agentforlinux/userguide/file_backup.html",
+      "aliases": [],
+      "titolo": "File-Level Backup",
+      "ente": "Veeam",
+      "tipo": "manuale_produttore",
+      "versione": "Veeam Agent for Linux 13, consultata il 2026-11-30",
+      "spiegazione": "Perimetro dei file, directory incluse ed esclusioni.",
+      "usi_progettuali": "MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-11-30",
+        "nota": "Guida del produttore. Comandi dell’installazione locale riletti con Veeam 6.3."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Perimetro dei file, directory incluse ed esclusioni."
+      },
+      "usi": [
+        {
+          "file": "docs/STATO-PROGETTO.md",
+          "riga": 60,
+          "sezione": "Che cosa si può recuperare",
+          "contesto": "Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux"
+        }
+      ]
     },
     {
       "id": "SRC-F8AF1EB59952D5FE",

@@ -27,6 +27,10 @@ MS-328 consolida il percorso dal preventivo alla taratura nei capitoli 70 e 70a.
 
 MS-331 raccoglie la revisione corrente nel fascicolo A24 del capitolo 70b. Il collaudo della consegna è riproducibile dai file versionati e la guida Dayton è verificata. Per CAD e acustica restano i passi sugli esemplari.
 
+MS-332 verifica via SSH servizi e quattro Full. Il Full esterno del 19 novembre corrisponde alla ricevuta per SHA-256. Per includere il pannello installato il 23 novembre serve un nuovo punto da pianificare, oppure la reinstallazione dal kit versionato al ripristino.
+
+MS-333 aggiorna la timeline attraverso il registro operativo e riordina l’accesso ai documenti e alle relazioni. La chiusura della verifica Ubuntu e della riorganizzazione usa come base il commit di allineamento b860d48.
+
 ## Priorità e dipendenze
 
 PENDING-ACTIONS è il solo registro corrente e roadmap-items.yml fornisce i dati della vista generata. I blocchi software sviluppati non vanno riaperti come lavoro mancante a ogni ripresa. Restano scelte esecutive e di spesa, fonti e attività nei progetti competenti. Le voci interamente fisiche sono sospese per ADR-055; nessuna scadenza o richiesta automatica di misure.

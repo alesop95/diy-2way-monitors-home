@@ -4,7 +4,7 @@
 
 Radice di questa postazione: `E:\diy-2way-monitors-home`. Ogni percorso relativo delle tabelle va aggiunto a questa radice. Il [CSV completo](../../data/catalogo-documentazione.csv) include anche il percorso assoluto Windows. L’elenco censisce i file pubblicabili presenti, compresi quelli ancora da aggiungere manualmente a git; esclude template, binari, appunti privati e fonti della biblioteca esterna.
 
-210 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
+208 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
 
 Per le prove binarie correnti, i manuali privati, i modelli CAD e gli archivi dei tentativi precedenti consultare la [mappa degli artefatti](artefatti-e-prove.md). Per fonti e punti d’uso consultare la [mappa del pedigree](fonti-progetto.md).
 
@@ -51,7 +51,6 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [docs/55-proposta-sistema-home-recording.md](../../docs/55-proposta-sistema-home-recording.md) |
 | [docs/56-collaudo-dsp-offline.md](../../docs/56-collaudo-dsp-offline.md) |
 | [docs/57-dsp-persistente.md](../../docs/57-dsp-persistente.md) |
-| [docs/58-piano-dsp-persistente.md](../../docs/58-piano-dsp-persistente.md) |
 | [docs/59-studio-ingombri-cabinet.md](../../docs/59-studio-ingombri-cabinet.md) |
 | [docs/60-simulazione-finale-akabak.md](../../docs/60-simulazione-finale-akabak.md) |
 | [docs/61-camilladsp-manuale-tecnico.md](../../docs/61-camilladsp-manuale-tecnico.md) |
@@ -87,7 +86,6 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [docs/90-riferimenti/pulizia-ssd-esterno.md](../../docs/90-riferimenti/pulizia-ssd-esterno.md) |
 | [docs/90-riferimenti/timeline-akabak-vacs.md](../../docs/90-riferimenti/timeline-akabak-vacs.md) |
 | [docs/90-riferimenti/tracciabilita-microstep.md](../../docs/90-riferimenti/tracciabilita-microstep.md) |
-| [docs/INDICE-RAGIONATO.md](../../docs/INDICE-RAGIONATO.md) |
 | [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md) |
 | [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md) |
 | [docs/README.md](../../docs/README.md) |
@@ -98,10 +96,10 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [docs/latex/README.md](../../docs/latex/README.md) |
 | [docs/latex/crossover-pc-pi-analogico.tex](../../docs/latex/crossover-pc-pi-analogico.tex) |
 | [docs/latex/intrawelt-header.tex](../../docs/latex/intrawelt-header.tex) |
-| [docs/latex/personale-header.tex](../../docs/latex/personale-header.tex) |
 | [docs/latex/reflex-direttivita-cabinet.tex](../../docs/latex/reflex-direttivita-cabinet.tex) |
 | [docs/latex/sistema-autonomo-driver-e-collaudo.tex](../../docs/latex/sistema-autonomo-driver-e-collaudo.tex) |
 | [docs/piani/2026-11-19-cabinet-parametrici.md](../../docs/piani/2026-11-19-cabinet-parametrici.md) |
+| [docs/piani/2026-11-19-dsp-persistente.md](../../docs/piani/2026-11-19-dsp-persistente.md) |
 | [docs/piani/2026-11-20-ascolto-autonomo-e-relazione.md](../../docs/piani/2026-11-20-ascolto-autonomo-e-relazione.md) |
 | [docs/piani/2026-11-20-fonti-lezioni-e-riordino.md](../../docs/piani/2026-11-20-fonti-lezioni-e-riordino.md) |
 | [docs/piani/2026-11-23-controllo-ascolto.md](../../docs/piani/2026-11-23-controllo-ascolto.md) |

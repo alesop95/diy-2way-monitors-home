@@ -142,7 +142,7 @@ Si sviluppano entrambe le modalità, PC per la DAW e Raspberry Pi per CD/riprodu
 
 La differenza energetica richiede misure. Per un delta di potenza ipotetico DeltaP, l'energia annua è DeltaP*t/1000 kWh: 5 W o 15 W per 8 ore al giorno significano 14,6 o 43,8 kWh/anno. Sono scenari, non consumi di PC o Pi misurati. La spesa totale include elettronica aggiuntiva, integrazione, esercizio e manutenzione: non è dimostrato che la piattaforma con meno watt nominali sia la più economica per tutti gli usi.
 
-Rimandi: [manuale tecnico](61-camilladsp-manuale-tecnico.md), [guida quotidiana](10-ambiente/camilladsp-uso-quotidiano.md), [brief](../research-vault/crossover-pc-pi-analogico/brief.md), [review e limiti](../research-vault/crossover-pc-pi-analogico/review.md), [Linkwitz Lab prioritario](../research-vault/web/linkwitzlab-active-filters.md), [indice generale](INDICE-RAGIONATO.md).
+Rimandi: [manuale tecnico](61-camilladsp-manuale-tecnico.md), [guida quotidiana](10-ambiente/camilladsp-uso-quotidiano.md), [brief](../research-vault/crossover-pc-pi-analogico/brief.md), [review e limiti](../research-vault/crossover-pc-pi-analogico/review.md), [Linkwitz Lab prioritario](../research-vault/web/linkwitzlab-active-filters.md), [stato del progetto](STATO-PROGETTO.md).
 
 [^1]: Infinite Impulse Response: filtro ricorsivo la cui risposta all'impulso può proseguire indefinitamente, pur decadendo se stabile.
 [^2]: Linear Time-Invariant: sistema lineare e invariabile nel tempo. Consente sovrapposizione e descrizione con una funzione di trasferimento fissa.

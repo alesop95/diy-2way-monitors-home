@@ -1581,3 +1581,33 @@ MS-330 pubblicata in 6482943. Fascicolo A24 con 31 file, generato anche da una c
 Guida EMM-6 verificata per il file di calibrazione individuale. Il file dello strumento va rilevato al collaudo. L’OCR del perimetro concluso in MS-231 risulta chiuso in roadmap. Esiti fisici ancora da acquisire quando si riaprono le attività di ADR-055.
 
 File toccati: generatore e test del fascicolo, scheda e procedura di collaudo, PDF e manifesto, catalogo e mappa delle fonti, stato, pendenze, roadmap, registro operativo, memoria e ripresa.
+
+## 2026-11-30 - Stato Ubuntu e verifica della copia esterna, MS-332
+
+**Template:** nessuna.
+
+MS-331 chiusa in 850b5cc. Ricognizione SSH in sola lettura con Ubuntu 26.04.1, CPU riuscita e servizi audio attivi. Pannello di laboratorio raggiungibile, silenziato e disabilitato al login. Veeam elenca quattro Full conclusi sullo stesso SSD. La copia esterna del 19 novembre coincide per entrambe le impronte SHA-256.
+
+Il Full precede l’installazione del pannello del 23 novembre. Il kit versionato consente di riapplicarlo. Il report in stile personale spiega uso attuale, recupero di file e ricostruzione dopo guasto. Il controllo locale accetta la ricevuta, con prova negativa a pari dimensione.
+
+File toccati: report, pendenze, fonti, controllo backup e suite, roadmap, registro operativo, schede di contesto, memoria e ripresa.
+
+## 2026-11-30 - Cronologia, LaTeX e perimetro di chiusura, MS-333
+
+**Template:** nessuna.
+
+Dopo il commit b860d48 di solo allineamento, il vecchio perimetro era ancora ancorato a 850b5cc. Verificati i 18 file della milestone MS-332 e il marcatore dei tre file riservati. Le due cartelle prive di contenuto appartenevano al test tipografico e sono state eliminate per nome.
+
+Timeline rigenerata con intestazioni datate e controllo di freschezza. Indice di solo rinvio rimosso dopo l’aggiornamento dei collegamenti. Il piano DSP eseguito è ora sotto docs/piani. Il censimento delle copie identiche nei 306 file censiti di docs, data, config e tools ha trovato soltanto la coppia di fixture intenzionalmente uguali del test della somma.
+
+Corretta l’estensione dello stile personale a LaTeX, ADR-062. Tre capitoli con il preambolo precedente. Relazione complessiva locale spostata sotto docs/latex dopo confronto delle impronte, ricompilata in 17 pagine con pdfLaTeX e Biber. Harmony-book esaminato in sola lettura e preambolo editoriale coerente con e0fca8c.
+
+File toccati: guida e indice, relazioni LaTeX e PDF, timeline e controllo, piano DSP, catalogo e fonti, stato, memoria e ripresa.
+
+## 2026-12-01 - Ricevuta della parità client e ripresa della chiusura, MS-334
+
+Commit: 49b41bf. La passata dal template f443644 ha aggiornato i due script di chiusura. Entrambi eseguono ora codex-parita.py --check per il progetto, con le prove aggiuntive riservate al bundle del template. Il tentativo di chiusura ha superato la parità e si è fermato perché il commit era più recente dell’ultima voce datata di memoria.
+
+Il confronto fra b860d48 e 49b41bf non ha percorsi in comune con i 46 file della milestone. Perimetro riallineato al nuovo HEAD dopo il confronto. Lo stage è vuoto e il marcatore conserva le due skill GRC e CLAUDE.md per la consegna precedente.
+
+File toccati: tools/chiudi-sessione.ps1 e tools/chiudi-sessione.sh nel commit di allineamento. Ricevuta nelle schede di contesto, memoria, registro operativo, timeline e ripresa.

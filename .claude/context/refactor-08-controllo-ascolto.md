@@ -40,3 +40,9 @@ La qualifica ARM/USB, i jack, il vero clock S/PDIF, le cuffie, il carico DAW e l
 ## Rilettura e riproduzione
 
 Il [piano](../../docs/piani/2026-11-23-controllo-ascolto.md) elenca i passi e i controlli; [README della consegna](../../config/controllo-ascolto/README.md) separa prove eseguite e installazione manuale. Il kit è prodotto da consegna_controllo.py, non spedito o attivato automaticamente. Le fonti del protocollo, del parser, ALSA e PipeWire sono nel pedigree con copertura mirata e punti d'uso, senza dichiarare letto l'intero repository upstream.
+
+## Dal Full alla versione del pannello, MS-332
+
+La data del Full e quella del rilascio stabiliscono come ricostruire il pannello. La copia esterna coincide con le impronte del 19 novembre. Nel ripristino dei file si parte da quel punto e si riapplica il kit installato il 23 novembre, verificando poi che l’API risponda in attesa silenziata.
+
+Il controllo prima cercava un archivio già ruotato. Ora la ricevuta indica i due file e i loro byte attesi. La prova cambia l’archivio mantenendo la stessa dimensione. La lettura rapida passa e la lettura con SHA-256 rileva la modifica.

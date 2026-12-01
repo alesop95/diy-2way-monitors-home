@@ -10,6 +10,12 @@ last-verified-commit: 0d95d2efec703c8605e398eca9de6403b941f441
 
 # Stack del progetto
 
+Dal commit 49b41bf gli script di chiusura PowerShell e Bash eseguono codex-parita.py --check, cercandolo anche sotto .claude/templates/tools. Le verifiche estese della matrice valgono per la chiusura del template.
+
+MS-333 usa tools/aggiorna-timeline.py per leggere le voci datate, riusando il generatore storico. La relazione complessiva è locale in docs/latex/relazione, con pdfLaTeX e Biber. I capitoli tematici usano il preambolo precedente a MS-329.
+
+MS-332 usa tools/check-pending-actions.py --ricevuta-backup per verificare la coppia VBK e VBM indicata dalla ricevuta. Con --sha256 legge i file per intero. tools/test_backup_ubuntu.py verifica il contratto sul filesystem.
+
 MS-331 usa tools/consegna_a24.py per ricostruire e verificare il fascicolo A24 dai file del progetto. tools/test_consegna_a24.py verifica assiemi, pannelli, pinout, indipendenza da build e alterazioni prima e dopo la consegna.
 
 MS-330 integra foro e piastra laterali nei due nativi A24 con tools/fianchi_a24_freecad.py e tools/fianchi_a24_vista.FCMacro. tools/collauda_fianchi_a24.py gestisce il banco FreeCAD, verifica provenienza e impronte e controlla i risultati locali con --check.
