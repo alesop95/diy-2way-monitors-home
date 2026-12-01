@@ -23,7 +23,7 @@ Per lo ST-120 a filo parete si sviluppa la variante con prese sui fianchi estern
 
 ### B. Prova a secco, poi montaggio
 
-Presentare al supporto il [modello nominale](64-reflex-direttivita-e-cabinet-nominale.md), gli [assiemi A24 con piastra laterale](69a-discesa-cavi-st120.md#assiemi-3d-dei-due-a24), la relativa tavola e l'elenco dei punti ancora da verificare. Il disegno per la lavorazione porta revisione, facce di riferimento, spessori, giochi, fissaggi, giunzioni e passaggio laterale del cavo. Registrare le tolleranze concordate dal supporto prima del pezzo definitivo.
+Presentare al supporto il [modello nominale](../latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), gli [assiemi A24 con piastra laterale](69a-discesa-cavi-st120.md#assiemi-3d-dei-due-a24), la relativa tavola e l'elenco dei punti ancora da verificare. Il disegno per la lavorazione porta revisione, facce di riferimento, spessori, giochi, fissaggi, giunzioni e passaggio laterale del cavo. Registrare le tolleranze concordate dal supporto prima del pezzo definitivo.
 
 Montare a secco sei pannelli e rinforzo a finestra. Riscontrare diagonali e profondità dell'assieme, appoggio dei telai e della piastra, accesso agli inserti e corridoio HF. Saggiare tenuta, fissaggio e possibilità di estrarre la piastra senza tirare i faston. Approvare il percorso dell'ansa prima di chiudere il cabinet. Dopo l'incollaggio e la sigillatura ricontrollare giunzioni, guarnizioni e appoggio. Conservare revisione del mobile e riscontro di tenuta con metodo e condizioni. Una perdita cambia la risposta di un cabinet chiuso e va risolta prima della taratura.
 
@@ -39,7 +39,7 @@ Il carico di prova va fra `+` e `-` di ciascun finale. I finali a ponte richiedo
 
 Per ciascuna coppia registrare resistenza, dissipazione ammessa nella configurazione reale e durata del segnale. Concordare il limite di banco prima di aumentare il livello. Per carichi resistivi la potenza media si ricava da `V_RMS²/R`; i limiti di picco e di durata si annotano separatamente. Provare entro il più restrittivo dei limiti di carico e strumento, fermandosi se compaiono clip, sovratemperatura o anomalie. Conservare il massimo verificato, il guadagno per via e la posizione delle due manopole. Il limite di esercizio dei driver è un limite ulteriore, da motivare con dati e protezioni, e può essere più basso di quello verificato sul resistore.
 
-Percorrere una via per volta, confrontando la fondamentale sulla coppia designata e il residuo sulle altre tre con il fondo strumentale e il limite concordati. Ripetere a 44,1 e 48 kHz sui percorsi applicabili PC/Pi. Verificare cuffie a banda intera su 3/4, protezione passa-alto e guadagno HF, mute, livello di partenza e perdita di clock. Per il dettaglio del controllo comune usare il [manuale CamillaDSP](61-camilladsp-manuale-tecnico.md). Un guasto invalida la preparazione e richiede riabilitazione esplicita. Misurare separatamente il transitorio del mute e il regime. Disalimentare i finali prima di cambiare i collegamenti o il proprietario USB.
+Percorrere una via per volta, confrontando la fondamentale sulla coppia designata e il residuo sulle altre tre con il fondo strumentale e il limite concordati. Ripetere a 44,1 e 48 kHz sui percorsi applicabili PC/Pi. Verificare cuffie a banda intera su 3/4, protezione passa-alto e guadagno HF, mute, livello di partenza e perdita di clock. Per il dettaglio del controllo comune usare il [manuale CamillaDSP](../60-dsp/61-camilladsp-manuale-tecnico.md). Un guasto invalida la preparazione e richiede riabilitazione esplicita. Misurare separatamente il transitorio del mute e il regime. Disalimentare i finali prima di cambiare i collegamenti o il proprietario USB.
 
 ### E. Acquisizione, somma e taratura
 
@@ -49,9 +49,9 @@ Per la fase usare loopback di linea o riferimento acustico fisso qualificato, co
 
 Conservare sessione `.mdat`, curve con modulo e fase ed eventuali impulsi. Confrontare segno, unità, griglia e fase con la sessione. L'export REW può contenere zeri quando manca la fase. [REW, File Menu](https://www.roomeqwizard.com/help/help_en-GB/html/file.html).
 
-Registrare crossover e protezioni presenti durante ogni sweep. Il [modulo del capitolo66](66-somma-acustica-e-crossover-su-file.md) applica il filtro candidato a risposte che lo precedono. Se era attivo un filtro di protezione, conservarne il contributo nella catena di riferimento o rimuoverlo dai dati soltanto con una correzione complessa qualificata nella banda valida. Una misura già passata attraverso il crossover candidato serve al confronto finale e non va filtrata nuovamente. Stabilità dei filtri, risposta in banda, fase, livello e ritardo devono tornare prima di applicare il candidato. Non si rimuove la protezione del tweeter per produrre un file pre-crossover.
+Registrare crossover e protezioni presenti durante ogni sweep. Il [modulo del capitolo66](../50-progettazione/66-somma-acustica-e-crossover-su-file.md) applica il filtro candidato a risposte che lo precedono. Se era attivo un filtro di protezione, conservarne il contributo nella catena di riferimento o rimuoverlo dai dati soltanto con una correzione complessa qualificata nella banda valida. Una misura già passata attraverso il crossover candidato serve al confronto finale e non va filtrata nuovamente. Stabilità dei filtri, risposta in banda, fase, livello e ritardo devono tornare prima di applicare il candidato. Non si rimuove la protezione del tweeter per produrre un file pre-crossover.
 
-La [caratterizzazione su file](65-caratterizzazione-aperta-e-dati-di-misura.md) verifica ingressi, unità, copertura e riferimento di livello. Blocca l'uso di dati insufficienti. Il confronto complesso produce una previsione, da confrontare poi con una misura diretta delle due vie insieme. Rettificare prima la causa di cancellazioni o incongruenze. Provare i profili candidati su file e sui carichi fittizi per entrambi i campionamenti prima di affidare il segnale ai driver.
+La [caratterizzazione su file](../50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md) verifica ingressi, unità, copertura e riferimento di livello. Blocca l'uso di dati insufficienti. Il confronto complesso produce una previsione, da confrontare poi con una misura diretta delle due vie insieme. Rettificare prima la causa di cancellazioni o incongruenze. Provare i profili candidati su file e sui carichi fittizi per entrambi i campionamenti prima di affidare il segnale ai driver.
 
 ### F. Verifica finale e restituzione
 
@@ -108,7 +108,7 @@ La procedura è la stessa della fase 1, con la stessa catena di misura e nello s
 
 Il criterio di giudizio è la distanza dal criterio di uscita già dichiarato per le fasi 4 e 5, cioè una risposta lineare entro più o meno 2 dB in asse e fino a più o meno dieci gradi fuori asse, da 60 Hz a circa 20 kHz. Lo scarto fra quel bersaglio e la misura reale è il risultato del progetto.
 
-Rettifica del 26 novembre 2026: l’export del programma di misura non crea automaticamente un GLL autorizzato. Il [capitolo65](65-caratterizzazione-aperta-e-dati-di-misura.md) separa acquisizione, confronto dei dati e authoring eventuale. La pipeline su file è sviluppata; l’uso futuro di SpeakerLab e l’autorizzazione per Focus restano una decisione distinta, senza acquisti anticipati.
+Rettifica del 26 novembre 2026: l’export del programma di misura non crea automaticamente un GLL autorizzato. Il [capitolo65](../50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md) separa acquisizione, confronto dei dati e authoring eventuale. La pipeline su file è sviluppata; l’uso futuro di SpeakerLab e l’autorizzazione per Focus restano una decisione distinta, senza acquisti anticipati.
 
 ## Il correttivo, che è l'ultima decisione aperta
 
@@ -118,12 +118,12 @@ Il progetto ha una posizione implicita, perché la sua premessa è progettare il
 
 ## Intervento sull'amplificatore EKO già posseduto
 
-L'utente dichiara nel giro del 18/19 novembre che lo stesso contatto lo aiuterà anche con la sostituzione dello speaker del suo amplificatore EKO per basso. È PA-039: prima del ricambio servono identificazione del modello, carico, quote e cabinet. Il supporto è disponibile per dichiarazione dell'utente; nessun ricambio o incarico è stato deciso dall'agente. La scheda è [EKO per basso](80-strumenti-posseduti/eko-basso.md).
+L'utente dichiara nel giro del 18/19 novembre che lo stesso contatto lo aiuterà anche con la sostituzione dello speaker del suo amplificatore EKO per basso. È PA-039: prima del ricambio servono identificazione del modello, carico, quote e cabinet. Il supporto è disponibile per dichiarazione dell'utente; nessun ricambio o incarico è stato deciso dall'agente. La scheda è [EKO per basso](../80-strumenti-posseduti/eko-basso.md).
 
 ## Dettaglio nominale completato il 25 novembre
 
-Il [capitolo 64](64-reflex-direttivita-e-cabinet-nominale.md) completa frontali, incassi, rinforzo e distinta per A24/B27/C24, con nativi FreeCAD, STEP e DXF effettivamente riletti. Il modello mantiene le battute incollate dei sei pannelli e aggiunge un rinforzo a finestra. I cerchi di fissaggio sono centri nominali, senza inventare il diametro pilota di una vite ancora da scegliere.
+Il [capitolo 64](../latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md) completa frontali, incassi, rinforzo e distinta per A24/B27/C24, con nativi FreeCAD, STEP e DXF effettivamente riletti. Il modello mantiene le battute incollate dei sei pannelli e aggiunge un rinforzo a finestra. I cerchi di fissaggio sono centri nominali, senza inventare il diametro pilota di una vite ancora da scegliere.
 
-La [consegna locale](../build/consegna-completamento-20261125/README.md) permette di aprire l'assieme e discutere quote e lavorazioni col supporto già individuato. Non è un ordine di taglio: restano da confermare processo, giochi, fissaggi, sigillatura, assorbente, connettori e appoggi reali. Il confronto fisico e la costruzione rimangono sospesi. Le verifiche numeriche dei solidi non dichiarano una verifica strutturale della colla o del mobile.
+La [consegna locale](../../build/consegna-completamento-20261125/README.md) permette di aprire l'assieme e discutere quote e lavorazioni col supporto già individuato. Non è un ordine di taglio: restano da confermare processo, giochi, fissaggi, sigillatura, assorbente, connettori e appoggi reali. Il confronto fisico e la costruzione rimangono sospesi. Le verifiche numeriche dei solidi non dichiarano una verifica strutturale della colla o del mobile.
 
 Il [fascicolo A24](70b-fascicolo-a24.md) raccoglie la revisione nominale corrente dei due assiemi, i file di lavorazione, la distinta e la scheda da compilare.

@@ -15,16 +15,16 @@ from verifica_documenti import inspect_document
 
 DRAWING = 'docs/figure/fianchi-a24-20261130'
 ASSEMBLY = DRAWING + '/assieme'
-PDF_MANIFEST = 'docs/pdf/manifest.json'
+PDF_MANIFEST = 'docs/latex/pdf/manifest.json'
 REPORTS = {
-    'docs/pdf/recap-progetto.pdf', 'docs/pdf/crossover-pc-pi-analogico.pdf',
-    'docs/pdf/sistema-autonomo-driver-e-collaudo.pdf', 'docs/pdf/reflex-direttivita-cabinet.pdf',
+    'docs/latex/pdf/recap-progetto.pdf', 'docs/latex/pdf/crossover-pc-pi-analogico.pdf',
+    'docs/latex/pdf/sistema-autonomo-driver-e-collaudo.pdf', 'docs/latex/pdf/reflex-direttivita-cabinet.pdf',
 }
 ARCHIVE = ROOT / 'build/fascicolo-a24.zip'
 DOCUMENTS = (
-    'docs/61-camilladsp-manuale-tecnico.md', 'docs/67-catena-di-riferimento-e-dipendenze-esecutive.md',
-    'docs/68-cablaggio-quattro-vie.md', 'docs/69a-discesa-cavi-st120.md',
-    'docs/70-realizzazione-e-verifica.md', 'docs/70a-scheda-collaudo-a24.md', 'docs/70b-fascicolo-a24.md',
+    'docs/60-dsp/61-camilladsp-manuale-tecnico.md', 'docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md',
+    'docs/70-realizzazione/68-cablaggio-quattro-vie.md', 'docs/70-realizzazione/69a-discesa-cavi-st120.md',
+    'docs/70-realizzazione/70-realizzazione-e-verifica.md', 'docs/70-realizzazione/70a-scheda-collaudo-a24.md', 'docs/70-realizzazione/70b-fascicolo-a24.md',
 )
 INPUTS = (
     'data/catena-riferimento.json', 'data/discesa-st120-a24.json', 'data/postazione-st120.json',
@@ -39,6 +39,12 @@ REQUIRED_FILES = {
     *(f'{DRAWING}/{name}' for name in (*DRAWING_FILES, 'riscontro.json')),
     *(f'{ASSEMBLY}/{name}' for name in ASSEMBLY_FILES),
 }
+LEGACY_FILES = (
+    REQUIRED_FILES.difference(DOCUMENTS, REPORTS, {PDF_MANIFEST})
+    | {'docs/' + PurePosixPath(name).name for name in DOCUMENTS}
+    | {'docs/pdf/' + PurePosixPath(name).name for name in REPORTS | {PDF_MANIFEST}}
+)
+SCHEMAS = {'fascicolo-a24-1': LEGACY_FILES, 'fascicolo-a24-2': REQUIRED_FILES}
 
 
 def sha(raw):
@@ -138,11 +144,13 @@ def verify_bundle(raw):
         if len(names) != len(set(names)) or any(not archive_path(name) for name in names):
             raise ValueError('Percorso o duplicato inatteso nel fascicolo')
         record = json.loads(archive.read('manifest.json'))
-        if record['schema'] != 'fascicolo-a24-1' or any(record[key] is not False for key in FLAGS):
+        schema = record.get('schema')
+        required = SCHEMAS.get(schema) if isinstance(schema, str) else None
+        if required is None or any(record[key] is not False for key in FLAGS):
             raise ValueError('Stato di verifica del fascicolo inatteso')
         if set(names) != set(record['file']) | {'manifest.json'}:
             raise ValueError('Elenco dei file diverso dal manifesto')
-        missing = REQUIRED_FILES.difference(record['file'])
+        missing = required.difference(record['file'])
         if missing:
             raise ValueError('File richiesti assenti dal fascicolo: ' + ', '.join(sorted(missing)))
         for name, digest in record['file'].items():
@@ -192,14 +200,14 @@ I due A24 usano le prese sui fianchi esterni. Le quote di questo fascicolo prepa
 | [Tavola PDF]({DRAWING}/fianchi-a24.pdf) · [DXF]({DRAWING}/fianchi-a24.dxf) | Fori e posa sul fianco |
 | [Distinta dei pannelli](distinta-pannelli.csv) | Quattordici pannelli MDF e due piastre. X trasversale, Y dal frontale, Z verticale |
 | [Mappa delle vie](mappa-quattro-vie.csv) | Linee, coppie di potenza e poli sulle prese |
-| [Catena e budget](docs/67-catena-di-riferimento-e-dipendenze-esecutive.md) | Componenti, quantità, vincoli e rilevazione commerciale datata |
-| [Procedura](docs/70-realizzazione-e-verifica.md) · [Scheda](docs/70a-scheda-collaudo-a24.md) | Criteri ed evidenze per avanzare. Compilare una copia della scheda |
-| [Guida al fascicolo](docs/70b-fascicolo-a24.md) | Composizione, riproduzione e passaggio alle prove fisiche |
-| [Recap](docs/pdf/recap-progetto.pdf) | Stato complessivo e report tecnici |
+| [Catena e budget](docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md) | Componenti, quantità, vincoli e rilevazione commerciale datata |
+| [Procedura](docs/70-realizzazione/70-realizzazione-e-verifica.md) · [Scheda](docs/70-realizzazione/70a-scheda-collaudo-a24.md) | Criteri ed evidenze per avanzare. Compilare una copia della scheda |
+| [Guida al fascicolo](docs/70-realizzazione/70b-fascicolo-a24.md) | Composizione, riproduzione e passaggio alle prove fisiche |
+| [Recap](docs/latex/pdf/recap-progetto.pdf) | Stato complessivo e report tecnici |
 
 Il manifesto registra le impronte dei file del fascicolo. I riferimenti di approfondimento nei capitoli partono dai percorsi del repository.
 '''.encode('utf-8')
-    manifest = {'schema': 'fascicolo-a24-1', **dict.fromkeys(FLAGS, False),
+    manifest = {'schema': 'fascicolo-a24-2', **dict.fromkeys(FLAGS, False),
                 'file': {name: sha(raw) for name, raw in sorted(files.items())}}
     files['manifest.json'] = (json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
     output = io.BytesIO()

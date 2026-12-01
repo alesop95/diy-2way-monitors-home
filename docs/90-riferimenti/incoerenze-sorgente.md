@@ -95,7 +95,7 @@ Come si riconosce. La coincidenza esatta con il diametro del woofer è il segnal
 
 Che cosa è vero. Il woofer da quattro pollici è plausibile e resta l'ipotesi di partenza. La misura del tweeter è una decisione ancora aperta, e non è arbitraria: dipende dalla frequenza di incrocio, perché il tweeter deve poter lavorare con margine sotto quella frequenza senza sforzo, e la frequenza di incrocio esce dalla simulazione della fase 4a. È quindi una decisione che si prende dentro quella fase e non prima.
 
-Dove è finita. In `docs/50-progettazione-monitor.md`, sezione sulle decisioni di progetto già prese, dove è marcata come errore di trascrizione e come decisione aperta, e in `docs/70-realizzazione-e-verifica.md`, dove la scelta dei driver dipende da essa.
+Dove è finita. In `docs/50-progettazione/50-progettazione-monitor.md`, sezione sulle decisioni di progetto già prese, dove è marcata come errore di trascrizione e come decisione aperta, e in `docs/70-realizzazione/70-realizzazione-e-verifica.md`, dove la scelta dei driver dipende da essa.
 
 ## Incoerenza 5: due catene di simulazione alternative, senza sceglierne una
 
@@ -113,7 +113,7 @@ Come si riconosce questa classe di errore. Quando un documento presenta due stra
 
 Che cosa è vero. La catena del progetto è Blender più Octave con MATAA. È meno automatica di un simulatore commerciale, ma è interamente nativa, interamente ispezionabile, e il suo criterio di validazione è definito: l'accordo fra i modi predetti e i picchi misurati in REW. Pachyderm resta annotato come alternativa non praticabile su questa macchina, con la ragione, invece di restare un'opzione sospesa.
 
-Dove è finita. In `docs/30-modellazione-e-simulazione.md`, in una sezione che espone entrambe le catene e dichiara quale prevale e perché, e in `docs/60-simulazione-finale-akabak.md`, dove l'esclusione è richiamata insieme al motivo per cui Akabak occupa quel posto.
+Dove è finita. In `docs/30-stanza/30-modellazione-e-simulazione.md`, in una sezione che espone entrambe le catene e dichiara quale prevale e perché, e in `docs/50-progettazione/60-simulazione-finale-akabak.md`, dove l'esclusione è richiamata insieme al motivo per cui Akabak occupa quel posto.
 
 ## Incoerenza 6: un installer con un nome che non esiste
 

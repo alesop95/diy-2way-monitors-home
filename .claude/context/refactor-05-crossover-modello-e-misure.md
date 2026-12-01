@@ -1,6 +1,6 @@
 # 5. Filtro, calcolatore e diffusore sono tre livelli diversi
 
-Approfondimento del 2026-11-20, richiesto dall'utente insieme alla ricerca sul crossover. Non cambia il servizio o i filtri operativi: aggiunge il modello e il criterio per interpretare le prove. Punto d'ingresso nel [master didattico](studio-didattico-master.md), risultato tecnico nel [dossier](../../docs/62-confronto-crossover-e-verifica-matematica.md).
+Approfondimento del 2026-11-20, richiesto dall'utente insieme alla ricerca sul crossover. Non cambia il servizio o i filtri operativi: aggiunge il modello e il criterio per interpretare le prove. Punto d'ingresso nel [master didattico](studio-didattico-master.md), risultato tecnico nel [dossier](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md).
 
 ## La premessa che va resa esplicita
 

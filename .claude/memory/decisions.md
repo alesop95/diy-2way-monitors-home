@@ -256,7 +256,7 @@ Decisione. La catena di misura richiede una interfaccia con ingresso microfonico
 
 Motivazione dei due vincoli, perché non sono preferenze. Il primo elimina la classe di guasti peggiore su questa piattaforma: un produttore che rilasci driver soltanto per Windows e macOS rende l'hardware inutilizzabile a ogni aggiornamento di kernel, e su una macchina che è stata lasciata due anni senza aggiornamenti proprio per timore di rompere l'ambiente questo è un rischio già sperimentato in altra forma. Il secondo evita due acquisti dove ne basta uno, e ha una conseguenza tecnica: una interfaccia che regga la misura deve dichiarare la propria qualità di conversione, perché in fase 8 quel convertitore entra nella catena di cui si misura la risposta.
 
-Conseguenza sulla sequenza delle decisioni, ed è la parte operativa di questo emendamento. La scelta del microfono di misura dipende da quella dell'interfaccia e non è invertibile. La pagina `docs/20-misura-stanza.md` concludeva a favore di un microfono XLR calibrato individualmente contro l'UMIK-1 USB, e quella conclusione poggiava interamente sulla disponibilità di una interfaccia: la stessa pagina dichiarava che su una macchina senza interfaccia l'UMIK-1 sarebbe stato la scelta giusta senza discussione. La conclusione è quindi stata riscritta in forma condizionale, valida se l'interfaccia viene acquisita e rovesciata se non lo fosse.
+Conseguenza sulla sequenza delle decisioni, ed è la parte operativa di questo emendamento. La scelta del microfono di misura dipende da quella dell'interfaccia e non è invertibile. La pagina `docs/30-stanza/20-misura-stanza.md` concludeva a favore di un microfono XLR calibrato individualmente contro l'UMIK-1 USB, e quella conclusione poggiava interamente sulla disponibilità di una interfaccia: la stessa pagina dichiarava che su una macchina senza interfaccia l'UMIK-1 sarebbe stato la scelta giusta senza discussione. La conclusione è quindi stata riscritta in forma condizionale, valida se l'interfaccia viene acquisita e rovesciata se non lo fosse.
 
 Due parametri restano non fissati e la loro assenza è dichiarata invece di essere riempita per ipotesi: il numero di ingressi simultanei necessari alla registrazione, che è il vincolo che elimina più modelli di ogni altro, e un eventuale tetto di spesa. Vanno chiesti quando la valutazione si apre, e non assunti.
 
@@ -444,7 +444,7 @@ Conseguenze. Finché resta ignorato, il report non è nella storia di git né su
 
 Data: 2026-10-02. Stato: accettata, su scelta esplicita dell'utente.
 
-Contesto. L'utente partiva dall'ipotesi del passivo e ha chiesto un confronto scritto prima di decidere, che è `docs/52-crossover-passivo-o-attivo.md` con il capitolo sul crossover del report. Il confronto ha indicato due punti propri di questo progetto: con un processore digitale la risposta si corregge dopo la misura in stanza, compresi i modi della stanza alle basse frequenze, e la stanza non è trattabile acusticamente; e il programma di configurazione di un processore va verificato su Linux. Ha dichiarato anche che le due fonti tecniche lette, Linkwitz ed Elliott, sono favorevoli all'attivo.
+Contesto. L'utente partiva dall'ipotesi del passivo e ha chiesto un confronto scritto prima di decidere, che è `docs/50-progettazione/52-crossover-passivo-o-attivo.md` con il capitolo sul crossover del report. Il confronto ha indicato due punti propri di questo progetto: con un processore digitale la risposta si corregge dopo la misura in stanza, compresi i modi della stanza alle basse frequenze, e la stanza non è trattabile acusticamente; e il programma di configurazione di un processore va verificato su Linux. Ha dichiarato anche che le due fonti tecniche lette, Linkwitz ed Elliott, sono favorevoli all'attivo.
 
 Decisione. Diffusori attivi a due vie, con un canale di amplificazione per altoparlante e il crossover realizzato in un processore digitale di segnale.
 
@@ -598,7 +598,7 @@ Decisione. Il convertitore della catena di ascolto dei monitor non è fissato. S
 
 Motivazione. In una catena attiva con processore digitale il segnale nasce in digitale nel computer, e un convertitore scelto prima del processore impone una conversione in più senza beneficio. La scelta va fatta sull'architettura intera.
 
-Conseguenze. ADR-012 resta valida come descrizione del dispositivo e del suo uso con le cuffie, ma non vincola i monitor. `docs/54-amplificazione-e-dsp.md` ragiona sulla catena da zero, e la candidata più forte diventa CamillaDSP sulla macchina di progetto con un'interfaccia USB a quattro uscite, che può coincidere con l'interfaccia di misura di PA-012. `docs/75-catena-di-riproduzione.md` va riletta alla scelta di PA-024.
+Conseguenze. ADR-012 resta valida come descrizione del dispositivo e del suo uso con le cuffie, ma non vincola i monitor. `docs/60-dsp/54-amplificazione-e-dsp.md` ragiona sulla catena da zero, e la candidata più forte diventa CamillaDSP sulla macchina di progetto con un'interfaccia USB a quattro uscite, che può coincidere con l'interfaccia di misura di PA-012. `docs/60-dsp/75-catena-di-riproduzione.md` va riletta alla scelta di PA-024.
 
 ## ADR-046 - L'interfaccia candidata per monitor e misura è il Behringer UMC404HD, confermata solo da una misura del fruscio
 
@@ -743,3 +743,11 @@ Data: 2026-11-30. Stato: precisazione esplicita del proprietario.
 Lo stile personale di ADR-061 rimane per il riepilogo WordCraft e le tavole adottate. L’estensione alle relazioni LaTeX fatta in MS-329 eccedeva la richiesta. I tre capitoli tematici riprendono il preambolo che avevano prima di quella estensione. La relazione complessiva riprende pdfLaTeX con Biber, usando Latin Modern. Il sorgente locale, la bibliografia, i capitoli e la verifica numerica vivono in docs/latex/relazione, continuando a essere esclusi da Git secondo ADR-032.
 
 Ogni progetto conserva la propria tipografia. Il sopralluogo su harmony-book ha verificato che l’allineamento b329016 ha interessato soltanto file .claude. La tipografia editoriale e la sua compilazione sono responsabilità di quel repository.
+
+## ADR-063 - Struttura documentale e accesso a home recording
+
+Data: 2026-12-01. Stato: adottata in MS-338.
+
+Capitoli operativi per argomento, relazioni sotto docs/latex, originali e letture sotto research-vault, derivati riproducibili sotto build. I numeri dei capitoli conservano i riferimenti di progetto. I PDF pubblicati hanno un solo manifesto. La relazione complessiva segue ADR-062.
+
+Home recording rimane un sottoprogetto della postazione e conserva il proprio repository. La vista Obsidian collega la sua documentazione per giunzione. Il blocco ambiente viene sincronizzato secondo ADR-005.

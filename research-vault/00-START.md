@@ -35,7 +35,7 @@ L’estrazione di testo e il riscontro dell’identità di un PDF sono riscontri
 
 ## Vista Obsidian del progetto
 
-Apri `E:\diy-2way-monitors-home\_vault` come cartella vault. Come in retrogame, la vista usa giunzioni verso i file originali. Parti da `docs/README.md` per il progetto e da `research-vault/00-START.md` per la ricerca. Puoi ancora aprire direttamente `research-vault/` per concentrarti sulla bibliografia del progetto o il vault di `J:` per consultare la biblioteca personale.
+Apri `E:\diy-2way-monitors-home\_vault` come cartella vault. Come in retrogame, la vista usa giunzioni verso i file originali. Parti da `docs/README.md` per il progetto, da `research-vault/00-START.md` per la ricerca e da `home-recording/README.md` per il sottoprogetto di registrazione e produzione. Puoi ancora aprire direttamente `research-vault/` per concentrarti sulla bibliografia del progetto o il vault di `J:` per consultare la biblioteca personale.
 
 Su questa postazione la vista si ricrea con il pacchetto `vault-di-progetto` e i plugin già disponibili nel vault di retrogame. Il pacchetto verifica versione e impronta dei plugin.
 
@@ -50,6 +50,10 @@ foreach ($cartella in @("research-vault", "knowledge")) {
     if (-not (Test-Path -LiteralPath $link)) {
         New-Item -ItemType Junction -Path $link -Target (Resolve-Path -LiteralPath $cartella).Path
     }
+}
+$sottoprogetto = "../home-recording-training-mixing-setup/docs"
+if ((Test-Path -LiteralPath $sottoprogetto) -and -not (Test-Path -LiteralPath "_vault/home-recording")) {
+    New-Item -ItemType Junction -Path "_vault/home-recording" -Target (Resolve-Path -LiteralPath $sottoprogetto).Path
 }
 Set-Content -LiteralPath "_vault/.md-unwrap-ignore" -Value "I controlli leggono i documenti nei percorsi canonici."
 python -B $vaultTool verifica

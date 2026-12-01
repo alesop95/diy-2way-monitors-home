@@ -14,4 +14,4 @@ La fase è -360 f 0.0002 gradi, cioè il solo ritardo sintetico di 0,2 ms, per t
 
 Il bersaglio è relativo allo stesso riferimento 0 dB, da 60 a 20000 Hz entro ±2 dB. La quinta curva contiene volutamente una valle fuori bersaglio; le altre quattro devono risultare entro i limiti ai campioni controllati. La coerenza non è disponibile in questi FRD; non viene inventata. Banda valida e direzioni sono dichiarazioni della fixture, non evidenze sperimentali.
 
-Il modulo di progetto produce CSV, FRD con fase solo quando presente, copia dei byte originali e manifesto delle impronte. La qualifica hardware rimane falsa. Uso e limiti nella [procedura](../../docs/65-caratterizzazione-aperta-e-dati-di-misura.md).
+Il modulo di progetto produce CSV, FRD con fase solo quando presente, copia dei byte originali e manifesto delle impronte. La qualifica hardware rimane falsa. Uso e limiti nella [procedura](../../docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md).

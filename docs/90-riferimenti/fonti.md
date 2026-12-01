@@ -40,7 +40,7 @@ Le settantasei fonti, quarantasette delle quali lette, della valutazione di PA-0
 
 ## Crossover
 
-Le sei fonti del confronto fra crossover passivo e attivo, cioè Linkwitz Lab, Elliott Sound Products e il manuale di VituixCAD lette il 2026-10-01, Self 2020 dal materiale di studio locale, e due testi citati da Self e non letti, cioè Self 2018 sui crossover attivi e l'articolo di Linkwitz del 1976 sul JAES, sono registrate con lo stato di lettura in fondo a `docs/52-crossover-passivo-o-attivo.md`, e sono le stesse della bibliografia del report.
+Le sei fonti del confronto fra crossover passivo e attivo, cioè Linkwitz Lab, Elliott Sound Products e il manuale di VituixCAD lette il 2026-10-01, Self 2020 dal materiale di studio locale, e due testi citati da Self e non letti, cioè Self 2018 sui crossover attivi e l'articolo di Linkwitz del 1976 sul JAES, sono registrate con lo stato di lettura in fondo a `docs/50-progettazione/52-crossover-passivo-o-attivo.md`, e sono le stesse della bibliografia del report.
 
 ## Strumenti di ricerca
 
@@ -178,9 +178,9 @@ La [API sincrona websockets 15.0.1](https://websockets.readthedocs.io/en/15.0.1/
 
 [Linkwitz Lab, Active Filters](https://www.linkwitzlab.com/filters.htm) è fonte tecnica prioritaria per indicazione esplicita dell'utente, ADR-050. Lettura delle sezioni LR2/LR4 e riferimenti alla correzione del ritardo; non dichiarata la lettura dell'intero sito. Scheda con copertura e studio successivo in [linkwitzlab-active-filters.md](../../research-vault/web/linkwitzlab-active-filters.md).
 
-Il [registro del confronto](../../research-vault/crossover-pc-pi-analogico/sources.md) collega W3C Audio EQ Cookbook, nota applicativa TI SLOA049D, documentazione ufficiale Raspberry Pi e la review AES di Cecchi e coautori, DOI 10.17743/jaes.2022.0100. I passaggi consultati e i limiti sono dichiarati per fonte; le simulazioni originali non sono misure dei monitor. Il [dossier matematico](../62-confronto-crossover-e-verifica-matematica.md) distingue formule, risultati riproducibili e collaudo hardware ancora aperto.
+Il [registro del confronto](../../research-vault/crossover-pc-pi-analogico/sources.md) collega W3C Audio EQ Cookbook, nota applicativa TI SLOA049D, documentazione ufficiale Raspberry Pi e la review AES di Cecchi e coautori, DOI 10.17743/jaes.2022.0100. I passaggi consultati e i limiti sono dichiarati per fonte; le simulazioni originali non sono misure dei monitor. Il [dossier matematico](../latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md) distingue formule, risultati riproducibili e collaudo hardware ancora aperto.
 
-Il [registro del sistema autonomo](../../research-vault/sistema-autonomo-20261120/sources.md) aggiunge manuale UMC1820, dati SB16/SB15/SB26, finali e switch, metodi di stima da foto e prezzi dei componenti rilevati il 20 novembre. La [proposta con calcoli e protocollo](../63-sistema-autonomo-driver-e-collaudo.md) e i [PDF LaTeX](../latex/README.md) mantengono separati datasheet, risultati originali, stime e prove hardware da eseguire.
+Il [registro del sistema autonomo](../../research-vault/sistema-autonomo-20261120/sources.md) aggiunge manuale UMC1820, dati SB16/SB15/SB26, finali e switch, metodi di stima da foto e prezzi dei componenti rilevati il 20 novembre. La [proposta con calcoli e protocollo](../latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md) e i [PDF LaTeX](../latex/README.md) mantengono separati datasheet, risultati originali, stime e prove hardware da eseguire.
 
 ## Identità e punti d'uso, 2026-11-20
 

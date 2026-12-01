@@ -2,7 +2,7 @@
 
 ## La premessa che mescolava tre passaggi
 
-Il progetto collegava la possibilità di salvare con ARTA alla creazione del GLL, attribuendo inoltre gratuità a SpeakerLab. La ricerca di MS-321 ha separato acquisizione, authoring e autorizzazione del modello. Il [capitolo65](../../docs/65-caratterizzazione-aperta-e-dati-di-misura.md) conserva fonti, versioni e limiti. Il risultato pratico è una strada di confronto su file che può essere sviluppata senza attendere un GLL o riaprire la parte fisica.
+Il progetto collegava la possibilità di salvare con ARTA alla creazione del GLL, attribuendo inoltre gratuità a SpeakerLab. La ricerca di MS-321 ha separato acquisizione, authoring e autorizzazione del modello. Il [capitolo65](../../docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md) conserva fonti, versioni e limiti. Il risultato pratico è una strada di confronto su file che può essere sviluppata senza attendere un GLL o riaprire la parte fisica.
 
 ## Formato e significato arrivano insieme
 

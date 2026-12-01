@@ -1,6 +1,6 @@
 # Cablaggio delle quattro vie UMC1820 e V3
 
-MS-324, 26 novembre 2026. Questo schema traduce la [catena di riferimento](67-catena-di-riferimento-e-dipendenze-esecutive.md) in collegamenti numerati. Per C-01 si propone di qualificare prima il cavo diretto con ring isolato per contenere la spesa. Una conversione passiva copre il caso in cui la diagnosi rilevi un problema di massa o il diretto non abbia un riferimento di segnale adatto. Entrambi i percorsi sono candidati. La qualifica elettrica e il rilascio del cablaggio restano sospesi per ADR-055. Le fonti e la copertura delle letture sono registrate nel [vault](../research-vault/catena-riferimento-20261126/c01.md).
+MS-324, 26 novembre 2026. Questo schema traduce la [catena di riferimento](67-catena-di-riferimento-e-dipendenze-esecutive.md) in collegamenti numerati. Per C-01 si propone di qualificare prima il cavo diretto con ring isolato per contenere la spesa. Una conversione passiva copre il caso in cui la diagnosi rilevi un problema di massa o il diretto non abbia un riferimento di segnale adatto. Entrambi i percorsi sono candidati. La qualifica elettrica e il rilascio del cablaggio restano sospesi per ADR-055. Le fonti e la copertura delle letture sono registrate nel [vault](../../research-vault/catena-riferimento-20261126/c01.md).
 
 ## Schema e identificativi
 

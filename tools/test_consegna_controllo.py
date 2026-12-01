@@ -27,7 +27,7 @@ class KitControllo(unittest.TestCase):
         for name in ('consegna_controllo', 'controllo_ascolto', 'monitor_dsp', 'ascolto_alsa',
                      'ascolto_pipewire', 'dsp_pipewire', 'pannello_ascolto', 'font_Org-A'):
             self.copy('tools/' + name + '.py')
-        self.copy('docs/61-camilladsp-manuale-tecnico.md')
+        self.copy('docs/60-dsp/61-camilladsp-manuale-tecnico.md')
         self.fonts = self.root / 'risorse'
         self.fonts.mkdir()
         for name in FONT_FILES:
@@ -107,7 +107,7 @@ class KitControllo(unittest.TestCase):
                 with ZipFile(self.zip) as archive:
                     archive.extractall(output)
                 manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
-                self.assertEqual(manifest['schema'], 'kit-ascolto-2')
+                self.assertEqual(manifest['schema'], 'kit-ascolto-3')
                 (output / missing).unlink()
                 del manifest['files'][missing]
                 manifest_path.write_text(json.dumps(manifest), encoding='utf-8')

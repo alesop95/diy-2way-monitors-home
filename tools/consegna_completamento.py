@@ -16,7 +16,7 @@ CADCRAFT=ROOT/'build/completamento-20261125-cadcraft-verificato'
 TARGET=ROOT/'build/consegna-completamento-20261125'
 ZIP=ROOT/'build/consegna-completamento-20261125.zip'
 RECORD=ROOT/'research-vault/completamento-20261125/consegna.json'
-DOC_MANIFEST=ROOT/'docs/pdf/manifest.json'
+DOC_MANIFEST=ROOT/'docs/latex/pdf/manifest.json'
 SOURCES=('tools/font_Org-A.py','tools/test_font_Org-A.py','tools/test_ricostruzione_sorgenti.py',
     'tools/acustica_cabinet.py','tools/progetto_cabinet.py','tools/studio_completamento.py',
     'tools/figure_completamento.py','tools/cabinet-dettagli-cadcraft.py','tools/cabinet-dettagli-freecad.py',
@@ -25,7 +25,7 @@ SOURCES=('tools/font_Org-A.py','tools/test_font_Org-A.py','tools/test_ricostruzi
     'tools/test_acustica_cabinet.py','tools/test_progetto_cabinet.py','tools/test_studio_completamento.py',
     'tools/test_consegna_cabinet.py','tools/test_consegna_completamento.py','tools/test_figure_completamento.py',
     'data/driver-candidati.json','data/driver-geometria.json','config/cabinet/studio-st120.json',
-    'config/cabinet/progetto-candidato.json','docs/64-reflex-direttivita-e-cabinet-nominale.md')
+    'config/cabinet/progetto-candidato.json','docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md')
 
 
 def sha(raw):return hashlib.sha256(raw).hexdigest()
@@ -42,7 +42,7 @@ def bundle():
     report=json.loads(report_path.read_text(encoding='utf-8'));report.pop('generated_at',None)
     if report!=build_report():raise ValueError('Rapporto nominale non corrente')
     documents=json.loads(DOC_MANIFEST.read_text(encoding='utf-8'))
-    document=next(d for d in documents['documenti'] if d['pdf']=='docs/pdf/reflex-direttivita-cabinet.pdf')
+    document=next(d for d in documents['documenti'] if d['pdf']=='docs/latex/pdf/reflex-direttivita-cabinet.pdf')
     if inspect_document(document,lambda name:(ROOT/name).read_bytes()):
         raise ValueError('PDF non corrente: rigenerare prima della consegna')
     normal=json.loads((FREECAD/'normal/esito.json').read_text(encoding='utf-8'))
@@ -66,10 +66,13 @@ def bundle():
         drawing=next(v for v in cad['variants'] if v['id']==name)
         for filename,expected in drawing['files'].items():
             files[f'cad/{name}/{filename}']=checked(CADCRAFT/name/filename,expected,'Tavola CADCraft')
-    files.update({'sources/'+p:(ROOT/p).read_bytes() for p in SOURCES})
+    for path in SOURCES:
+        # Mantiene il percorso della relazione nella consegna di novembre già estratta.
+        archive_path = path.replace('docs/latex/sorgenti/', 'docs/')
+        files['sources/' + archive_path] = (ROOT / path).read_bytes()
     for name in ('chiusa-reflex','condotto-ingombro-velocita','direttivita-ideale','condensatore-e-livelli'):
         files['figure/'+name+'.svg']=(ROOT/'docs/figure/completamento-20261125'/(name+'.svg')).read_bytes()
-    files['reflex-direttivita-cabinet.pdf']=(ROOT/'docs/pdf/reflex-direttivita-cabinet.pdf').read_bytes()
+    files['reflex-direttivita-cabinet.pdf']=(ROOT/'docs/latex/pdf/reflex-direttivita-cabinet.pdf').read_bytes()
     files['reports/risultati.json']=report_path.read_bytes()
     files['reports/cad-verificato.json']=(json.dumps({'freecad':normal,'gui':gui,'cadcraft':cad},ensure_ascii=False,indent=2)+'\n').encode('utf-8')
     readme='''# Cabinet e progetto nominale: consegna del 25 novembre 2026

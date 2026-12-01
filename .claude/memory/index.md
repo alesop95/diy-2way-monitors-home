@@ -1,10 +1,16 @@
 # Snapshot di sincronizzazione
 
+## Struttura documentale e relazioni, MS-338
+
+Base a39320c. Sotto docs restano sette file d’ingresso e di gestione. Ventisei capitoli sono ora nelle cartelle tematiche e tutta la reportistica pubblicata si apre da docs/latex. Compilati e ispezionati quattro PDF. La tesi e la bibliografia locale si aprono da docs/latex/relazione. Metodo e risultati restano nell’indice delle prove.
+
+La giunzione home-recording del vault apre il repository gemello. Tre documenti aggiornati nel blocco comune, 26 su 26 allineati. I risultati storici e le letture di ricerca conservano la propria provenienza.
+
 ## Audit software e avvio autonomo, MS-337
 
 Base ac7f66e. Il kit del pannello include da questa revisione i due modelli systemd per il Pi, con dipendenza dal motore, avvio senza login e configurazione ALSA qualificata richiesta. Restano verificabili i kit PC precedenti. Il generatore confronta lo ZIP corrente e il suo manifesto richiede entrambe le unità sui kit v2. Procedura in config/pi/README.md. systemd-analyze su Ubuntu WSL ha verificato entrambe le unità con eseguibili sostitutivi.
 
-L'installazione e la qualifica del Raspberry Pi e della catena USB reale sono differite. Le prove di ripristino coprono anche la perdita contemporanea di un file e della sua voce nel manifesto. Sono richiesti 31 file nel fascicolo A24 e 29 nel kit di ascolto v2. La guida operativa è in config/controllo-ascolto/README.md, quella del fascicolo in docs/70b-fascicolo-a24.md.
+L'installazione e la qualifica del Raspberry Pi e della catena USB reale sono differite. Le prove di ripristino coprono anche la perdita contemporanea di un file e della sua voce nel manifesto. Sono richiesti 31 file nel fascicolo A24 e 29 nel kit di ascolto v2. La guida operativa è in config/controllo-ascolto/README.md, quella del fascicolo in docs/70-realizzazione/70b-fascicolo-a24.md.
 
 ## Riordino, fonti e prove della tesi, MS-336
 

@@ -2,6 +2,7 @@
 
 import argparse
 from pathlib import Path
+import posixpath
 import re
 import subprocess
 
@@ -24,6 +25,13 @@ CHAPTERS = {
 FIGURES = ("lr4-modulo-fase", "cammino-e-somma")
 COMPANION_PDFS = {
     source: Path(tex).with_suffix(".pdf").name for source, tex in CHAPTERS.values()
+}
+VECTOR_FIGURES = {
+    **{f"docs/figure/crossover-20261120/{name}.svg":
+       f"build/studio-crossover-20261120-v2/{name}.pdf" for name in FIGURES},
+    **{f"docs/figure/completamento-20261125/{name}.svg":
+       f"build/completamento-20261125-figure/{name}.pdf"
+       for name in ("chiusa-reflex", "condotto-ingombro-velocita", "direttivita-ideale", "condensatore-e-livelli")},
 }
 
 INLINE_MATH = {
@@ -65,28 +73,24 @@ INLINE_MATH = {
 
 
 def normalize_prose(prose, chapter):
-    # I riferimenti del PDF partono da build/relazione-audio-20261120.
     def relative_link(match):
-        target = match[1]
-        if target in COMPANION_PDFS:
-            return f"]({COMPANION_PDFS[target]})"
-        if target.startswith(("#", "/")) or ":" in target or target.startswith("figure/"):
+        label, target = match.groups()
+        if target.startswith(("#", "/")) or ":" in target:
             return match[0]
-        if target.startswith("../"):
-            return f"](../../{target[3:]})"
-        return f"](../../docs/{target})"
+        path, fragment, anchor = target.partition("#")
+        resolved = posixpath.normpath(posixpath.join("docs/latex/sorgenti", path))
+        if label.startswith("!"):
+            # LuaLaTeX risolve le figure dalla cartella dei file TeX.
+            relative = posixpath.relpath(VECTOR_FIGURES.get(resolved, resolved), "docs/latex")
+        elif resolved.startswith("docs/latex/sorgenti/") and posixpath.basename(resolved) in COMPANION_PDFS:
+            relative = COMPANION_PDFS[posixpath.basename(resolved)]
+        else:
+            # I lettori PDF risolvono i collegamenti dalla cartella pubblicata.
+            relative = posixpath.relpath(resolved, "docs/latex/pdf")
+        return f"{label}({relative}{fragment}{anchor})"
 
-    prose = re.sub(r"\]\(([^()\s]+)\)", relative_link, prose)
-    if chapter == "64":
-        for name in ("chiusa-reflex", "condotto-ingombro-velocita", "direttivita-ideale", "condensatore-e-livelli"):
-            prose = prose.replace("figure/completamento-20261125/" + name + ".svg",
-                                  "../../build/completamento-20261125-figure/" + name + ".pdf")
+    prose = re.sub(r"(!?\[[^\]\n]+\])\(([^()\s]+)\)", relative_link, prose)
     if chapter == "62":
-        for figure in FIGURES:
-            prose = prose.replace(
-                f"figure/crossover-20261120/{figure}.svg",
-                f"../../build/studio-crossover-20261120-v2/{figure}.pdf",
-            )
         for source, math in INLINE_MATH.items():
             pattern = rf"(?<![\w$]){re.escape(source)}(?![\w$])"
             prose = re.sub(
@@ -104,7 +108,7 @@ def normalize_prose(prose, chapter):
 
 def convert(chapter, docs):
     source_name, tex_name = CHAPTERS[chapter]
-    source = docs / source_name
+    source = docs / "latex" / "sorgenti" / source_name
     markdown = source.read_text(encoding="utf-8")
     # Conserva il codice e le formule già delimitate nel Markdown.
     blocks = re.split(r"(^```[^\n]*\n.*?^```[^\n]*$|\$\$.*?\$\$)", markdown, flags=re.M | re.S)
@@ -141,7 +145,7 @@ def convert(chapter, docs):
     output = output.replace(r"\begin{verbatim}", r"\begin{lstlisting}")
     output = output.replace(r"\end{verbatim}", r"\end{lstlisting}")
     output = (
-        f"% Generato da docs/{source_name} con Pandoc.\n"
+        f"% Generato da {source.relative_to(docs.parent).as_posix()} con Pandoc.\n"
         "% Modificare il Markdown sorgente e rigenerare il file TeX.\n"
         + output
     )

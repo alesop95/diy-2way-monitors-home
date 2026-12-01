@@ -2,7 +2,7 @@
   "schema": "fonti-usi-audio-1",
   "data": "2026-11-20",
   "perimetro": {
-    "file": 159,
+    "file": 158,
     "radici": [
       "docs",
       ".claude/context",
@@ -52,16 +52,16 @@
           "contesto": "L'utente segnala https://www.linkwitzlab.com/filters.htm come sito importante da conservare fra le fonti. Si registra Active Filters di Siegfried Linkwitz come riferimento prioritario per collegare circuiti, filtri e risposta dei driver montati. La scheda research-vault/web/linkwitzlab-active-filters.md dichiara passag"
         },
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 154,
-          "sezione": "Basso protetto, trasformazione e sensibilità: risultati verificati",
-          "contesto": "La trasformazione di Linkwitz viene sviluppata come confronto nominale. [Linkwitz Lab, sezione 9](https://www.linkwitzlab.com/filters.htm#9) descrive la sostituzione delle coppie di poli del sistema chiuso. Il [README CamillaDSP 4.1.3, IIR](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md#iir) documenta Lin"
-        },
-        {
           "file": "docs/90-riferimenti/fonti.md",
           "riga": 179,
           "sezione": "Crossover e piattaforme, 2026-11-20",
           "contesto": "[Linkwitz Lab, Active Filters](https://www.linkwitzlab.com/filters.htm) è fonte tecnica prioritaria per indicazione esplicita dell'utente, ADR-050. Lettura delle sezioni LR2/LR4 e riferimenti alla correzione del ritardo; non dichiarata la lettura dell'intero sito. Scheda con copertura e studio successivo in [linkwitzla"
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 154,
+          "sezione": "Basso protetto, trasformazione e sensibilità: risultati verificati",
+          "contesto": "La trasformazione di Linkwitz viene sviluppata come confronto nominale. [Linkwitz Lab, sezione 9](https://www.linkwitzlab.com/filters.htm#9) descrive la sostituzione delle coppie di poli del sistema chiuso. Il [README CamillaDSP 4.1.3, IIR](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md#iir) documenta Lin"
         },
         {
           "file": "research-vault/crossover-pc-pi-analogico/sources.md",
@@ -101,7 +101,7 @@
       },
       "usi": [
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
           "riga": 144,
           "sezione": "Fotografia e quote: cosa possiamo stimare",
           "contesto": "Una foto con il tavolo intero può fornire una prima stima di ingombri e collocazione. Sul piano del ripiano, quattro punti riconoscibili e le dimensioni 1180 × 300 mm consentono una rettifica prospettica. La [documentazione OpenCV sull'omografia](https://docs.opencv.org/4.13.0/d9/dab/tutorial_homography.html), teoria e"
@@ -162,13 +162,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 33,
           "sezione": "Moduli con ADAU1701 o ADAU1452: Wondom, freeDSP, SigmaStudio",
           "contesto": "Il freeDSP Aurora è una scheda aperta, hardware e software, basata su ADAU1452 a 294,912 MHz, con 6144 istruzioni per campione a 48 kHz, 8 ingressi e 8 uscite analogiche, S/PDIF, ADAT, audio USB e controllo in tempo reale tramite WiFi o Bluetooth. Il README dichiara una latenza di 1,125 ms da ingresso a uscita e freque"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 256,
           "sezione": "Fonti lette",
           "contesto": "- `https://github.com/freeDSP/freeDSP-aurora` (README, letto il 2026-10-06)"
@@ -270,7 +270,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 276,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.minidsp.com/products/minidsp-in-a-box/minidsp-2x4-hd` e `https://docs.minidsp.com/product-manuals/2x4-hd/print_page.html`: non lette, risposta 403 con pagina di verifica anti-bot; la Wayback Machine ha risposto con 429 e 504, e il numero di biquad, il ritardo massimo e la latenza del 2x4 HD restano non d"
@@ -294,13 +294,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 189,
           "sezione": "Focusrite Scarlett 4i4 di quarta generazione",
           "contesto": "La pagina del produttore dichiara \"4\" uscite di linea bilanciate, con livello massimo di 16 dBu e dinamica di 120 dB, e le cuffie a parte, con 112 dB a 33 ohm e 115 dB a 300 ohm (`https://focusrite.com/products/scarlett-4i4`, letta il 2026-10-06). Gli ingressi microfonici sono due, con phantom. Il sorgente del driver d"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 266,
           "sezione": "Fonti lette",
           "contesto": "- `https://focusrite.com/products/scarlett-4i4`, `https://github.com/geoffreybennett/alsa-scarlett-gui` e `https://github.com/geoffreybennett/alsa-scarlett-gui/blob/master/docs/INSTALL.md` (4i4 di quarta generazione, lette il 2026-10-06)"
@@ -324,13 +324,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 195,
           "sezione": "MOTU M4",
           "contesto": "La pagina del produttore dichiara \"4x balanced 1/4-inch TRS out\", altre quattro uscite RCA in copia, una uscita cuffie con volume indipendente, \"120 dB dynamic range on output\" con convertitori ESS Sabre32 Ultra, un EIN di -129 dBu sugli ingressi e il phantom a 48 V indipendente per ciascun ingresso (`https://motu.com/"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 271,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.thomann.it/behringer_umc404hd.htm`, `https://www.thomann.it/behringer_u_phoria_umc204hd.htm`, `https://www.thomann.it/motu_m4.htm`, `https://www.thomann.it/arturia_minifuse_4_black.htm` e `https://www.thomann.it/audient_evo_8.htm` (rivenditore, fonte secondaria, prezzi letti il 2026-10-06)"
@@ -354,13 +354,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 17,
           "sezione": "Hypex FusionAmp",
           "contesto": "Il FusionAmp è una piastra amplificatrice con processore integrato, pensata per essere montata nel pannello posteriore di un cabinet. La famiglia comprende modelli a una, due e tre vie. Per due canali per cabinet interessano il FA122, con 2 x 125 W su 4 ohm e 2 x 75 W su 8 ohm, e il FA252, con 2 x 250 W su 4 ohm e 2 x "
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 239,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.hypex.nl/products/amplifier-families/fusion-amplifier-family/` (tabella dei modelli, letta il 2026-10-06)"
@@ -384,13 +384,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 91,
           "sezione": "Il termine di confronto chiuso, sul costo",
           "contesto": "Dei candidati chiusi è stato letto un solo prezzo: il miniDSP 2x4 HD costa 279,00 euro IVA inclusa sulla scheda di un rivenditore (`https://www.audiophonics.fr/en/dsp-processor/minidsp-2x4-hd-interfacefir-crossoverdac-24bit-192khz-p-10813.html`, letta il 2026-10-06), e non include amplificazione. Da solo costa quindi p"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 261,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.audiophonics.fr/en/amplifier-boards/3e-audio-pffb-balanced-class-d-amplifier-module-tpa3255-btl-2x260w-p-17252.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-board-class-d-tpa3255-2x160w-4-ohm-p-16657.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-module-with-volume-"
@@ -414,7 +414,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 287,
           "sezione": "Fonti non lette",
           "contesto": "- `https://cdn-data.motu.com/downloads/audio/m-series/docs/M4_User_Guide.pdf`, `https://linuxgamecast.com/2022/01/interfacing-linux-motu-m4/` e `https://support.audient.com/hc/en-us/articles/360049973972-How-do-the-Smart-Muting-Outputs-on-EVO-8-work`: non lette, risposta 403; il manuale del M4 e la pagina di assistenza"
@@ -493,13 +493,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 185,
           "sezione": "Behringer UMC204HD",
           "contesto": "Il manuale descrive due uscite principali su jack TRS e \"4 x RCA (Playback Line Out)\", con le coppie A 1 e 2 e B 3 e 4, e un selettore MONITOR A/B che porta la coppia 3-4 all'uscita (`https://www.manualslib.com/manual/1458452/Behringer-Umc204hd.html`, letta il 2026-10-06). Ne segue, per deduzione dall'elenco dei connet"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 263,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.manualslib.com/manual/1463621/Behringer-U-Phoria-Umc404hd.html` (pagine 14 e 22, e `https://www.manualslib.com/manual/1458452/Behringer-Umc204hd.html`: manuali UMC404HD e UMC204HD ospitati da un terzo, letti il 2026-10-06)"
@@ -523,20 +523,20 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 181,
           "sezione": "Behringer UMC404HD",
           "contesto": "Su Linux nessuna pagina del produttore letta dichiara la conformità alla classe, e le pagine del rivenditore parlano di Windows e macOS. Il sorgente del kernel contiene però una voce per questo dispositivo, `DEVICE_FLG(0x1397, 0x0509, /* Behringer UMC404HD */ QUIRK_FLAG_PLAYBACK_FIRST | QUIRK_FLAG_GENERIC_IMPLICIT_FB)`"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 271,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.thomann.it/behringer_umc404hd.htm`, `https://www.thomann.it/behringer_u_phoria_umc204hd.htm`, `https://www.thomann.it/motu_m4.htm`, `https://www.thomann.it/arturia_minifuse_4_black.htm` e `https://www.thomann.it/audient_evo_8.htm` (rivenditore, fonte secondaria, prezzi letti il 2026-10-06)"
         },
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 89,
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 97,
           "sezione": "Interfaccia: risolvere la contraddizione fra quattro e otto ingressi",
           "contesto": "Propongo per il sistema completo la [Behringer UMC1820](https://behringer.com/en/products/0805-AAN), con otto ingressi e uscite di linea bilanciate 3-10 oltre alle principali. Il prezzo osservato su [Thomann Italia](https://www.thomann.it/behringer_umc1820.htm) è 175 €, disponibile; la [UMC404HD](https://www.thomann.it"
         }
@@ -559,13 +559,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 199,
           "sezione": "Arturia MiniFuse 4",
           "contesto": "La pagina del produttore dichiara \"4 x 1/4' TRS balanced line outputs with volume control\" più due uscite cuffie, due ingressi combo con phantom a 48 V, dinamica di 110 dB ed EIN di -129 dB, prezzo di 299 dollari, e compatibilità con \"Windows 10+ and macOS 10.13+\" (`https://www.arturia.com/products/audio/minifuse/minif"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 268,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.arturia.com/products/audio/minifuse/minifuse-4` (pagina del produttore) e `https://forum.arturia.com/t/feature-request-linux-minifuse-control-center/3976` (forum, segnalazione di un utente), lette il 2026-10-06"
@@ -589,19 +589,19 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 148,
-          "sezione": "Ubuntu Studio: ottimizzare il lavoro completo",
-          "contesto": "La CPU usa `intel_pstate` con policy `powersave` e turbo disponibile. Il nome non prova che la CPU sia bloccata alla frequenza minima: la [documentazione del kernel](https://docs.kernel.org/admin-guide/pm/intel_pstate.html) distingue le politiche di quel driver. La proposta è un profilo bilanciato per CAD e ascolto, e "
-        },
-        {
           "file": "docs/90-riferimenti/fonti.md",
           "riga": 145,
           "sezione": "Ricognizione e proposta della catena condivisa, 2026-11-17",
           "contesto": "Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 156,
+          "sezione": "Ubuntu Studio: ottimizzare il lavoro completo",
+          "contesto": "La CPU usa `intel_pstate` con policy `powersave` e turbo disponibile. Il nome non prova che la CPU sia bloccata alla frequenza minima: la [documentazione del kernel](https://docs.kernel.org/admin-guide/pm/intel_pstate.html) distingue le politiche di quel driver. La proposta è un profilo bilanciato per CAD e ascolto, e "
         }
       ],
-      "titolo": "documentazione del kernel",
+      "titolo": "docs.kernel.org",
       "tipo": "riferimento_storico_da_classificare",
       "spiegazione": "Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.",
       "verifica": {
@@ -667,7 +667,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 288,
           "sezione": "Fonti non lette",
           "contesto": "- `https://support.arturia.com/hc/en-us/articles/6037520901788-MiniFuse-4-Installation-and-Update` e `https://manuals.plus/asin/B00QHURLHM`: non lette, risposta 403; la conformità alla classe del MiniFuse 4 non è dichiarata in nessuna pagina letta"
@@ -691,13 +691,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 65,
           "sezione": "Dayton DSP-408, come termine di confronto",
           "contesto": "Il DSP-408 è un processore commerciale chiuso con 4 ingressi RCA, 4 ingressi ad alto livello e 8 uscite RCA, con un processore ADAU1701. Il manuale dichiara un equalizzatore parametrico a 10 bande per canale, crossover passa-alto, passa-basso e passa-banda con pendenze di 6, 12, 18 e 24 dB per ottava e allineamenti Lin"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 257,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.daytonaudio.com/images/resources/230-500-dayton-audio-dsp-408-manual(2).pdf` (manuale, letto il 2026-10-06)"
@@ -721,13 +721,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 75,
           "sezione": "Distinta dei componenti per una coppia di monitor con CamillaDSP",
           "contesto": "| Convertitore multicanale | HiFiBerry DAC8x, 8 canali fino a 192 kHz, solo per Raspberry Pi 5 | 1 | 59,90 euro | `https://www.hifiberry.com/shop/boards/hifiberry-dac8x/`, 2026-10-06 |"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 258,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.hifiberry.com/shop/boards/hifiberry-dac8x/` e `https://www.hifiberry.com/docs/data-sheets/datasheet-dac8x/` (pagina e scheda del DAC8x, lette il 2026-10-06)"
@@ -778,7 +778,7 @@
           "sezione": "def resolve"
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 164,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "- SRC-2AFD8DC105BFCA8A e SRC-PIPEWIRE-PW-LINK: [dump JSON](https://docs.pipewire.org/page_man_pw-dump_1.html) e [creazione dei link per ID](https://docs.pipewire.org/page_man_pw-link_1.html). La documentazione online letta riporta 1.6.11; il sistema osservato usa 1.6.2. Il codice riusa i comandi già collaudati sul sist"
@@ -845,13 +845,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 177,
           "sezione": "Behringer UMC404HD",
           "contesto": "È l'unico candidato letto che costa meno di cento euro con quattro uscite bilanciate. La pagina del manuale elenca le uscite come \"1 x ¼\" stereo (Phones), 2 x ¼\" TRS (Main Line Out), 2 x XLR (Main Line Out), 4 x ¼\" TRS (Playback Line Out), 4 x RCA (Playback Line Out)\", e i comandi come \"PLAYBACK OUTPUTS A 1/L & 2/R / B"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 264,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.behringer.com/en/products/0805-AAT` e `https://www.behringer.com/en/products/0805-AAS` (pagine del produttore di UMC404HD e UMC204HD, lette il 2026-10-06; senza dinamica, classe, Linux né prezzo)"
@@ -875,13 +875,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 23,
           "sezione": "Hypex FusionAmp",
           "contesto": "Si configura con Hypex Filter Design, un programma Windows gratuito, che il manuale descrive come \"a Windows Software program\" e che richiede un PC con Windows 7 o successivo e un cavo USB mini. Il programma carica le risposte all'impulso misurate come file di testo con un campione per riga e costruisce i filtri a part"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 242,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.hypex.nl/media/07/c1/98/1676894420/HFD%20Manual%20V2-R1.1.pdf` (manuale di Hypex Filter Design, letto il 2026-10-06)"
@@ -926,16 +926,16 @@
           "contesto": "\"url\": \"https://www.thomann.it/behringer_a800.htm\","
         },
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 138,
-          "sezione": "Lista della spesa residua",
-          "contesto": "Un riferimento concreto per confrontare l'autocostruzione degli amplificatori è costituito da due [Behringer A800](https://www.thomann.it/behringer_a800.htm), 179 € ciascuno e disponibilità indicata in 3-4 settimane: quattro canali completi a 358 €. Il [produttore](https://www.behringer.com/en/products/0105-ABA) dichia"
-        },
-        {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
           "riga": 107,
           "sezione": "Revisione commerciale e budget",
           "contesto": "Il confronto non scelto è due A800: [179€ ciascuno](https://www.thomann.it/behringer_a800.htm), disponibilità indicata entro 2-3 settimane, ingressi bilanciati secondo [QSG V4](https://mediadl.musictribe.com/media/PLM/data/docs/P0CE8/QSG_BE_0105-ABA_A800_WW.pdf). La sostituzione aggiungerebbe 160€ e porterebbe il budge"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 146,
+          "sezione": "Lista della spesa residua",
+          "contesto": "Un riferimento concreto per confrontare l'autocostruzione degli amplificatori è costituito da due [Behringer A800](https://www.thomann.it/behringer_a800.htm), 179 € ciascuno e disponibilità indicata in 3-4 settimane: quattro canali completi a 358 €. Il [produttore](https://www.behringer.com/en/products/0105-ABA) dichia"
         }
       ]
     },
@@ -945,19 +945,19 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 54,
-          "sezione": "Schermo da acquistare: specifiche minime e richiesta al fornitore",
-          "contesto": "Due codici per un preventivo confrontabile sono Philips 24E1N1100A/00 come esempio essenziale e Dell P2425H come esempio con maggiore regolabilità. Il [manuale Philips](https://www.documents.philips.com/assets/20241209/4601f6a3000541aa84d0b24100909f9e.pdf) riporta 542 × 417 × 180 mm con base e inclinazione, senza una r"
-        },
-        {
           "file": "docs/90-riferimenti/fonti.md",
           "riga": 155,
           "sezione": "Scelta dello schermo, 2026-11-17",
           "contesto": "Fonti primarie lette: Dell P2425H (`https://www.dell.com/en-gb/shop/dell-24-monitor-p2425h/apd/210-bmff/`), Dell P2725D (`https://www.dell.com/en-us/shop/Monitors/apd/Dell-Pro-P-27-QHD-Monitor---P2725D/p2725d_monitor/-`) e P3223DE (`https://www.dell.com/en-gb/shop/p3223de-monitor/apd/210-bdgb/`) per formato, risoluzion"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 62,
+          "sezione": "Schermo da acquistare: specifiche minime e richiesta al fornitore",
+          "contesto": "Due codici per un preventivo confrontabile sono Philips 24E1N1100A/00 come esempio essenziale e Dell P2425H come esempio con maggiore regolabilità. Il [manuale Philips](https://www.documents.philips.com/assets/20241209/4601f6a3000541aa84d0b24100909f9e.pdf) riporta 542 × 417 × 180 mm con base e inclinazione, senza una r"
         }
       ],
-      "titolo": "manuale Philips",
+      "titolo": "www.documents.philips.com",
       "tipo": "riferimento_storico_da_classificare",
       "spiegazione": "Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.",
       "verifica": {
@@ -1005,10 +1005,10 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/57-dsp-persistente.md",
+          "file": "docs/60-dsp/57-dsp-persistente.md",
           "riga": 30,
           "sezione": "Implementazione e fonti",
-          "contesto": "Il piano è in [piano del 19 novembre](piani/2026-11-19-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/"
+          "contesto": "Il piano è in [piano del 19 novembre](../piani/2026-11-19-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/bl"
         },
         {
           "file": "docs/90-riferimenti/fonti.md",
@@ -1035,13 +1035,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 35,
           "sezione": "Moduli con ADAU1701 o ADAU1452: Wondom, freeDSP, SigmaStudio",
           "contesto": "Le due famiglie condividono il modo in cui si carica un programma da Linux, ed è il punto che conta: SigmaStudio parla con la scheda tramite un adattatore USB di Analog Devices, oppure tramite rete verso un servizio, e il progetto HiFiBerry pubblica proprio un servizio Linux, `sigmatcpserver`, descritto come compatibil"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 279,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.diyaudio.com/community/threads/sigmastudio-usb.353054/` e `https://ez.analog.com/dsp/sigmadsp/f/q-a/64237/adau1701-tcp-ip-info-and-implementation`: note solo come estratti di ricerca, non lette come pagine"
@@ -1065,13 +1065,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 207,
           "sezione": "Steinberg UR44C",
           "contesto": "Non valutato sulle fonti primarie: la pagina del produttore è stata aperta ma non conteneva le specifiche (`https://www.steinberg.net/audio-interfaces/ur44c/`, letta il 2026-10-06 senza contenuto utile), e la pagina del rivenditore tentata non esiste. Un utente riferisce sul forum del produttore che sul modello precede"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 270,
           "sezione": "Fonti lette",
           "contesto": "- `https://forums.steinberg.net/t/ur44-multichannel-i-o-in-windows-and-linux/654182` (forum, messaggio del 2015 sul modello UR44, letto il 2026-10-06) e `https://www.steinberg.net/audio-interfaces/ur44c/` (aperta senza specifiche)"
@@ -1143,13 +1143,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 78,
           "sezione": "Distinta dei componenti per una coppia di monitor con CamillaDSP",
           "contesto": "| Amplificatore dei tweeter | modulo stereo con TPA3116D2, 2x50 W su 4 ohm e 2x30 W su 8 ohm, alimentazione 5-24 V | 1 | 7,90 euro | `https://www.audiophonics.fr/en/amplifier-boards/amplifier-module-with-volume-control-tpa3116d2-2x50w-4-ohm-p-13959.html`, 2026-10-06 |"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 261,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.audiophonics.fr/en/amplifier-boards/3e-audio-pffb-balanced-class-d-amplifier-module-tpa3255-btl-2x260w-p-17252.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-board-class-d-tpa3255-2x160w-4-ohm-p-16657.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-module-with-volume-"
@@ -1197,13 +1197,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 41,
           "sezione": "HiFiBerry: DAC+ DSP, Beocreate 4 canali e il software di configurazione",
           "contesto": "Il Beocreate a quattro canali è una scheda di amplificazione con DSP programmabile, che la pagina del negozio descrive con \"fino a 180 W\" distribuiti in due canali da 30 W e due da 60 W, su altoparlanti da 4 a 8 ohm con i due canali da 60 W in grado di pilotare anche 2 ohm, e campionamento fino a 192 kHz; il prezzo let"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 249,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.hifiberry.com/shop/beocreate/beocreate-4-channel-amplifier/` (pagina del prodotto, letta il 2026-10-06)"
@@ -1257,13 +1257,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 76,
           "sezione": "Distinta dei componenti per una coppia di monitor con CamillaDSP",
           "contesto": "| Amplificatore dei woofer | modulo stereo 3E Audio 260-2-29A con TPA3255, 2x260 W su 4 ohm e 2x150 W su 8 ohm all'1 per cento di distorsione, alimentazione 36-51 V, protezione DC | 1 | 149,00 euro | `https://www.audiophonics.fr/en/amplifier-boards/3e-audio-pffb-balanced-class-d-amplifier-module-tpa3255-btl-2x260w-p-17"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 261,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.audiophonics.fr/en/amplifier-boards/3e-audio-pffb-balanced-class-d-amplifier-module-tpa3255-btl-2x260w-p-17252.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-board-class-d-tpa3255-2x160w-4-ohm-p-16657.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-module-with-volume-"
@@ -1341,13 +1341,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 191,
           "sezione": "Focusrite Scarlett 4i4 di quarta generazione",
           "contesto": "Per Linux la via è documentata e aperta, ma richiede componenti in spazio utente. Il file di installazione di alsa-scarlett-gui dice che il 4i4 di quarta generazione richiede il kernel 6.8 e il driver Scarlett2, con il firmware del progetto da installare, e che non richiede il driver FCP, che serve invece ai modelli ma"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 266,
           "sezione": "Fonti lette",
           "contesto": "- `https://focusrite.com/products/scarlett-4i4`, `https://github.com/geoffreybennett/alsa-scarlett-gui` e `https://github.com/geoffreybennett/alsa-scarlett-gui/blob/master/docs/INSTALL.md` (4i4 di quarta generazione, lette il 2026-10-06)"
@@ -1371,13 +1371,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 203,
           "sezione": "Audient EVO 8",
           "contesto": "La pagina delle specifiche dichiara quattro canali digitali di uscita, livello massimo \"+11dBu\", impedenza di uscita \"<100Ω Balanced\", dinamica del convertitore \"113dB A-weighted\", ingressi microfonici con EIN \"<-128dBu\", phantom di \"48V +/-4V @ 10mA/Channel\" e una nota che indica che con un collegamento USB-A il phant"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 269,
           "sezione": "Fonti lette",
           "contesto": "- `https://audient.com/products/audio-interfaces/evo-8/tech-specs/` e `https://audient.com/products/audio-interfaces/evo-8/overview/` (pagine del produttore, lette il 2026-10-06)"
@@ -1449,13 +1449,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 181,
           "sezione": "Behringer UMC404HD",
           "contesto": "Su Linux nessuna pagina del produttore letta dichiara la conformità alla classe, e le pagine del rivenditore parlano di Windows e macOS. Il sorgente del kernel contiene però una voce per questo dispositivo, `DEVICE_FLG(0x1397, 0x0509, /* Behringer UMC404HD */ QUIRK_FLAG_PLAYBACK_FIRST | QUIRK_FLAG_GENERIC_IMPLICIT_FB)`"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 265,
           "sezione": "Fonti lette",
           "contesto": "- `https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks.c` e `https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_scarlett2.c` (kernel, ramo principale, lette il 2026-10-06 solo nella parte restituita dallo strumento, i primi 100000 caratteri)"
@@ -1539,13 +1539,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 203,
           "sezione": "Audient EVO 8",
           "contesto": "La pagina delle specifiche dichiara quattro canali digitali di uscita, livello massimo \"+11dBu\", impedenza di uscita \"<100Ω Balanced\", dinamica del convertitore \"113dB A-weighted\", ingressi microfonici con EIN \"<-128dBu\", phantom di \"48V +/-4V @ 10mA/Channel\" e una nota che indica che con un collegamento USB-A il phant"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 271,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.thomann.it/behringer_umc404hd.htm`, `https://www.thomann.it/behringer_u_phoria_umc204hd.htm`, `https://www.thomann.it/motu_m4.htm`, `https://www.thomann.it/arturia_minifuse_4_black.htm` e `https://www.thomann.it/audient_evo_8.htm` (rivenditore, fonte secondaria, prezzi letti il 2026-10-06)"
@@ -1569,13 +1569,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 189,
           "sezione": "Focusrite Scarlett 4i4 di quarta generazione",
           "contesto": "La pagina del produttore dichiara \"4\" uscite di linea bilanciate, con livello massimo di 16 dBu e dinamica di 120 dB, e le cuffie a parte, con 112 dB a 33 ohm e 115 dB a 300 ohm (`https://focusrite.com/products/scarlett-4i4`, letta il 2026-10-06). Gli ingressi microfonici sono due, con phantom. Il sorgente del driver d"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 265,
           "sezione": "Fonti lette",
           "contesto": "- `https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks.c` e `https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_scarlett2.c` (kernel, ramo principale, lette il 2026-10-06 solo nella parte restituita dallo strumento, i primi 100000 caratteri)"
@@ -1623,13 +1623,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 39,
           "sezione": "HiFiBerry: DAC+ DSP, Beocreate 4 canali e il software di configurazione",
           "contesto": "Il DAC+ DSP è una scheda per Raspberry Pi con un convertitore Burr-Brown stereo e un processore da 300 MHz con 6144 istruzioni per campione, campionamento da 44,1 a 192 kHz, più di mille filtri IIR e circa 8000 coefficienti FIR come limiti dichiarati, e calcolo interno a 32 bit. L'uscita analogica è stereo, con tension"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 247,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.hifiberry.com/build/documentation/datasheet-dac-dsp/` (scheda del DAC+ DSP, aggiornata al 2021-04-20, letta il 2026-10-06)"
@@ -1653,13 +1653,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 51,
           "sezione": "miniDSP 2x4 HD con amplificatore stereo in classe D",
           "contesto": "Si configura da Linux con minidsp-rs, uno strumento a riga di comando e server di controllo scritto da Mathieu Rene, con licenza Apache 2.0 e pacchetti per Debian e Ubuntu x86_64 (`https://github.com/mrene/minidsp-rs`, README letto il 2026-10-06). Il README cita il 2x4 HD con il suo identificativo USB 2752:0011 e con l"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 252,
           "sezione": "Fonti lette",
           "contesto": "- `https://github.com/mrene/minidsp-rs` (README, letto il 2026-10-06)"
@@ -1683,7 +1683,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 263,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.manualslib.com/manual/1463621/Behringer-U-Phoria-Umc404hd.html` (pagine 14 e 22, e `https://www.manualslib.com/manual/1458452/Behringer-Umc204hd.html`: manuali UMC404HD e UMC204HD ospitati da un terzo, letti il 2026-10-06)"
@@ -1707,13 +1707,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 43,
           "sezione": "HiFiBerry: DAC+ DSP, Beocreate 4 canali e il software di configurazione",
           "contesto": "Il modo in cui si configurano è lo stesso per entrambi e sta nel repository `hifiberry-dsp`. `sigmatcpserver` espone una interfaccia TCP sulla porta 8089, compatibile con SigmaStudio, e una interfaccia REST[^8] sulla porta 13141, che il README chiama \"raccomandata per ogni nuovo sviluppo\". Lo strumento a riga di comand"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 245,
           "sezione": "Fonti lette",
           "contesto": "- `https://github.com/hifiberry/hifiberry-dsp/blob/master/doc/restapi.md` (letto il 2026-10-06 tramite estratto)"
@@ -1761,7 +1761,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/52-crossover-passivo-o-attivo.md",
+          "file": "docs/50-progettazione/52-crossover-passivo-o-attivo.md",
           "riga": 57,
           "sezione": "Fonti",
           "contesto": "Siegfried Linkwitz, \"Crossovers\", Linkwitz Lab, revisione del 2023-02-15: `https://www.linkwitzlab.com/crossovers.htm`. Letta il 2026-10-01. Autorevole sul criterio di progetto di un crossover, cioè la risposta polare mantenuta attraverso l'incrocio, sugli allineamenti Linkwitz-Riley e sui limiti del passivo; dichiarat"
@@ -1809,13 +1809,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 59,
           "sezione": "CamillaDSP su un computer Linux",
           "contesto": "La guida di HiFiBerry dichiara che i modelli Raspberry Pi 4 e 5 hanno potenza sufficiente per questo lavoro, propone come hardware una scheda DAC a otto canali con ingresso a 96 kHz, e mostra un esempio di crossover Linkwitz-Riley a 1 kHz (`https://www.hifiberry.com/docs/software/creating-filters-and-crossovers-using-c"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 251,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.hifiberry.com/docs/software/creating-filters-and-crossovers-using-camilladsp/` (letta il 2026-10-06)"
@@ -1887,13 +1887,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 74,
           "sezione": "Distinta dei componenti per una coppia di monitor con CamillaDSP",
           "contesto": "| Alimentazione del calcolatore | alimentatore Raspberry Pi 27W USB-C, 5,1 V e 5 A | 1 | prezzo non letto | `https://www.raspberrypi.com/products/27w-power-supply/`, 2026-10-06 |"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 259,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.raspberrypi.com/products/raspberry-pi-5/` e `https://www.raspberrypi.com/products/27w-power-supply/` (lette il 2026-10-06; il prezzo dell'alimentatore non compare)"
@@ -1917,13 +1917,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 35,
           "sezione": "Moduli con ADAU1701 o ADAU1452: Wondom, freeDSP, SigmaStudio",
           "contesto": "Le due famiglie condividono il modo in cui si carica un programma da Linux, ed è il punto che conta: SigmaStudio parla con la scheda tramite un adattatore USB di Analog Devices, oppure tramite rete verso un servizio, e il progetto HiFiBerry pubblica proprio un servizio Linux, `sigmatcpserver`, descritto come compatibil"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 244,
           "sezione": "Fonti lette",
           "contesto": "- `https://github.com/hifiberry/hifiberry-dsp` (README, letto il 2026-10-06)"
@@ -1947,19 +1947,19 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 54,
-          "sezione": "Schermo da acquistare: specifiche minime e richiesta al fornitore",
-          "contesto": "Due codici per un preventivo confrontabile sono Philips 24E1N1100A/00 come esempio essenziale e Dell P2425H come esempio con maggiore regolabilità. Il [manuale Philips](https://www.documents.philips.com/assets/20241209/4601f6a3000541aa84d0b24100909f9e.pdf) riporta 542 × 417 × 180 mm con base e inclinazione, senza una r"
-        },
-        {
           "file": "docs/90-riferimenti/fonti.md",
           "riga": 155,
           "sezione": "Scelta dello schermo, 2026-11-17",
           "contesto": "Fonti primarie lette: Dell P2425H (`https://www.dell.com/en-gb/shop/dell-24-monitor-p2425h/apd/210-bmff/`), Dell P2725D (`https://www.dell.com/en-us/shop/Monitors/apd/Dell-Pro-P-27-QHD-Monitor---P2725D/p2725d_monitor/-`) e P3223DE (`https://www.dell.com/en-gb/shop/p3223de-monitor/apd/210-bdgb/`) per formato, risoluzion"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 62,
+          "sezione": "Schermo da acquistare: specifiche minime e richiesta al fornitore",
+          "contesto": "Due codici per un preventivo confrontabile sono Philips 24E1N1100A/00 come esempio essenziale e Dell P2425H come esempio con maggiore regolabilità. Il [manuale Philips](https://www.documents.philips.com/assets/20241209/4601f6a3000541aa84d0b24100909f9e.pdf) riporta 542 × 417 × 180 mm con base e inclinazione, senza una r"
         }
       ],
-      "titolo": "pagina Dell",
+      "titolo": "www.dell.com",
       "tipo": "riferimento_storico_da_classificare",
       "spiegazione": "Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.",
       "verifica": {
@@ -1977,7 +1977,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 280,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.parts-express.com/Hypex-Direct-FusionAmp-FA122-Mono-2-Way-Plate-Amplifier-250W-221-006` e le pagine dei rivenditori dei FusionAmp: non lette, quindi nessun prezzo dei moduli Hypex"
@@ -2001,13 +2001,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 203,
           "sezione": "Audient EVO 8",
           "contesto": "La pagina delle specifiche dichiara quattro canali digitali di uscita, livello massimo \"+11dBu\", impedenza di uscita \"<100Ω Balanced\", dinamica del convertitore \"113dB A-weighted\", ingressi microfonici con EIN \"<-128dBu\", phantom di \"48V +/-4V @ 10mA/Channel\" e una nota che indica che con un collegamento USB-A il phant"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 269,
           "sezione": "Fonti lette",
           "contesto": "- `https://audient.com/products/audio-interfaces/evo-8/tech-specs/` e `https://audient.com/products/audio-interfaces/evo-8/overview/` (pagine del produttore, lette il 2026-10-06)"
@@ -2031,13 +2031,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 31,
           "sezione": "Moduli con ADAU1701 o ADAU1452: Wondom, freeDSP, SigmaStudio",
           "contesto": "Fra i moduli completi, il Wondom JAB5 è una scheda di amplificazione in classe D a quattro canali con ADAU1701, 4 x 100 W su 6 ohm, ingresso Bluetooth 5.0, ingresso di linea e ingresso I2S[^7], alimentata da 10 a 39 V in continua, con una dimensione di 121,92 x 91,44 mm. Si programma con SigmaStudio attraverso un modul"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 262,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.audiophonics.fr/en/amplifier-boards/wondom-jab5-aa-ja33286-amplifier-module-class-d-bluetooth-50-dsp-adau1701-4x100w-6-ohm-p-15064.html` (scheda di un rivenditore, fonte secondaria, letta il 2026-10-06)"
@@ -2061,7 +2061,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 282,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.jameco.com/z/LRS-350-48-MEAN-WELL-350W-48V-7-3A-Single-Output-Enclosed-Switching-Power-Supply_2219840.html` e `https://www.ibselectronics.com/part/mean-well/lrs-350-48/155582/`: non lette, risposta 403"
@@ -2085,13 +2085,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 51,
           "sezione": "miniDSP 2x4 HD con amplificatore stereo in classe D",
           "contesto": "Si configura da Linux con minidsp-rs, uno strumento a riga di comando e server di controllo scritto da Mathieu Rene, con licenza Apache 2.0 e pacchetti per Debian e Ubuntu x86_64 (`https://github.com/mrene/minidsp-rs`, README letto il 2026-10-06). Il README cita il 2x4 HD con il suo identificativo USB 2752:0011 e con l"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 253,
           "sezione": "Fonti lette",
           "contesto": "- `https://minidsp-rs.pages.dev/` (letta in parte il 2026-10-06)"
@@ -2169,7 +2169,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 276,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.minidsp.com/products/minidsp-in-a-box/minidsp-2x4-hd` e `https://docs.minidsp.com/product-manuals/2x4-hd/print_page.html`: non lette, risposta 403 con pagina di verifica anti-bot; la Wayback Machine ha risposto con 429 e 504, e il numero di biquad, il ritardo massimo e la latenza del 2x4 HD restano non d"
@@ -2234,16 +2234,16 @@
       },
       "usi": [
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 140,
-          "sezione": "Lista della spesa residua",
-          "contesto": "Per contenere la spesa non aggiungerei ora DSP hardware dedicato, DAC stereo separato, seconda coppia di casse, subwoofer, finali con ventole o licenze di programmi ridondanti. Il microfono di misura si compra con il suo file individuale: la sola sigla del modello non basta. La [guida Dayton](https://www.daytonaudio.co"
-        },
-        {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
           "riga": 82,
           "sezione": "Distinta prima dei dettagli esecutivi",
           "contesto": "Il [portale ufficiale Dayton](https://support.daytonaudio.com/MicrophoneCalibrationTool) è leggibile e richiede modello/seriale; non è stato scaricato un file individuale. La [guida Dayton EMM-6](https://daytonaudio.vortxhosting.com/images/resources/390-801-dayton-audio-emm-6-quick-reference-guide%282%29.pdf) specifica"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 148,
+          "sezione": "Lista della spesa residua",
+          "contesto": "Per contenere la spesa non aggiungerei ora DSP hardware dedicato, DAC stereo separato, seconda coppia di casse, subwoofer, finali con ventole o licenze di programmi ridondanti. Il microfono di misura si compra con il suo file individuale: la sola sigla del modello non basta. La [guida Dayton](https://www.daytonaudio.co"
         }
       ]
     },
@@ -2389,13 +2389,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 191,
           "sezione": "Focusrite Scarlett 4i4 di quarta generazione",
           "contesto": "Per Linux la via è documentata e aperta, ma richiede componenti in spazio utente. Il file di installazione di alsa-scarlett-gui dice che il 4i4 di quarta generazione richiede il kernel 6.8 e il driver Scarlett2, con il firmware del progetto da installare, e che non richiede il driver FCP, che serve invece ai modelli ma"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 266,
           "sezione": "Fonti lette",
           "contesto": "- `https://focusrite.com/products/scarlett-4i4`, `https://github.com/geoffreybennett/alsa-scarlett-gui` e `https://github.com/geoffreybennett/alsa-scarlett-gui/blob/master/docs/INSTALL.md` (4i4 di quarta generazione, lette il 2026-10-06)"
@@ -2419,13 +2419,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 17,
           "sezione": "Hypex FusionAmp",
           "contesto": "Il FusionAmp è una piastra amplificatrice con processore integrato, pensata per essere montata nel pannello posteriore di un cabinet. La famiglia comprende modelli a una, due e tre vie. Per due canali per cabinet interessano il FA122, con 2 x 125 W su 4 ohm e 2 x 75 W su 8 ohm, e il FA252, con 2 x 250 W su 4 ohm e 2 x "
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 240,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.hypex.nl/products/amplifier-families/fusion-amplifier-family/fusionamp-fa122` (pagina del FA122, letta il 2026-10-06; il prezzo richiede il login)"
@@ -2473,13 +2473,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 77,
           "sezione": "Distinta dei componenti per una coppia di monitor con CamillaDSP",
           "contesto": "| Amplificatore dei woofer, alternativa economica | scheda stereo con TPA3255, 2x160 W su 4 ohm e 2x80 W su 8 ohm all'1 per cento, alimentazione 24-40 V, SNR superiore a 111 dB | 1 | 49,90 euro | `https://www.audiophonics.fr/en/amplifier-boards/amplifier-board-class-d-tpa3255-2x160w-4-ohm-p-16657.html`, 2026-10-06 |"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 261,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.audiophonics.fr/en/amplifier-boards/3e-audio-pffb-balanced-class-d-amplifier-module-tpa3255-btl-2x260w-p-17252.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-board-class-d-tpa3255-2x160w-4-ohm-p-16657.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-module-with-volume-"
@@ -2503,13 +2503,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 83,
           "sezione": "Distinta dei componenti per una coppia di monitor con CamillaDSP",
           "contesto": "Un conto parziale, fatto qui e non letto da una pagina: le voci in euro lette, cioè il DAC8x, il modulo 3E, il TPA3116D2 e l'alimentatore a 48 V, sommano 261,70 euro, esclusi il Raspberry Pi, che è in dollari e di cui è stato letto solo il prezzo della versione da 16 GB, l'alimentatore del calcolatore, l'alimentazione "
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 260,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.ti.com/product/TPA3255` (pagina del chip, letta il 2026-10-06; nessun prezzo)"
@@ -2548,28 +2548,28 @@
       },
       "usi": [
         {
-          "file": "docs/52-crossover-passivo-o-attivo.md",
+          "file": "docs/50-progettazione/52-crossover-passivo-o-attivo.md",
           "riga": 61,
           "sezione": "Fonti",
           "contesto": "VituixCAD help 2.0, versione 2.0.135.2 del 2026-04-25, di Kimmo Saunisto: `https://kimmosaunisto.net/Software/VituixCAD/VituixCAD_help_20.html`. Letta il 2026-10-01. Autorevole su che cosa il programma di progetto supporta: componenti passivi con le loro perdite, filtri attivi, biquad digitali con esportazione dei coef"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md",
+          "riga": 23,
+          "sezione": "Formati ammessi e fase",
+          "contesto": "Il [manuale VituixCAD 2.0.135.2](https://kimmosaunisto.net/Software/VituixCAD/VituixCAD_help_20.html) documenta il FRD a tre colonne. L'export canonico del modulo segue quella struttura quando la fase esiste. Senza fase produce soltanto il CSV di analisi, lasciando il campo vuoto: zero gradi sarebbe un dato diverso. Il"
+        },
+        {
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 11,
           "sezione": "Che cosa si cerca e che cosa fa da filtro",
           "contesto": "Un cabinet attivo a due vie chiede due canali di amplificazione e un processore che prima di essi divida il segnale, applichi equalizzazione e ritardi, e li ripeta identici su entrambi i cabinet. Il lavoro di progetto avviene in VituixCAD, il cui manuale dichiara che il programma esporta coefficienti di filtri biquad[^"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 243,
           "sezione": "Fonti lette",
           "contesto": "- `https://kimmosaunisto.net/Software/VituixCAD/VituixCAD_help_20.html` (manuale di VituixCAD, letto il 2026-10-06)"
-        },
-        {
-          "file": "docs/65-caratterizzazione-aperta-e-dati-di-misura.md",
-          "riga": 23,
-          "sezione": "Formati ammessi e fase",
-          "contesto": "Il [manuale VituixCAD 2.0.135.2](https://kimmosaunisto.net/Software/VituixCAD/VituixCAD_help_20.html) documenta il FRD a tre colonne. L'export canonico del modulo segue quella struttura quando la fase esiste. Senza fase produce soltanto il CSV di analisi, lasciando il campo vuoto: zero gradi sarebbe un dato diverso. Il"
         }
       ]
     },
@@ -2657,13 +2657,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 47,
           "sezione": "miniDSP 2x4 HD con amplificatore stereo in classe D",
           "contesto": "Il miniDSP 2x4 HD è un processore separato, senza amplificazione. La scheda tecnica del produttore dichiara un processore SHARC ADSP21489 a 400 MHz in virgola mobile a 32 bit, elaborazione interna a 96 kHz, convertitori a 24 bit, due ingressi analogici RCA con ingresso massimo di 4 V o 2 V efficaci selezionabile da pon"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 254,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.minidsp.com/images/documents/Product%20Brief-miniDSP%202x4%20HD.pdf` (scheda tecnica del produttore, letta il 2026-10-06)"
@@ -2861,13 +2861,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 195,
           "sezione": "MOTU M4",
           "contesto": "La pagina del produttore dichiara \"4x balanced 1/4-inch TRS out\", altre quattro uscite RCA in copia, una uscita cuffie con volume indipendente, \"120 dB dynamic range on output\" con convertitori ESS Sabre32 Ultra, un EIN di -129 dBu sugli ingressi e il phantom a 48 V indipendente per ciascun ingresso (`https://motu.com/"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 267,
           "sezione": "Fonti lette",
           "contesto": "- `https://motu.com/en-us/products/m-series/m4/` (pagina del produttore, letta il 2026-10-06) e `https://panther.kapsi.fi/posts/2020-02-02_motu_m4` (recensione di un utente, fonte secondaria, letta il 2026-10-06)"
@@ -2891,13 +2891,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 19,
           "sezione": "Hypex FusionAmp",
           "contesto": "I filtri sono 15 biquad per canale, quindi 2 x 15 in un modello a due vie, e restano 15 anche in configurazione ponte. Il ritardo massimo è di 19,2 ms per canale. La pagina del prodotto dichiara anche opzioni di filtro IIR[^4] e FIR[^5], ma il numero di coefficienti FIR non compare nelle fonti lette. Il processore è un"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 241,
           "sezione": "Fonti lette",
           "contesto": "- `https://cdn.hypex.nl/media/df/df/c2/1678368740/Fusion%20Manual%20R4.pdf` (manuale FusionAmp, letto il 2026-10-06)"
@@ -2951,13 +2951,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 199,
           "sezione": "Arturia MiniFuse 4",
           "contesto": "La pagina del produttore dichiara \"4 x 1/4' TRS balanced line outputs with volume control\" più due uscite cuffie, due ingressi combo con phantom a 48 V, dinamica di 110 dB ed EIN di -129 dB, prezzo di 299 dollari, e compatibilità con \"Windows 10+ and macOS 10.13+\" (`https://www.arturia.com/products/audio/minifuse/minif"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 268,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.arturia.com/products/audio/minifuse/minifuse-4` (pagina del produttore) e `https://forum.arturia.com/t/feature-request-linux-minifuse-control-center/3976` (forum, segnalazione di un utente), lette il 2026-10-06"
@@ -3005,7 +3005,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/65-caratterizzazione-aperta-e-dati-di-misura.md",
+          "file": "docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md",
           "riga": 9,
           "sezione": "Misura, file di confronto e modello GLL",
           "contesto": "Il [manuale ARTA 1.9.8](https://www.artalabs.hr/download/ARTA-user-manual.pdf), sezione 9.16, documenta export testuali. Qui si usa questa possibilità come punto di ingresso, senza attribuire ad ARTA un exporter GLL non dimostrato. GNU Octave e [MATAA](https://github.com/mbrennwa/mataa) restano una strada libera previs"
@@ -3029,7 +3029,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 282,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.jameco.com/z/LRS-350-48-MEAN-WELL-350W-48V-7-3A-Single-Output-Enclosed-Switching-Power-Supply_2219840.html` e `https://www.ibselectronics.com/part/mean-well/lrs-350-48/155582/`: non lette, risposta 403"
@@ -3077,13 +3077,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 185,
           "sezione": "Behringer UMC204HD",
           "contesto": "Il manuale descrive due uscite principali su jack TRS e \"4 x RCA (Playback Line Out)\", con le coppie A 1 e 2 e B 3 e 4, e un selettore MONITOR A/B che porta la coppia 3-4 all'uscita (`https://www.manualslib.com/manual/1458452/Behringer-Umc204hd.html`, letta il 2026-10-06). Ne segue, per deduzione dall'elenco dei connet"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 271,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.thomann.it/behringer_umc404hd.htm`, `https://www.thomann.it/behringer_u_phoria_umc204hd.htm`, `https://www.thomann.it/motu_m4.htm`, `https://www.thomann.it/arturia_minifuse_4_black.htm` e `https://www.thomann.it/audient_evo_8.htm` (rivenditore, fonte secondaria, prezzi letti il 2026-10-06)"
@@ -3107,7 +3107,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 289,
           "sezione": "Fonti non lette",
           "contesto": "- Pagine note solo come estratti di ricerca, non lette come pagine e non usate come prova: `https://www.musik-produktiv.com/gb/arturia-minifuse-4-black.html` (che dichiarerebbe la classe del MiniFuse 4), `https://pypi.org/project/audient-evo-linux/` (strumento non ufficiale per l'EVO), le pagine Linux di Steinberg sull"
@@ -3131,7 +3131,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 278,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.audioclub.ro/cs-content/cs-docs/12706-1630661491.pdf`: non letta, risposta 403"
@@ -3200,16 +3200,16 @@
           "contesto": "\"url\": \"https://www.soundimports.eu/en/dayton-audio-emm-6.html\","
         },
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 127,
-          "sezione": "Lista della spesa residua",
-          "contesto": "| Microfono XLR calibrato EMM-6 | 1 | 78,45 € osservati | [Esaurito, rientro indicato 18 dicembre](https://www.soundimports.eu/en/dayton-audio-emm-6.html); non promettere consegna immediata |"
-        },
-        {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
           "riga": 94,
           "sezione": "Revisione commerciale e budget",
           "contesto": "| [EMM-6, SoundImports](https://www.soundimports.eu/en/dayton-audio-emm-6.html) |1 |78,45€ lordo;64,83€ netto |78,45€ | Preordine; arrivo stimato18 dicembre |"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 135,
+          "sezione": "Lista della spesa residua",
+          "contesto": "| Microfono XLR calibrato EMM-6 | 1 | 78,45 € osservati | [Esaurito, rientro indicato 18 dicembre](https://www.soundimports.eu/en/dayton-audio-emm-6.html); non promettere consegna immediata |"
         }
       ]
     },
@@ -3267,13 +3267,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 43,
           "sezione": "HiFiBerry: DAC+ DSP, Beocreate 4 canali e il software di configurazione",
           "contesto": "Il modo in cui si configurano è lo stesso per entrambi e sta nel repository `hifiberry-dsp`. `sigmatcpserver` espone una interfaccia TCP sulla porta 8089, compatibile con SigmaStudio, e una interfaccia REST[^8] sulla porta 13141, che il README chiama \"raccomandata per ogni nuovo sviluppo\". Lo strumento a riga di comand"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 250,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.hifiberry.com/docs/software/implementing-room-acoustics-correction-using-rew/` (letta il 2026-10-06)"
@@ -3312,7 +3312,7 @@
       },
       "usi": [
         {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
           "riga": 107,
           "sezione": "Revisione commerciale e budget",
           "contesto": "Il confronto non scelto è due A800: [179€ ciascuno](https://www.thomann.it/behringer_a800.htm), disponibilità indicata entro 2-3 settimane, ingressi bilanciati secondo [QSG V4](https://mediadl.musictribe.com/media/PLM/data/docs/P0CE8/QSG_BE_0105-ABA_A800_WW.pdf). La sostituzione aggiungerebbe 160€ e porterebbe il budge"
@@ -3325,13 +3325,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 195,
           "sezione": "MOTU M4",
           "contesto": "La pagina del produttore dichiara \"4x balanced 1/4-inch TRS out\", altre quattro uscite RCA in copia, una uscita cuffie con volume indipendente, \"120 dB dynamic range on output\" con convertitori ESS Sabre32 Ultra, un EIN di -129 dBu sugli ingressi e il phantom a 48 V indipendente per ciascun ingresso (`https://motu.com/"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 267,
           "sezione": "Fonti lette",
           "contesto": "- `https://motu.com/en-us/products/m-series/m4/` (pagina del produttore, letta il 2026-10-06) e `https://panther.kapsi.fi/posts/2020-02-02_motu_m4` (recensione di un utente, fonte secondaria, letta il 2026-10-06)"
@@ -3355,13 +3355,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 39,
           "sezione": "HiFiBerry: DAC+ DSP, Beocreate 4 canali e il software di configurazione",
           "contesto": "Il DAC+ DSP è una scheda per Raspberry Pi con un convertitore Burr-Brown stereo e un processore da 300 MHz con 6144 istruzioni per campione, campionamento da 44,1 a 192 kHz, più di mille filtri IIR e circa 8000 coefficienti FIR come limiti dichiarati, e calcolo interno a 32 bit. L'uscita analogica è stereo, con tension"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 248,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.hifiberry.com/dacplus-dsp/` (pagina del prodotto, letta il 2026-10-06)"
@@ -3385,7 +3385,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 287,
           "sezione": "Fonti non lette",
           "contesto": "- `https://cdn-data.motu.com/downloads/audio/m-series/docs/M4_User_Guide.pdf`, `https://linuxgamecast.com/2022/01/interfacing-linux-motu-m4/` e `https://support.audient.com/hc/en-us/articles/360049973972-How-do-the-Smart-Muting-Outputs-on-EVO-8-work`: non lette, risposta 403; il manuale del M4 e la pagina di assistenza"
@@ -3532,13 +3532,13 @@
       },
       "usi": [
         {
-          "file": "docs/30-modellazione-e-simulazione.md",
+          "file": "docs/30-stanza/30-modellazione-e-simulazione.md",
           "riga": 67,
           "sezione": "La famiglia EASE, e a che cosa serve davvero",
           "contesto": "EASE Focus 3 simula sistemi di diffusione in due e tre dimensioni usando i GLL, e dà mappe di copertura SPL e il livello in punti specifici. Il suo limite è dichiarato: calcola il campo diretto, non il riverbero realistico né la propagazione complessa in ambienti generici. È gratuito per l’utilizzatore, ma il modello d"
         },
         {
-          "file": "docs/65-caratterizzazione-aperta-e-dati-di-misura.md",
+          "file": "docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md",
           "riga": 7,
           "sezione": "Misura, file di confronto e modello GLL",
           "contesto": "Alla verifica odierna [AFMG presenta SpeakerLab](https://www.afmg.eu/en/ease-speakerlab) come authoring GLL a licenza commerciale. Per Focus i modelli richiedono [autorizzazione](https://www.afmg.eu/en/we-are-loudspeaker-manufacturer-can-we-get-installer-ease-focus-only-our-own-glls-it). Il limite non si risolve acquis"
@@ -3566,13 +3566,13 @@
       },
       "usi": [
         {
-          "file": "docs/30-modellazione-e-simulazione.md",
+          "file": "docs/30-stanza/30-modellazione-e-simulazione.md",
           "riga": 63,
           "sezione": "La famiglia EASE, e a che cosa serve davvero",
           "contesto": "Rettifica del 26 novembre 2026: [AFMG presenta SpeakerLab](https://www.afmg.eu/en/ease-speakerlab) come authoring GLL con licenza commerciale. Importare le misure e costruire il modello sono passaggi distinti. La precedente attribuzione di gratuità è ritirata; la via dei dati aperti è sviluppata nella [caratterizzazion"
         },
         {
-          "file": "docs/65-caratterizzazione-aperta-e-dati-di-misura.md",
+          "file": "docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md",
           "riga": 7,
           "sezione": "Misura, file di confronto e modello GLL",
           "contesto": "Alla verifica odierna [AFMG presenta SpeakerLab](https://www.afmg.eu/en/ease-speakerlab) come authoring GLL a licenza commerciale. Per Focus i modelli richiedono [autorizzazione](https://www.afmg.eu/en/we-are-loudspeaker-manufacturer-can-we-get-installer-ease-focus-only-our-own-glls-it). Il limite non si risolve acquis"
@@ -3614,7 +3614,7 @@
           "sezione": "def read_control"
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 163,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "- SRC-ALSAUTILS-AMIXER-1-2-14: [amixer.1](https://github.com/alsa-project/alsa-utils/blob/v1.2.14/amixer/amixer.1), cget e selezione della card, senza scritture ai controlli."
@@ -3642,7 +3642,7 @@
       "usi_progettuali": "Schema e bilancio C-01, MS-324, capitolo68.",
       "usi": [
         {
-          "file": "docs/68-cablaggio-quattro-vie.md",
+          "file": "docs/70-realizzazione/68-cablaggio-quattro-vie.md",
           "riga": 35,
           "sezione": "Variante I, ingresso differenziale con isolamento",
           "contesto": "Due ART DTI forniscono due canali ciascuno. Ogni linea ha un tratto TRS-TRS da UMC1820 a ingresso DTI e un tratto RCA-RCA da uscita DTI a V3. I cavi TRS mantengono continuità tip-tip, ring-ring, sleeve-sleeve. Il primario riceve la differenza tip-ring. Il secondario porta segnale e ritorno al centro e alla corona del s"
@@ -3670,7 +3670,7 @@
       },
       "usi": [
         {
-          "file": "docs/65-caratterizzazione-aperta-e-dati-di-misura.md",
+          "file": "docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md",
           "riga": 9,
           "sezione": "Misura, file di confronto e modello GLL",
           "contesto": "Il [manuale ARTA 1.9.8](https://www.artalabs.hr/download/ARTA-user-manual.pdf), sezione 9.16, documenta export testuali. Qui si usa questa possibilità come punto di ingresso, senza attribuire ad ARTA un exporter GLL non dimostrato. GNU Octave e [MATAA](https://github.com/mbrennwa/mataa) restano una strada libera previs"
@@ -3683,19 +3683,19 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 56,
-          "sezione": "Schermo da acquistare: specifiche minime e richiesta al fornitore",
-          "contesto": "Per l'energia il [registro EPREL P2425H](https://eprel.ec.europa.eu/fiches/electronicdisplays/Fiche_1865623_EN.pdf) riporta 11,7 W in SDR, 0,3 W in standby e classe C; il [P2725D](https://eprel.ec.europa.eu/fiches/electronicdisplays/Fiche_2173550_EN.pdf) riporta 18,8 W in SDR, 0,3 W in standby e classe E. È un confront"
-        },
-        {
           "file": "docs/90-riferimenti/fonti.md",
           "riga": 155,
           "sezione": "Scelta dello schermo, 2026-11-17",
           "contesto": "Fonti primarie lette: Dell P2425H (`https://www.dell.com/en-gb/shop/dell-24-monitor-p2425h/apd/210-bmff/`), Dell P2725D (`https://www.dell.com/en-us/shop/Monitors/apd/Dell-Pro-P-27-QHD-Monitor---P2725D/p2725d_monitor/-`) e P3223DE (`https://www.dell.com/en-gb/shop/p3223de-monitor/apd/210-bdgb/`) per formato, risoluzion"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 64,
+          "sezione": "Schermo da acquistare: specifiche minime e richiesta al fornitore",
+          "contesto": "Per l'energia il [registro EPREL P2425H](https://eprel.ec.europa.eu/fiches/electronicdisplays/Fiche_1865623_EN.pdf) riporta 11,7 W in SDR, 0,3 W in standby e classe C; il [P2725D](https://eprel.ec.europa.eu/fiches/electronicdisplays/Fiche_2173550_EN.pdf) riporta 18,8 W in SDR, 0,3 W in standby e classe E. È un confront"
         }
       ],
-      "titolo": "P2725D",
+      "titolo": "eprel.ec.europa.eu",
       "tipo": "riferimento_storico_da_classificare",
       "spiegazione": "Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.",
       "verifica": {
@@ -3713,13 +3713,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 79,
           "sezione": "Distinta dei componenti per una coppia di monitor con CamillaDSP",
           "contesto": "| Alimentazione dell'amplificatore dei woofer | modulo a commutazione 48 V, 5 A, 250 W, regolabile fra 42 e 53 V, ingresso 176-264 V alternati, protezioni da sovratemperatura, sovracorrente e sovratensione | 1 | 44,90 euro | `https://www.audiophonics.fr/en/smps-power-supply/mp-h250s48-smps-switching-mode-power-supply-m"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 261,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.audiophonics.fr/en/amplifier-boards/3e-audio-pffb-balanced-class-d-amplifier-module-tpa3255-btl-2x260w-p-17252.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-board-class-d-tpa3255-2x160w-4-ohm-p-16657.html`, `https://www.audiophonics.fr/en/amplifier-boards/amplifier-module-with-volume-"
@@ -3791,7 +3791,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 287,
           "sezione": "Fonti non lette",
           "contesto": "- `https://cdn-data.motu.com/downloads/audio/m-series/docs/M4_User_Guide.pdf`, `https://linuxgamecast.com/2022/01/interfacing-linux-motu-m4/` e `https://support.audient.com/hc/en-us/articles/360049973972-How-do-the-Smart-Muting-Outputs-on-EVO-8-work`: non lette, risposta 403; il manuale del M4 e la pagina di assistenza"
@@ -3854,13 +3854,13 @@
       },
       "usi": [
         {
-          "file": "docs/69a-discesa-cavi-st120.md",
+          "file": "docs/70-realizzazione/69a-discesa-cavi-st120.md",
           "riga": 7,
           "sezione": "La spina e la curva del cavo",
           "contesto": "Il cavo candidato BITNER LP0285 ha quattro conduttori da 1,5 mm² e guaina Ø9,1 mm. Entrambe le quote rientrano nei limiti dichiarati per la NL4FXX-W-S. Il cavo specifica cinque diametri di raggio minimo, pari a 45,5 mm. Il modello assume prudenzialmente questa quota all'intradosso e usa 50,05 mm sull'asse. [Scheda BITN"
         },
         {
-          "file": "docs/69a-discesa-cavi-st120.md",
+          "file": "docs/70-realizzazione/69a-discesa-cavi-st120.md",
           "riga": 32,
           "sezione": "Scelta condizionata e verifica",
           "contesto": "Il cavo candidato ha resistenza massima di 12,8 Ω/km per conduttore a 20 °C. Tre metri di tratta, scelti solo come caso di confronto, danno circa 0,077 Ω per andata e ritorno e 0,17 dB di attenuazione su 4 Ω resistivi. La lunghezza reale dipende dall'ansa e dalla posizione dei finali. Lo schema conserva i quattro condu"
@@ -3879,16 +3879,16 @@
           "contesto": "Osservato sulla macchina Ubuntu Studio il 2026-11-17. Sintomo: `cpupower-gui.service` è fallito e il journal riporta `cannot open display`. Il servizio installato esegue `/usr/bin/cpupower-gui config`; la versione è 1.0.0-6. Il [changelog Ubuntu della versione candidata](https://lists.ubuntu.com/archives/resolute-chang"
         },
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 146,
-          "sezione": "Ubuntu Studio: ottimizzare il lavoro completo",
-          "contesto": "La prima correzione ha una causa osservata: `cpupower-gui.service` avvia `cpupower-gui config`, senza applicare il profilo, e fallisce con `cannot open display`. Il pacchetto installato è 1.0.0-6; il catalogo APT locale offre 1.0.0-6ubuntu0.26.04.3. Il [changelog Ubuntu](https://lists.ubuntu.com/archives/resolute-chang"
-        },
-        {
           "file": "docs/90-riferimenti/fonti.md",
           "riga": 145,
           "sezione": "Ricognizione e proposta della catena condivisa, 2026-11-17",
           "contesto": "Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 154,
+          "sezione": "Ubuntu Studio: ottimizzare il lavoro completo",
+          "contesto": "La prima correzione ha una causa osservata: `cpupower-gui.service` avvia `cpupower-gui config`, senza applicare il profilo, e fallisce con `cannot open display`. Il pacchetto installato è 1.0.0-6; il catalogo APT locale offre 1.0.0-6ubuntu0.26.04.3. Il [changelog Ubuntu](https://lists.ubuntu.com/archives/resolute-chang"
         }
       ],
       "titolo": "changelog Ubuntu della versione candidata",
@@ -4023,7 +4023,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 289,
           "sezione": "Fonti non lette",
           "contesto": "- Pagine note solo come estratti di ricerca, non lette come pagine e non usate come prova: `https://www.musik-produktiv.com/gb/arturia-minifuse-4-black.html` (che dichiarerebbe la classe del MiniFuse 4), `https://pypi.org/project/audient-evo-linux/` (strumento non ufficiale per l'EVO), le pagine Linux di Steinberg sull"
@@ -4158,7 +4158,7 @@
       "usi_progettuali": "Schema e bilancio C-01, MS-324, capitolo68.",
       "usi": [
         {
-          "file": "docs/68-cablaggio-quattro-vie.md",
+          "file": "docs/70-realizzazione/68-cablaggio-quattro-vie.md",
           "riga": 31,
           "sezione": "Variante D, collegamento diretto da qualificare per primo",
           "contesto": "Behringer dichiara TRS bilanciato e massimo +16 dBu. Il resoconto su un esemplare con solo tip pilotato rende il diretto plausibile. Va ancora accertato il comportamento delle uscite effettive fra tip, ring e sleeve sotto carico di linea. Un'uscita flottante può richiedere un ricevitore differenziale per chiudere il pe"
@@ -4200,7 +4200,7 @@
           "sezione": "def linux_snapshot"
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 161,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "- SRC-CAMILLADSP-ALSA-4-1-3: [backend ALSA](https://github.com/HEnquist/camilladsp/blob/v4.1.3/backend_alsa.md), distinzione card/device/subdevice, nomi e formati."
@@ -4234,13 +4234,13 @@
           "contesto": "Il collegamento previsto farà passare il mix della DAW o la musica dal processore prima dei diffusori. Il [backend PipeWire ufficiale](https://github.com/HEnquist/camilladsp/blob/v4.1.3/backend_pipewire.md) crea nodi da collegare nel grafo audio; installare il servizio non instrada automaticamente ogni programma attrav"
         },
         {
-          "file": "docs/57-dsp-persistente.md",
+          "file": "docs/60-dsp/57-dsp-persistente.md",
           "riga": 30,
           "sezione": "Implementazione e fonti",
-          "contesto": "Il piano è in [piano del 19 novembre](piani/2026-11-19-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/"
+          "contesto": "Il piano è in [piano del 19 novembre](../piani/2026-11-19-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/bl"
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 155,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "Fonti software: [README 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md), [backend PipeWire](https://github.com/HEnquist/camilladsp/blob/v4.1.3/backend_pipewire.md), protocollo e sorgenti del progetto. I risultati numerici del banco derivano dai rapporti locali, non da un esempio prestazionale pubbl"
@@ -4294,22 +4294,16 @@
           "contesto": "CamillaDSP è il processore digitale che prepara il segnale per i monitor attivi. Il [progetto ufficiale, versione 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md), documenta crossover attivi, equalizzazione e altri filtri. Qui useremo il motore sulla macchina Ubuntu Studio; è una scelta software con"
         },
         {
-          "file": "docs/56-collaudo-dsp-offline.md",
+          "file": "docs/60-dsp/56-collaudo-dsp-offline.md",
           "riga": 41,
           "sezione": "Esito del 2026-11-18",
           "contesto": "Fonte tecnica: [documentazione della versione CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md), sezioni File, BiquadCombo, Mixer e opzioni della riga di comando. I rapporti e gli archivi verificati restano nel livello privato del progetto."
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 155,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "Fonti software: [README 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md), [backend PipeWire](https://github.com/HEnquist/camilladsp/blob/v4.1.3/backend_pipewire.md), protocollo e sorgenti del progetto. I risultati numerici del banco derivano dai rapporti locali, non da un esempio prestazionale pubbl"
-        },
-        {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 154,
-          "sezione": "Basso protetto, trasformazione e sensibilità: risultati verificati",
-          "contesto": "La trasformazione di Linkwitz viene sviluppata come confronto nominale. [Linkwitz Lab, sezione 9](https://www.linkwitzlab.com/filters.htm#9) descrive la sostituzione delle coppie di poli del sistema chiuso. Il [README CamillaDSP 4.1.3, IIR](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md#iir) documenta Lin"
         },
         {
           "file": "docs/90-riferimenti/fonti.md",
@@ -4322,6 +4316,12 @@
           "riga": 173,
           "sezione": "Fonti del servizio DSP e del banco, verificate il 2026-11-19",
           "contesto": "Il [protocollo WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), il [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/v4.1.3/backend_pipewire.md) e il [README fissato alla versione](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.m"
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 154,
+          "sezione": "Basso protetto, trasformazione e sensibilità: risultati verificati",
+          "contesto": "La trasformazione di Linkwitz viene sviluppata come confronto nominale. [Linkwitz Lab, sezione 9](https://www.linkwitzlab.com/filters.htm#9) descrive la sostituzione delle coppie di poli del sistema chiuso. Il [README CamillaDSP 4.1.3, IIR](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md#iir) documenta Lin"
         },
         {
           "file": "research-vault/crossover-pc-pi-analogico/sources.md",
@@ -4366,7 +4366,7 @@
           "sezione": "canonical"
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 160,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "- SRC-CAMILLADSP-SOCKETSERVER-4-1-3: [socketserver.rs](https://github.com/HEnquist/camilladsp/blob/v4.1.3/src/socketserver.rs), lettura mirata delle branche ReadConfigJson, ValidateConfigJson e SetConfigJson. La prima normalizza senza aprire hardware; la validazione può interrogarne le capacità, quindi i candidati veng"
@@ -4396,19 +4396,19 @@
       },
       "usi": [
         {
-          "file": "docs/57-dsp-persistente.md",
+          "file": "docs/60-dsp/57-dsp-persistente.md",
           "riga": 30,
           "sezione": "Implementazione e fonti",
-          "contesto": "Il piano è in [piano del 19 novembre](piani/2026-11-19-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/"
+          "contesto": "Il piano è in [piano del 19 novembre](../piani/2026-11-19-dsp-persistente.md). Il protocollo applicativo viene dalla [documentazione WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/bl"
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 61,
           "sezione": "Configurazione, pipeline e ordine dei canali",
           "contesto": "Il protocollo 4.1.3 usato dal codice comprende GetVersion, GetState, GetMute, GetVolume, GetConfigJson, SetConfigJson, SetMute, SetVolume e Stop. Il programma controlla ACK e stato risultante; il protocollo generico non sostituisce le precondizioni del banco. Il [manuale WebSocket fissato alla versione](https://github."
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 159,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "- SRC-CAMILLADSP-WEBSOCKET-4-1-3: [protocollo del tag](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), richieste di lettura/validazione e controllo del Main."
@@ -4433,7 +4433,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 277,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.analog.com/en/products/adau1701.html`, `https://www.analog.com/en/products/adau1452.html` e i due datasheet su `analog.com`, e la pagina di SigmaStudio: non letti, scadenza del tempo massimo di risposta; le caratteristiche dei chip non sono verificate sul costruttore"
@@ -4457,13 +4457,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 185,
           "sezione": "Behringer UMC204HD",
           "contesto": "Il manuale descrive due uscite principali su jack TRS e \"4 x RCA (Playback Line Out)\", con le coppie A 1 e 2 e B 3 e 4, e un selettore MONITOR A/B che porta la coppia 3-4 all'uscita (`https://www.manualslib.com/manual/1458452/Behringer-Umc204hd.html`, letta il 2026-10-06). Ne segue, per deduzione dall'elenco dei connet"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 264,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.behringer.com/en/products/0805-AAT` e `https://www.behringer.com/en/products/0805-AAS` (pagine del produttore di UMC404HD e UMC204HD, lette il 2026-10-06; senza dinamica, classe, Linux né prezzo)"
@@ -4487,19 +4487,19 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 150,
-          "sezione": "Ubuntu Studio: ottimizzare il lavoro completo",
-          "contesto": "PipeWire è forzato oggi a 48 kHz e quantum 1024, cioè 21,33 ms per quantum: il rapporto non è una misura della latenza completa. Per ascolto va confrontato con 512; per registrare si provano 256 e poi 128, rispettivamente 5,33 e 2,67 ms per quantum, mantenendo solo il valore stabile. Il [pannello ufficiale Ubuntu Studi"
-        },
-        {
           "file": "docs/90-riferimenti/fonti.md",
           "riga": 145,
           "sezione": "Ricognizione e proposta della catena condivisa, 2026-11-17",
           "contesto": "Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 158,
+          "sezione": "Ubuntu Studio: ottimizzare il lavoro completo",
+          "contesto": "PipeWire è forzato oggi a 48 kHz e quantum 1024, cioè 21,33 ms per quantum: il rapporto non è una misura della latenza completa. Per ascolto va confrontato con 512; per registrare si provano 256 e poi 128, rispettivamente 5,33 e 2,67 ms per quantum, mantenendo solo il valore stabile. Il [pannello ufficiale Ubuntu Studi"
         }
       ],
-      "titolo": "pannello ufficiale Ubuntu Studio",
+      "titolo": "ubuntustudio.org",
       "tipo": "riferimento_storico_da_classificare",
       "spiegazione": "Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.",
       "verifica": {
@@ -4541,13 +4541,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 207,
           "sezione": "Steinberg UR44C",
           "contesto": "Non valutato sulle fonti primarie: la pagina del produttore è stata aperta ma non conteneva le specifiche (`https://www.steinberg.net/audio-interfaces/ur44c/`, letta il 2026-10-06 senza contenuto utile), e la pagina del rivenditore tentata non esiste. Un utente riferisce sul forum del produttore che sul modello precede"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 270,
           "sezione": "Fonti lette",
           "contesto": "- `https://forums.steinberg.net/t/ur44-multichannel-i-o-in-windows-and-linux/654182` (forum, messaggio del 2015 sul modello UR44, letto il 2026-10-06) e `https://www.steinberg.net/audio-interfaces/ur44c/` (aperta senza specifiche)"
@@ -4652,7 +4652,7 @@
           "contesto": "\"calibration_portal\": \"https://support.daytonaudio.com/MicrophoneCalibrationTool\","
         },
         {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
           "riga": 82,
           "sezione": "Distinta prima dei dettagli esecutivi",
           "contesto": "Il [portale ufficiale Dayton](https://support.daytonaudio.com/MicrophoneCalibrationTool) è leggibile e richiede modello/seriale; non è stato scaricato un file individuale. La [guida Dayton EMM-6](https://daytonaudio.vortxhosting.com/images/resources/390-801-dayton-audio-emm-6-quick-reference-guide%282%29.pdf) specifica"
@@ -4665,7 +4665,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 286,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.thomann.it/focusrite_scarlett_4i4_4th_gen.htm`, `https://www.thomann.co.uk/focusrite_scarlett_4i4_4th_gen.htm` e `https://www.thomann.it/steinberg_ur44c.htm`: non lette, risposta 404; nessun prezzo in euro del 4i4 e nessun prezzo dell'UR44C"
@@ -4737,7 +4737,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 286,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.thomann.it/focusrite_scarlett_4i4_4th_gen.htm`, `https://www.thomann.co.uk/focusrite_scarlett_4i4_4th_gen.htm` e `https://www.thomann.it/steinberg_ur44c.htm`: non lette, risposta 404; nessun prezzo in euro del 4i4 e nessun prezzo dell'UR44C"
@@ -4761,7 +4761,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 246,
           "sezione": "Fonti lette",
           "contesto": "- `https://github.com/hifiberry/hifiberry-dsp/blob/master/doc/dsptoolkit.md` (letto il 2026-10-06)"
@@ -4785,7 +4785,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 277,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.analog.com/en/products/adau1701.html`, `https://www.analog.com/en/products/adau1452.html` e i due datasheet su `analog.com`, e la pagina di SigmaStudio: non letti, scadenza del tempo massimo di risposta; le caratteristiche dei chip non sono verificate sul costruttore"
@@ -4809,7 +4809,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 286,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.thomann.it/focusrite_scarlett_4i4_4th_gen.htm`, `https://www.thomann.co.uk/focusrite_scarlett_4i4_4th_gen.htm` e `https://www.thomann.it/steinberg_ur44c.htm`: non lette, risposta 404; nessun prezzo in euro del 4i4 e nessun prezzo dell'UR44C"
@@ -4848,7 +4848,7 @@
       },
       "usi": [
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
           "riga": 20,
           "sezione": "Architettura scelta per proseguire",
           "contesto": "Un [Delock 87482](https://www.delock.com/produkt/87482/pdf.html?sprache=en) è un riferimento di switch due host/un dispositivo: il datasheet documenta questa topologia, non il collaudo di una UMC1820 in trasferimento isocrono. Il collegamento diretto resta il riferimento della prova. Si controllano enumerazione, stabil"
@@ -4867,13 +4867,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 57,
           "sezione": "CamillaDSP su un computer Linux",
           "contesto": "CamillaDSP è un motore di filtraggio in tempo reale pubblicato dall'autore HEnquist, con licenza GPL 3 o una seconda licenza alternativa indicata nel README, che gira su Linux, Windows e macOS. Su Linux supporta i backend ALSA[^9], PulseAudio, PipeWire e JACK. La configurazione è un unico file YAML[^10]. Lo strumento o"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 255,
           "sezione": "Fonti lette",
           "contesto": "- `https://github.com/HEnquist/camilladsp` (README, letto il 2026-10-06)"
@@ -4903,13 +4903,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 73,
           "sezione": "Distinta dei componenti per una coppia di monitor con CamillaDSP",
           "contesto": "| Calcolatore | Raspberry Pi 5, con connettore a 40 pin | 1 | la pagina mostra 305 dollari per la sola versione da 16 GB; le altre versioni, prezzo non letto | `https://www.raspberrypi.com/products/raspberry-pi-5/`, 2026-10-06 |"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 259,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.raspberrypi.com/products/raspberry-pi-5/` e `https://www.raspberrypi.com/products/27w-power-supply/` (lette il 2026-10-06; il prezzo dell'alimentatore non compare)"
@@ -4957,13 +4957,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 35,
           "sezione": "Moduli con ADAU1701 o ADAU1452: Wondom, freeDSP, SigmaStudio",
           "contesto": "Le due famiglie condividono il modo in cui si carica un programma da Linux, ed è il punto che conta: SigmaStudio parla con la scheda tramite un adattatore USB di Analog Devices, oppure tramite rete verso un servizio, e il progetto HiFiBerry pubblica proprio un servizio Linux, `sigmatcpserver`, descritto come compatibil"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 279,
           "sezione": "Fonti non lette",
           "contesto": "- `https://www.diyaudio.com/community/threads/sigmastudio-usb.353054/` e `https://ez.analog.com/dsp/sigmadsp/f/q-a/64237/adau1701-tcp-ip-info-and-implementation`: note solo come estratti di ricerca, non lette come pagine"
@@ -4987,19 +4987,19 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 56,
-          "sezione": "Schermo da acquistare: specifiche minime e richiesta al fornitore",
-          "contesto": "Per l'energia il [registro EPREL P2425H](https://eprel.ec.europa.eu/fiches/electronicdisplays/Fiche_1865623_EN.pdf) riporta 11,7 W in SDR, 0,3 W in standby e classe C; il [P2725D](https://eprel.ec.europa.eu/fiches/electronicdisplays/Fiche_2173550_EN.pdf) riporta 18,8 W in SDR, 0,3 W in standby e classe E. È un confront"
-        },
-        {
           "file": "docs/90-riferimenti/fonti.md",
           "riga": 155,
           "sezione": "Scelta dello schermo, 2026-11-17",
           "contesto": "Fonti primarie lette: Dell P2425H (`https://www.dell.com/en-gb/shop/dell-24-monitor-p2425h/apd/210-bmff/`), Dell P2725D (`https://www.dell.com/en-us/shop/Monitors/apd/Dell-Pro-P-27-QHD-Monitor---P2725D/p2725d_monitor/-`) e P3223DE (`https://www.dell.com/en-gb/shop/p3223de-monitor/apd/210-bdgb/`) per formato, risoluzion"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 64,
+          "sezione": "Schermo da acquistare: specifiche minime e richiesta al fornitore",
+          "contesto": "Per l'energia il [registro EPREL P2425H](https://eprel.ec.europa.eu/fiches/electronicdisplays/Fiche_1865623_EN.pdf) riporta 11,7 W in SDR, 0,3 W in standby e classe C; il [P2725D](https://eprel.ec.europa.eu/fiches/electronicdisplays/Fiche_2173550_EN.pdf) riporta 18,8 W in SDR, 0,3 W in standby e classe E. È un confront"
         }
       ],
-      "titolo": "registro EPREL P2425H",
+      "titolo": "eprel.ec.europa.eu",
       "tipo": "riferimento_storico_da_classificare",
       "spiegazione": "Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.",
       "verifica": {
@@ -5041,13 +5041,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 199,
           "sezione": "Arturia MiniFuse 4",
           "contesto": "La pagina del produttore dichiara \"4 x 1/4' TRS balanced line outputs with volume control\" più due uscite cuffie, due ingressi combo con phantom a 48 V, dinamica di 110 dB ed EIN di -129 dB, prezzo di 299 dollari, e compatibilità con \"Windows 10+ and macOS 10.13+\" (`https://www.arturia.com/products/audio/minifuse/minif"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 271,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.thomann.it/behringer_umc404hd.htm`, `https://www.thomann.it/behringer_u_phoria_umc204hd.htm`, `https://www.thomann.it/motu_m4.htm`, `https://www.thomann.it/arturia_minifuse_4_black.htm` e `https://www.thomann.it/audient_evo_8.htm` (rivenditore, fonte secondaria, prezzi letti il 2026-10-06)"
@@ -5071,13 +5071,13 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 87,
           "sezione": "Distinta dei componenti per una coppia di monitor con CamillaDSP",
           "contesto": "Per il percorso con ADAU1452 e freeDSP Aurora la distinta è diversa solo nella parte che elabora: la scheda ha otto uscite a livello di linea, quindi servono gli stessi moduli di amplificazione e le stesse alimentazioni. Il prezzo della scheda e dei suoi accessori è non letto, perché il sito del venditore, `https://auv"
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 281,
           "sezione": "Fonti non lette",
           "contesto": "- `https://auverdion.de/`: non letta, errore 503 con richiesta di riprovare dopo 86400 secondi; nessun prezzo della freeDSP Aurora"
@@ -5101,7 +5101,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 177,
           "sezione": "Behringer UMC404HD",
           "contesto": "È l'unico candidato letto che costa meno di cento euro con quattro uscite bilanciate. La pagina del manuale elenca le uscite come \"1 x ¼\" stereo (Phones), 2 x ¼\" TRS (Main Line Out), 2 x XLR (Main Line Out), 4 x ¼\" TRS (Playback Line Out), 4 x RCA (Playback Line Out)\", e i comandi come \"PLAYBACK OUTPUTS A 1/L & 2/R / B"
@@ -5197,7 +5197,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 288,
           "sezione": "Fonti non lette",
           "contesto": "- `https://support.arturia.com/hc/en-us/articles/6037520901788-MiniFuse-4-Installation-and-Update` e `https://manuals.plus/asin/B00QHURLHM`: non lette, risposta 403; la conformità alla classe del MiniFuse 4 non è dichiarata in nessuna pagina letta"
@@ -5462,7 +5462,7 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/52-crossover-passivo-o-attivo.md",
+          "file": "docs/50-progettazione/52-crossover-passivo-o-attivo.md",
           "riga": 59,
           "sezione": "Fonti",
           "contesto": "Rod Elliott, \"Benefits of Bi-Amping (Not Quite Magic, But Close) - Part 1\", Elliott Sound Products, pubblicato nel 1998 e aggiornato il 2017-07-07: `https://sound-au.com/bi-amp.htm`. Letta il 2026-10-01 da questo indirizzo, dopo che l'indirizzo `sound.whsites.net` non risolveva il nome. Autorevole su perdite di inserzi"
@@ -5486,8 +5486,8 @@
       "aliases": [],
       "usi": [
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 138,
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 146,
           "sezione": "Lista della spesa residua",
           "contesto": "Un riferimento concreto per confrontare l'autocostruzione degli amplificatori è costituito da due [Behringer A800](https://www.thomann.it/behringer_a800.htm), 179 € ciascuno e disponibilità indicata in 3-4 settimane: quattro canali completi a 358 €. Il [produttore](https://www.behringer.com/en/products/0105-ABA) dichia"
         }
@@ -5549,16 +5549,16 @@
       },
       "usi": [
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 81,
-          "sezione": "Finali, livelli e protezioni",
-          "contesto": "La base economica proposta è due Fosi V3 stereo con alimentatore 32 V/5 A ciascuno: quattro canali completi, nessuna scheda nuda o alimentazione di rete da costruire. Il [manuale del produttore](https://fosiaudio.com/pages/user-instruction-v3) documenta ingresso RCA, carichi e alimentazione; le potenze commerciali mass"
-        },
-        {
-          "file": "docs/68-cablaggio-quattro-vie.md",
+          "file": "docs/70-realizzazione/68-cablaggio-quattro-vie.md",
           "riga": 41,
           "sezione": "Bilancio di livello e prove differite",
           "contesto": "Con il riferimento di 0,775 V RMS, +16 dBu equivale a 4,890 V RMS. Se questo massimo corrispondesse a 0 dBFS sul percorso selezionato, -40 e -20 dBFS varrebbero rispettivamente 48,9 e 489 mV RMS. Sono riferimenti di calcolo per impostare l'acquisizione. Il rapporto reale fra campione e tensione dipende dal percorso, da"
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 81,
+          "sezione": "Finali, livelli e protezioni",
+          "contesto": "La base economica proposta è due Fosi V3 stereo con alimentatore 32 V/5 A ciascuno: quattro canali completi, nessuna scheda nuda o alimentazione di rete da costruire. Il [manuale del produttore](https://fosiaudio.com/pages/user-instruction-v3) documenta ingresso RCA, carichi e alimentazione; le potenze commerciali mass"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -5589,19 +5589,19 @@
       },
       "usi": [
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 85,
           "sezione": "Distinta dei componenti per una coppia di monitor con CamillaDSP",
           "contesto": "Il convertitore HiFiBerry DAC8x ha, per la scheda tecnica, quattro convertitori Burr-Brown da 192 kHz e 24 bit, un rapporto segnale-rumore tipico di 112 dB, una distorsione più rumore tipica di -93 dB, una tensione massima di uscita di 2,1 Vrms e un consumo inferiore a 0,3 W, ed è alimentato direttamente dal Raspberry "
         },
         {
-          "file": "docs/54-amplificazione-e-dsp.md",
+          "file": "docs/60-dsp/54-amplificazione-e-dsp.md",
           "riga": 258,
           "sezione": "Fonti lette",
           "contesto": "- `https://www.hifiberry.com/shop/boards/hifiberry-dac8x/` e `https://www.hifiberry.com/docs/data-sheets/datasheet-dac8x/` (pagina e scheda del DAC8x, lette il 2026-10-06)"
         },
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
           "riga": 16,
           "sezione": "Architettura scelta per proseguire",
           "contesto": "La condivisione riguarda due modalità alternative. Se in futuro si volesse registrare sul PC mentre un altro contenuto suona autonomamente, servirebbero un'interfaccia aggiuntiva o il Pi come processore permanente con collegamento digitale dal PC. Quest'ultima soluzione aggiunge gestione dei clock e latenza al monitori"
@@ -5635,7 +5635,7 @@
       "usi_progettuali": "Schema e bilancio C-01, MS-324, capitolo68.",
       "usi": [
         {
-          "file": "docs/68-cablaggio-quattro-vie.md",
+          "file": "docs/70-realizzazione/68-cablaggio-quattro-vie.md",
           "riga": 31,
           "sezione": "Variante D, collegamento diretto da qualificare per primo",
           "contesto": "Behringer dichiara TRS bilanciato e massimo +16 dBu. Il resoconto su un esemplare con solo tip pilotato rende il diretto plausibile. Va ancora accertato il comportamento delle uscite effettive fra tip, ring e sleeve sotto carico di linea. Un'uscita flottante può richiedere un ricevitore differenziale per chiudere il pe"
@@ -5675,7 +5675,7 @@
           "sezione": "def parse_hw_params"
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 162,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "- SRC-KERNEL-ALSA-PROC: [procfs ALSA](https://docs.kernel.org/sound/designs/procfile.html), significato di id e hw_params; sostiene il confronto dei parametri effettivi."
@@ -5696,7 +5696,7 @@
       "usi_progettuali": "Ricerca preliminare scartata come supporto ai tre attributi; manuale spiega la distinzione.",
       "usi_dichiarati": [
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 163,
           "sezione": "SRC-KERNEL-USB-ABI-7"
         }
@@ -5712,12 +5712,12 @@
       },
       "usi": [
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 163,
           "sezione": "SRC-KERNEL-USB-ABI-7"
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 165,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "- SRC-KERNEL-USB-SYSFS-7: [sorgente sysfs USB](https://github.com/torvalds/linux/blob/v7.0/drivers/usb/core/sysfs.c), attributi VID/PID/seriale e assenza del seriale se non fornito. La [pagina ABI stabile](https://github.com/torvalds/linux/blob/v7.0/Documentation/ABI/stable/sysfs-bus-usb), SRC-KERNEL-USB-ABI-7, è stata"
@@ -5759,7 +5759,7 @@
           "sezione": "def linux_snapshot"
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 165,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "- SRC-KERNEL-USB-SYSFS-7: [sorgente sysfs USB](https://github.com/torvalds/linux/blob/v7.0/drivers/usb/core/sysfs.c), attributi VID/PID/seriale e assenza del seriale se non fornito. La [pagina ABI stabile](https://github.com/torvalds/linux/blob/v7.0/Documentation/ABI/stable/sysfs-bus-usb), SRC-KERNEL-USB-ABI-7, è stata"
@@ -5853,7 +5853,7 @@
       },
       "usi": [
         {
-          "file": "docs/69-retro-a24-e-passaggio-cavi.md",
+          "file": "docs/70-realizzazione/69-retro-a24-e-passaggio-cavi.md",
           "riga": 32,
           "sezione": "Piastra, giunzioni e tenuta",
           "contesto": "La diagonale M3 è in alto a sinistra e in basso a destra nella vista dall'esterno del cabinet. Il disegno Neutrik della foratura è riferito al lato morsetti, quindi va specchiato orizzontalmente per questa vista. Il montaggio qui previsto è frontale sulla piastra, con viti svasate e dado verificato per accesso. Il mass"
@@ -5881,13 +5881,13 @@
       },
       "usi": [
         {
-          "file": "docs/69-retro-a24-e-passaggio-cavi.md",
+          "file": "docs/70-realizzazione/69-retro-a24-e-passaggio-cavi.md",
           "riga": 42,
           "sezione": "Passaggio interno e spazio sul tavolo",
           "contesto": "Il disegno della spina indica fino a 82,5 mm complessivi. Si riservano 110 mm dalla faccia esterna della piastra, includendo il terminale montato e uno spazio di progetto per il cavo. È una riserva da verificare in funzione della curva ammessa dal cavo scelto. A 30° la profondità proiettata del cabinet da solo vale `22"
         },
         {
-          "file": "docs/69a-discesa-cavi-st120.md",
+          "file": "docs/70-realizzazione/69a-discesa-cavi-st120.md",
           "riga": 9,
           "sezione": "La spina e la curva del cavo",
           "contesto": "Dal disegno della spina si prende 82,5 mm come lunghezza totale massima. Si somma tutta la sporgenza della presa, 7,05 mm, senza sottrarre la parte che entrerà nell'accoppiamento. Si aggiungono 5 mm ipotetici di tratto rettilineo e il quarto di cerchio. Il tratto verticale inizia quindi a 144,6 mm dalla piastra e circa"
@@ -5915,13 +5915,13 @@
       },
       "usi": [
         {
-          "file": "docs/69-retro-a24-e-passaggio-cavi.md",
+          "file": "docs/70-realizzazione/69-retro-a24-e-passaggio-cavi.md",
           "riga": 18,
           "sezione": "Connettore e coppie di potenza",
           "contesto": "Le marcature dei contatti distinguono le due coppie, isolate l'una dall'altra e dal telaio. Etichettare le estremità dei cavi con L/R e LF/HF e confermare la continuità verso ciascun V3 prima di alimentare. Il connettore porta potenza audio ai driver. [Istruzioni BDA 594](https://www.neutrik.com/media/14195/download/BD"
         },
         {
-          "file": "docs/69-retro-a24-e-passaggio-cavi.md",
+          "file": "docs/70-realizzazione/69-retro-a24-e-passaggio-cavi.md",
           "riga": 32,
           "sezione": "Piastra, giunzioni e tenuta",
           "contesto": "La diagonale M3 è in alto a sinistra e in basso a destra nella vista dall'esterno del cabinet. Il disegno Neutrik della foratura è riferito al lato morsetti, quindi va specchiato orizzontalmente per questa vista. Il montaggio qui previsto è frontale sulla piastra, con viti svasate e dado verificato per accesso. Il mass"
@@ -5949,7 +5949,7 @@
       },
       "usi": [
         {
-          "file": "docs/69a-discesa-cavi-st120.md",
+          "file": "docs/70-realizzazione/69a-discesa-cavi-st120.md",
           "riga": 11,
           "sezione": "La spina e la curva del cavo",
           "contesto": "Neutrik indica la spina a gomito NL4FRX come fuori produzione. Nella pagina della serie FXX le due spine a quattro poli documentate sono W-L e W-S diritte. Il progetto conserva quindi la diritta e confronta una flangia arretrata che ne diminuisce l'ingombro. [NL4FRX](https://www.neutrik.com/en/product/nl4frx), [serie F"
@@ -5977,7 +5977,7 @@
       },
       "usi": [
         {
-          "file": "docs/69a-discesa-cavi-st120.md",
+          "file": "docs/70-realizzazione/69a-discesa-cavi-st120.md",
           "riga": 11,
           "sezione": "La spina e la curva del cavo",
           "contesto": "Neutrik indica la spina a gomito NL4FRX come fuori produzione. Nella pagina della serie FXX le due spine a quattro poli documentate sono W-L e W-S diritte. Il progetto conserva quindi la diritta e confronta una flangia arretrata che ne diminuisce l'ingombro. [NL4FRX](https://www.neutrik.com/en/product/nl4frx), [serie F"
@@ -6005,7 +6005,7 @@
       },
       "usi": [
         {
-          "file": "docs/69-retro-a24-e-passaggio-cavi.md",
+          "file": "docs/70-realizzazione/69-retro-a24-e-passaggio-cavi.md",
           "riga": 9,
           "sezione": "Connettore e coppie di potenza",
           "contesto": "Il candidato è Neutrik NL4MPXX, flangia D con quattro contatti e linguette piatte per capicorda. La spina candidata NL4FXX-W-S ammette, secondo il costruttore, guaina da 6 a 12 mm e conduttori da 1,5 a 4 mm². Si prevede un cavo a quattro conduttori per cassa e una diramazione nei pressi dei finali. Guaina, sezione effe"
@@ -6033,7 +6033,7 @@
       },
       "usi": [
         {
-          "file": "docs/69-retro-a24-e-passaggio-cavi.md",
+          "file": "docs/70-realizzazione/69-retro-a24-e-passaggio-cavi.md",
           "riga": 9,
           "sezione": "Connettore e coppie di potenza",
           "contesto": "Il candidato è Neutrik NL4MPXX, flangia D con quattro contatti e linguette piatte per capicorda. La spina candidata NL4FXX-W-S ammette, secondo il costruttore, guaina da 6 a 12 mm e conduttori da 1,5 a 4 mm². Si prevede un cavo a quattro conduttori per cassa e una diramazione nei pressi dei finali. Guaina, sezione effe"
@@ -6061,7 +6061,7 @@
       },
       "usi": [
         {
-          "file": "docs/65-caratterizzazione-aperta-e-dati-di-misura.md",
+          "file": "docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md",
           "riga": 25,
           "sezione": "Formati ammessi e fase",
           "contesto": "Per OSM si è esaminato il [sorgente v1.5.2](https://github.com/psmokotnin/osm/blob/1e08de2322f5e8849e1ba39e1d3993187a7cc75c/src/source/stored.cpp). Gli export usano la fase memorizzata e possono omettere valori zero; non si assume che includano le correzioni di fase dell'app. È analisi statica, non collaudo runtime. La"
@@ -6089,7 +6089,7 @@
       },
       "usi": [
         {
-          "file": "docs/65-caratterizzazione-aperta-e-dati-di-misura.md",
+          "file": "docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md",
           "riga": 25,
           "sezione": "Formati ammessi e fase",
           "contesto": "Per OSM si è esaminato il [sorgente v1.5.2](https://github.com/psmokotnin/osm/blob/1e08de2322f5e8849e1ba39e1d3993187a7cc75c/src/source/stored.cpp). Gli export usano la fase memorizzata e possono omettere valori zero; non si assume che includano le correzioni di fase dell'app. È analisi statica, non collaudo runtime. La"
@@ -6117,7 +6117,7 @@
       },
       "usi": [
         {
-          "file": "docs/65-caratterizzazione-aperta-e-dati-di-misura.md",
+          "file": "docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md",
           "riga": 25,
           "sezione": "Formati ammessi e fase",
           "contesto": "Per OSM si è esaminato il [sorgente v1.5.2](https://github.com/psmokotnin/osm/blob/1e08de2322f5e8849e1ba39e1d3993187a7cc75c/src/source/stored.cpp). Gli export usano la fase memorizzata e possono omettere valori zero; non si assume che includano le correzioni di fase dell'app. È analisi statica, non collaudo runtime. La"
@@ -6145,7 +6145,7 @@
       },
       "usi": [
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
           "riga": 46,
           "sezione": "Interfaccia, canali e volume",
           "contesto": "La prima versione autonoma usa Raspberry Pi OS Lite 64 bit e CamillaDSP 4.1.3 ALSA, con unità di sistema dedicata e utente audio. L'avvio non dipende dal desktop. Si riusa la regola di attesa silenziata a -60 dB; il supervisore abilita l'ascolto soltanto dopo identità della scheda, clock, quattro canali e profilo verif"
@@ -6185,7 +6185,7 @@
       },
       "usi": [
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
           "riga": 18,
           "sezione": "Architettura scelta per proseguire",
           "contesto": "Per il Pi propongo un Raspberry Pi 4 Model B da 1 o 2 GB, alimentatore ufficiale compatibile, microSD affidabile e contenitore passivo ventilato. È una scelta di risorse per un crossover IIR, da verificare con CPU, temperatura e xrun; non una prestazione già misurata. La [documentazione ufficiale](https://www.raspberry"
@@ -6231,7 +6231,7 @@
           "sezione": "def link_ports"
         },
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 164,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "- SRC-2AFD8DC105BFCA8A e SRC-PIPEWIRE-PW-LINK: [dump JSON](https://docs.pipewire.org/page_man_pw-dump_1.html) e [creazione dei link per ID](https://docs.pipewire.org/page_man_pw-link_1.html). La documentazione online letta riporta 1.6.11; il sistema osservato usa 1.6.2. Il codice riusa i comandi già collaudati sul sist"
@@ -6259,7 +6259,7 @@
       "usi_progettuali": "Schema e bilancio C-01, MS-324, capitolo68.",
       "usi": [
         {
-          "file": "docs/68-cablaggio-quattro-vie.md",
+          "file": "docs/70-realizzazione/68-cablaggio-quattro-vie.md",
           "riga": 65,
           "sezione": "Distinta di variante e disposizione",
           "contesto": "Nella variante I gli isolatori aggiungono 154 € ai prezzi osservati, IVA inclusa. Il totale indicativo diventa 1021,25-1241,25 € prima dell'eventuale costo dei cavi aggiuntivi oltre il lotto stimato e della spedizione. Il confronto già registrato con due A800 è 1027,25-1247,25 €. Restano 6 € di differenza nominale prim"
@@ -6293,16 +6293,16 @@
           "contesto": "\"url\": \"https://www.audiophonics.fr/fr/amplificateurs-integre/fosi-audio-v3-32v-p-21697.html\","
         },
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 191,
-          "sezione": "Spesa del 20 novembre, conservata come riferimento storico",
-          "contesto": "| Due Fosi V3 con alimentatori | 2 | 99 € ciascuno IVA francese inclusa, [Audiophonics](https://www.audiophonics.fr/fr/amplificateurs-integre/fosi-audio-v3-32v-p-21697.html), riferimento 198 €, disponibilità da confermare |"
-        },
-        {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
           "riga": 93,
           "sezione": "Revisione commerciale e budget",
           "contesto": "| [V3-32V, Audiophonics](https://www.audiophonics.fr/fr/amplificateurs-integre/fosi-audio-v3-32v-p-21697.html) |2 |99,00€ TTC;82,50€ HT |198,00€ | Ultimi pezzi indicati; quantità 2 da confermare |"
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 191,
+          "sezione": "Spesa del 20 novembre, conservata come riferimento storico",
+          "contesto": "| Due Fosi V3 con alimentatori | 2 | 99 € ciascuno IVA francese inclusa, [Audiophonics](https://www.audiophonics.fr/fr/amplificateurs-integre/fosi-audio-v3-32v-p-21697.html), riferimento 198 €, disponibilità da confermare |"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -6366,22 +6366,22 @@
           "contesto": "\"url\": \"https://www.soundimports.eu/en/sb-acoustics-sb16pfcr25-8.html\","
         },
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 125,
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "riga": 91,
+          "sezione": "Revisione commerciale e budget",
+          "contesto": "| [SB16, SoundImports](https://www.soundimports.eu/en/sb-acoustics-sb16pfcr25-8.html) |2 |31,45€ lordo;25,99€ netto |62,90€ |10+ indicati |"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 133,
           "sezione": "Lista della spesa residua",
           "contesto": "| SB16PFCR25-8 | 2 | 62,90 € osservati | [31,45 € ciascuno, disponibile](https://www.soundimports.eu/en/sb-acoustics-sb16pfcr25-8.html); da simulare |"
         },
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
           "riga": 189,
           "sezione": "Spesa del 20 novembre, conservata come riferimento storico",
           "contesto": "| SB16PFCR25-8 | 2 | 31,45 € ciascuno, [SoundImports](https://www.soundimports.eu/en/sb-acoustics-sb16pfcr25-8.html), 62,90 € visualizzati |"
-        },
-        {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
-          "riga": 91,
-          "sezione": "Revisione commerciale e budget",
-          "contesto": "| [SB16, SoundImports](https://www.soundimports.eu/en/sb-acoustics-sb16pfcr25-8.html) |2 |31,45€ lordo;25,99€ netto |62,90€ |10+ indicati |"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -6418,22 +6418,22 @@
           "contesto": "\"url\": \"https://www.soundimports.eu/en/sb-acoustics-sb26stcn-c000-4.html\","
         },
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 126,
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "riga": 92,
+          "sezione": "Revisione commerciale e budget",
+          "contesto": "| [SB26, SoundImports](https://www.soundimports.eu/en/sb-acoustics-sb26stcn-c000-4.html) |2 |36,45€ lordo;30,12€ netto |72,90€ | Esaurito/backorder |"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 134,
           "sezione": "Lista della spesa residua",
           "contesto": "| SB26STCN-C000-4 | 2 | 72,90 € osservati | [36,45 € ciascuno, esaurito](https://www.soundimports.eu/en/sb-acoustics-sb26stcn-c000-4.html); reperire o confrontare alternativa |"
         },
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
           "riga": 190,
           "sezione": "Spesa del 20 novembre, conservata come riferimento storico",
           "contesto": "| SB26STCN-C000-4 | 2 | 36,45 € ciascuno, [SoundImports](https://www.soundimports.eu/en/sb-acoustics-sb26stcn-c000-4.html), 72,90 €, esaurito/backorder |"
-        },
-        {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
-          "riga": 92,
-          "sezione": "Revisione commerciale e budget",
-          "contesto": "| [SB26, SoundImports](https://www.soundimports.eu/en/sb-acoustics-sb26stcn-c000-4.html) |2 |36,45€ lordo;30,12€ netto |72,90€ | Esaurito/backorder |"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -6470,22 +6470,22 @@
           "contesto": "\"url\": \"https://www.thomann.it/behringer_umc1820.htm\","
         },
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 89,
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "riga": 90,
+          "sezione": "Revisione commerciale e budget",
+          "contesto": "| [UMC1820, Thomann Italia](https://www.thomann.it/behringer_umc1820.htm) |1 |175,00€ IVA inclusa |175,00€ | Disponibile |"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 97,
           "sezione": "Interfaccia: risolvere la contraddizione fra quattro e otto ingressi",
           "contesto": "Propongo per il sistema completo la [Behringer UMC1820](https://behringer.com/en/products/0805-AAN), con otto ingressi e uscite di linea bilanciate 3-10 oltre alle principali. Il prezzo osservato su [Thomann Italia](https://www.thomann.it/behringer_umc1820.htm) è 175 €, disponibile; la [UMC404HD](https://www.thomann.it"
         },
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
           "riga": 188,
           "sezione": "Spesa del 20 novembre, conservata come riferimento storico",
           "contesto": "| UMC1820 | 1 | 175 € IVA inclusa, [Thomann Italia](https://www.thomann.it/behringer_umc1820.htm), disponibile nella pagina letta |"
-        },
-        {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
-          "riga": 90,
-          "sezione": "Revisione commerciale e budget",
-          "contesto": "| [UMC1820, Thomann Italia](https://www.thomann.it/behringer_umc1820.htm) |1 |175,00€ IVA inclusa |175,00€ | Disponibile |"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -6516,7 +6516,7 @@
       },
       "usi": [
         {
-          "file": "docs/70-realizzazione-e-verifica.md",
+          "file": "docs/70-realizzazione/70-realizzazione-e-verifica.md",
           "riga": 50,
           "sezione": "E. Acquisizione, somma e taratura",
           "contesto": "Conservare sessione `.mdat`, curve con modulo e fase ed eventuali impulsi. Confrontare segno, unità, griglia e fase con la sessione. L'export REW può contenere zeri quando manca la fase. [REW, File Menu](https://www.roomeqwizard.com/help/help_en-GB/html/file.html)."
@@ -6544,7 +6544,7 @@
       },
       "usi": [
         {
-          "file": "docs/70-realizzazione-e-verifica.md",
+          "file": "docs/70-realizzazione/70-realizzazione-e-verifica.md",
           "riga": 48,
           "sezione": "E. Acquisizione, somma e taratura",
           "contesto": "Per la fase usare loopback di linea o riferimento acustico fisso qualificato, con offset annotato. Conservare lo stesso zero temporale per i due driver. [REW, Making Measurements](https://www.roomeqwizard.com/help/help_en-GB/html/makingmeasurements.html)."
@@ -6572,7 +6572,7 @@
       "usi_progettuali": "Modello del pistone e limiti della direttivita ideale in tools/acustica_cabinet.py e docs/64.",
       "usi": [
         {
-          "file": "docs/64-reflex-direttivita-e-cabinet-nominale.md",
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
           "riga": 58,
           "sezione": "Direttività e centri acustici",
           "contesto": "Per ciascun driver si considera un pistone di area equivalente alla $S_d$ pubblicata. Il modello di apertura circolare è il punto di partenza descritto da [Daniel A. Russell, Penn State](https://www.acs.psu.edu/drussell/demos/baffledpiston/baffledpiston.html); non ne vengono riprodotte immagini o animazioni. Il diagram"
@@ -6612,13 +6612,13 @@
           "contesto": "\"source_url\": \"https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf\","
         },
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
           "riga": 52,
           "sezione": "Driver e cabinet: una base concreta e un'alternativa",
           "contesto": "L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità son"
         },
         {
-          "file": "docs/64-reflex-direttivita-e-cabinet-nominale.md",
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
           "riga": 92,
           "sezione": "Cabinet, frontali e distinta",
           "contesto": "I disegni ufficiali di [SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf), [SB15](https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf) e [SB26](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf) sono stati riletti e ispezionati. Il diametro posterio"
@@ -6664,25 +6664,7 @@
           "contesto": "\"source_url\": \"https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf\","
         },
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 107,
-          "sezione": "Cabinet e legno: un ingombro calcolato da cui partire",
-          "contesto": "La rosa iniziale comprende il woofer [SB16PFCR25-8](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf) e il tweeter [SB26STCN-C000-4](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf). Il primo dichiara Fs 38 Hz, Qts 0,40, Vas 27 litri, Sd 124 cm² e corsa lineare totale 9 mm:"
-        },
-        {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 52,
-          "sezione": "Driver e cabinet: una base concreta e un'alternativa",
-          "contesto": "L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità son"
-        },
-        {
-          "file": "docs/64-reflex-direttivita-e-cabinet-nominale.md",
-          "riga": 92,
-          "sezione": "Cabinet, frontali e distinta",
-          "contesto": "I disegni ufficiali di [SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf), [SB15](https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf) e [SB26](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf) sono stati riletti e ispezionati. Il diametro posterio"
-        },
-        {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
           "riga": 20,
           "sezione": "Base consolidata per proseguire",
           "contesto": "La base conserva una sola coppia e riusa interfaccia e finali fra le due modalità. Non aggiunge un secondo DAC multicanale o un crossover passivo completo. SB15/B27 resta un'alternativa geometrica se le verifiche future rendessero inadatta A24; non è una seconda coppia da comprare. I dati nominali dei driver e i disegn"
@@ -6692,6 +6674,24 @@
           "riga": 145,
           "sezione": "Ricognizione e proposta della catena condivisa, 2026-11-17",
           "contesto": "Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 115,
+          "sezione": "Cabinet e legno: un ingombro calcolato da cui partire",
+          "contesto": "La rosa iniziale comprende il woofer [SB16PFCR25-8](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf) e il tweeter [SB26STCN-C000-4](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf). Il primo dichiara Fs 38 Hz, Qts 0,40, Vas 27 litri, Sd 124 cm² e corsa lineare totale 9 mm:"
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 52,
+          "sezione": "Driver e cabinet: una base concreta e un'alternativa",
+          "contesto": "L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità son"
+        },
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 92,
+          "sezione": "Cabinet, frontali e distinta",
+          "contesto": "I disegni ufficiali di [SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf), [SB15](https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf) e [SB26](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf) sono stati riletti e ispezionati. Il diametro posterio"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -6734,25 +6734,7 @@
           "contesto": "\"source_url\": \"https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf\","
         },
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 107,
-          "sezione": "Cabinet e legno: un ingombro calcolato da cui partire",
-          "contesto": "La rosa iniziale comprende il woofer [SB16PFCR25-8](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf) e il tweeter [SB26STCN-C000-4](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf). Il primo dichiara Fs 38 Hz, Qts 0,40, Vas 27 litri, Sd 124 cm² e corsa lineare totale 9 mm:"
-        },
-        {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 52,
-          "sezione": "Driver e cabinet: una base concreta e un'alternativa",
-          "contesto": "L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità son"
-        },
-        {
-          "file": "docs/64-reflex-direttivita-e-cabinet-nominale.md",
-          "riga": 92,
-          "sezione": "Cabinet, frontali e distinta",
-          "contesto": "I disegni ufficiali di [SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf), [SB15](https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf) e [SB26](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf) sono stati riletti e ispezionati. Il diametro posterio"
-        },
-        {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
           "riga": 20,
           "sezione": "Base consolidata per proseguire",
           "contesto": "La base conserva una sola coppia e riusa interfaccia e finali fra le due modalità. Non aggiunge un secondo DAC multicanale o un crossover passivo completo. SB15/B27 resta un'alternativa geometrica se le verifiche future rendessero inadatta A24; non è una seconda coppia da comprare. I dati nominali dei driver e i disegn"
@@ -6762,6 +6744,24 @@
           "riga": 145,
           "sezione": "Ricognizione e proposta della catena condivisa, 2026-11-17",
           "contesto": "Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 115,
+          "sezione": "Cabinet e legno: un ingombro calcolato da cui partire",
+          "contesto": "La rosa iniziale comprende il woofer [SB16PFCR25-8](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf) e il tweeter [SB26STCN-C000-4](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf). Il primo dichiara Fs 38 Hz, Qts 0,40, Vas 27 litri, Sd 124 cm² e corsa lineare totale 9 mm:"
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 52,
+          "sezione": "Driver e cabinet: una base concreta e un'alternativa",
+          "contesto": "L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità son"
+        },
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 92,
+          "sezione": "Cabinet, frontali e distinta",
+          "contesto": "I disegni ufficiali di [SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf), [SB15](https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf) e [SB26](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf) sono stati riletti e ispezionati. Il diametro posterio"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -6794,7 +6794,7 @@
       "usi_progettuali": "Contesto bibliografico del confronto reflex in docs/64, senza attribuire una lettura integrale.",
       "usi": [
         {
-          "file": "docs/64-reflex-direttivita-e-cabinet-nominale.md",
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
           "riga": 23,
           "sezione": "Il circuito reflex e la sua verifica",
           "contesto": "Il contesto bibliografico è il lavoro di [Small, 1973, verificato presso AES](https://aes.org/publications/elibrary/elibrary-page/?id=1967). In questa sessione sono stati letti metadati e abstract; non si dichiara una lettura integrale dell'articolo. Il circuito qui è derivato esplicitamente e provato sui casi analitic"
@@ -6828,16 +6828,16 @@
           "contesto": "\"immagine_quotata\": \"https://img.kirstein.de/out/pictures/generated/product/9/2000_2000_75/6570c468a762c122194f883e11b84239_9.jpg\","
         },
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 24,
-          "sezione": "Quote pubbliche verificate e primo vincolo geometrico",
-          "contesto": "Correzione del 2026-11-17, MS-234. Le tre quote del tavolo sopra erano pubbliche e la richiesta di farle rimisurare dall'utente è ritirata. Il [manuale ufficiale, versione 01.2025](https://www.kirstein.de/docs/manuals/00106799/manual_EN.pdf?h=1ecf4368fd8ab20c3c92818e95c8e66c), pagina 7, identifica il pannello superiore"
-        },
-        {
           "file": "docs/90-riferimenti/fonti.md",
           "riga": 151,
           "sezione": "Quote Stagecaptain ST-120, 2026-11-17",
           "contesto": "Letti il manuale ufficiale versione 01.2025 (`https://www.kirstein.de/docs/manuals/00106799/manual_EN.pdf?h=1ecf4368fd8ab20c3c92818e95c8e66c`) e la pagina prodotto con la sua immagine quotata (`https://www.kirstein.de/Studiomoebel/Stagecaptain-ST-120-Studiotisch.html`). Il PDF è stato scaricato via curl dopo il fallime"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 32,
+          "sezione": "Quote pubbliche verificate e primo vincolo geometrico",
+          "contesto": "Correzione del 2026-11-17, MS-234. Le tre quote del tavolo sopra erano pubbliche e la richiesta di farle rimisurare dall'utente è ritirata. Il [manuale ufficiale, versione 01.2025](https://www.kirstein.de/docs/manuals/00106799/manual_EN.pdf?h=1ecf4368fd8ab20c3c92818e95c8e66c), pagina 7, identifica il pannello superiore"
         }
       ]
     },
@@ -6870,16 +6870,16 @@
           "contesto": "\"manuale\": \"https://www.kirstein.de/docs/manuals/00106799/manual_EN.pdf?h=1ecf4368fd8ab20c3c92818e95c8e66c\","
         },
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 24,
-          "sezione": "Quote pubbliche verificate e primo vincolo geometrico",
-          "contesto": "Correzione del 2026-11-17, MS-234. Le tre quote del tavolo sopra erano pubbliche e la richiesta di farle rimisurare dall'utente è ritirata. Il [manuale ufficiale, versione 01.2025](https://www.kirstein.de/docs/manuals/00106799/manual_EN.pdf?h=1ecf4368fd8ab20c3c92818e95c8e66c), pagina 7, identifica il pannello superiore"
-        },
-        {
           "file": "docs/90-riferimenti/fonti.md",
           "riga": 151,
           "sezione": "Quote Stagecaptain ST-120, 2026-11-17",
           "contesto": "Letti il manuale ufficiale versione 01.2025 (`https://www.kirstein.de/docs/manuals/00106799/manual_EN.pdf?h=1ecf4368fd8ab20c3c92818e95c8e66c`) e la pagina prodotto con la sua immagine quotata (`https://www.kirstein.de/Studiomoebel/Stagecaptain-ST-120-Studiotisch.html`). Il PDF è stato scaricato via curl dopo il fallime"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 32,
+          "sezione": "Quote pubbliche verificate e primo vincolo geometrico",
+          "contesto": "Correzione del 2026-11-17, MS-234. Le tre quote del tavolo sopra erano pubbliche e la richiesta di farle rimisurare dall'utente è ritirata. Il [manuale ufficiale, versione 01.2025](https://www.kirstein.de/docs/manuals/00106799/manual_EN.pdf?h=1ecf4368fd8ab20c3c92818e95c8e66c), pagina 7, identifica il pannello superiore"
         }
       ]
     },
@@ -6932,7 +6932,7 @@
       },
       "usi": [
         {
-          "file": "docs/70-realizzazione-e-verifica.md",
+          "file": "docs/70-realizzazione/70-realizzazione-e-verifica.md",
           "riga": 38,
           "sezione": "D. Banco elettrico con quattro carichi fittizi",
           "contesto": "Il carico di prova va fra `+` e `-` di ciascun finale. I finali a ponte richiedono misura differenziale idonea alla tensione di modo comune e ai residui di commutazione. Verificare portata, banda e isolamento dell'ingresso di misura. Il filtro dello strumento deve permettere il confronto nella banda scelta. Tenere i tr"
@@ -6960,7 +6960,7 @@
       },
       "usi": [
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
           "riga": 81,
           "sezione": "Finali, livelli e protezioni",
           "contesto": "La base economica proposta è due Fosi V3 stereo con alimentatore 32 V/5 A ciascuno: quattro canali completi, nessuna scheda nuda o alimentazione di rete da costruire. Il [manuale del produttore](https://fosiaudio.com/pages/user-instruction-v3) documenta ingresso RCA, carichi e alimentazione; le potenze commerciali mass"
@@ -6996,19 +6996,7 @@
       },
       "usi": [
         {
-          "file": "docs/55-proposta-sistema-home-recording.md",
-          "riga": 89,
-          "sezione": "Interfaccia: risolvere la contraddizione fra quattro e otto ingressi",
-          "contesto": "Propongo per il sistema completo la [Behringer UMC1820](https://behringer.com/en/products/0805-AAN), con otto ingressi e uscite di linea bilanciate 3-10 oltre alle principali. Il prezzo osservato su [Thomann Italia](https://www.thomann.it/behringer_umc1820.htm) è 175 €, disponibile; la [UMC404HD](https://www.thomann.it"
-        },
-        {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 34,
-          "sezione": "Interfaccia, canali e volume",
-          "contesto": "UMC1820 è la candidata di sistema per gli otto ingressi richiesti dall'home recording e per le uscite/digitali; sostituisce nella proposta corrente la precedente candidata a quattro ingressi, senza fingere un acquisto già compiuto. [Produttore](https://behringer.com/en/products/0805-AAN) e manuale documentano connettiv"
-        },
-        {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
           "riga": 53,
           "sezione": "Mappa dei canali e del volume",
           "contesto": "La funzione cuffie e le uscite sono documentate anche nella [pagina del produttore](https://behringer.com/en/products/0805-AAN). La mappa proposta coincide con gli array4/5/6/7 dei due example PC/ALSA, che restano verified=false. Questa coerenza documentale non prova i jack dell'esemplare. Main1/2 e Line Out9/10 non ve"
@@ -7018,6 +7006,18 @@
           "riga": 145,
           "sezione": "Ricognizione e proposta della catena condivisa, 2026-11-17",
           "contesto": "Fonti primarie lette: Ubuntu Studio Audio Configuration (`https://ubuntustudio.org/audio-configuration/`) per la regolazione di PipeWire; documentazione kernel intel_pstate (`https://docs.kernel.org/admin-guide/pm/intel_pstate.html`) per la distinzione fra policy e frequenza fissa; changelog Ubuntu cpupower-gui (`https"
+        },
+        {
+          "file": "docs/home-recording/55-proposta-sistema-home-recording.md",
+          "riga": 97,
+          "sezione": "Interfaccia: risolvere la contraddizione fra quattro e otto ingressi",
+          "contesto": "Propongo per il sistema completo la [Behringer UMC1820](https://behringer.com/en/products/0805-AAN), con otto ingressi e uscite di linea bilanciate 3-10 oltre alle principali. Il prezzo osservato su [Thomann Italia](https://www.thomann.it/behringer_umc1820.htm) è 175 €, disponibile; la [UMC404HD](https://www.thomann.it"
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 34,
+          "sezione": "Interfaccia, canali e volume",
+          "contesto": "UMC1820 è la candidata di sistema per gli otto ingressi richiesti dall'home recording e per le uscite/digitali; sostituisce nella proposta corrente la precedente candidata a quattro ingressi, senza fingere un acquisto già compiuto. [Produttore](https://behringer.com/en/products/0805-AAN) e manuale documentano connettiv"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -7050,22 +7050,22 @@
       },
       "usi": [
         {
-          "file": "docs/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 24,
-          "sezione": "Ingressi digitali, clock e significato di bit perfect",
-          "contesto": "Il [manuale UMC1820 ufficiale](https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726c18a4d0/QSG_BE_0805-AAN_UMC1820_WW.pdf), sezioni controlli e Digital I/O Routing, impone una distinzione decisiva: con OPT I/O in S/PDIF l'ingresso è ottico e il coassiale è disabilitato; in modalità ADAT il coassiale riceve S/PD"
-        },
-        {
-          "file": "docs/67-catena-di-riferimento-e-dipendenze-esecutive.md",
+          "file": "docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md",
           "riga": 41,
           "sezione": "Percorsi completi e proprietà dell'interfaccia",
           "contesto": "Il [QSG UMC1820 V8](https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726c18a4d0/QSG_BE_0805-AAN_UMC1820_WW.pdf) distingue S/PDIF[^2] ottico e coassiale secondo OPT I/O. Il progetto conserva configurazioni a44,1 e48kHz; lock e controlli effettivi vanno osservati sull'esemplare. Lo schema non autorizza un ingress"
         },
         {
-          "file": "docs/68-cablaggio-quattro-vie.md",
+          "file": "docs/70-realizzazione/68-cablaggio-quattro-vie.md",
           "riga": 31,
           "sezione": "Variante D, collegamento diretto da qualificare per primo",
           "contesto": "Behringer dichiara TRS bilanciato e massimo +16 dBu. Il resoconto su un esemplare con solo tip pilotato rende il diretto plausibile. Va ancora accertato il comportamento delle uscite effettive fra tip, ring e sleeve sotto carico di linea. Un'uscita flottante può richiedere un ricevitore differenziale per chiudere il pe"
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 24,
+          "sezione": "Ingressi digitali, clock e significato di bit perfect",
+          "contesto": "Il [manuale UMC1820 ufficiale](https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726c18a4d0/QSG_BE_0805-AAN_UMC1820_WW.pdf), sezioni controlli e Digital I/O Routing, impone una distinzione decisiva: con OPT I/O in S/PDIF l'ingresso è ottico e il coassiale è disabilitato; in modalità ADAT il coassiale riceve S/PD"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",

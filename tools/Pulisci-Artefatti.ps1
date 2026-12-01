@@ -11,8 +11,8 @@ function Controlla-Percorso([string]$path) {
 }
 $candidates = @()
 $emptyDirs = @()
-$manifestPath=Join-Path $root 'docs/pdf/manifest.json'
-$published=$false
+$manifestPath=Join-Path $root 'docs/latex/pdf/manifest.json'
+$publishedNames = @()
 if (Test-Path -LiteralPath $manifestPath) {
     $manifest=Get-Content -LiteralPath $manifestPath -Raw -Encoding UTF8 | ConvertFrom-Json
     foreach ($document in $manifest.documenti) {
@@ -23,13 +23,13 @@ if (Test-Path -LiteralPath $manifestPath) {
             if ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLowerInvariant() -ne $source.Value) { throw 'Sorgente cambiato dopo la consegna PDF' }
         }
     }
-    $published=($manifest.documenti.Count -eq 3)
+    $publishedNames = @($manifest.documenti | ForEach-Object { Split-Path -Leaf $_.pdf })
 }
 foreach ($relative in @('build/relazione-audio-20261120','build/recap-progetto-20261120')) {
     $folder = Join-Path $root $relative
     if (Test-Path -LiteralPath $folder) {
         $candidates += @(Get-ChildItem -LiteralPath $folder -File -Recurse -Force | Where-Object { $_.Extension -eq '.png' })
-        if ($published) { $candidates += @(Get-ChildItem -LiteralPath $folder -File -Filter '*.pdf' | Where-Object { $_.Name -in @('recap-progetto.pdf','crossover-pc-pi-analogico.pdf','sistema-autonomo-driver-e-collaudo.pdf') }) }
+        if ($publishedNames.Count) { $candidates += @(Get-ChildItem -LiteralPath $folder -File -Filter '*.pdf' | Where-Object { $_.Name -in $publishedNames }) }
     }
 }
 foreach ($dir in @(Get-ChildItem -LiteralPath (Join-Path $root 'build') -Directory | Where-Object { $_.Name -match '^(tmp|basso-)' })) {

@@ -1,6 +1,6 @@
 # Caratterizzazione aperta: dai file al confronto verificabile
 
-Stato del 26 novembre 2026. Il nuovo modulo [caratterizzazione.py](../tools/caratterizzazione.py) importa risposte numeriche, conserva gli input e confronta una banda e direzioni dichiarate. Non acquisisce audio, non modifica CamillaDSP e non qualifica l'hardware. Le verifiche fisiche restano sospese per ADR-055. La ricerca che istruisce PA-014 è nel [brief](../research-vault/caratterizzazione-aperta-20261126/brief.md), con [fonti e copertura](../research-vault/caratterizzazione-aperta-20261126/sources.md).
+Stato del 26 novembre 2026. Il nuovo modulo [caratterizzazione.py](../../tools/caratterizzazione.py) importa risposte numeriche, conserva gli input e confronta una banda e direzioni dichiarate. Non acquisisce audio, non modifica CamillaDSP e non qualifica l'hardware. Le verifiche fisiche restano sospese per ADR-055. La ricerca che istruisce PA-014 è nel [brief](../../research-vault/caratterizzazione-aperta-20261126/brief.md), con [fonti e copertura](../../research-vault/caratterizzazione-aperta-20261126/sources.md).
 
 ## Misura, file di confronto e modello GLL
 
@@ -43,7 +43,7 @@ Lo stato complessivo è incomplete se manca una direzione richiesta o la copertu
 
 ## Esempio sintetico e risultato osservato
 
-Il [dataset versionato](../data/caratterizzazione-demo/README.md) contiene cinque curve da 241 campioni ciascuna. Sono formule di prova, non simulazioni dei candidati SB né misure del prototipo. Il [rapporto versionato](../research-vault/caratterizzazione-aperta-20261126/risultati-esempio.json) permette di confrontare input, codice e risultato. L'ultima direzione contiene una valle intenzionale.
+Il [dataset versionato](../../data/caratterizzazione-demo/README.md) contiene cinque curve da 241 campioni ciascuna. Sono formule di prova, non simulazioni dei candidati SB né misure del prototipo. Il [rapporto versionato](../../research-vault/caratterizzazione-aperta-20261126/risultati-esempio.json) permette di confrontare input, codice e risultato. L'ultima direzione contiene una valle intenzionale.
 
 | Curva | Direzione | Massimo scostamento assoluto dB | Esito |
 |---|---|---:|---|

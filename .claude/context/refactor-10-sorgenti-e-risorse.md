@@ -35,3 +35,9 @@ missing = REQUIRED_FILES.difference(record['file'])
 Il generatore del kit di ascolto raccoglieva ogni file accanto agli esempi. Ora costruisce lo ZIP a partire da `PROJECT_FILES` e usa lo stesso insieme, più i font, per verificare il kit v2 estratto. La qualifica compilata dopo l’installazione appartiene al backup dell’host. Le prove rimuovono un membro e la sua voce dal manifesto. Una prova aggiunge anche un file di sessione alla sorgente e verifica che lo ZIP distribuito lo ometta.
 
 Si possono ripetere i casi con [test_consegna_a24.py](../../tools/test_consegna_a24.py) e [test_consegna_controllo.py](../../tools/test_consegna_controllo.py).
+
+## Figure di compilazione e rimandi del PDF
+
+Una figura si risolve dalla cartella dei file TeX durante la compilazione. Un link del lettore si risolve dalla cartella dove finisce il PDF. Quando le relazioni e i PDF sono confluiti sotto `docs/latex`, [converti.py](../../docs/latex/converti.py) ha separato le due basi. Per le immagini mantiene i PDF vettoriali degli intermedi. Nei link tra capitoli usa il nome del PDF compagno.
+
+La verifica di migrazione confronta le destinazioni dei link Markdown con quelle del commit precedente. La verifica del pubblicato apre invece i PDF e risolve i rimandi locali a partire dalla cartella di consegna. L’ispezione visiva copre formule, tabelle e figure a campione.

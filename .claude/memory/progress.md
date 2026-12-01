@@ -100,7 +100,7 @@ Riletti branch/HEAD invariati e cassetta propria vuota. Consegna di tre PDF coer
 
 Primo chiudi generale: diciannove controlli locali verdi e uscita 1 sul solo fix-dashes, un trattino en nella roadmap introdotto nel consolidamento. Corretto con strumento esistente senza modificare esclusioni. Rapporto fallito conservato nel ZIP; il rapporto attivo viene riscritto dalla ripetizione completa dopo queste ultime scritture. Esito effettivo da leggere, nessun commit/push o impronta di ripresa anticipati. Verifiche fisiche ancora sospese, nessuna nuova richiesta all'utente.
 
-File toccati: docs/OPERATIONS-LOG.md, docs/90-riferimenti/artefatti-e-prove.md e metodo-fonti-lezioni-riordino.md, docs/pdf/manifest.json, docs/55 e 58 marcati storici, tools/Pulisci-Artefatti.ps1, snapshot/index/current-work/roadmap, questo registro, mappa fonti e ripresa privata. Controlli, archivio e ricevuta aggiornati; messaggio proposto già in COMMIT-MSG.txt. Template avanti di dieci commit alla lettura iniziale, due consegne da chiudere e rapporto vulnerabilità assente restano distinti dalla qualità di questo blocco.
+File toccati: docs/OPERATIONS-LOG.md, docs/90-riferimenti/artefatti-e-prove.md e metodo-fonti-lezioni-riordino.md, docs/latex/pdf/manifest.json, docs/55 e 58 marcati storici, tools/Pulisci-Artefatti.ps1, snapshot/index/current-work/roadmap, questo registro, mappa fonti e ripresa privata. Controlli, archivio e ricevuta aggiornati; messaggio proposto già in COMMIT-MSG.txt. Template avanti di dieci commit alla lettura iniziale, due consegne da chiudere e rapporto vulnerabilità assente restano distinti dalla qualità di questo blocco.
 
 Chiusura osservata MS-306: ripetizione completa conclusa con RETURN_CODE 0 e diciannove controlli locali verdi. Roadmap JSON riletta il 23 novembre: dodici controlli dichiarati verdi, 26 voci aperte, otto fisiche sospese, nessuna chiusura inventata. Ultima scrittura di stato e ripresa prima della verifica conclusiva; chiudi manuale pronto dopo revisione, impronta non anticipata. Nessuna nuova opera fisica, acquisto o installazione.
 
@@ -196,7 +196,7 @@ FreeCAD AppImage ufficiale scaricata in una nuova cartella utente e verificata d
 
 File scritti: inventario JSON, quattro schede strumenti, ADR-048, roadmap, PA-038/039, procedure e indici ambiente, due collaudi CAD e modelli di avvio, fonti, registro operativo, snapshot, contesto, work-log, prove e ripresa privati. Nessun subagent avviato. **Template:** nessuna.
 
-File toccati: `docs/80-strumenti-posseduti/`, `data/strumenti-posseduti.json`, `docs/70-realizzazione-e-verifica.md`, `docs/PENDING-ACTIONS.md`, `docs/OPERATIONS-LOG.md`, `docs/90-riferimenti/fonti.md`, `docs/10-ambiente/freecad-collaudo-native.md`, indici docs, `config/freecad/`, `tools/collauda-freecad.py`, `tools/collauda-freecad-gui.FCMacro`, `tools/roadmap-items.yml`, snapshot, decisioni e schede di contesto; fonti, prove, ripresa e messaggio di commit privati.
+File toccati: `docs/80-strumenti-posseduti/`, `data/strumenti-posseduti.json`, `docs/70-realizzazione/70-realizzazione-e-verifica.md`, `docs/PENDING-ACTIONS.md`, `docs/OPERATIONS-LOG.md`, `docs/90-riferimenti/fonti.md`, `docs/10-ambiente/freecad-collaudo-native.md`, indici docs, `config/freecad/`, `tools/collauda-freecad.py`, `tools/collauda-freecad-gui.FCMacro`, `tools/roadmap-items.yml`, snapshot, decisioni e schede di contesto; fonti, prove, ripresa e messaggio di commit privati.
 
 ## 2026-11-18 - Backup esterno ruotato e servizio CPU corretto
 
@@ -237,13 +237,13 @@ File toccati: `tools/roadmap-items.yml`, nuova pagina del blocco ambiente sul ba
 
 Verifiche di fine giro: collaudi del segnale riusciti su Windows e Ubuntu; guardia dei due backend hardware verificata prima dell'avvio del motore; nessun recapito del contatto nei file pubblici modificati; blocco ambiente condiviso 18 su 18 allineato. `chiudi -SoloControlli` eseguito senza sandbox termina con il solo KO delle quattro firme storiche non risolvibili; gli altri controlli della sequenza sono verdi. Nel sandbox l'autotest documentale era fallito sui permessi della propria cartella temporanea prima della prova: fuori sandbox è riuscito. Le firme non sono state spostate senza rilettura integrale. Nessun commit eseguito.
 
-Stato al 2026-11-18, MS-237: schermo differito, preparazione Ubuntu e collaudo DSP in corso. CamillaDSP 4.1.3 ha superato su file le prove di quattro vie, filtri LR4, volume, mute e due mutazioni sia su Windows sia sulla macchina Ubuntu, in una cartella temporanea nuova. Nessuna periferica audio aperta, servizio installato o configurazione esistente modificata. Dettaglio in `docs/56-collaudo-dsp-offline.md`; non è una verifica acustica o di latenza. Il prossimo passo sulla macchina è un backup attuale riletto, poi il singolo aggiornamento CPU manuale e il collaudo del CAD. Il supporto a progetto e falegname è già disponibile per dichiarazione dell'utente, PA-037; recapiti soltanto privati.
+Stato al 2026-11-18, MS-237: schermo differito, preparazione Ubuntu e collaudo DSP in corso. CamillaDSP 4.1.3 ha superato su file le prove di quattro vie, filtri LR4, volume, mute e due mutazioni sia su Windows sia sulla macchina Ubuntu, in una cartella temporanea nuova. Nessuna periferica audio aperta, servizio installato o configurazione esistente modificata. Dettaglio in `docs/60-dsp/56-collaudo-dsp-offline.md`; non è una verifica acustica o di latenza. Il prossimo passo sulla macchina è un backup attuale riletto, poi il singolo aggiornamento CPU manuale e il collaudo del CAD. Il supporto a progetto e falegname è già disponibile per dichiarazione dell'utente, PA-037; recapiti soltanto privati.
 
 Versione verificata dal binario Linux: 4.1.3, commit 05e9cfc. Archivi Windows e Linux scaricati dai rilasci ufficiali e verificati per SHA-256. Provata prima l'assenza della configurazione, che produce errore; scritta poi la configurazione su file e verificato il segnale effettivamente elaborato. La prima corsa attenuata ha rifiutato il parametro CLI negativo separato; corretto il passaggio come singolo argomento --gain=-6 e ripetuta la prova. Su entrambi i sistemi sono riusciti normale, volume e mute; le due mutazioni falliscono per misura del segnale. I tre punti di somma sono 100, 2000 e 8000 Hz; coincidenza fra rapporti a cinque decimali, non confronto binario dei PCM. Non dedurre da questo latenza o affidabilità dell'interfaccia.
 
 Ricognizione SSH confermata oggi: servizio CPU ancora fallito, candidato correttivo disponibile, backup visibili del 17 e 21 settembre; nessun privilegio non interattivo disponibile. FreeCAD non trovato nei percorsi controllati o come candidato APT locale; rilascio ufficiale 1.1.4 individuato, senza installazione. L'operazione successiva privilegiata resta manuale e preceduta da un nuovo backup riletto.
 
-File toccati: `tools/collauda-camilladsp.py`, `config/camilladsp/offline-lr4.json`, `docs/56-collaudo-dsp-offline.md`, nuova pagina del blocco ambiente, `docs/10-ambiente/README.md`, `docs/10-ambiente/verifica-prima-del-trasferimento.md`, `docs/55-proposta-sistema-home-recording.md`, `docs/README.md`, `docs/90-riferimenti/fonti.md`, `docs/OPERATIONS-LOG.md`, `docs/PENDING-ACTIONS.md`, `tools/roadmap-items.yml`, snapshot, STACK, current-work, roadmap e questo work-log; archivi, rapporti, ripresa e messaggio di commit privati. Nessun subagent avviato. **Template:** nessuna.
+File toccati: `tools/collauda-camilladsp.py`, `config/camilladsp/offline-lr4.json`, `docs/60-dsp/56-collaudo-dsp-offline.md`, nuova pagina del blocco ambiente, `docs/10-ambiente/README.md`, `docs/10-ambiente/verifica-prima-del-trasferimento.md`, `docs/home-recording/55-proposta-sistema-home-recording.md`, `docs/README.md`, `docs/90-riferimenti/fonti.md`, `docs/OPERATIONS-LOG.md`, `docs/PENDING-ACTIONS.md`, `tools/roadmap-items.yml`, snapshot, STACK, current-work, roadmap e questo work-log; archivi, rapporti, ripresa e messaggio di commit privati. Nessun subagent avviato. **Template:** nessuna.
 
 
 ## 2026-11-18 - Supporto artigiano disponibile, schermo differito
@@ -252,31 +252,31 @@ Supporto alla realizzazione disponibile, dichiarato dall'utente il 2026-11-18: u
 
 Letta la sola fotografia nominata dall'utente e conservata nel livello privato con una nota locale. L'immagine contiene due recapiti differenti, registrati distintamente nel privato senza sceglierne uno per supposizione. Nessun dato identificante copiato nei file pubblici e nessuna comunicazione inviata. La disponibilità di aiuto sul progetto e sul falegname viene dalla dichiarazione dell'utente, non è dedotta dall'insegna.
 
-File toccati: `docs/70-realizzazione-e-verifica.md`, `docs/PENDING-ACTIONS.md`, `.claude/context/current-work.md`, `.claude/memory/index.md`, questo registro, `docs/OPERATIONS-LOG.md`, ripresa e messaggio di commit privati; nota e prova del contatto sotto `_notes/`. Nessun subagent avviato. **Template:** nessuna.
+File toccati: `docs/70-realizzazione/70-realizzazione-e-verifica.md`, `docs/PENDING-ACTIONS.md`, `.claude/context/current-work.md`, `.claude/memory/index.md`, questo registro, `docs/OPERATIONS-LOG.md`, ripresa e messaggio di commit privati; nota e prova del contatto sotto `_notes/`. Nessun subagent avviato. **Template:** nessuna.
 
 
 ## 2026-11-17 - Schermo essenziale da acquistare, QHD opzionale
 
 Schermo da acquistare, MS-235: l'utente richiede il minimo sufficiente, con costo, energia e comodità prioritari e nessun gaming. Full HD proposto come minimo; confrontare 23,8-24 Full HD e 27 Full HD. QHD rimane opzionale, non un vincolo. Preparata richiesta di preventivo per il fornitore; prezzi e disponibilità Esprinet non verificati.
 
-File toccati: `docs/55-proposta-sistema-home-recording.md`, `data/postazione-st120.json`, `docs/OPERATIONS-LOG.md`, `docs/PENDING-ACTIONS.md`, `docs/90-riferimenti/fonti.md`, `tools/roadmap-items.yml`, `.claude/context/current-work.md`, `.claude/memory/index.md`, questo registro, ripresa e messaggio di commit privati. Calcolate densità di pixel e limiti di ingombro; fonti ufficiali e EPREL per gli esempi, nessun ordine o contatto esterno. Nessun subagent avviato. **Template:** nessuna.
+File toccati: `docs/home-recording/55-proposta-sistema-home-recording.md`, `data/postazione-st120.json`, `docs/OPERATIONS-LOG.md`, `docs/PENDING-ACTIONS.md`, `docs/90-riferimenti/fonti.md`, `tools/roadmap-items.yml`, `.claude/context/current-work.md`, `.claude/memory/index.md`, questo registro, ripresa e messaggio di commit privati. Calcolate densità di pixel e limiti di ingombro; fonti ufficiali e EPREL per gli esempi, nessun ordine o contatto esterno. Nessun subagent avviato. **Template:** nessuna.
 
 ## 2026-11-17 - Quote pubbliche del tavolo prima delle richieste all'utente
 
 Commit di riferimento `0fc4e99`. L'utente corregge la richiesta delle quote ST-120: manuale pubblico e immagine ufficiale consentono di identificare pezzo 2, 118 × 30 cm e quota superiore 93 cm. Recuperati PDF e prova visiva nel livello privato; creata la base dati `data/postazione-st120.json`. La base esplorativa 23 × 30 cm non entra completamente in profondità se ruotata di 30°: calcolati ingombri 34,92 × 37,48 cm. Nessun CAD o diffusore validato; restano da acquisire schermo, seduta e stanza. MS-234 conserva errore e correzione senza riscrivere MS-233.
 
-File toccati: `docs/55-proposta-sistema-home-recording.md`, `data/postazione-st120.json`, `docs/OPERATIONS-LOG.md`, `docs/PENDING-ACTIONS.md`, `docs/90-riferimenti/fonti.md`, `tools/roadmap-items.yml`, `.claude/context/current-work.md`, `.claude/context/roadmap.md`, `.claude/memory/index.md`, questo registro, ripresa e messaggio di commit privati. Nessun file nel blocco ambiente condiviso modificato in questo giro. Nessun subagent avviato. **Template:** nessuna.
+File toccati: `docs/home-recording/55-proposta-sistema-home-recording.md`, `data/postazione-st120.json`, `docs/OPERATIONS-LOG.md`, `docs/PENDING-ACTIONS.md`, `docs/90-riferimenti/fonti.md`, `tools/roadmap-items.yml`, `.claude/context/current-work.md`, `.claude/context/roadmap.md`, `.claude/memory/index.md`, questo registro, ripresa e messaggio di commit privati. Nessun file nel blocco ambiente condiviso modificato in questo giro. Nessun subagent avviato. **Template:** nessuna.
 
 
 ## 2026-11-17 - Ripresa, sistema condiviso e ricognizione Ubuntu
 
 Aggiornamento dello stesso giro: l'utente chiede di rivedere tutto prima dell'approvazione e precisa che le casse saranno sul ripiano superiore dello ST-120. Prima si misurano larghezza, profondità e altezza del ripiano, ingombro dello schermo e altezza delle orecchie; poi si colloca la postazione nella stanza. Cabinet, driver e spesa restano esplorativi. Nessun progetto costruttivo da congelare prima di questi dati.
 
-File toccati: `docs/55-proposta-sistema-home-recording.md`, blocco `docs/10-ambiente/`, `docs/OPERATIONS-LOG.md`, `docs/PENDING-ACTIONS.md`, `docs/README.md`, `docs/90-riferimenti/fonti.md`, `tools/roadmap-items.yml`, `.claude/memory/index.md`, questo registro e le tre schede `STACK.md`, `current-work.md`, `roadmap.md`; ripresa e messaggio di commit privati.
+File toccati: `docs/home-recording/55-proposta-sistema-home-recording.md`, blocco `docs/10-ambiente/`, `docs/OPERATIONS-LOG.md`, `docs/PENDING-ACTIONS.md`, `docs/README.md`, `docs/90-riferimenti/fonti.md`, `tools/roadmap-items.yml`, `.claude/memory/index.md`, questo registro e le tre schede `STACK.md`, `current-work.md`, `roadmap.md`; ripresa e messaggio di commit privati.
 
 Commit di apertura: `0fc4e99`, ramo `main`, unico worktree e albero pulito. Verifica ripresa divergente per storia precedente e quattro firme non risolvibili; wrapper Codex allineati, fonti a monte nessuna da guardare, sicurezza non verificata per rapporto assente. Allineamento segnala firme e otto strumenti non citati in STACK; non risolti mediante firme fittizie. Nessun subagent avviato. **Template:** nessuna.
 
-Preparata `docs/55-proposta-sistema-home-recording.md` con proposta di requisiti, opzioni per un'unica coppia mix/ascolto o due sistemi, inviluppo MDF e distinta preliminare, candidati driver, prezzi osservati e accantonamenti. ST-120 acquistato e montato, dichiarato dall'utente. Risposta dell'utente: delegare la proposta per home recording e valutare se gli stessi monitor possano svolgere entrambi i ruoli. Il requisito degli otto ingressi nel gemello rende incoerente la sola UMC404HD per la catena completa: proposta UMC1820 a 175 €, non decisione già approvata. Prezzi e disponibilità fotografati al giorno della ricerca; tweeter ed EMM-6 esauriti. Nessun acquisto né modello CAD esecutivo.
+Preparata `docs/home-recording/55-proposta-sistema-home-recording.md` con proposta di requisiti, opzioni per un'unica coppia mix/ascolto o due sistemi, inviluppo MDF e distinta preliminare, candidati driver, prezzi osservati e accantonamenti. ST-120 acquistato e montato, dichiarato dall'utente. Risposta dell'utente: delegare la proposta per home recording e valutare se gli stessi monitor possano svolgere entrambi i ruoli. Il requisito degli otto ingressi nel gemello rende incoerente la sola UMC404HD per la catena completa: proposta UMC1820 a 175 €, non decisione già approvata. Prezzi e disponibilità fotografati al giorno della ricerca; tweeter ed EMM-6 esauriti. Nessun acquisto né modello CAD esecutivo.
 
 Verificata la relazione fra i repository su richiesta dell'utente: `tools/sync-ambiente.py` propaga unidirezionalmente il blocco `docs/10-ambiente/` da qui al gemello, che conserva storia Git autonoma. Aggiunta al blocco la ricognizione prescrittiva `verifica-prima-del-trasferimento.md`. SSH funziona con destinazione nuova; valori reali solo privati. Osservati i7-6700, 16 GB, Blender 5.0.1, PipeWire a 48 kHz/1024 e servizio CPU fallito. Causa osservata nel comando del servizio e nel journal; correzione ufficiale disponibile, simulazione APT del solo pacchetto riuscita senza altri cambiamenti. FreeCAD non installato nel database APT e senza candidato negli indici locali; la ricerca nel PATH non esclude copie portabili. Nessuna installazione o modifica remota, prove finali ancora da fare. La cattura privata dello script completo è parziale e dichiarata tale.
 
@@ -339,7 +339,7 @@ La sessione si chiude con la fine dell'OCR e il file di ripresa.
 
 Commit di partenza: 7ffe5fd, dell'utente, con MS-224. Commit prodotto: nessuno ancora, il messaggio è in `_notes/COMMIT-MSG.txt`.
 
-File toccati: `docs/50-progettazione-monitor.md`; `docs/OPERATIONS-LOG.md` con MS-225; `.claude/memory/decisions.md` con ADR-047; `.claude/memory/index.md`; questo file.
+File toccati: `docs/50-progettazione/50-progettazione-monitor.md`; `docs/OPERATIONS-LOG.md` con MS-225; `.claude/memory/decisions.md` con ADR-047; `.claude/memory/index.md`; questo file.
 
 Il fronte attivo diventa la fase 4a. Il primo passo sono i requisiti.
 
@@ -355,7 +355,7 @@ Il prossimo passo sul nucleo è la fase 4a, la scelta degli altoparlanti.
 
 Commit di partenza: f1cc9fc, dell'utente, con MS-222. Commit prodotto: nessuno ancora, il messaggio è in `_notes/COMMIT-MSG.txt`.
 
-File toccati: `docs/54-amplificazione-e-dsp.md`, la sezione nuova sull'interfaccia; `docs/OPERATIONS-LOG.md` con MS-223; `docs/PENDING-ACTIONS.md` con PA-012; `tools/roadmap-items.yml`; `.claude/memory/index.md`; questo file.
+File toccati: `docs/60-dsp/54-amplificazione-e-dsp.md`, la sezione nuova sull'interfaccia; `docs/OPERATIONS-LOG.md` con MS-223; `docs/PENDING-ACTIONS.md` con PA-012; `tools/roadmap-items.yml`; `.claude/memory/index.md`; questo file.
 
 Il consiglio della ricerca è il UMC404HD, da misurare prima di confermare.
 
@@ -363,7 +363,7 @@ Il consiglio della ricerca è il UMC404HD, da misurare prima di confermare.
 
 Commit di partenza: 3d6fcd5, dell'utente, con MS-221. Commit prodotto: nessuno ancora, il messaggio è in `_notes/COMMIT-MSG.txt`.
 
-File toccati: `docs/54-amplificazione-e-dsp.md`, nuova; `docs/README.md`; `docs/PENDING-ACTIONS.md` con PA-024; `docs/OPERATIONS-LOG.md` con MS-222; `tools/roadmap-items.yml`; `.claude/memory/index.md`; questo file.
+File toccati: `docs/60-dsp/54-amplificazione-e-dsp.md`, nuova; `docs/README.md`; `docs/PENDING-ACTIONS.md` con PA-024; `docs/OPERATIONS-LOG.md` con MS-222; `tools/roadmap-items.yml`; `.claude/memory/index.md`; questo file.
 
 Il criterio dell'utente è costo minimo e soluzione open source. La domanda da cui parte la scelta è la via d'ingresso del segnale.
 
@@ -609,7 +609,7 @@ Alla ripresa la verifica ha trovato soltanto lo snapshot fermo al commit precede
 
 Commit di partenza: b90d821, cioè il commit dell'utente del 2026-10-02 che porta da MS-180 a MS-182. Commit prodotto: quello di `chiudi` con il messaggio di `_notes/COMMIT-MSG.txt`.
 
-File toccati: `docs/OPERATIONS-LOG.md` con MS-183 sotto una intestazione di sessione nuova; `docs/PENDING-ACTIONS.md` con PA-024; `docs/52-crossover-passivo-o-attivo.md` con la decisione in testa; `.claude/memory/decisions.md` con ADR-033; `tools/roadmap-items.yml`; `tools/check-pending-actions.py` con PA-024; `docs/TIMELINE.html`; `.claude/memory/index.md`, `.claude/context/current-work.md` e questo file; fuori da git `report/capitoli/04-crossover.tex`, `_notes/RESUME-PROMPT.md` e `_notes/COMMIT-MSG.txt`.
+File toccati: `docs/OPERATIONS-LOG.md` con MS-183 sotto una intestazione di sessione nuova; `docs/PENDING-ACTIONS.md` con PA-024; `docs/50-progettazione/52-crossover-passivo-o-attivo.md` con la decisione in testa; `.claude/memory/decisions.md` con ADR-033; `tools/roadmap-items.yml`; `tools/check-pending-actions.py` con PA-024; `docs/TIMELINE.html`; `.claude/memory/index.md`, `.claude/context/current-work.md` e questo file; fuori da git `report/capitoli/04-crossover.tex`, `_notes/RESUME-PROMPT.md` e `_notes/COMMIT-MSG.txt`.
 
 L'utente ha scelto l'attivo con processore digitale, ADR-033, e ha chiesto quali altre fonti fra quelle indicate vadano ingerite: il lotto 02 è identificato in MS-183 e messo come voce 19 della roadmap. Ha chiesto poi di chiudere la sessione e riaprirne una nuova con il wipe dell'account, come prescrive il template, senza perdere nulla: tutto lo stato vive nel repository, nel livello privato `_notes/` e nel report locale `report/`, che il wipe non tocca perché agisce soltanto sulle trascrizioni dell'account Claude; il file di ripresa è riscritto per intero per la sessione nuova.
 
@@ -629,7 +629,7 @@ Fase 10, primo tentativo dell'utente dalla postazione con ssh -t studio: fallito
 
 Dopo il commit b959a3c, alla proposta di confrontare monitor attivi e passivi, l'utente ha dichiarato di aver dato per scontato il passivo e ha chiesto come si progetti un attivo; ha poi chiesto di usare le skill del template per costruire una base di conoscenza sui propri appunti e libri, e di scrivere un report LaTeX dettagliato anche matematicamente, da ingegnere elettroacustico, di ciò che il progetto fa. Le scelte che ne discendono, cioè passivo come decisione, pacchetti di conoscenza, posizione dei materiali e superamento dell'innesco di ADR-022 sul report, sono state poste all'utente nello stesso giro. Risposte: prima il confronto scritto fra attivo e passivo, poi la decisione; materiali in `J:\_____da sistemare ancora\analog_ele utili` e in `J:\MAIN\ANALOG (AUDIO) ELECTRONICS`; pacchetti doc-ingest, knowledge-wiki e book-to-skill, con tutto ciò che deriva dai libri fuori dal versionamento perché il repository è pubblico; report LaTeX che cresce da adesso, superando l'innesco di ADR-022. Inventario in sola lettura delle due cartelle, solo nomi, estensioni e pesi: la prima ha 11 file, di cui 8 PDF per 155,6 MiB; la seconda 563 file, di cui 264 PDF per 2.934,7 MiB, 52 video per 7.896,3 MiB e 14 DOCX, con molta elettronica per chitarra e progettazione di PCB estranee ai diffusori. Pertinenti ai monitor: teoria dei filtri e delle funzioni di trasferimento, elettronica audio e gli appunti del corso EEASE; nessun testo specifico sui diffusori. Per una parte dei PDF la provenienza non è documentata, e la questione è stata posta all'utente per coerenza con ADR-010.
 
-Poi MS-180, MS-181 e MS-182: tolti i tre strumenti a consumo per ADR-031, con Feynman disinstallato su permesso esplicito; report escluso da git fino al completamento per ADR-032; confronto fra crossover passivo e attivo scritto in `docs/52-crossover-passivo-o-attivo.md`; scheletro del report con il capitolo sul crossover verificato e compilato, 16 pagine. La decisione fra passivo e attivo attende l'utente.
+Poi MS-180, MS-181 e MS-182: tolti i tre strumenti a consumo per ADR-031, con Feynman disinstallato su permesso esplicito; report escluso da git fino al completamento per ADR-032; confronto fra crossover passivo e attivo scritto in `docs/50-progettazione/52-crossover-passivo-o-attivo.md`; scheletro del report con il capitolo sul crossover verificato e compilato, 16 pagine. La decisione fra passivo e attivo attende l'utente.
 
 MS-179: base di conoscenza e ricerca istanziate, sedici documenti del primo lotto convertiti, PaperQA2 e Feynman installati, OpenAlex dichiarato in `.mcp.json` con ADR-030, materiale di studio solo locale con ADR-028, report aperto con ADR-029; credenziali dell'utente in PA-023.
 
@@ -673,7 +673,7 @@ Il commit proposto è in `_notes/COMMIT-MSG.txt`. Prima di `chiudi` vanno regist
 
 Commit di partenza: 3d4c435. Commit prodotto: efcd05a, che porta da MS-159 a MS-164.
 
-File toccati: `docs/OPERATIONS-LOG.md` con sei microstep nuovi; `docs/PENDING-ACTIONS.md` con PA-016 chiusa, PA-020 cambiata di natura e due voci nuove in PA-003; `docs/35-rilievo-geometrico.md` con la sezione di troubleshooting e la prescrizione sulla modalità di elaborazione; `docs/90-riferimenti/fonti.md` e `docs/90-riferimenti/licenze-e-registrazioni.md`; `.claude/rules/git-identity-and-repo.md` con il quarto asse re-istanziato; `.claude/settings.json`, `.claude/hooks/` e `.claude/templates/hooks-starter/` per l'istanziazione degli hook; `CLAUDE.md`; `tools/obj-bbox.py` nuovo e `tools/check-pending-actions.py` aggiornato.
+File toccati: `docs/OPERATIONS-LOG.md` con sei microstep nuovi; `docs/PENDING-ACTIONS.md` con PA-016 chiusa, PA-020 cambiata di natura e due voci nuove in PA-003; `docs/30-stanza/35-rilievo-geometrico.md` con la sezione di troubleshooting e la prescrizione sulla modalità di elaborazione; `docs/90-riferimenti/fonti.md` e `docs/90-riferimenti/licenze-e-registrazioni.md`; `.claude/rules/git-identity-and-repo.md` con il quarto asse re-istanziato; `.claude/settings.json`, `.claude/hooks/` e `.claude/templates/hooks-starter/` per l'istanziazione degli hook; `CLAUDE.md`; `tools/obj-bbox.py` nuovo e `tools/check-pending-actions.py` aggiornato.
 
 La giornata si è aperta sul telefono e si è chiusa sul sistema di progetto, e le due metà non c'entrano nulla fra loro se non per il fatto che la prima è caduta.
 
@@ -715,7 +715,7 @@ Il fronte non cambia e resta PA-020, cioè il rilievo geometrico della stanza, u
 
 Commit di partenza: f3ce521.
 
-File toccati: `docs/30-modellazione-e-simulazione.md` con la sezione nuova su come si ottiene la geometria; `docs/PENDING-ACTIONS.md` con PA-020 e PA-021 aperte e PA-012 rifondata sui requisiti nuovi; `tools/check-pending-actions.py` esteso alle due voci nuove; `.claude/context/roadmap.md` con il rilievo geometrico accanto alla quarta priorità e la distinzione fra i due report LaTeX.
+File toccati: `docs/30-stanza/30-modellazione-e-simulazione.md` con la sezione nuova su come si ottiene la geometria; `docs/PENDING-ACTIONS.md` con PA-020 e PA-021 aperte e PA-012 rifondata sui requisiti nuovi; `tools/check-pending-actions.py` esteso alle due voci nuove; `.claude/context/roadmap.md` con il rilievo geometrico accanto alla quarta priorità e la distinzione fra i due report LaTeX.
 
 Motivo. Conversazione di indirizzo, non lavoro operativo: nessun comando è stato eseguito sulla macchina e non c'è alcun microstep. L'utente ha aperto tre fronti insieme, cioè il rilievo tridimensionale della stanza da fotografie o scansione, una interfaccia audio per registrare batteria elettronica e chitarra elettrica con missaggio dal vivo in Ardour e un mixer, e un report in LaTeX sul gain staging allineato al template.
 
@@ -951,7 +951,7 @@ Motivo: l'utente ha rilevato che il registro racconta il come e la verifica ma n
 
 Commit di partenza: 5cc1dd9.
 
-File toccati: `docs/OPERATIONS-LOG.md` con MS-095 e MS-096; `docs/10-ambiente/installazione-pulita-26-04.md` alla sottofase 8.4, riscritta e propagata al gemello; `docs/60-simulazione-finale-akabak.md` per la radice di lavoro; schede di stato. Sulla macchina: creata `~/Documents/AkabakProjects` e corretta la chiave `InitialDir` nel prefix.
+File toccati: `docs/OPERATIONS-LOG.md` con MS-095 e MS-096; `docs/10-ambiente/installazione-pulita-26-04.md` alla sottofase 8.4, riscritta e propagata al gemello; `docs/50-progettazione/60-simulazione-finale-akabak.md` per la radice di lavoro; schede di stato. Sulla macchina: creata `~/Documents/AkabakProjects` e corretta la chiave `InitialDir` nel prefix.
 
 *Sulla 8.4, il punto non è che estrarre fosse inutile ma che fosse dannoso.* Gli esempi erano già nel prefix, nella cartella che la chiave `ExamplePath` dichiara, cioè quella che il menu `File/Open Example` apre. Estrarne una seconda copia in `~/AkabakProjects/esempi` avrebbe prodotto 159 MB in un percorso che il programma non conosce, con la documentazione che nomina l'una e il programma che apre l'altra: due copie della stessa cosa che divergono senza che nessuno se ne accorga. La sottofase è stata riscritta perché chi la rilegge verifichi prima e non esegua per abitudine.
 
@@ -1165,7 +1165,7 @@ Tre difetti dello strumento delle azioni differite, tutti trovati leggendo l'out
 
 Commit di partenza: f85480d.
 
-File toccati: `docs/90-riferimenti/censimento-corredo.md` e `docs/75-catena-di-riproduzione.md` nuovi, `docs/10-ambiente/fotografia-macchina-2026-09-07.md` con l'analisi SMART, `docs/PENDING-ACTIONS.md`, `docs/TRANSFER-MANIFEST.md`, `docs/OPERATIONS-LOG.md` con MS-033 a MS-037, `.claude/memory/decisions.md` con ADR-012, `tools/check-pending-actions.py`, i tre indici, e nel progetto gemello `docs/PENDING-ACTIONS.md` nuovo con i suoi due indici. Rimossa `docs/10-ambiente/ubuntu-lts-upgrade.md` da entrambi i progetti.
+File toccati: `docs/90-riferimenti/censimento-corredo.md` e `docs/60-dsp/75-catena-di-riproduzione.md` nuovi, `docs/10-ambiente/fotografia-macchina-2026-09-07.md` con l'analisi SMART, `docs/PENDING-ACTIONS.md`, `docs/TRANSFER-MANIFEST.md`, `docs/OPERATIONS-LOG.md` con MS-033 a MS-037, `.claude/memory/decisions.md` con ADR-012, `tools/check-pending-actions.py`, i tre indici, e nel progetto gemello `docs/PENDING-ACTIONS.md` nuovo con i suoi due indici. Rimossa `docs/10-ambiente/ubuntu-lts-upgrade.md` da entrambi i progetti.
 
 Esito in sintesi, cinque cose.
 
@@ -1251,7 +1251,7 @@ Il progetto esisteva come impalcatura standard con `CLAUDE.md`, `README.md` e il
 
 Variante PipeWire 4.1.3 verificata e collaudata su file, unità utente abilitata in attesa, mute true e -60 dB senza configurazione. Individuato errore precedente di quoting che aveva avviato un secondo WirePlumber: processi diagnostici rimossi con guardie; i timeout persistono fino al riavvio del solo servizio WirePlumber, dopo snapshot dello stato e verifica dei nodi chiusi. Dump e pactl ora rispondono; causa interna dello stallo non dimostrata. Primo laboratorio crea nodi isolati ma client scade in Starting: corretto contratto con sette prove e controllo della configurazione letta, ancora da provare sul servizio. Individuata anche mancata propagazione dei codici attraverso tee; usare pipefail. Stato finale attuale DSP nuovamente inattivo e silenziato. Nessuna sovrascrittura di dati personali o configurazioni precedenti.
 
-File toccati: `docs/57-dsp-persistente.md`, `docs/58-piano-dsp-persistente.md`, `tools/monitor_dsp.py`, `tools/test_monitor_dsp.py`, `config/camilladsp/`, `config/systemd/user/diy-monitor-dsp.service`, `docs/OPERATIONS-LOG.md`, STACK, snapshot, current-work e questo registro; script, rapporti e ripresa privati.
+File toccati: `docs/60-dsp/57-dsp-persistente.md`, `docs/58-piano-dsp-persistente.md`, `tools/monitor_dsp.py`, `tools/test_monitor_dsp.py`, `config/camilladsp/`, `config/systemd/user/diy-monitor-dsp.service`, `docs/OPERATIONS-LOG.md`, STACK, snapshot, current-work e questo registro; script, rapporti e ripresa privati.
 
 ## 2026-11-19 - Banco DSP e installazione corrente verificati, MS-251/256
 
@@ -1269,7 +1269,7 @@ File toccati: `tools/dsp_pipewire.py`, `tools/collauda-dsp-pipewire.py`, `tools/
 
 Controlli documentali mirati verdi dopo conservazione delle fonti originali, stato PA-038 esplicito ed elenchi dei file. Persistono rilievi generali di modello e accenti del controllo di chiusura, senza dichiarazione di via libera generale. Tre scatole parametrizzate confrontate: 8,737, 11,164 e 13,516 L lordi, schermi massimi 55,2-63,1 cm con margini ipotizzati. Sei test geometrici verdi; tre modelli FreeCAD e STEP collaudati, posizione alterata rilevata. Corretto il criterio di contatto per solidi tangenti dopo diagnostica; DXF CADCraft verificati anche con scala errata rifiutata. Corrette etichette e risoluzione del font dopo ispezione delle immagini. In corso viste 3D e pianta, pagina di confronto, revisione e consolidamento. Nessun driver, volume netto o ordine costruttivo approvato.
 
-File toccati: `docs/59-studio-ingombri-cabinet.md`, `docs/piani/2026-11-19-cabinet-parametrici.md`, `config/cabinet/studio-st120.json`, `tools/studia_ingombri.py`, `tools/test_studia_ingombri.py`, `tools/genera-cabinet-freecad.py`, `tools/cabinet-cadcraft.py`, `tools/cabinet-vista.FCMacro`, `docs/OPERATIONS-LOG.md`, STACK e questo registro; fonti, eccezioni privacy, prove e immagini private, output in build. Gli originali esterni restano preservati.
+File toccati: `docs/50-progettazione/59-studio-ingombri-cabinet.md`, `docs/piani/2026-11-19-cabinet-parametrici.md`, `config/cabinet/studio-st120.json`, `tools/studia_ingombri.py`, `tools/test_studia_ingombri.py`, `tools/genera-cabinet-freecad.py`, `tools/cabinet-cadcraft.py`, `tools/cabinet-vista.FCMacro`, `docs/OPERATIONS-LOG.md`, STACK e questo registro; fonti, eccezioni privacy, prove e immagini private, output in build. Gli originali esterni restano preservati.
 
 ## 2026-11-19 - Kit portatile verificato e ripresa per quota, MS-262/264
 
@@ -1323,7 +1323,7 @@ Ripresa coerente, stesso HEAD e lavoro precedente conservato; template avanti di
 
 CamillaDSP risponde via SSH con versione4.1.3, Inactive, mute true, -60dB. Spiegata la funzione nella coppia attiva a due vie, quattro canali complessivi; nuovo documento pratico distingue software, interfaccia, amplificazione, profili e latenza di registrazione. Fonti ufficiali4.1.3 rilette per motore e backend; nessuna GUI installata o profilo finale caricato. Nessun subagente avviato, nessun add/commit/push.
 
-File toccati: `docs/10-ambiente/camilladsp-uso-quotidiano.md`, README ambiente, runbook backup finale, `docs/57-dsp-persistente.md`, `docs/PENDING-ACTIONS.md`, `docs/OPERATIONS-LOG.md`, `tools/roadmap-items.yml`, snapshot, current-work, roadmap e questo registro; rapporto di pulizia, lettura DSP, ripresa e messaggio proposto privati. La guida e il chiarimento terminologico descrivono lo stato attuale e il progetto, non una nuova funzione implementata.
+File toccati: `docs/10-ambiente/camilladsp-uso-quotidiano.md`, README ambiente, runbook backup finale, `docs/60-dsp/57-dsp-persistente.md`, `docs/PENDING-ACTIONS.md`, `docs/OPERATIONS-LOG.md`, `tools/roadmap-items.yml`, snapshot, current-work, roadmap e questo registro; rapporto di pulizia, lettura DSP, ripresa e messaggio proposto privati. La guida e il chiarimento terminologico descrivono lo stato attuale e il progetto, non una nuova funzione implementata.
 
 Consolidamento: 26 pagine ambiente allineate al gemello; Markdown, comandi, EOL, memoria, affermazioni, privacy e diff verificati senza errori pertinenti. Roadmap rigenerata e riletta dal rapporto privato roadmap-stato-20261120.txt: tre geometrie esplorative, poi dati stanza/target, driver e CAD esecutivo. Restano i quattro hook e le due tabelle già segnalati; nessuna proposta di chiudi tutto verde. File di ripresa precedente conservato prima dell'aggiornamento e messaggio proposto pronto, senza registrazione dell'impronta di chiusura.
 ## 2026-11-25 - Modelli e CAD nominali verificati, consolidamento in corso
@@ -1482,7 +1482,7 @@ File toccati: piano, capitoli 67-69, config retro e distinta, tavola DXF/PDF e r
 
 **Template:** nessuna. Distinte le riserve di progetto e le grandezze misurate sul ripiano.
 
-MS-326 pubblicata in 175ed91. MS-327 confronta quattro discese sullo ST-120 documentato, con A24 a 30°. Fonte operativa docs/69a-discesa-cavi-st120.md e dati firmati in data/discesa-st120-a24.json. Il modello usa BITNER LP0285, guaina Ø9,1 mm, quattro conduttori da 1,5 mm² e raggio minimo di cinque diametri. Assunto all'intradosso, equivale a 50,05 mm sull'asse. Spina Neutrik W-S, somma cautelativa di flangia e lunghezza libera, tratto rettilineo di 5 mm. Asse della discesa a 144,6 mm dalla piastra. Neutrik NL4FRX risulta fuori produzione nella pagina del produttore.
+MS-326 pubblicata in 175ed91. MS-327 confronta quattro discese sullo ST-120 documentato, con A24 a 30°. Fonte operativa docs/70-realizzazione/69a-discesa-cavi-st120.md e dati firmati in data/discesa-st120-a24.json. Il modello usa BITNER LP0285, guaina Ø9,1 mm, quattro conduttori da 1,5 mm² e raggio minimo di cinque diametri. Assunto all'intradosso, equivale a 50,05 mm sull'asse. Spina Neutrik W-S, somma cautelativa di flangia e lunghezza libera, tratto rettilineo di 5 mm. Asse della discesa a 144,6 mm dalla piastra. Neutrik NL4FRX risulta fuori produzione nella pagina del produttore.
 
 Verificati corpo fermo, discesa oltre bordo e riserva di sgancio di 15 mm assiali. Distinguere l'ingombro modellato dalle misure effettive della mano, del cavo e della parete. Soglie di servizio bordo-parete: centrale 79,911 mm, centrale arretrata 53,930 mm, compatta 32,930 mm. Spostare soltanto la presa porta il cavo 16,4 mm fuori fascia laterale. La compatta usa arretramento 30 mm e posizioni speculari, spazio schermo 540,949 mm. Vano e accesso restano da progettare se necessario. Centrale preferita se la luce reale lo consente. Nessuna scelta esecutiva o acquisto autorizzati.
 
@@ -1642,4 +1642,14 @@ La prova del kit v2 elimina modello e voce del manifesto per accertare che il ve
 
 La chiusura si è fermata su una riga di _notes/RESUME-PROMPT.md aggiunta dopo la verifica. Corretto il paragrafo. I test delle due consegne hanno riprodotto quattro casi: mappa PC mancante, configurazione locale inclusa, distinta A24 mancante e STEP destro mancante. Dopo la correzione passano sei test sul kit PC/Pi e cinque sul fascicolo. Le 45 prove di controller, pannello, ALSA e PipeWire passano sulla postazione. I due ZIP sono stati ricostruiti e verificati. La roadmap delle fonti ora rimanda al censimento corrente del vault e riconosce la lettura parziale già registrata. Il criterio di completezza è illustrato in [Sorgenti e risorse](../context/refactor-10-sorgenti-e-risorse.md#un-manifesto-coerente-può-descrivere-una-consegna-incompleta).
 
-File toccati: config/pi/README.md e unità del pannello, config/controllo-ascolto/README.md, tools/consegna_controllo.py, tools/test_consegna_controllo.py, tools/consegna_a24.py, tools/test_consegna_a24.py, tools/roadmap-items.yml, docs/70b-fascicolo-a24.md, docs/README.md, registro operativo, timeline, contesto, studio didattico, memoria e ripresa.
+File toccati: config/pi/README.md e unità del pannello, config/controllo-ascolto/README.md, tools/consegna_controllo.py, tools/test_consegna_controllo.py, tools/consegna_a24.py, tools/test_consegna_a24.py, tools/roadmap-items.yml, docs/70-realizzazione/70b-fascicolo-a24.md, docs/README.md, registro operativo, timeline, contesto, studio didattico, memoria e ripresa.
+
+## 2026-12-01 - Riordino delle cartelle, delle relazioni e del vault, MS-338
+
+**Template:** nessuna propagazione. Il layout e i contratti delle consegne sono specifici del progetto.
+
+Commit di base: a39320c, chiusura confermata. Spostati 26 capitoli, conservati numerazione e contenuti. Le relazioni aprono i propri sorgenti e i PDF sotto docs/latex. Ricompilati i quattro report, con verifica delle impronte, otto pagine ispezionate e 29 destinazioni locali risolte. Ricontrollati 324 riferimenti Markdown. Le anteprime e le cartelle di prova del giro sono state rimosse.
+
+Fascicolo A24 schema 2 e kit di ascolto schema 3 adottano la nuova struttura. Verificate le copie precedenti degli ZIP. Home recording è raggiungibile da Obsidian. Propagati tre file con nuovi rimandi nel blocco comune, 26 su 26 verificati. La mappa dei punti d’uso continua a leggere i capitoli di ricerca sotto docs/latex/sorgenti.
+
+File toccati: capitoli e rimandi in docs, relazioni TeX e PDF, dati e catalogo dei percorsi, manifesti e generatori in tools, istruzioni dei kit, roadmap, inventari e punti d’uso della ricerca, registro e timeline, memoria, contesto e ripresa. Nel sottoprogetto, aggiornati esclusivamente tre documenti sincronizzati.

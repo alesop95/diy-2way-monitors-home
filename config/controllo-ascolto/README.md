@@ -42,9 +42,9 @@ scp build/controllo-ascolto/controllo-ascolto.zip studio:controllo-ascolto.zip
 ssh -t studio
 ```
 
-La generazione parte dai sorgenti e dai due font Altro già disponibili. Se il risolutore non li trova, indicare la loro cartella con `--font-dir` o `Org-A_FONT_DIR`. Il kit v2 distribuisce i 29 file elencati dal generatore, tra cui i servizi, le mappe di esempio PC/Pi e i profili di laboratorio. Una sessione compilata per la propria macchina va salvata con il backup della macchina. Aggiungerla alla cartella degli esempi la lascia fuori dallo ZIP.
+La generazione parte dai sorgenti e dai due font Altro già disponibili. Se il risolutore non li trova, indicare la loro cartella con `--font-dir` o `Org-A_FONT_DIR`. Il kit v3 distribuisce i 29 file elencati dal generatore, tra cui i servizi, le mappe di esempio PC/Pi e i profili di laboratorio. Il manuale si apre sotto `docs/60-dsp/`. Una sessione compilata per la propria macchina va salvata con il backup della macchina. Aggiungerla alla cartella degli esempi la lascia fuori dallo ZIP.
 
-Dopo l’estrazione, `--verify-installed` richiede tutti i file previsti per il kit v2 e ne controlla le impronte. Se manca la mappa PC anche dal manifesto, il comando indica il nome del file mancante. Per verificare una vecchia installazione v1 si può eseguire il verificatore corrente passando il percorso della cartella estratta.
+Dopo l’estrazione, `--verify-installed` richiede tutti i file previsti e ne controlla le impronte. Se manca la mappa PC anche dal manifesto, il comando indica il nome del file mancante. Il verificatore corrente accetta anche il percorso di una copia v1 o v2 estratta.
 
 Nella shell Ubuntu aperta con SSH, questi sono i comandi di installazione proposti, non dichiarati eseguiti:
 
@@ -81,4 +81,4 @@ ssh -N -L 12342:127.0.0.1:12342 studio
 2. Impostare il livello richiesto e premere Avvia ascolto. Il livello effettivo è letto dal motore; il cursore da solo non disattiva il mute.
 3. Silenzia porta mute e -60 dB. È possibile riabilitare esplicitamente una preparazione ancora valida. Un errore di clock, rate, identità o routing invece revoca la preparazione: occorre preparare nuovamente, anche se il dispositivo torna disponibile.
 
-Il limite -6 dB è una policy di sviluppo, non una calibrazione SPL. La sorveglianza ogni 250 ms e le RPC con timeout non sono una protezione elettrica a tempo garantito. Per spegnimento improvviso, blocco del processo e transitori restano necessari il progetto delle protezioni e le prove hardware sospese. Sorgenti, decisioni, misure e limiti completi nel [manuale tecnico](../../docs/61-camilladsp-manuale-tecnico.md).
+Il limite -6 dB è una policy di sviluppo, non una calibrazione SPL. La sorveglianza ogni 250 ms e le RPC con timeout non sono una protezione elettrica a tempo garantito. Per spegnimento improvviso, blocco del processo e transitori restano necessari il progetto delle protezioni e le prove hardware sospese. Sorgenti, decisioni, misure e limiti completi nel [manuale tecnico](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md).

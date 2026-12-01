@@ -47,9 +47,9 @@ def fixture(root,sources):
         write('docs/figure/completamento-20261125/'+name+'.svg',b'<svg/>')
     report={'fixture':'contratto di integrita dei byte, non geometria'}
     jsonfile('research-vault/completamento-20261125/risultati.json',report)
-    pdf='docs/pdf/reflex-direttivita-cabinet.pdf';pdf_sha=write(pdf,b'%PDF fixture di sola integrita')
-    source='docs/64-reflex-direttivita-e-cabinet-nominale.md'
-    jsonfile('docs/pdf/manifest.json',{'documenti':[{'pdf':pdf,'sha256':pdf_sha,'sorgenti':{source:digest(source)}}]})
+    pdf='docs/latex/pdf/reflex-direttivita-cabinet.pdf';pdf_sha=write(pdf,b'%PDF fixture di sola integrita')
+    source='docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md'
+    jsonfile('docs/latex/pdf/manifest.json',{'documenti':[{'pdf':pdf,'sha256':pdf_sha,'sorgenti':{source:digest(source)}}]})
     return report,payloads
 
 
@@ -63,7 +63,7 @@ class NominalKitIntegrity(unittest.TestCase):
         report,self.payloads=fixture(root,self.s.SOURCES)
         resources={'ROOT':root,'FREECAD':root/'build/completamento-20261125-freecad-verificato',
                    'CADCRAFT':root/'build/completamento-20261125-cadcraft-verificato',
-                   'DOC_MANIFEST':root/'docs/pdf/manifest.json','build_report':lambda:report}
+                   'DOC_MANIFEST':root/'docs/latex/pdf/manifest.json','build_report':lambda:report}
         for name,value in resources.items():
             replacement=patch.object(self.s,name,value);replacement.start();self.addCleanup(replacement.stop)
 
@@ -100,7 +100,7 @@ class NominalKitIntegrity(unittest.TestCase):
             path=Path(temporary)/'manifest.json'
             manifest=json.loads(self.s.DOC_MANIFEST.read_text(encoding='utf-8'))
             document=next(d for d in manifest['documenti'] if d['pdf'].endswith('reflex-direttivita-cabinet.pdf'))
-            document['sorgenti']['docs/64-reflex-direttivita-e-cabinet-nominale.md']='0'*64
+            document['sorgenti']['docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md']='0'*64
             path.write_text(json.dumps(manifest),encoding='utf-8')
             with patch.object(self.s,'DOC_MANIFEST',path,create=True), self.assertRaisesRegex(ValueError,'PDF'):
                 self.s.bundle()

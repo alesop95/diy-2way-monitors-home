@@ -2,7 +2,7 @@
 
 Esecuzione inline con executing-plans nell'autonomia esplicita dell'utente; nessun commit o push automatico.
 
-Obiettivo: confrontare tre inviluppi plausibili sul ripiano nominale e produrre solidi a sei pannelli e distinte verificabili, senza congelare la scelta acustica. Architettura: configurazione JSON, matematica indipendente dal CAD, solidi nativi FreeCAD e profili 2D in CADCraft. Specifica: `docs/59-studio-ingombri-cabinet.md`.
+Obiettivo: confrontare tre inviluppi plausibili sul ripiano nominale e produrre solidi a sei pannelli e distinte verificabili, senza congelare la scelta acustica. Architettura: configurazione JSON, matematica indipendente dal CAD, solidi nativi FreeCAD e profili 2D in CADCraft. Specifica: `docs/50-progettazione/59-studio-ingombri-cabinet.md`.
 
 ## Vincoli
 

@@ -7,7 +7,7 @@ fidarsene: che la scala esca metrica. ARCore la ricava combinando le immagini co
 sensori inerziali, quindi in teoria esce giusta, ma l'errore da cui difendersi non e'
 quello casuale su una quota, e' la deriva di scala, che sposta tutte le frequenze modali
 nella stessa direzione e si presenta tre fasi piu' avanti come un disaccordo fra Octave e
-REW. Il ragionamento e' in docs/30-modellazione-e-simulazione.md.
+REW. Il ragionamento e' in docs/30-stanza/30-modellazione-e-simulazione.md.
 
 La verifica non richiede alcuno strumento di misura, e questo e' il punto. Si scansiona un
 oggetto le cui dimensioni siano note per norma e non per misura, tipicamente una risma di
@@ -22,7 +22,7 @@ contenente, ordinate dalla maggiore alla minore, sia nell'unita' del file sia ne
 che quella unita' sia il metro. Con --riferimento si dichiara la dimensione nota in
 millimetri e lo strumento calcola lo scarto percentuale sulla dimensione piu' vicina,
 dicendo se stia sotto la soglia. La soglia predefinita e' l'uno per cento, che e' quella
-che le quattro diagonali di controllo della tabella F di docs/35-rilievo-geometrico.md
+che le quattro diagonali di controllo della tabella F di docs/30-stanza/35-rilievo-geometrico.md
 richiedono al modello finito.
 
 Il limite che decide come si imposta la prova, e va conosciuto prima di fidarsi dei numeri.

@@ -13,7 +13,7 @@ from craft_apps_comune import sistema,versione_installata
 from verifica_documenti import inspect_document
 
 ROOT=Path(__file__).resolve().parents[1]
-MANIFEST=ROOT/'docs/pdf/manifest.json'
+MANIFEST=ROOT/'docs/latex/pdf/manifest.json'
 BUILD=ROOT/'build/relazione-audio-20261120'
 
 
@@ -48,6 +48,7 @@ def rebuild(record,cli,version):
     text=normalized(run([cli,'text',staged]))
     terms=list(record['controllo_testo']['termini_ritrovati'])
     if name.startswith('sistema'): terms+=['WebSocket','SIGTERM']
+    terms=list(dict.fromkeys(terms))
     missing=[term for term in terms if normalized(term) not in text]
     if missing or info.get('warnings'): raise RuntimeError(f'PDF da verificare: termini {missing}, warning {info.get("warnings")}')
     # Prima verifica il risultato; soltanto dopo sostituisce la consegna.
