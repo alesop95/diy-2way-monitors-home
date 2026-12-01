@@ -758,4 +758,4 @@ Data: 2026-12-01. Stato: adottata su richiesta del proprietario, MS-339.
 
 Il perimetro del repository comprende i monitor, la misura, l’ascolto autonomo, la registrazione e la formazione al mixing. I documenti di home recording e la ricerca sulla catena di ingresso sono gestiti da questo progetto. Il gain staging usa il LaTeX comune. Questa collocazione supersede la separazione decisa in ADR-005 e ADR-022 e la giunzione esterna introdotta in ADR-063.
 
-Lo storico del precedente repository è conservato con file Git, appunti locali e modifiche in corso in un archivio privato con ripristino verificato. Il ritiro delle copie precedenti resta da eseguire dopo la pubblicazione del contenuto operativo migrato.
+Lo storico del precedente repository è conservato con file Git, appunti locali e modifiche in corso in un archivio privato con ripristino verificato. Dopo la pubblicazione di 664e819, il proprietario ha autorizzato il ritiro delle copie precedenti, verificato in MS-340.

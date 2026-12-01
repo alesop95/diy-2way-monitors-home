@@ -1663,3 +1663,13 @@ Commit di base: 0e4978d, pubblicato. Il proprietario ha unificato lo scopo del p
 Verificati 2673 file del repository originario nell’archivio privato e provato il ripristino con 97 commit e 12 voci locali. Il remoto espone la sola main su 5ab3261. Le voci applicative del repository precedente sono raccordate a PA-012, PA-034 e PA-043. La PA-002 del vecchio template resta storica. PA-021 e PA-033 ora si svolgono qui.
 
 File toccati: indice radice, workflow, docs/home-recording, pagine di ambiente, DSP e LaTeX, registro delle pendenze, mappa delle fonti, catalogo, registro operativo, timeline, roadmap e strumenti di verifica, contesto, memoria e ripresa.
+
+## 2026-12-01 - Ritiro del repository home recording precedente, MS-340
+
+**Template:** nessuna propagazione. Il ritiro riguarda la copia precedente di questo progetto.
+
+Commit di base: 664e819, verificato su origin/main. Dopo la conferma del proprietario, rimossa la sola cartella precedente dopo il confronto integrale di 2673 file con lo ZIP privato. Verificata l’assenza del percorso e l’impronta dell’archivio.
+
+GitHub CLI è passata temporaneamente all’account personale. Il conteggio iniziale di PowerShell interpretava la risposta vuota come un elemento; il conteggio API e la verifica Git hanno confermato zero tag. Corretta anche la sintassi del primo rilancio. Verificati bersaglio, permesso, ramo, assenza di contenuti GitHub da migrare e cancellazione con risposta HTTP 404. L’account aziendale è stato riattivato e verificato via API.
+
+File toccati: contesto corrente, indice e registro della memoria, ADR-064, registro operativo, timeline e ripresa.

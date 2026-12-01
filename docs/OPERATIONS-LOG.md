@@ -6205,6 +6205,14 @@ Verifica: 2673 file del repository precedente confrontati per SHA-256 con lo ZIP
 
 Il confronto conserva 76 voci di fonte, 47 con lettura registrata e 29 non lette o soltanto elencate. Lo stato storico accompagna i punti d’uso nel vault. PA-012 riunisce la decisione sull’interfaccia, PA-021 ospita il gain staging, PA-033 le fonti di produzione e PA-034 il confronto SoundCraft. La proposta Pico è importata in PA-043. La cartella originaria e il remoto restano disponibili fino alla conferma del ritiro.
 
+## MS-340 - 2026-12-01 - Ritiro del repository home recording precedente
+
+Base 664e819, pubblicata e riscontrata su origin/main. Il proprietario ha autorizzato l’eliminazione della cartella precedente e la cancellazione del solo repository omonimo su GitHub.
+
+Confrontati nuovamente tutti i 2673 file con lo ZIP privato prima della rimozione locale. Verificata l’assenza del percorso e la stessa impronta SHA-256 dell’archivio. GitHub CLI ha verificato l’account personale e il permesso di amministrazione, il ramo main sul commit archiviato, l’assenza di tag, issue, pull request, release e altre risorse controllate. Corretto il conteggio iniziale delle risposte vuote e verificata la sintassi dello script prima del rilancio. Dopo la cancellazione l’API ha restituito HTTP 404. L’account aziendale è stato riattivato e verificato via API.
+
+Il repository unificato risponde ancora con il commit 664e819. Dipendenze operative: archivio per il recupero dello storico, home recording nel progetto unificato, PA-021 per il seguito documentale.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.
