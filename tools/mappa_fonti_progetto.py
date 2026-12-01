@@ -71,8 +71,11 @@ def project_files(root):
         for path in (root/directory).rglob('*'):
             rel = path.relative_to(root).as_posix()
             if path.is_file() and path.suffix.lower() in {'.md','.tex','.json','.html'} and rel not in excluded:
-                if not rel.startswith(('docs/anti-slop/','docs/separazione-ambienti/','docs/latex/')):
-                    paths.append(path)
+                if rel.startswith(('docs/anti-slop/', 'docs/separazione-ambienti/')):
+                    continue
+                if rel.startswith('docs/latex/') and not rel.startswith('docs/latex/sorgenti/'):
+                    continue
+                paths.append(path)
     paths.append(root/'.claude/memory/decisions.md')
     # Topic autorati del progetto: non corpus, testi di terzi o biblioteca personale.
     for directory in ('research-vault/crossover-pc-pi-analogico','research-vault/sistema-autonomo-20261120','research-vault/web'):
@@ -129,7 +132,7 @@ def build(root=ROOT):
 def context_text(text):
     # Il contesto viene da un altro documento: i suoi link relativi non
     # possono mantenere la stessa destinazione nel percorso della mappa.
-    return re.sub(r'!?\[([^\]]*)\]\([^)]*\)',r'\1',text).replace('|','/')
+    return re.sub(r'!?\[([^\]]*)\]\([^)]*\)',r'\1',text).replace('|','/').rstrip()
 
 
 def render(report):

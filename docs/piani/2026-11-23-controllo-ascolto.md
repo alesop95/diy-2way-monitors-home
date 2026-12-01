@@ -4,7 +4,7 @@ Per l'esecuzione si applica executing-plans in questa sessione, con prove prima 
 
 ## Obiettivo e specifica
 
-Completare il software mancante del controllo DSP: collegamento API reale, osservazione ALSA/clock, selezione dei profili e interfaccia quotidiana locale. Specifica funzionale già nei capitoli [61](../61-camilladsp-manuale-tecnico.md) e [63](../63-sistema-autonomo-driver-e-collaudo.md). Tutto il software può essere sviluppato qui; la qualifica dell'interfaccia/Pi e dei jack resta fisica e sospesa per ADR-055.
+Completare il software mancante del controllo DSP: collegamento API reale, osservazione ALSA/clock, selezione dei profili e interfaccia quotidiana locale. Specifica funzionale già nei capitoli [61](../60-dsp/61-camilladsp-manuale-tecnico.md) e [63](../latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md). Tutto il software può essere sviluppato qui; la qualifica dell'interfaccia/Pi e dei jack resta fisica e sospesa per ADR-055.
 
 Scelte implementative dell'esecutore: Python 3 e websockets 15.0.1 già presente su Ubuntu, RpcPeer esistente, server HTTP della libreria standard e pagina locale con design Intrawelt. Il pannello offre stato, profilo Mix/Ascolto, volume comune e mute. Non installa librerie Windows o servizi privilegiati. Il catalogo del template è stato interrogato: nessun pacchetto pertinente al controllo CamillaDSP; Craft è già adottato per gli artefatti, gli altri risultati della ricerca non coprono questo requisito.
 

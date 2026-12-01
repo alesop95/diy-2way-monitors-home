@@ -60,7 +60,7 @@ La conclusione operativa è che Pachyderm resta annotato come alternativa non pr
 
 Il progetto ha sul disco un corredo notevole di software AFMG, con tre versioni di EASE Focus e un database di GLL molto ampio, e questo ha generato nel documento sorgente una lunga esplorazione. Vale ridurla a ciò che serve, perché il rischio è usare uno strumento per un compito che non è il suo.
 
-Rettifica del 26 novembre 2026: [AFMG presenta SpeakerLab](https://www.afmg.eu/en/ease-speakerlab) come authoring GLL con licenza commerciale. Importare le misure e costruire il modello sono passaggi distinti. La precedente attribuzione di gratuità è ritirata; la via dei dati aperti è sviluppata nella [caratterizzazione su file](65-caratterizzazione-aperta-e-dati-di-misura.md).
+Rettifica del 26 novembre 2026: [AFMG presenta SpeakerLab](https://www.afmg.eu/en/ease-speakerlab) come authoring GLL con licenza commerciale. Importare le misure e costruire il modello sono passaggi distinti. La precedente attribuzione di gratuità è ritirata; la via dei dati aperti è sviluppata nella [caratterizzazione su file](../50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md).
 
 EASE Address 2.1 è escluso. Calcola la copertura di colonne di altoparlanti in ambienti semplici, lavora solo in due dimensioni sulla vista laterale, e non gestisce geometrie complesse né riflessioni multiple. Per una stanza domestica irregolare con soffitto spiovente non è lo strumento.
 

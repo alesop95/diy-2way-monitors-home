@@ -1,4 +1,4 @@
-% Generato da docs/63-sistema-autonomo-driver-e-collaudo.md con Pandoc.
+% Generato da docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md con Pandoc.
 % Modificare il Markdown sorgente e rigenerare il file TeX.
 % Options for packages loaded elsewhere
 \PassOptionsToPackage{unicode}{hyperref}
@@ -105,12 +105,12 @@ esterni è obbligatorio. Questa proposta sviluppa entrambi i percorsi e sceglie 
 concreta per interfaccia, driver e finali. Le parti già verificate sono indicate con il
 relativo risultato; le prove di hardware assente sono un protocollo da eseguire, non un
 collaudo dichiarato riuscito. La versione di lettura con formule è
-\href{../../docs/pdf/sistema-autonomo-driver-e-collaudo.pdf}{il PDF LaTeX}; il
+\href{sistema-autonomo-driver-e-collaudo.pdf}{il PDF LaTeX}; il
 \href{crossover-pc-pi-analogico.pdf}{dossier sul crossover} fornisce le dimostrazioni
 generali. Il
-\href{../../docs/67-catena-di-riferimento-e-dipendenze-esecutive.md}{consolidamento della
-catena, distinta e budget corrente} registra la conferma dei V3 e i collegamenti nominali;
-le cifre del 20 novembre conservate sotto sono storiche.
+\href{../../70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md}{consolidamento
+della catena, distinta e budget corrente} registra la conferma dei V3 e i collegamenti
+nominali; le cifre del 20 novembre conservate sotto sono storiche.
 
 \section{Architettura scelta per proseguire}\label{architettura-scelta-per-proseguire}
 
@@ -288,7 +288,7 @@ misure. Fonti dei dati:
 \href{https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf}{SB16},
 \href{https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf}{SB15},
 \href{https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf}{tweeter}. Dati
-normalizzati in \href{../../data/driver-candidati.json}{driver-candidati.json}.
+normalizzati in \href{../../../data/driver-candidati.json}{driver-candidati.json}.
 
 Il modello preliminare a piccoli segnali assume 1,5 litri occupati da driver, rinforzi e
 accessori in ciascun cabinet; il volume netto vero sarà misurato dal CAD. Per una cassa
@@ -416,12 +416,12 @@ python tools/collauda-profili-autonomi.py --bin _notes/camilladsp-v4.1.3-win/cam
 
 Le destinazioni sono create nuove; per ripetere scegliere nomi nuovi. I tre casi fisici
 indipendenti verificano il punto Butterworth, il limite di volume grande e le leggi di scala
-dell'emissione. \href{../../data/driver-candidati.json}{Dati e ipotesi},
-\href{../../tools/studio_sistema_audio.py}{sorgente} e
-\href{../../tools/collauda-profili-autonomi.py}{collaudo dei profili} rendono riproducibile
-la prova. Nessuna configurazione operativa del PC è stata sostituita. La trasformazione dei
-file in configurazioni ALSA/PipeWire richiede la mappa misurata: quattro uscite logiche non
-significano aprire soltanto i primi quattro canali della UMC1820.
+dell'emissione. \href{../../../data/driver-candidati.json}{Dati e ipotesi},
+\href{../../../tools/studio_sistema_audio.py}{sorgente} e
+\href{../../../tools/collauda-profili-autonomi.py}{collaudo dei profili} rendono
+riproducibile la prova. Nessuna configurazione operativa del PC è stata sostituita. La
+trasformazione dei file in configurazioni ALSA/PipeWire richiede la mappa misurata: quattro
+uscite logiche non significano aprire soltanto i primi quattro canali della UMC1820.
 
 Il collaudo rifiuta backend diversi da RawFile/File, nomi PCM estranei, rate/canali/formati
 inattesi e filtri fuori dal sottoinsieme di prova prima di avviare il motore. La guardia è
@@ -437,10 +437,10 @@ novembre}\label{controllo-comune-sviluppato-il-23-novembre}
 
 Il software mancante è implementato: pannello Mix/Ascolto, volume comune e mute, API
 WebSocket, osservatore ALSA/clock e percorso PC PipeWire con grafo attestato. Il
-\href{../../docs/61-camilladsp-manuale-tecnico.md}{manuale 61} descrive stati, condizioni e
-codice; la \href{../../config/controllo-ascolto/README.md}{procedura di consegna} contiene
-comandi di prova e attivazione manuale. Le mappe example restano non qualificate. Il Pi
-richiede binario ARM e propria prova di interfaccia; non si presume che il test Ubuntu
+\href{../../60-dsp/61-camilladsp-manuale-tecnico.md}{manuale 61} descrive stati, condizioni
+e codice; la \href{../../../config/controllo-ascolto/README.md}{procedura di consegna}
+contiene comandi di prova e attivazione manuale. Le mappe example restano non qualificate.
+Il Pi richiede binario ARM e propria prova di interfaccia; non si presume che il test Ubuntu
 qualifichi ARM/USB.
 
 {\def\LTcaptype{none} % do not increment counter
@@ -471,7 +471,8 @@ Stato del PC & Servizio principale riletto prima/dopo: Inactive, mute true, -60 
 \end{longtable}
 }
 
-Il \href{../../research-vault/sistema-autonomo-20261120/risultati-controllo.json}{rapporto
+Il
+\href{../../../research-vault/sistema-autonomo-20261120/risultati-controllo.json}{rapporto
 corrente} lega valori e ambiente alle impronte delle sorgenti. Clock mancante e grafi
 hardware errati sono esercitati con condizioni software e fixture; non sono prove
 elettriche. Il watchdog non garantisce un tempo massimo di silenziamento e non sostituisce
@@ -558,7 +559,7 @@ i tagli. La foto non è ancora arrivata e non sono state inventate misure della 
 verificati}\label{basso-protetto-trasformazione-e-sensibilituxe0-risultati-verificati}
 
 Il nuovo
-\href{../../research-vault/sistema-autonomo-20261120/fattibilita-basso.json}{rapporto di
+\href{../../../research-vault/sistema-autonomo-20261120/fattibilita-basso.json}{rapporto di
 fattibilità} include HP35, già previsto nei profili. Il passa alto LR4 a 35 Hz attenua
 ancora 0,952 dB a 60 Hz: SB16/A24 passa da -4,439 a -5,391 dB. Per arrivare a -2 dB al bordo
 servono +3,391 dB, circa 2,18 volte la potenza a quella frequenza, a parità di carico e
@@ -647,11 +648,11 @@ esplicito il costo elettrico dell'estensione prima dell'acquisto.
 storico}\label{spesa-del-20-novembre-conservata-come-riferimento-storico}
 
 Aggiornamento corrente:
-\href{../../docs/67-catena-di-riferimento-e-dipendenze-esecutive.md}{capitolo67}, revisione
-commerciale del 26 novembre. La tabella seguente conserva la rilevazione2026-11-20 e non
-governa più la distinta corrente. Prezzi visualizzati dei negozi, non ordini o preventivi
-per la consegna italiana; IVA locale, spedizione, stock e fornitore vanno riscontrati. Le
-stime sono budget di progetto e non prezzi verificati.
+\href{../../70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md}{capitolo67},
+revisione commerciale del 26 novembre. La tabella seguente conserva la rilevazione2026-11-20
+e non governa più la distinta corrente. Prezzi visualizzati dei negozi, non ordini o
+preventivi per la consegna italiana; IVA locale, spedizione, stock e fornitore vanno
+riscontrati. Le stime sono budget di progetto e non prezzi verificati.
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}

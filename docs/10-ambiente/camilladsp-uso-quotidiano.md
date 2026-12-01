@@ -62,4 +62,4 @@ cd E:\diy-2way-monitors-home
 & 'C:/Windows/System32/OpenSSH/ssh.exe' -o BatchMode=yes -o ConnectTimeout=6 -o ConnectionAttempts=1 studio '.local/bin/diy-monitor-dsp stato'
 ```
 
-L'output osservato riporta versione 4.1.3, Inactive, mute true, volume_db -60.0 e stop_reason None. Per installazione, percorsi e prove ripetibili vedere [servizio utente e banco PipeWire](camilladsp-servizio-utente.md); per il confronto con le misure acustiche, [progettazione dei monitor](../50-progettazione-monitor.md).
+L'output osservato riporta versione 4.1.3, Inactive, mute true, volume_db -60.0 e stop_reason None. Per installazione, percorsi e prove ripetibili vedere [servizio utente e banco PipeWire](camilladsp-servizio-utente.md); per il confronto con le misure acustiche, [progettazione dei monitor](../50-progettazione/50-progettazione-monitor.md).

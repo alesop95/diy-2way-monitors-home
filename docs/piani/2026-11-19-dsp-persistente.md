@@ -1,6 +1,6 @@
 # Piano di implementazione del DSP persistente
 
-Stato documentale aggiornato il 2026-11-20: piano eseguito, conservato come storia dell'implementazione. Per installazione e prove effettive si usa [57-dsp-persistente.md](../57-dsp-persistente.md), per uso e limiti correnti [61-camilladsp-manuale-tecnico.md](../61-camilladsp-manuale-tecnico.md). Non rilanciare questo piano come se il servizio fosse ancora da preparare.
+Stato documentale aggiornato il 2026-11-20: piano eseguito, conservato come storia dell'implementazione. Per installazione e prove effettive si usa [57-dsp-persistente.md](../60-dsp/57-dsp-persistente.md), per uso e limiti correnti [61-camilladsp-manuale-tecnico.md](../60-dsp/61-camilladsp-manuale-tecnico.md). Non rilanciare questo piano come se il servizio fosse ancora da preparare.
 
 > Esecuzione autonoma richiesta dall'utente. Si applica la skill executing-plans, con lavoro in questa sessione e registro delle decisioni operative; commit e push restano manuali.
 
@@ -10,7 +10,7 @@ Stato documentale aggiornato il 2026-11-20: piano eseguito, conservato come stor
 
 **Tech Stack:** CamillaDSP 4.1.3 PipeWire, Python 3, websockets 15.0.1 già presente, systemd utente e PipeWire 1.6.2 della macchina.
 
-**Spec:** `docs/57-dsp-persistente.md`.
+**Spec:** `docs/60-dsp/57-dsp-persistente.md`.
 
 ## Vincoli globali
 

@@ -12,7 +12,7 @@ Verificare manuali e datasheet ufficiali, inclusi i limiti contrari alla propost
 
 - [x] Inventario mirato: capitoli20/55/63/64/65/66, dati driver/geometria, mappe PC/Pi, budget e fonti canoniche; nessuna lettura di dischi esterni.
 - [x] Ricerca narrativa mirata in research-vault/catena-riferimento-20261126: scope/sources/brief, query esatte e coperture. Recuperare le fonti che servono davvero, marcando ciò che non è leggibile.
-- [x] Produrre docs/67-catena-di-riferimento-e-dipendenze-esecutive.md: componenti/quantità, percorso completo PC e Pi, mappa canali, collegamenti di linea/potenza e dipendenze per CAD/DSP. Una scelta di sviluppo esplicita, senza qualifiche hardware presunte.
+- [x] Produrre docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md: componenti/quantità, percorso completo PC e Pi, mappa canali, collegamenti di linea/potenza e dipendenze per CAD/DSP. Una scelta di sviluppo esplicita, senza qualifiche hardware presunte.
 - [x] Preparare distinta e budget tracciabile, distinguendo prezzo osservato, stima, variante e condizione. Esporre il residuo decisionale reale prima di una scelta di spesa.
 - [x] Aggiornare capitolo63 e registri correnti senza duplicare due fonti di verità. Preservare storia, simulazioni e quattro PDF correnti; rigenerare solo i documenti effettivamente superati, QA sulle pagine cambiate.
 - [x] Aggiornare memoria/ripresa, indici e roadmap; eseguire i controlli pertinenti e la chiusura completa prima di proporre il perimetro manuale. Nessun nuovo test per semplici modifiche documentali; eventuali calcoli devono conservare input e risultato.

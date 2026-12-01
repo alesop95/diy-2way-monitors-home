@@ -27,12 +27,15 @@ CONTROL_FILES = (
     'pannello-alsa.example.json', 'pannello-file.example.json',
     'pannello-pc.example.json', 'pannello-pipewire.example.json',
 )
+MANUAL = 'docs/60-dsp/61-camilladsp-manuale-tecnico.md'
 PROJECT_FILES = {
     *(f'tools/{name}' for name in (*RUNTIME, 'font_intrawelt.py')),
     *(f'config/controllo-ascolto/{name}' for name in CONTROL_FILES),
-    SERVICE, *PI_FILES, 'docs/61-camilladsp-manuale-tecnico.md',
+    SERVICE, *PI_FILES, MANUAL,
 }
-REQUIRED_V2 = PROJECT_FILES | {f'assets/{name}' for name in FONT_FILES}
+REQUIRED_V3 = PROJECT_FILES | {f'assets/{name}' for name in FONT_FILES}
+REQUIRED_V2 = (REQUIRED_V3 - {MANUAL}) | {'docs/61-camilladsp-manuale-tecnico.md'}
+SCHEMAS = {'kit-ascolto-1': REQUIRED, 'kit-ascolto-2': REQUIRED_V2, 'kit-ascolto-3': REQUIRED_V3}
 
 
 def bundle(font_dir=None):
@@ -40,7 +43,7 @@ def bundle(font_dir=None):
     files = {name: (ROOT / name).read_bytes() for name in PROJECT_FILES}
     for name in FONT_FILES:
         files['assets/'+name]=(font_dir/name).read_bytes()
-    manifest={'schema':'kit-ascolto-2','hardware_qualified':False,'auto_deploy':False,
+    manifest={'schema':'kit-ascolto-3','hardware_qualified':False,'auto_deploy':False,
               'files':{p:hashlib.sha256(raw).hexdigest() for p,raw in sorted(files.items())}}
     files['manifest.json']=(json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=2)+'\n').encode()
     output=io.BytesIO()
@@ -56,10 +59,10 @@ def verify_installed(folder, *, control_kit=False):
     entries=manifest['files']
     if control_kit:
         schema=manifest.get('schema')
-        if (schema not in ('kit-ascolto-1','kit-ascolto-2') or manifest.get('hardware_qualified') is not False
+        required=SCHEMAS.get(schema) if isinstance(schema,str) else None
+        if (required is None or manifest.get('hardware_qualified') is not False
                 or manifest.get('auto_deploy') is not False or not isinstance(entries,dict)):
             raise ValueError('Manifesto del kit non valido')
-        required=REQUIRED_V2 if schema=='kit-ascolto-2' else REQUIRED
         missing=required-entries.keys()
         if missing:
             raise ValueError('File richiesti assenti dal manifesto: '+', '.join(sorted(missing)))

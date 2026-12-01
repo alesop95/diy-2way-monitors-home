@@ -16,7 +16,7 @@ Ogni sezione SOS[^1] è dichiarata come [b0,b1,b2,a0,a1,a2]. Alla frequenza f, c
 
 $$H(f)=\prod_k\frac{b_{0,k}+b_{1,k}q+b_{2,k}q^2}{a_{0,k}+a_{1,k}q+a_{2,k}q^2}.$$
 
-Per ciascun ramo il filtro moltiplica la risposta importata, il fattore10^(gain_db/20), la polarità+1/-1 e il termine exp(-j*2*pi*f*delay_ms/1000). Un ritardo positivo ritarda il ramo; la somma finale è quella dei numeri complessi, non dei moduli o dei dB. Il [capitolo62](62-confronto-crossover-e-verifica-matematica.md) conserva le formule LR4 e il confronto continuo/discreto da cui provengono i coefficienti dell'esempio.
+Per ciascun ramo il filtro moltiplica la risposta importata, il fattore10^(gain_db/20), la polarità+1/-1 e il termine exp(-j*2*pi*f*delay_ms/1000). Un ritardo positivo ritarda il ramo; la somma finale è quella dei numeri complessi, non dei moduli o dei dB. Il [capitolo62](../latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md) conserva le formule LR4 e il confronto continuo/discreto da cui provengono i coefficienti dell'esempio.
 
 Coefficienti non finiti, a0 nullo e poli con modulo maggiore o uguale a1 sono rifiutati. Tutte le frequenze devono essere positive e inferiori a Fs/2. L'elenco SOS vuoto è identità. La stabilità matematica del filtro non qualifica guadagno reale, potenza, rumore o stabilità di una periferica audio.
 
@@ -32,7 +32,7 @@ Il modulo esportato usa un pavimento di-300dB per evitare logaritmi infiniti. Il
 
 ## Esempio analitico osservato
 
-Il [dataset versionato](../data/somma-acustica-demo/README.md) contiene due driver unitari su242 frequenze, con fase zero costruita e coefficienti elettrici LR4 a2000Hz/48000Hz. Il [rapporto durevole](../research-vault/somma-acustica-20261126/risultati.json) conserva i tre casi, le impronte e i confronti analitici. Non rappresenta i candidati SB o una misura del prototipo.
+Il [dataset versionato](../../data/somma-acustica-demo/README.md) contiene due driver unitari su242 frequenze, con fase zero costruita e coefficienti elettrici LR4 a2000Hz/48000Hz. Il [rapporto durevole](../../research-vault/somma-acustica-20261126/risultati.json) conserva i tre casi, le impronte e i confronti analitici. Non rappresenta i candidati SB o una misura del prototipo.
 
 | Caso | Modulo al taglio, atteso e calcolato | Confronto100-10000Hz entro±0,5dB |
 |---|---|---|

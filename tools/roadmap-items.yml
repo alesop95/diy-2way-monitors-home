@@ -176,7 +176,7 @@ voci:
     livello: 4
     dove: "stanza, questo repository e macchina Ubuntu"
     titolo: PA-032, ripartire dalla stanza sistemata per la fase 4a
-    stato: "SOSPESA su richiesta dell’utente il 2026-11-20. ST-120 montato; proposta dei requisiti e della catena condivisa preparata il 2026-11-17 in docs/55-proposta-sistema-home-recording.md, MS-233 e PA-036."
+    stato: "SOSPESA su richiesta dell’utente il 2026-11-20. ST-120 montato; proposta dei requisiti e della catena condivisa preparata il 2026-11-17 in docs/home-recording/55-proposta-sistema-home-recording.md, MS-233 e PA-036."
     passo: "Dati fisici della stanza e della seduta: sospesi. Le quote pubbliche ST-120 già verificate non si richiedono nuovamente."
     fonte: "docs/PENDING-ACTIONS.md"
 
@@ -186,35 +186,35 @@ voci:
     titolo: "03. Avvio al login e collaudo hardware di CamillaDSP"
     stato: "Ascolto autonomo obbligatorio ADR-051: sviluppati percorsi PC/Pi con interfaccia condivisa fra host, manuale e relazione LaTeX. Dodici profili su file verificati a 44,1/48 kHz, non calibrazione acustica o prova ARM/ALSA. Base driver SB16/SB26 in A24, finali due V3 proposti e alternativa SB15/B27 simulata; hardware e carico DAW da qualificare."
     passo: "Pannello PC installato e verificato in MS-317, avvio al login da abilitare. Kit con motore e pannello di sistema del Pi verificato in MS-337. Carico DAW e qualifica del routing fisico sospesi."
-    fonte: "docs/63-sistema-autonomo-driver-e-collaudo.md"
+    fonte: "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md"
   - id: 30
     livello: 4
     dove: "stanza e progetto teorico"
     titolo: "04. Posizionamento e requisiti acustici prima dei driver"
     stato: "SOSPESA su richiesta dell’utente il 2026-11-20. Tre inviluppi e modelli FreeCAD esplorativi verificati sul rettangolo nominale; kit copiato su Ubuntu con 82 impronte coincidenti, MS-259/264. Stanza, seduta e appoggio sulle rientranze reali non verificati."
     passo: "Foto, appoggi reali e posizione: sospesi. Continuare i confronti nominali senza presentarli come rilievi."
-    fonte: "docs/55-proposta-sistema-home-recording.md"
+    fonte: "docs/home-recording/55-proposta-sistema-home-recording.md"
   - id: 31
     livello: 4
     dove: "prototipo A24 e stanza"
     titolo: "05. Verifica acustica del prototipo e taratura"
     stato: "Modelli a piccoli segnali SB16/A24 e alternativa SB15/B27 sviluppati in docs/63, con risposte ed escursione ideali. Dodici profili elettrici su file verificati; aggiunti 486 scenari HP35/LT e dodici casi nel motore. Aggiunti 108 casi reflex con ingombro e velocità del condotto, 27 scenari angolari ideali e 18 elettrici, docs/64. Risposta acustica non dimostrata e scelta esecutiva non congelata."
     passo: "Dopo la costruzione acquisire curve con tempi e livelli riferiti, verificare la somma montata e tarare il profilo ai riscontri reali."
-    fonte: "docs/50-progettazione-monitor.md"
+    fonte: "docs/50-progettazione/50-progettazione-monitor.md"
   - id: 32
     livello: 4
     dove: "postazione e supporto artigiano"
     titolo: "06. Verifiche costruttive e prova a secco"
     stato: "Tre assiemi nominali verificati. Tavola, DXF e assiemi FreeCAD/STEP delle prese laterali A24 riletti. Otto solidi per cassa e corridoio confermato dal proprietario. Fascicolo A24 rigenerabile nel capitolo 70b, supporto artigiano individuato in PA-037."
     passo: "Verificare a secco fissaggi, tenuta, tolleranze, appoggi e sgancio con la spina effettiva prima dell’ordine di taglio."
-    fonte: "docs/70-realizzazione-e-verifica.md"
+    fonte: "docs/70-realizzazione/70-realizzazione-e-verifica.md"
   - id: 33
     livello: 3
     dove: "acquisti e realizzazione"
     titolo: "07. Acquisti mirati, prototipo e misure finali"
     stato: "Tavolo comprato; interfaccia, microfono, driver e amplificazione ancora da scegliere definitivamente e acquistare. Schermo differito."
     passo: "Usare capitoli 67-69a e la scheda 70a. Variante laterale sviluppata per il ripiano a filo parete. Preventivi, costruzione e collaudo fisico differiti."
-    fonte: "docs/70-realizzazione-e-verifica.md"
+    fonte: "docs/70-realizzazione/70-realizzazione-e-verifica.md"
   - id: 34
     livello: 4
     dove: "macchina Ubuntu e rete di casa"
@@ -249,7 +249,7 @@ voci:
     titolo: "PA-041, qualificare autonomia, clock e quattro vie fisiche"
     stato: "SOSPESA su richiesta dell’utente il 2026-11-20. Ascolto con PC spento obbligatorio. Controller API/ALSA/PipeWire e pannello provati su file e nel browser. Kit aggiornato con motore e pannello di sistema del Pi, modelli verificati in ambiente Linux. Sul PC il pannello è stato installato e verificato."
     passo: "Avvio al login del PC, installazione sul Pi e qualifica di jack, clock, volume, guasti e DAW sulla catena effettiva restano operazioni distinte."
-    fonte: "docs/63-sistema-autonomo-driver-e-collaudo.md"
+    fonte: "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md"
   - id: 40
     livello: 2
     dove: "revisioni Git e pubblicazione del progetto"

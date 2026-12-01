@@ -59,7 +59,7 @@ class CleanSourceReconstruction(unittest.TestCase):
         self.assertTrue(all(v['units_mm'] and v['shapes_verified']==12 for v in report['variants']))
 
     def test_kit_contracts_need_no_generated_cad_or_pdf(self):
-        self.assertFalse((self.clean/'docs/pdf').exists())
+        self.assertFalse((self.clean/'docs/latex/pdf').exists())
         self.assertFalse((self.clean/'build/completamento-20261125-freecad-verificato').exists())
         result=self.run_command('tools/test_consegna_completamento.py')
         self.assertEqual(result.returncode,0,result.stderr)

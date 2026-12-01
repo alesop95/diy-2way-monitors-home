@@ -9,7 +9,7 @@ La revisione corrente usa due cabinet A24 chiusi e speculari, con i driver SB16/
 | CAD | Due assiemi FreeCAD e due STEP, identificati L e R. Il PDF e il DXF definiscono il foro Ø50, gli ancoraggi e la piastra. I riscontri collegano i risultati alle impronte dei modelli. |
 | Distinta | La tabella CSV conta quattordici pannelli MDF e due piastre. Le dimensioni X, Y e Z seguono gli assi del mobile, con Y a partire dal frontale. Il foro A24 è riferito al fianco sinistro della cassa L e al fianco destro della R. |
 | Catena | La mappa CSV collega L05-L08 e P05-P08 ai poli. La [distinta componenti](67-catena-di-riferimento-e-dipendenze-esecutive.md) conserva quantità, candidati e prezzi datati. Il [capitolo 68](68-cablaggio-quattro-vie.md) descrive C-01 e le protezioni. |
-| Rapporti | Il [recap in PDF](pdf/recap-progetto.pdf) collega prova, metodo e limiti. Il fascicolo comprende anche le tre relazioni tecniche correnti. |
+| Rapporti | Il [recap in PDF](../latex/pdf/recap-progetto.pdf) collega prova, metodo e limiti. Il fascicolo comprende anche le tre relazioni tecniche correnti. |
 | Collaudo | La [procedura](70-realizzazione-e-verifica.md) fissa sequenza e criteri. La [scheda](70a-scheda-collaudo-a24.md) è il modello da compilare nel livello privato per ogni esemplare. |
 
 ## Riproduzione e controllo
@@ -23,7 +23,7 @@ python tools/consegna_a24.py --check
 python tools/consegna_a24.py --verify build/fascicolo-a24.zip
 ```
 
-`--check` ricostruisce lo ZIP dai sorgenti correnti e lo confronta byte per byte con quello locale. Per controllare una copia ricevuta, `--verify` richiede tutti i 31 file previsti per la revisione A24, confronta l’elenco con il manifesto interno e ricalcola ogni SHA-256. Se mancano la distinta o uno STEP, il messaggio indica il percorso da recuperare anche quando il manifesto omette la stessa voce. Il generatore stampa anche l’impronta dell’intero ZIP, da confrontare con quella registrata alla consegna. Per ricostruirlo bastano i sorgenti versionati, che comprendono i quattro PDF già compilati.
+`--check` ricostruisce lo ZIP dai sorgenti correnti e lo confronta byte per byte con quello locale. Per controllare una copia ricevuta, `--verify` richiede i 31 file previsti dallo schema della copia, confronta l’elenco con il manifesto interno e ricalcola ogni SHA-256. Il fascicolo corrente usa la struttura documentale v2 e il verificatore accetta anche gli ZIP v1. Se mancano la distinta o uno STEP, il messaggio indica il percorso da recuperare anche quando il manifesto omette la stessa voce. Il generatore stampa anche l’impronta dell’intero ZIP, da confrontare con quella registrata alla consegna. Per ricostruirlo bastano i sorgenti versionati, che comprendono i quattro PDF già compilati.
 
 ## Passaggio agli esemplari
 

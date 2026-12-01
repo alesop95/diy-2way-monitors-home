@@ -1,6 +1,6 @@
 # Sistema con PC e autonomo: componenti, profili e qualificazione
 
-Revisione 2026-11-26, ADR-051/052/057/058. L'ascolto a PC spento da CD o riproduttori esterni è obbligatorio. Questa proposta sviluppa entrambi i percorsi e sceglie una base concreta per interfaccia, driver e finali. Le parti già verificate sono indicate con il relativo risultato; le prove di hardware assente sono un protocollo da eseguire, non un collaudo dichiarato riuscito. La versione di lettura con formule è [il PDF LaTeX](pdf/sistema-autonomo-driver-e-collaudo.pdf); il [dossier sul crossover](62-confronto-crossover-e-verifica-matematica.md) fornisce le dimostrazioni generali. Il [consolidamento della catena, distinta e budget corrente](67-catena-di-riferimento-e-dipendenze-esecutive.md) registra la conferma dei V3 e i collegamenti nominali; le cifre del 20 novembre conservate sotto sono storiche.
+Revisione 2026-11-26, ADR-051/052/057/058. L'ascolto a PC spento da CD o riproduttori esterni è obbligatorio. Questa proposta sviluppa entrambi i percorsi e sceglie una base concreta per interfaccia, driver e finali. Le parti già verificate sono indicate con il relativo risultato; le prove di hardware assente sono un protocollo da eseguire, non un collaudo dichiarato riuscito. La versione di lettura con formule è [il PDF LaTeX](../pdf/sistema-autonomo-driver-e-collaudo.pdf); il [dossier sul crossover](62-confronto-crossover-e-verifica-matematica.md) fornisce le dimostrazioni generali. Il [consolidamento della catena, distinta e budget corrente](../../70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md) registra la conferma dei V3 e i collegamenti nominali; le cifre del 20 novembre conservate sotto sono storiche.
 
 ## Architettura scelta per proseguire
 
@@ -49,7 +49,7 @@ La prima versione autonoma usa Raspberry Pi OS Lite 64 bit e CamillaDSP 4.1.3 AL
 
 Propongo di sviluppare prima SB16PFCR25-8 e SB26STCN-C000-4 nel cabinet A24, MDF 18 mm e cassa chiusa, con C24 come confronto di maggiore volume. Il diametro esterno del woofer è 176 mm e quello del tweeter 72 mm. A24 è 220 × 190 × 430 mm; lascia circa 22 mm per lato al telaio del woofer e ammette l'orientamento esplorato a 30°. La cassa chiusa evita in questa prima iterazione un condotto lungo in un mobile poco profondo. Il [confronto reflex del 25 novembre](64-reflex-direttivita-e-cabinet-nominale.md) è ora sviluppato con perdite ipotetiche, velocità e ingombri del condotto; non cambia automaticamente la base chiusa o il target.
 
-L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità sonora sul nostro frontale richiede le misure. Fonti dei dati: [SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf), [SB15](https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf), [tweeter](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf). Dati normalizzati in [driver-candidati.json](../data/driver-candidati.json).
+L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità sonora sul nostro frontale richiede le misure. Fonti dei dati: [SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf), [SB15](https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf), [tweeter](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf). Dati normalizzati in [driver-candidati.json](../../../data/driver-candidati.json).
 
 Il modello preliminare a piccoli segnali assume 1,5 litri occupati da driver, rinforzi e accessori in ciascun cabinet; il volume netto vero sarà misurato dal CAD. Per una cassa chiusa ideale:
 
@@ -66,7 +66,7 @@ $$\alpha=V_{as}/V_b,\quad f_c=f_s\sqrt{1+\alpha},\quad Q_{tc}=Q_{ts}\sqrt{1+\alp
 
 I valori spiegano perché una risonanza più bassa non garantisca una f3 più bassa: conta anche il Q. Nessuna riga soddisfa da sola il target storico entro ±2 dB da 60 Hz. Servirà confrontare EQ moderata, risposta nella stanza e limite di emissione; non si dichiara rispettato il target solo perché il software contiene uno shelving. Il modello trascura perdite aggiuntive, induttanza, effetto del materiale assorbente, diffrazione e compressione termica.
 
-![Modello dei driver in cassa chiusa](../build/sistema-autonomo-20261120-v5/confronto-driver.pdf)
+![Modello dei driver in cassa chiusa](../../../build/sistema-autonomo-20261120-v5/confronto-driver.pdf)
 
 Con Xmax inteso come picco in una direzione, il limite di escursione di un monopolo ideale nello spazio intero è:
 
@@ -103,7 +103,7 @@ python tools/studio_sistema_audio.py --dest build/sistema-autonomo-20261120-v5
 python tools/collauda-profili-autonomi.py --bin _notes/camilladsp-v4.1.3-win/camilladsp.exe --profiles build/sistema-autonomo-20261120-v5 --dest build/collaudo-profili-autonomi-20261120-finale-v5
 ```
 
-Le destinazioni sono create nuove; per ripetere scegliere nomi nuovi. I tre casi fisici indipendenti verificano il punto Butterworth, il limite di volume grande e le leggi di scala dell'emissione. [Dati e ipotesi](../data/driver-candidati.json), [sorgente](../tools/studio_sistema_audio.py) e [collaudo dei profili](../tools/collauda-profili-autonomi.py) rendono riproducibile la prova. Nessuna configurazione operativa del PC è stata sostituita. La trasformazione dei file in configurazioni ALSA/PipeWire richiede la mappa misurata: quattro uscite logiche non significano aprire soltanto i primi quattro canali della UMC1820.
+Le destinazioni sono create nuove; per ripetere scegliere nomi nuovi. I tre casi fisici indipendenti verificano il punto Butterworth, il limite di volume grande e le leggi di scala dell'emissione. [Dati e ipotesi](../../../data/driver-candidati.json), [sorgente](../../../tools/studio_sistema_audio.py) e [collaudo dei profili](../../../tools/collauda-profili-autonomi.py) rendono riproducibile la prova. Nessuna configurazione operativa del PC è stata sostituita. La trasformazione dei file in configurazioni ALSA/PipeWire richiede la mappa misurata: quattro uscite logiche non significano aprire soltanto i primi quattro canali della UMC1820.
 
 Il collaudo rifiuta backend diversi da RawFile/File, nomi PCM estranei, rate/canali/formati inattesi e filtri fuori dal sottoinsieme di prova prima di avviare il motore. La guardia è stata verificata con backend hardware e percorso di uscita alterati: i casi vengono respinti senza invocare il processo esterno. Questo vincolo rende esplicito il perimetro del comando anche se un profilo viene modificato.
 
@@ -111,7 +111,7 @@ Il collaudo rifiuta backend diversi da RawFile/File, nomi PCM estranei, rate/can
 
 ### Controllo comune sviluppato il 23 novembre
 
-Il software mancante è implementato: pannello Mix/Ascolto, volume comune e mute, API WebSocket, osservatore ALSA/clock e percorso PC PipeWire con grafo attestato. Il [manuale 61](61-camilladsp-manuale-tecnico.md) descrive stati, condizioni e codice; la [procedura di consegna](../config/controllo-ascolto/README.md) contiene comandi di prova e attivazione manuale. Le mappe example restano non qualificate. Il Pi richiede binario ARM e propria prova di interfaccia; non si presume che il test Ubuntu qualifichi ARM/USB.
+Il software mancante è implementato: pannello Mix/Ascolto, volume comune e mute, API WebSocket, osservatore ALSA/clock e percorso PC PipeWire con grafo attestato. Il [manuale 61](../../60-dsp/61-camilladsp-manuale-tecnico.md) descrive stati, condizioni e codice; la [procedura di consegna](../../../config/controllo-ascolto/README.md) contiene comandi di prova e attivazione manuale. Le mappe example restano non qualificate. Il Pi richiede binario ARM e propria prova di interfaccia; non si presume che il test Ubuntu qualifichi ARM/USB.
 
 | Prova | Evidenza e criterio |
 |---|---|
@@ -122,7 +122,7 @@ Il software mancante è implementato: pannello Mix/Ascolto, volume comune e mute
 | Interfaccia grafica | Pagina reale in Edge desktop/mobile, profili e controlli verificati, immagini QA eliminate. |
 | Stato del PC | Servizio principale riletto prima/dopo: Inactive, mute true, -60 dB. |
 
-Il [rapporto corrente](../research-vault/sistema-autonomo-20261120/risultati-controllo.json) lega valori e ambiente alle impronte delle sorgenti. Clock mancante e grafi hardware errati sono esercitati con condizioni software e fixture; non sono prove elettriche. Il watchdog non garantisce un tempo massimo di silenziamento e non sostituisce le protezioni dei driver. Le cuffie restano su un percorso full range separato: il binder del PC non modifica i link delle altre applicazioni.
+Il [rapporto corrente](../../../research-vault/sistema-autonomo-20261120/risultati-controllo.json) lega valori e ambiente alle impronte delle sorgenti. Clock mancante e grafi hardware errati sono esercitati con condizioni software e fixture; non sono prove elettriche. Il watchdog non garantisce un tempo massimo di silenziamento e non sostituisce le protezioni dei driver. Le cuffie restano su un percorso full range separato: il binder del PC non modifica i link delle altre applicazioni.
 
 Questo è il progetto del collaudo futuro. La scheda e il Pi non sono presenti: non si dichiara una latenza o un numero di dropout misurato. Ogni sessione conserva versioni, configurazioni, hash, durata e acquisizioni.
 
@@ -149,7 +149,7 @@ Per esempio 1180 mm distribuiti su 900 pixel danno 1,31 mm/pixel nella sola scal
 
 ## Basso protetto, trasformazione e sensibilità: risultati verificati
 
-Il nuovo [rapporto di fattibilità](../research-vault/sistema-autonomo-20261120/fattibilita-basso.json) include HP35, già previsto nei profili. Il passa alto LR4 a 35 Hz attenua ancora 0,952 dB a 60 Hz: SB16/A24 passa da -4,439 a -5,391 dB. Per arrivare a -2 dB al bordo servono +3,391 dB, circa 2,18 volte la potenza a quella frequenza, a parità di carico e segnale iniziale. L'EQ non aumenta lo spostamento d'aria massimo disponibile.
+Il nuovo [rapporto di fattibilità](../../../research-vault/sistema-autonomo-20261120/fattibilita-basso.json) include HP35, già previsto nei profili. Il passa alto LR4 a 35 Hz attenua ancora 0,952 dB a 60 Hz: SB16/A24 passa da -4,439 a -5,391 dB. Per arrivare a -2 dB al bordo servono +3,391 dB, circa 2,18 volte la potenza a quella frequenza, a parità di carico e segnale iniziale. L'EQ non aumenta lo spostamento d'aria massimo disponibile.
 
 La trasformazione di Linkwitz viene sviluppata come confronto nominale. [Linkwitz Lab, sezione 9](https://www.linkwitzlab.com/filters.htm#9) descrive la sostituzione delle coppie di poli del sistema chiuso. Il [README CamillaDSP 4.1.3, IIR](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md#iir) documenta LinkwitzTransform e i quattro parametri freq_act, q_act, freq_target e q_target. Queste sezioni sono state lette; non si dichiara letto l'intero sito o manuale.
 
@@ -181,7 +181,7 @@ Si mantiene SB16/A24 come base, C24 come confronto di volume e SB15/B27 come alt
 
 ## Spesa del 20 novembre, conservata come riferimento storico
 
-Aggiornamento corrente: [capitolo67](67-catena-di-riferimento-e-dipendenze-esecutive.md), revisione commerciale del 26 novembre. La tabella seguente conserva la rilevazione2026-11-20 e non governa più la distinta corrente. Prezzi visualizzati dei negozi, non ordini o preventivi per la consegna italiana; IVA locale, spedizione, stock e fornitore vanno riscontrati. Le stime sono budget di progetto e non prezzi verificati.
+Aggiornamento corrente: [capitolo67](../../70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md), revisione commerciale del 26 novembre. La tabella seguente conserva la rilevazione2026-11-20 e non governa più la distinta corrente. Prezzi visualizzati dei negozi, non ordini o preventivi per la consegna italiana; IVA locale, spedizione, stock e fornitore vanno riscontrati. Le stime sono budget di progetto e non prezzi verificati.
 
 | Voce | Quantità | Costo di riferimento o budget |
 |---|---|---|

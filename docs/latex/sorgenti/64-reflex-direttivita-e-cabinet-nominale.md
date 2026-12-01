@@ -6,11 +6,11 @@ Stato del 25 novembre 2026. Questa pagina completa i confronti e i dettagli geom
 
 A24 chiusa con SB16/SB26 rimane la base di studio già proposta. La trasformazione LT nominale più HP35 raggiunge il bersaglio matematico a 60 Hz; il confronto reflex ora quantifica un'alternativa senza nascondere condotto, occupazione e velocità. C24 dà più margine al reflex, mentre A24 impone compromessi più stretti. Non viene cambiata automaticamente la base del progetto sulla sola simulazione.
 
-Il [rapporto numerico](../research-vault/completamento-20261125/risultati.json) contiene 108 scenari reflex, 27 scenari di incrocio/offset e 18 ipotesi elettriche. Conserva anche i condotti che non entrano: 36 scenari rispettano la condizione geometrica rettilinea, contando tre valori di perdita per geometria. Le figure sono direttamente apribili: [chiusa/reflex](figure/completamento-20261125/chiusa-reflex.svg), [condotto](figure/completamento-20261125/condotto-ingombro-velocita.svg), [direttività](figure/completamento-20261125/direttivita-ideale.svg), [condensatore e livelli](figure/completamento-20261125/condensatore-e-livelli.svg).
+Il [rapporto numerico](../../../research-vault/completamento-20261125/risultati.json) contiene 108 scenari reflex, 27 scenari di incrocio/offset e 18 ipotesi elettriche. Conserva anche i condotti che non entrano: 36 scenari rispettano la condizione geometrica rettilinea, contando tre valori di perdita per geometria. Le figure sono direttamente apribili: [chiusa/reflex](../../figure/completamento-20261125/chiusa-reflex.svg), [condotto](../../figure/completamento-20261125/condotto-ingombro-velocita.svg), [direttività](../../figure/completamento-20261125/direttivita-ideale.svg), [condensatore e livelli](../../figure/completamento-20261125/condensatore-e-livelli.svg).
 
 ## Il circuito reflex e la sua verifica
 
-![Confronto nominale della cassa chiusa protetta e dei tre accordi reflex.](figure/completamento-20261125/chiusa-reflex.svg)
+![Confronto nominale della cassa chiusa protetta e dei tre accordi reflex.](../../figure/completamento-20261125/chiusa-reflex.svg)
 
 Il modello usa frequenza normalizzata $z=jf/f_s$, rapporto $h=f_b/f_s$, rapporto dei volumi $\alpha=V_{as}/V_b$ e resistenza del condotto rappresentata da $Q_p$. Si risolve l'ammettenza della cavità; non si divide per un'impedenza infinita nel punto di accordo ideale.
 
@@ -24,7 +24,7 @@ Il contesto bibliografico è il lavoro di [Small, 1973, verificato presso AES](h
 
 ## Lunghezza, volume e velocità del condotto
 
-![Ingombro rettilineo e velocità di picco per i condotti dello studio.](figure/completamento-20261125/condotto-ingombro-velocita.svg)
+![Ingombro rettilineo e velocità di picco per i condotti dello studio.](../../figure/completamento-20261125/condotto-ingombro-velocita.svg)
 
 Il volume utile e la lunghezza si calcolano insieme. Il tubo occupa volume nella sola porzione interna alla cavità; il tratto che attraversa il pannello non viene sottratto una seconda volta. La correzione totale delle estremità è assunta pari a 1,46 raggi interni; parete del tubo 2 mm. Queste ipotesi andranno confrontate con il condotto effettivo.
 
@@ -53,7 +53,7 @@ Il caso C24/40 Hz è interessante per il bersaglio nominale a 60 Hz; non basta a
 
 ## Direttività e centri acustici
 
-![Direttività verticale ideale con LR4 a 2600 Hz e condensatore da 47 µF; centri acustici coincidenti in profondità.](figure/completamento-20261125/direttivita-ideale.svg)
+![Direttività verticale ideale con LR4 a 2600 Hz e condensatore da 47 µF; centri acustici coincidenti in profondità.](../../figure/completamento-20261125/direttivita-ideale.svg)
 
 Per ciascun driver si considera un pistone di area equivalente alla $S_d$ pubblicata. Il modello di apertura circolare è il punto di partenza descritto da [Daniel A. Russell, Penn State](https://www.acs.psu.edu/drussell/demos/baffledpiston/baffledpiston.html); non ne vengono riprodotte immagini o animazioni. Il diagramma è normalizzato e non sostituisce le risposte complesse del driver sul baffle reale.
 
@@ -69,7 +69,7 @@ Sono esplorati incroci a 2,0/2,6/3,2 kHz e offset -20/0/+20 mm. I due estremi di
 
 ## Condensatore e livelli: che cosa ora è calcolato
 
-![Effetto del condensatore e richieste elettriche nei guadagni ipotizzati.](figure/completamento-20261125/condensatore-e-livelli.svg)
+![Effetto del condensatore e richieste elettriche nei guadagni ipotizzati.](../../figure/completamento-20261125/condensatore-e-livelli.svg)
 
 Il condensatore da 47 µF viene incluso nella somma, con il solo carico resistivo dichiarato di 3,2 ohm. Il suo polo è 1058,21 Hz; a 2,6 kHz il ramo perde 0,666 dB e anticipa di 22,15°. La somma dei due rami ideali scende di 0,489 dB sull'asse. Non è corretto aggiungere quel componente dopo aver congelato fase e livello del crossover.
 
@@ -106,7 +106,7 @@ I centri dei quattro fissaggi seguono i cerchi di targa; rimangono croci di cost
 
 Le giunzioni sono a battuta incollata nel modello, senza una verifica strutturale della colla o del serraggio. Sigillatura, assorbente, passacavi e terminali non hanno ingombri esecutivi definitivi: rimangono compresi nell'occupazione nominale da riscontrare. Non si inventano fresature per connettori ancora da scegliere.
 
-I file della [consegna locale](../build/consegna-completamento-20261125/README.md) comprendono FCStd modificabili, STEP, DXF, tavole PDF/SVG e distinta CSV. FreeCAD 1.1.4 ha verificato riapertura, sette solidi, volumi, assenza di sovrapposizioni e STEP reimportati. Una variazione della larghezza di 10 mm è stata ricomputata e ripristinata; il raggio deliberatamente errato ha fatto fallire il confronto dei volumi. CADCraft 0.20.1 ha riletto dodici profili per variante, verificando area, perimetro, centro e millimetri.
+I file della [consegna locale](../../../build/consegna-completamento-20261125/README.md) comprendono FCStd modificabili, STEP, DXF, tavole PDF/SVG e distinta CSV. FreeCAD 1.1.4 ha verificato riapertura, sette solidi, volumi, assenza di sovrapposizioni e STEP reimportati. Una variazione della larghezza di 10 mm è stata ricomputata e ripristinata; il raggio deliberatamente errato ha fatto fallire il confronto dei volumi. CADCraft 0.20.1 ha riletto dodici profili per variante, verificando area, perimetro, centro e millimetri.
 
 ## Sequenza replicabile eseguita
 

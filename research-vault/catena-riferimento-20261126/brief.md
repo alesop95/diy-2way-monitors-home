@@ -1,6 +1,6 @@
 # Sintesi tecnica della catena, MS-323
 
-Il proprietario conferma i V3 per priorità al costo, ADR-058. La base esistente rimane coerente per proseguire: una UMC1820 a host alternativo PC/Pi, due SB16 e due SB26 in A24 chiusa, due finali stereo esterni e microfono XLR candidato. Il numero di ingressi soddisfa il requisito nominale degli otto ingressi di home recording; cuffie e quattro vie hanno percorsi distinti. È una scelta di sviluppo, non una qualifica degli apparecchi. Fonti e coperture in [sources.md](sources.md), proposta operativa nel [capitolo67](../../docs/67-catena-di-riferimento-e-dipendenze-esecutive.md).
+Il proprietario conferma i V3 per priorità al costo, ADR-058. La base esistente rimane coerente per proseguire: una UMC1820 a host alternativo PC/Pi, due SB16 e due SB26 in A24 chiusa, due finali stereo esterni e microfono XLR candidato. Il numero di ingressi soddisfa il requisito nominale degli otto ingressi di home recording; cuffie e quattro vie hanno percorsi distinti. È una scelta di sviluppo, non una qualifica degli apparecchi. Fonti e coperture in [sources.md](sources.md), proposta operativa nel [capitolo67](../../docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md).
 
 ## Evidenze e decisioni motivate
 

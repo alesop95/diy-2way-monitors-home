@@ -2,7 +2,7 @@
 
 Revisione del 26 novembre 2026, MS-323. Il proprietario conferma i due Fosi V3 stereo come base di sviluppo, con priorità al costo, dopo il confronto con due A800. La scelta consolida ADR-053 e viene registrata in ADR-058; non autorizza acquisti, tagli o collegamenti. Le verifiche fisiche restano sospese ADR-055.
 
-Questo documento e [catena-riferimento.json](../data/catena-riferimento.json) conservano componenti, quantità, mappa nominale e revisione commerciale corrente. Il [capitolo63](63-sistema-autonomo-driver-e-collaudo.md) rimane la relazione tecnica dei modelli e del controllo; il [capitolo64](64-reflex-direttivita-e-cabinet-nominale.md) conserva CAD e limiti nominali. Metodo, coperture e recuperi non riusciti sono nel [topic di ricerca](../research-vault/catena-riferimento-20261126/sources.md).
+Questo documento e [catena-riferimento.json](../../data/catena-riferimento.json) conservano componenti, quantità, mappa nominale e revisione commerciale corrente. Il [capitolo63](../latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md) rimane la relazione tecnica dei modelli e del controllo; il [capitolo64](../latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md) conserva CAD e limiti nominali. Metodo, coperture e recuperi non riusciti sono nel [topic di ricerca](../../research-vault/catena-riferimento-20261126/sources.md).
 
 ## Base consolidata per proseguire
 
@@ -52,7 +52,7 @@ Il [QSG UMC1820 V8](https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726
 
 La funzione cuffie e le uscite sono documentate anche nella [pagina del produttore](https://behringer.com/en/products/0805-AAN). La mappa proposta coincide con gli array4/5/6/7 dei due example PC/ALSA, che restano verified=false. Questa coerenza documentale non prova i jack dell'esemplare. Main1/2 e Line Out9/10 non vengono collegati ai driver per aggirare i filtri.
 
-La manopola Main dell'interfaccia non governa Line Out3-10. Il volume quotidiano delle quattro vie rimane il comando comune del DSP; le manopole dei V3 diventano regolazioni fissate dopo taratura. Il [manuale del controllo](61-camilladsp-manuale-tecnico.md) mantiene preparazione, mute e revoca dopo guasti. Nessun ritorno del clock o cambio host autorizza da solo il ripristino del livello.
+La manopola Main dell'interfaccia non governa Line Out3-10. Il volume quotidiano delle quattro vie rimane il comando comune del DSP; le manopole dei V3 diventano regolazioni fissate dopo taratura. Il [manuale del controllo](../60-dsp/61-camilladsp-manuale-tecnico.md) mantiene preparazione, mute e revoca dopo guasti. Nessun ritorno del clock o cambio host autorizza da solo il ripristino del livello.
 
 ## Collegamenti di linea e potenza
 
@@ -79,7 +79,7 @@ La protezione locale del tweeter non viene ridotta al condensatore47µF del conf
 
 Le fresature nominali dei frontali derivano già dai disegni e non cambiano in questa revisione. Le posizioni di fissaggio non sono il diametro del foro pilota. L'occupazione interna di connettori, cavi e accessori dovrà rientrare nel volume effettivo:1,5L resta l'ipotesi del modello acustico, non una misura nuova del CAD.
 
-Il [portale ufficiale Dayton](https://support.daytonaudio.com/MicrophoneCalibrationTool) è leggibile e richiede modello/seriale; non è stato scaricato un file individuale. La [guida Dayton EMM-6](https://daytonaudio.vortxhosting.com/images/resources/390-801-dayton-audio-emm-6-quick-reference-guide%282%29.pdf) specifica il collegamento XLR, l’alimentazione phantom da 15 a 48 V e il download del file di calibrazione .txt associato al numero di serie. Il file va caricato nel programma di analisi e registrato nella scheda 70a. Il file di calibrazione non sostituisce da solo la qualificazione del livello assoluto e dell'origine temporale richiesta dal [modulo di somma](66-somma-acustica-e-crossover-su-file.md).
+Il [portale ufficiale Dayton](https://support.daytonaudio.com/MicrophoneCalibrationTool) è leggibile e richiede modello/seriale; non è stato scaricato un file individuale. La [guida Dayton EMM-6](https://daytonaudio.vortxhosting.com/images/resources/390-801-dayton-audio-emm-6-quick-reference-guide%282%29.pdf) specifica il collegamento XLR, l’alimentazione phantom da 15 a 48 V e il download del file di calibrazione .txt associato al numero di serie. Il file va caricato nel programma di analisi e registrato nella scheda 70a. Il file di calibrazione non sostituisce da solo la qualificazione del livello assoluto e dell'origine temporale richiesta dal [modulo di somma](../50-progettazione/66-somma-acustica-e-crossover-su-file.md).
 
 ## Revisione commerciale e budget
 

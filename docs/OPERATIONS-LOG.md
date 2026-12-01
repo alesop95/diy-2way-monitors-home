@@ -586,7 +586,7 @@ Esito: fatto.
 
 ### MS-035 - La catena di riproduzione, e la conseguenza che anticipa una decisione di progetto
 
-Perimetro: `docs/75-catena-di-riproduzione.md` nuovo, ADR-012.
+Perimetro: `docs/60-dsp/75-catena-di-riproduzione.md` nuovo, ADR-012.
 
 L'utente ha indicato come uscita per i due monitor l'unità Rod Rain audio, oggetto di studio del progetto `rodrainaudio-reverse-eng`, precisando che il dispositivo è condiviso con un altro computer. La catena di ascolto non era mai stata definita: il documento sorgente si occupava della catena di misura e lasciava il resto implicito.
 
@@ -1408,7 +1408,7 @@ Esito: fatto.
 
 ### MS-079 - Un segnalibro promosso a inventario: la Scarlett 2i2 non appartiene a questo progetto
 
-Perimetro: `docs/10-ambiente/README.md`, `docs/20-misura-stanza.md`, `docs/90-riferimenti/inventario-software.md`, `docs/10-ambiente/installazione-pulita-26-04.md` in sei punti, `docs/10-ambiente/setup-macchina-2026-09.md`, `docs/10-ambiente/scheda-reinstallazione.md`, `docs/10-ambiente/wine-corredo-progetto-stanza.md`, `docs/10-ambiente/wine-vs-emulatore.md`, `.claude/context/STACK.md`, `.claude/context/current-work.md`.
+Perimetro: `docs/10-ambiente/README.md`, `docs/30-stanza/20-misura-stanza.md`, `docs/90-riferimenti/inventario-software.md`, `docs/10-ambiente/installazione-pulita-26-04.md` in sei punti, `docs/10-ambiente/setup-macchina-2026-09.md`, `docs/10-ambiente/scheda-reinstallazione.md`, `docs/10-ambiente/wine-corredo-progetto-stanza.md`, `docs/10-ambiente/wine-vs-emulatore.md`, `.claude/context/STACK.md`, `.claude/context/current-work.md`.
 
 L'utente ha corretto una mia richiesta, cioè quella di collegare la Focusrite Scarlett 2i2 per completare la fase 6, dicendo di non aver mai dichiarato di doverla collegare. Aveva ragione, e la responsabilità non è della sua memoria ma della documentazione: più pagine di questo progetto dichiaravano quella interfaccia come hardware della macchina, al presente e come dato di fatto.
 
@@ -1416,7 +1416,7 @@ La fonte di quella affermazione è stata isolata, ed è istruttiva. Alla radice 
 
 Va detto che il progetto aveva la prova della contraddizione da due giorni e non l'aveva risolta. La fotografia del 2026-09-07 registrava correttamente che `lsusb` non riportava alcun dispositivo Focusrite e che le sole schede viste erano l'audio integrato `ALC887-VD` con le sue uscite HDMI, e la verifica del 2026-09-09 lo ha confermato sul sistema nuovo. Ma quella osservazione era stata letta come *interfaccia presente e staccata* invece di *interfaccia assente*, perché altre pagine dichiaravano il possesso, e una osservazione che contraddice una affermazione dichiarata come fatto tende a essere interpretata come un caso particolare di quel fatto. È lo stesso meccanismo di MS-029, dove una diagnosi elaborata poggiava su una premessa implicita nella domanda: qui la premessa era implicita nell'inventario.
 
-La conseguenza a valle è la parte che conta più della correzione, e riguarda `docs/20-misura-stanza.md`. Quella pagina non nominava la Scarlett di passaggio: la usava come premessa per decidere la scelta del microfono di misura, concludendo che un microfono XLR calibrato individualmente battesse l'UMIK-1 perché sfruttava una interfaccia già disponibile, e dichiarando esplicitamente che su una macchina senza interfaccia l'UMIK-1 sarebbe stato la scelta giusta senza discussione. Ritirata la premessa, quella conclusione si rovescia.
+La conseguenza a valle è la parte che conta più della correzione, e riguarda `docs/30-stanza/20-misura-stanza.md`. Quella pagina non nominava la Scarlett di passaggio: la usava come premessa per decidere la scelta del microfono di misura, concludendo che un microfono XLR calibrato individualmente battesse l'UMIK-1 perché sfruttava una interfaccia già disponibile, e dichiarando esplicitamente che su una macchina senza interfaccia l'UMIK-1 sarebbe stato la scelta giusta senza discussione. Ritirata la premessa, quella conclusione si rovescia.
 
 La forma in cui è stata riscritta è condizionale e non assertiva, perché è così che stanno le cose: l'utente ha fissato il 2026-09-09 due vincoli sull'interfaccia da acquisire per l'home recording, cioè che sia un dispositivo di classe audio riconosciuto dal kernel senza driver proprietari e che regga anche le misure di questo progetto. Sotto quel vincolo l'interfaccia ci sarà, e la conclusione a favore dell'XLR tiene. Se quell'acquisto non avvenisse, l'UMIK-1 tornerebbe a vincere. Ne segue una dipendenza di ordine che prima non era scritta da nessuna parte: la decisione sul microfono non si prende prima di quella sull'interfaccia.
 
@@ -1782,7 +1782,7 @@ pgrep -f "[A]KABAK.exe" > /dev/null && { echo "AKABAK in esecuzione, non modific
 
 La regola che ne discende è più generale del caso: una guardia che stampa un avviso ma non interrompe è un commento, e un controllo che può riconoscere se stesso non funziona come controllo. Entrambi i difetti hanno la stessa conseguenza, cioè dare l'impressione di un presidio dove non c'è, ed è la terza volta che questo progetto incontra quella conseguenza in forme diverse, dopo il controllo di uscita della fase 7 che interrogava `wine --version` e la lettura dei file dei limiti realtime invece di `ulimit`.
 
-*Che cosa è stato allineato nella documentazione.* La pagina `docs/60-simulazione-finale-akabak.md` descriveva l'albero del progetto sotto `~/AkabakProjects/2Way_Monitor/` e ora lo descrive sotto la radice reale. Nella sottofase 8.4 della procedura l'esempio di percorso alternativo è stato portato alla stessa convenzione, così che la documentazione non suggerisca due radici diverse in due punti.
+*Che cosa è stato allineato nella documentazione.* La pagina `docs/50-progettazione/60-simulazione-finale-akabak.md` descriveva l'albero del progetto sotto `~/AkabakProjects/2Way_Monitor/` e ora lo descrive sotto la radice reale. Nella sottofase 8.4 della procedura l'esempio di percorso alternativo è stato portato alla stessa convenzione, così che la documentazione non suggerisca due radici diverse in due punti.
 
 Verificato con: `ls -l` su `dosdevices` del prefix, che mostra `c:` verso `drive_c` e `z:` verso la radice; `ls -l` sulle cartelle utente del prefix, che mostra `Documents` come collegamento a `/home/alesop95/Documents`; `ls -ld` su `~/Documents`, che esiste ed era vuota; `grep` su `InitialDir` nei due file di configurazione, che mostrava l'asimmetria fra AKABAK e VACS; impronte MD5 del file prima e dopo la modifica; rilettura delle chiavi pertinenti dopo la scrittura; `ps -eo pid,comm,args` e `pgrep` su Wine e `wineserver`, che escludono processi attivi.
 
@@ -3349,7 +3349,7 @@ Esito: fatto per la registrazione. Resta aperta la voce di PA-003, che è una de
 
 ### MS-158 - Il rilievo della stanza diventa un protocollo con le sue tabelle, ricavato da ciò che le tre fasi a valle pretendono
 
-Perimetro: pagina nuova `docs/35-rilievo-geometrico.md`, allegato operativo alla fase 2, con la convenzione di origine e assi, la sequenza del rilievo, le sei tabelle da riempire e la procedura di ricalco in Blender; rimandi da `docs/README.md` e dalla pagina della fase 2; nota di stato in PA-020. Nessun comando eseguito su alcuna macchina e nessuna misura raccolta: è lavoro documentale, e la stanza non è stata toccata.
+Perimetro: pagina nuova `docs/30-stanza/35-rilievo-geometrico.md`, allegato operativo alla fase 2, con la convenzione di origine e assi, la sequenza del rilievo, le sei tabelle da riempire e la procedura di ricalco in Blender; rimandi da `docs/README.md` e dalla pagina della fase 2; nota di stato in PA-020. Nessun comando eseguito su alcuna macchina e nessuna misura raccolta: è lavoro documentale, e la stanza non è stata toccata.
 
 Legame con il progetto: serve la fase 2, che è bloccata sul dato geometrico e non sullo strumento, e per suo tramite la fase 3, che dalle stesse quote ricava le frequenze modali e il riverbero. Serve anche la fase 1, perché una delle quote richieste è l'altezza dell'orecchio al punto di ascolto, che è la quota del microfono. È il lavoro di PA-020 eseguibile senza la stanza e senza il metro laser.
 
@@ -3365,7 +3365,7 @@ Da questa unione emerge il campo che si dimentica, ed è il motivo per cui valev
 
 *Che cosa la pagina deliberatamente non ha, e perché l'assenza è dichiarata.* Non ha la sezione di troubleshooting che le pagine prescrittive di questo progetto portano, e le sue tabelle sono vuote. Le due cose hanno la stessa causa: il protocollo non è stato eseguito, e una voce di troubleshooting nasce da un caso incontrato e non da una previsione. La pagina è quindi un protocollo oggi e diventerà la pagina prescrittiva del fronte dopo l'esecuzione, quando le tabelle porteranno numeri e il troubleshooting porterà i casi. Vale distinguerlo dalla lezione di MS-157, che riguarda il non scrivere la pagina dopo aver eseguito: scrivere il protocollo prima non è la stessa cosa e non la contraddice, perché ciò che si scrive prima è la lista dei campi e non l'esito di comandi.
 
-Verificato con: lettura delle tre pagine a valle per ricavare i campi invece di inventarli, cioè `docs/40-analisi-octave.md` per i modi e per Sabine, `docs/30-modellazione-e-simulazione.md` per il contenuto del modello e per l'ordine di grandezza della precisione, e `docs/20-misura-stanza.md` per l'altezza dell'orecchio e i due vincoli noti; catena completa di verifica prima del commit, con i sette comandi a codice di uscita zero.
+Verificato con: lettura delle tre pagine a valle per ricavare i campi invece di inventarli, cioè `docs/30-stanza/40-analisi-octave.md` per i modi e per Sabine, `docs/30-stanza/30-modellazione-e-simulazione.md` per il contenuto del modello e per l'ordine di grandezza della precisione, e `docs/30-stanza/20-misura-stanza.md` per l'altezza dell'orecchio e i due vincoli noti; catena completa di verifica prima del commit, con i sette comandi a codice di uscita zero.
 
 Esito: fatto per la parte di PA-020 che non richiede la stanza. Restano due cose e nessuna delle due è lavoro documentale: il metro laser, che è l'unico acquisto e serve alla sola tabella A, e la verifica da trenta secondi di Scaniverse sul dispositivo. Le tabelle da B a E si possono riempire con un metro a nastro prima che il laser arrivi, e spezzare il lavoro così è sensato invece di attenderlo tutto.
 
@@ -3395,7 +3395,7 @@ Esito: aperto, con il primo dei tre punti chiuso. La modalità che produce una m
 
 Perimetro: strumento nuovo `tools/obj-bbox.py`, che misura il parallelepipedo contenente di una mesh OBJ e lo confronta con una dimensione nota; prova su quattro casi costruiti, compresi due che devono fallire; e correzione della forma della prova sul dispositivo dopo un limite trovato scrivendolo. Nessun comando eseguito sulla macchina Ubuntu.
 
-Legame con il progetto: serve PA-020 e la fase 2. La verifica di scala è il presidio che la pagina della fase 2 prescrive contro la deriva, ed è anche la tabella F di `docs/35-rilievo-geometrico.md`; finora era una prescrizione senza attuazione, perché confrontare quattro diagonali a occhio su un modello non è una misura.
+Legame con il progetto: serve PA-020 e la fase 2. La verifica di scala è il presidio che la pagina della fase 2 prescrive contro la deriva, ed è anche la tabella F di `docs/30-stanza/35-rilievo-geometrico.md`; finora era una prescrizione senza attuazione, perché confrontare quattro diagonali a occhio su un modello non è una misura.
 
 *Il problema che risolve, e perché non è il problema che sembra.* La premessa della via scelta è che la scala della scansione esca metrica. Verificarlo sembrava richiedere un metro a nastro, che l'utente non aveva in ufficio, oppure lo strumento di misura dell'applicazione, che potrebbe non esistere e la cui precisione non è dichiarata da nessuno. Nessuna delle due serve: basta scansionare un oggetto le cui dimensioni siano note per norma e non per misura, cioè un foglio A4, che per la ISO 216 misura 297 per 210 millimetri. Il riferimento non si misura, si sa, ed è disponibile in qualunque ufficio.
 
@@ -3421,7 +3421,7 @@ Legame con il progetto: serve PA-020 e la fase 2. Il fallimento non blocca la vi
 
 Ne segue anche una conseguenza operativa che il protocollo non conteneva: la modalità per la stanza e `Area`, non quella raccomandata dall'applicazione. La raccomandazione dell'applicazione riguarda l'oggetto tipico dei suoi utenti e non l'ambiente, e seguirla per la stanza sarebbe seguire un consiglio dato per un altro caso.
 
-*Il fallimento, e perché era prevedibile leggendo la nostra documentazione.* L'elaborazione in `Detail`, cioè fotogrammetrica, si è fermata con un errore riferito dall'utente, dopo essere arrivata al tre per cento del passo dichiarato come `MATCHING FEATURES`, cioè la ricerca di punti corrispondenti fra le immagini. Il soggetto era un foglio bianco e una scatolina di cartone chiaro, cioè due superfici quasi prive di trama: la fotogrammetria ricostruisce la geometria riconoscendo gli stessi punti in immagini diverse, quindi su superfici senza trama non ha nulla da riconoscere e si ferma esattamente al passo che porta quel nome. È il difetto strutturale del metodo che `docs/30-modellazione-e-simulazione.md` descrive per le pareti tinteggiate, incontrato su scala ridotta e sullo stesso principio.
+*Il fallimento, e perché era prevedibile leggendo la nostra documentazione.* L'elaborazione in `Detail`, cioè fotogrammetrica, si è fermata con un errore riferito dall'utente, dopo essere arrivata al tre per cento del passo dichiarato come `MATCHING FEATURES`, cioè la ricerca di punti corrispondenti fra le immagini. Il soggetto era un foglio bianco e una scatolina di cartone chiaro, cioè due superfici quasi prive di trama: la fotogrammetria ricostruisce la geometria riconoscendo gli stessi punti in immagini diverse, quindi su superfici senza trama non ha nulla da riconoscere e si ferma esattamente al passo che porta quel nome. È il difetto strutturale del metodo che `docs/30-stanza/30-modellazione-e-simulazione.md` descrive per le pareti tinteggiate, incontrato su scala ridotta e sullo stesso principio.
 
 La correzione è duplice e nessuna delle due parti è una rinuncia. Per il riferimento di scala si usa un foglio stampato invece di uno bianco, cioè una pagina di testo qualunque: resta esattamente 297 millimetri per la ISO 216, quindi il riferimento non perde nulla, e diventa una superficie ricchissima di punti riconoscibili. Per la stanza si usa `Area`, che non dipende dal riconoscimento della trama.
 
@@ -3441,7 +3441,7 @@ Legame con il progetto: riguarda PA-020 e la fase 2. Non sposta alcuna fase e no
 
 *Che cosa si sa e che cosa no, e la distinzione va tenuta.* Si sa che l'applicazione si installa, che `Classic` e `Mesh` esistono, che le modalità di elaborazione sono due e quale serve a un ambiente, e che un tentativo è fallito al passo di ricerca dei punti corrispondenti su un soggetto privo di trama, il che era prevedibile e aveva un rimedio identificato, cioè il foglio stampato. Non si sa se quel rimedio avrebbe funzionato, perché non è stato provato, e non si conosce il testo esatto di alcun errore. Ne segue che questa voce non afferma che Scaniverse non funzioni su questo dispositivo: afferma che non ha funzionato nei tentativi fatti, e che l'utente ha deciso di non proseguire. La distinzione non è formale, perché scrivere che l'applicazione non funziona scoraggerebbe un riesame futuro sulla base di una prova che non è stata fatta, che è esattamente ciò che la regola sulle fonti non recuperabili vieta a proposito delle etichette di indisponibilità.
 
-*Perché PA-020 non resta bloccata, ed è il punto che rende la rinuncia sostenibile.* La scansione non era un requisito del rilievo ma un accorciamento: serviva a catturare a poco prezzo la disposizione degli arredi, che è la parte che a mano costa tempo, mentre le quote che decidono il comportamento modale, cioè il guscio e la pendenza del soffitto, dovevano comunque venire dal metro laser. La pagina della fase 2 elenca quattro vie e la quarta è il rilievo manuale; il protocollo di `docs/35-rilievo-geometrico.md` la copre già senza modifiche, perché le sue tabelle sono indipendenti dallo strumento con cui si riempiono. Ciò che si perde è misurabile in ore e non in giorni: gli arredi vanno misurati uno per uno invece di essere ricalcati da una sagoma.
+*Perché PA-020 non resta bloccata, ed è il punto che rende la rinuncia sostenibile.* La scansione non era un requisito del rilievo ma un accorciamento: serviva a catturare a poco prezzo la disposizione degli arredi, che è la parte che a mano costa tempo, mentre le quote che decidono il comportamento modale, cioè il guscio e la pendenza del soffitto, dovevano comunque venire dal metro laser. La pagina della fase 2 elenca quattro vie e la quarta è il rilievo manuale; il protocollo di `docs/30-stanza/35-rilievo-geometrico.md` la copre già senza modifiche, perché le sue tabelle sono indipendenti dallo strumento con cui si riempiono. Ciò che si perde è misurabile in ore e non in giorni: gli arredi vanno misurati uno per uno invece di essere ricalcati da una sagoma.
 
 Ne segue che PA-020 non aspetta più una verifica ma un acquisto, cioè il metro laser, e cambia quindi natura diventando simile a PA-012. Le tabelle da B a E restano riempibili anche prima, con un metro a nastro, perché riguardano aperture, materiali, arredi e punto di ascolto, che si misurano da vicino; la sola tabella A richiede il laser, perché le altezze del soffitto spiovente sono fuori portata.
 
@@ -3689,7 +3689,7 @@ Esito: fatto. PA-002 è compiuta.
 
 Data: 2026-10-01
 
-Perimetro: gli undici documenti vivi che `tools/lint-prosa.py` segnalava per prevalenza di elenchi a tre, cioè `docs/30-modellazione-e-simulazione.md`, `docs/60-simulazione-finale-akabak.md`, quattro pagine di `docs/10-ambiente/`, `docs/90-riferimenti/licenze-e-registrazioni.md` e le schede `STACK.md`, `current-work.md` e `roadmap.md`. Nessun file di prosa modificato.
+Perimetro: gli undici documenti vivi che `tools/lint-prosa.py` segnalava per prevalenza di elenchi a tre, cioè `docs/30-stanza/30-modellazione-e-simulazione.md`, `docs/50-progettazione/60-simulazione-finale-akabak.md`, quattro pagine di `docs/10-ambiente/`, `docs/90-riferimenti/licenze-e-registrazioni.md` e le schede `STACK.md`, `current-work.md` e `roadmap.md`. Nessun file di prosa modificato.
 
 Legame con il progetto: nessuna fase del workflow, e lo dichiaro. Serve la documentazione tecnico-didattica, cioè il secondo esito del progetto.
 
@@ -3823,7 +3823,7 @@ Esito: fatto.
 
 Data: 2026-10-01
 
-Perimetro: `docs/52-crossover-passivo-o-attivo.md`, nuova, con il collegamento da `docs/README.md`; ricerca in rete e nella cache locale del materiale di studio.
+Perimetro: `docs/50-progettazione/52-crossover-passivo-o-attivo.md`, nuova, con il collegamento da `docs/README.md`; ricerca in rete e nella cache locale del materiale di studio.
 
 Legame con il progetto: serve la fase 4a del workflow, cioè la progettazione acustica, e la lista degli acquisti finali di ADR-027, che cambia con la scelta.
 
@@ -3861,7 +3861,7 @@ Esito: fatto per lo scheletro e per il capitolo sul crossover; gli altri capitol
 
 Data: 2026-10-02
 
-Perimetro: ADR-033, PA-024, `docs/52-crossover-passivo-o-attivo.md`, il capitolo sul crossover del report, le voci 17, 18 e 19 della roadmap; un elenco in sola lettura di due cartelle di `J:` non ancora aperte.
+Perimetro: ADR-033, PA-024, `docs/50-progettazione/52-crossover-passivo-o-attivo.md`, il capitolo sul crossover del report, le voci 17, 18 e 19 della roadmap; un elenco in sola lettura di due cartelle di `J:` non ancora aperte.
 
 Legame con il progetto: serve la fase 4a del workflow, cioè la progettazione acustica, che ora produrrà coefficienti di filtri digitali, e la lista degli acquisti finali di ADR-027.
 
@@ -5104,7 +5104,7 @@ Esito: fatto.
 Data: 2026-10-06
 
 Perimetro:
-- `docs/54-amplificazione-e-dsp.md`, nuova;
+- `docs/60-dsp/54-amplificazione-e-dsp.md`, nuova;
 - `docs/README.md` e PA-024 in `docs/PENDING-ACTIONS.md`.
 
 Legame con il progetto: serve la fase 4 della progettazione del monitor e ADR-033, ed è il primo passo sul nucleo dopo il richiamo di ADR-043. Ne dipendono la scelta dell'elettronica dei cabinet, la voce degli acquisti finali di ADR-027 e il capitolo del report sulla realizzazione digitale del crossover.
@@ -5124,7 +5124,7 @@ Esito: fatto per la ricerca. La scelta dell'interfaccia e dell'elettronica spett
 Data: 2026-10-06
 
 Perimetro:
-- la sezione nuova di `docs/54-amplificazione-e-dsp.md` sull'interfaccia USB;
+- la sezione nuova di `docs/60-dsp/54-amplificazione-e-dsp.md` sull'interfaccia USB;
 - PA-012 e PA-024 in `docs/PENDING-ACTIONS.md`.
 
 Legame con il progetto: serve PA-024 e PA-012 insieme, cioè la catena dei monitor attivi di ADR-033 e ADR-045 e la catena di misura della fase 8. Ne dipendono la scelta dell'interfaccia e la verifica del rumore al tweeter.
@@ -5163,7 +5163,7 @@ Data: 2026-10-06
 
 Perimetro:
 - ADR-047;
-- la sezione nuova "Il piano operativo della 4a" in `docs/50-progettazione-monitor.md`.
+- la sezione nuova "Il piano operativo della 4a" in `docs/50-progettazione/50-progettazione-monitor.md`.
 
 Legame con il progetto: serve la fase 4a, cioè il nucleo del progetto, ed è il primo passo di progettazione dopo ADR-043. Ne dipendono la scelta degli altoparlanti, la potenza degli amplificatori e i capitoli della tesi sulla cassa e sul crossover.
 
@@ -5319,7 +5319,7 @@ Aggiornamento dello stesso giro: l'utente chiede di rivedere tutto prima dell'ap
 
 Data: 2026-11-17. Serve alle fasi 4a e 4b e alla verifica dell'ambiente comune; simulazione, modello costruttivo e acquisti dipendono dal congelamento dei requisiti. L'utente dichiara ST-120 acquistato e montato, delega una proposta per home recording e chiede anche ascolto consumer sugli stessi monitor.
 
-La ripresa misura albero pulito, `main`, un worktree e HEAD `0fc4e99`; l'impronta e quattro schede conservano riferimenti a un'altra storia. Wrapper allineati; rapporto sicurezza assente, quindi non verificato. Non si deduce da un albero pulito che tutte le decisioni delle conversazioni siano state scritte. La proposta in `docs/55-proposta-sistema-home-recording.md` distingue requisiti proposti, prezzi letti e stime. Il vincolo degli otto ingressi è verificato nella catena del gemello: UMC1820 candidata per l'insieme invece di assumere sufficienti i quattro ingressi di ADR-046. Nessuna scelta d'acquisto sostituita automaticamente.
+La ripresa misura albero pulito, `main`, un worktree e HEAD `0fc4e99`; l'impronta e quattro schede conservano riferimenti a un'altra storia. Wrapper allineati; rapporto sicurezza assente, quindi non verificato. Non si deduce da un albero pulito che tutte le decisioni delle conversazioni siano state scritte. La proposta in `docs/home-recording/55-proposta-sistema-home-recording.md` distingue requisiti proposti, prezzi letti e stime. Il vincolo degli otto ingressi è verificato nella catena del gemello: UMC1820 candidata per l'insieme invece di assumere sufficienti i quattro ingressi di ADR-046. Nessuna scelta d'acquisto sostituita automaticamente.
 
 L'accesso SSH sull'alias aggiornato è riuscito. Hardware, CPU, stato dei servizi, audio e pacchetti sono stati letti; la sequenza ripetibile e i tre casi di troubleshooting sono nel blocco ambiente condiviso, pagina `verifica-prima-del-trasferimento.md`. Il servizio CPU fallisce cercando un display; il pacchetto correttivo è candidato e la simulazione APT aggiorna soltanto quel pacchetto. Il sistema audio è attivo ma a quantum forzato 1024; questo non prova bassa latenza né stabilità sotto carico. Gli errori di quoting del primo filtro hardware e la lettura bloccante di pw-metadata sono dichiarati nella pagina, insieme alla cattura privata parziale. Non sono state modificate configurazioni della macchina.
 
@@ -5349,7 +5349,7 @@ Letti manuale ufficiale Philips 24E1N1100A e pagina Dell P2425H per gli esempi d
 
 ## MS-236 - Supporto al progetto e falegname già individuati
 
-Data: 2026-11-18. Serve alle fasi 4b e 7: confronto del cabinet e costruzione dopo il completamento teorico. L'utente dichiara di disporre di un contatto che lo aiuterà con il progetto dei due vie e con un falegname. Registrata la disponibilità in `docs/70-realizzazione-e-verifica.md` e aperta PA-037 per il confronto esecutivo, senza trattare il reperimento del supporto come un lavoro ancora da fare.
+Data: 2026-11-18. Serve alle fasi 4b e 7: confronto del cabinet e costruzione dopo il completamento teorico. L'utente dichiara di disporre di un contatto che lo aiuterà con il progetto dei due vie e con un falegname. Registrata la disponibilità in `docs/70-realizzazione/70-realizzazione-e-verifica.md` e aperta PA-037 per il confronto esecutivo, senza trattare il reperimento del supporto come un lavoro ancora da fare.
 
 La fotografia espressamente indicata è stata letta; i dati identificanti e la copia della prova sono conservati solo sotto `_notes/`, ignorata da git. Nei file pubblici resta il ruolo tecnico e la dichiarazione dell'utente. Nessuna comunicazione esterna e nessun incarico attribuito dall'agente. Il pacchetto da preparare comprende modello e tavole, tagli, fresature, materiali, tolleranze, assemblaggio e collegamenti verificati. Lo schermo non è urgente, per istruzione dell'utente: prosegue la preparazione della macchina Ubuntu. **Template:** nessuna.
 
@@ -5357,7 +5357,7 @@ La fotografia espressamente indicata è stata letta; i dati identificanti e la c
 
 Data: 2026-11-18. Serve alle fasi 4a e 8 e alla preparazione della macchina. L'utente chiede di proseguire il lavoro indipendente dallo schermo. Il collaudo su file anticipa la verifica del motore e del routing, non i risultati dei driver ancora da scegliere.
 
-Creati `tools/collauda-camilladsp.py`, `config/camilladsp/offline-lr4.json` e la procedura `docs/56-collaudo-dsp-offline.md`. Scaricati e verificati i binari ufficiali 4.1.3; inizialmente la prova falliva per configurazione assente. La prima esecuzione completa ha riscontrato il parametro negativo CLI rifiutato: passato come --gain=-6, il collaudo riesce. Il primo tentativo nel sandbox non aveva aperto il motore perché la scrittura del PCM era stata negata; la ripetizione autorizzata è stata osservata. Questi fallimenti e i loro rimedi non sono omessi dalla procedura.
+Creati `tools/collauda-camilladsp.py`, `config/camilladsp/offline-lr4.json` e la procedura `docs/60-dsp/56-collaudo-dsp-offline.md`. Scaricati e verificati i binari ufficiali 4.1.3; inizialmente la prova falliva per configurazione assente. La prima esecuzione completa ha riscontrato il parametro negativo CLI rifiutato: passato come --gain=-6, il collaudo riesce. Il primo tentativo nel sandbox non aveva aperto il motore perché la scrittura del PCM era stata negata; la ripetizione autorizzata è stata osservata. Questi fallimenti e i loro rimedi non sono omessi dalla procedura.
 
 La configurazione usa soltanto ingresso RawFile stereo e uscita File a quattro canali. L'ordine è L basso, L alto, R basso, R alto. Misurati incrocio LR4 elettrico a -6,0206 dB su ciascuna via a 2000 Hz, attenuazione delle bande ai toni 100 e 8000 Hz, somma elettrica ai tre punti, volume a -6 dB e mute con picco zero su 86400 frame. Inversione dei lati e sostituzione del passa alto con passa basso fanno fallire la prova sul segnale. Il test non si limita ad accettare la sintassi della configurazione.
 
@@ -5427,7 +5427,7 @@ Data: 2026-11-19. Serve a tutte le fasi ancora eseguibili dalla postazione. L'ut
 
 ## MS-246 - Variante PipeWire del motore e contratto del client
 
-Data: 2026-11-19. Serve alle fasi 4a e 8 e alla preparazione della macchina. La variante ALSA del collaudo su file non offre il backend nativo richiesto: consultati README, backend PipeWire e protocollo WebSocket ufficiali della versione 4.1.3. La libreria websockets 15.0.1 è già installata e non viene aggiunta una dipendenza. Specifica e piano in `docs/57-dsp-persistente.md` e `docs/58-piano-dsp-persistente.md`.
+Data: 2026-11-19. Serve alle fasi 4a e 8 e alla preparazione della macchina. La variante ALSA del collaudo su file non offre il backend nativo richiesto: consultati README, backend PipeWire e protocollo WebSocket ufficiali della versione 4.1.3. La libreria websockets 15.0.1 è già installata e non viene aggiunta una dipendenza. Specifica e piano in `docs/60-dsp/57-dsp-persistente.md` e `docs/58-piano-dsp-persistente.md`.
 
 Scritte prima cinque prove in `tools/test_monitor_dsp.py`, fallite per modulo assente, quindi implementato `tools/monitor_dsp.py`: mute prima della configurazione, -60 dB, rifiuto di ALSA, autoconnect e canali diversi, errore API propagato. Cinque prove verdi. Sostituire in memoria il validatore con una funzione vuota fa fallire esattamente i tre contratti di isolamento; ripristino della funzione verificato. Il profilo JSON ha due ingressi e quattro uscite, nodi dedicati, nessun autoconnect.
 
@@ -5527,7 +5527,7 @@ Ripetizione mirata: md-unwrap, lint-memoria e privacy terminano 0; 22 pagine del
 
 Data: 2026-11-19. Serve alla fase 4b e delimita il volume disponibile prima dei driver della 4a. Catalogo dei pacchetti interrogato con due formulazioni, senza una capacità specifica pertinente. Rilevate dodici applicazioni Craft; letto il catalogo reale CADCraft 0.20.1: solid è 2D, manca un percorso di solidi STEP. Scelta FreeCAD per il 3D e CADCraft per i profili. Una stampa iniziale del catalogo in Python fallisce per codifica della freccia Unicode nel terminale Windows; corretta la stampa JSON con escape, senza conseguenze sugli artefatti.
 
-Specifica in docs/59-studio-ingombri-cabinet.md e piano in docs/piani/2026-11-19-cabinet-parametrici.md. Configurazione in config/cabinet/studio-st120.json: quote nominali già verificate, margini ipotizzati e tre alternative. Cinque prove scritte prima del modulo falliscono per assenza, poi passano: assi e riferimento 30°, dominio, volume dei sei pannelli, margine di profondità e centri baffle trasformati. tools/studia_ingombri.py verifica anche le quote contro la base dati del tavolo e genera JSON, CSV e tabella in una cartella nuova.
+Specifica in docs/50-progettazione/59-studio-ingombri-cabinet.md e piano in docs/piani/2026-11-19-cabinet-parametrici.md. Configurazione in config/cabinet/studio-st120.json: quote nominali già verificate, margini ipotizzati e tre alternative. Cinque prove scritte prima del modulo falliscono per assenza, poi passano: assi e riferimento 30°, dominio, volume dei sei pannelli, margine di profondità e centri baffle trasformati. tools/studia_ingombri.py verifica anche le quote contro la base dati del tavolo e genera JSON, CSV e tabella in una cartella nuova.
 
 Risultati: A24 220×190×430 mm, 30°, base 285,53×274,54 mm e 11,164 L lordi; B27 190×180×430 mm, 30°, base 254,54×250,88 mm e 8,737 L; C24 240×200×440 mm, 20°, base 293,93×270,02 mm e 13,516 L. Schermo massimo teorico rispettivamente 568,95, 630,91 e 552,14 mm con i margini dichiarati. Il riferimento precedente ha profondità ruotata 374,81 mm e non rientra. Appoggio sulle rientranze, altezza orecchie e prestazione acustica non sono verificati. **Template:** nessuna.
 
@@ -5677,7 +5677,7 @@ Controlli negativi: polarità invertita annulla la somma ideale all'incrocio; ri
 
 ## MS-281 - Manuale CamillaDSP, confronto e mappa della documentazione
 
-Data: 2026-11-20. Serve alle fasi 4a/4b e all'uso dell'ambiente condiviso. Nuovi docs/61-camilladsp-manuale-tecnico.md e docs/62-confronto-crossover-e-verifica-matematica.md: percorsi, quattro comandi realmente implementati, servizio distinto dalla pipeline, avvio silenziato, backend e limiti del banco; confronto PC/Pi/analogico, derivazioni LR4/Q/tolleranze/fase, doppio uso sotto ipotesi LTI, headroom e scenari energetici esplicitamente ipotetici. PC corrente scelto per proseguire, Pi non escluso definitivamente; analogico valido ma diverso dalla realizzazione adottata. Nessuna GUI, selezione finale dei profili o mappa hardware implementata dalla scrittura dei documenti.
+Data: 2026-11-20. Serve alle fasi 4a/4b e all'uso dell'ambiente condiviso. Nuovi docs/60-dsp/61-camilladsp-manuale-tecnico.md e docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md: percorsi, quattro comandi realmente implementati, servizio distinto dalla pipeline, avvio silenziato, backend e limiti del banco; confronto PC/Pi/analogico, derivazioni LR4/Q/tolleranze/fase, doppio uso sotto ipotesi LTI, headroom e scenari energetici esplicitamente ipotetici. PC corrente scelto per proseguire, Pi non escluso definitivamente; analogico valido ma diverso dalla realizzazione adottata. Nessuna GUI, selezione finale dei profili o mappa hardware implementata dalla scrittura dei documenti.
 
 Creato il quinto approfondimento didattico e aggiornato il master. Nuovo docs/INDICE-RAGIONATO.md censisce tutte le 69 pagine Markdown in docs/ alla data, memoria, cinque approfondimenti, vault, fonti private, kit CAD e derivati. Aggiunti rimandi da docs/README.md e mappa recente della tracciabilità. Gli archivi personali restano privati; TIMELINE.html è identificata come esportazione storica. WordCraft 0.18.1 locale esporta la mappa in build/studio-crossover-20261120-v2/mappa-documentazione.pdf con config/documenti/intrawelt-tecnico.json; primo tentativo fallito per permessi della cartella temporanea, ripetizione autorizzata riuscita. Il PDF è un derivato datato; lo stato canonico e i collegamenti di navigazione restano nel repository. **Template:** nessuna.
 
@@ -5849,7 +5849,7 @@ tools/verifica_documenti.py verifica i tre PDF e gli input del manifesto, oltre 
 
 2026-11-23, consolidamento e rilettura del lavoro del 20 novembre. Fase: trasversale, pubblicazione documentale e conservazione delle prove. Dipendono da questo passo una ripresa leggibile e la possibilità di ricostruire risultati e correzioni senza copie sparse. L'utente conferma di proseguire; HEAD ancora 0fc4e99 su main e un solo worktree, nessun commit intervenuto. Letta la propria cassetta di sessione, vuota; nessun messaggio inviato ad altri progetti. Il cambio di data non rinnova i prezzi del 20 novembre né certifica nuove prove hardware.
 
-Le tre consegne sono docs/pdf/recap-progetto.pdf, crossover-pc-pi-analogico.pdf e sistema-autonomo-driver-e-collaudo.pdf, rispettivamente sei, sei e otto pagine, complessivamente 396990 byte. Manifesto docs/pdf/manifest.json con SHA-256 dei PDF e degli input effettivi: Markdown, TeX, stile/preambolo, convertitore, dati/rapporti e grafici PDF vettoriali incorporati. La prova di provenienza include i grafici realmente compilati, oltre agli SVG di origine. PdfCraft 0.21.1 non segnala riparazioni o warning; termini tecnici e risultati numerici ritrovati nel testo. Ispezionate le pagine correnti 1/6 del recap, 2 del confronto e 7 del sistema, con formule e tabella leggibili; ogni PNG eliminata subito dopo. Il recap non conserva link navigabili, dichiarato copia di lettura. Primo elenco di termini cercava erroneamente 239 nel recap, dato assente anche dal sorgente: corretto il criterio ai contenuti effettivi, senza alterare il PDF per far passare il controllo.
+Le tre consegne sono docs/latex/pdf/recap-progetto.pdf, crossover-pc-pi-analogico.pdf e sistema-autonomo-driver-e-collaudo.pdf, rispettivamente sei, sei e otto pagine, complessivamente 396990 byte. Manifesto docs/latex/pdf/manifest.json con SHA-256 dei PDF e degli input effettivi: Markdown, TeX, stile/preambolo, convertitore, dati/rapporti e grafici PDF vettoriali incorporati. La prova di provenienza include i grafici realmente compilati, oltre agli SVG di origine. PdfCraft 0.21.1 non segnala riparazioni o warning; termini tecnici e risultati numerici ritrovati nel testo. Ispezionate le pagine correnti 1/6 del recap, 2 del confronto e 7 del sistema, con formule e tabella leggibili; ogni PNG eliminata subito dopo. Il recap non conserva link navigabili, dichiarato copia di lettura. Primo elenco di termini cercava erroneamente 239 nel recap, dato assente anche dal sorgente: corretto il criterio ai contenuti effettivi, senza alterare il PDF per far passare il controllo.
 
 tools/verifica_documenti.py ha prima rilevato tre PDF intermedi e build/basso-z5akhfcf; dopo la pulizia restituisce tre PDF e zero errori. Lo strumento di pulizia controlla la freschezza del manifesto prima di rimuovere le copie PDF, oltre al contenimento assoluto e all'assenza di collegamenti. Eseguito powershell -NoProfile -ExecutionPolicy Bypass -File tools/Pulisci-Artefatti.ps1 -Applica -ArchiviaSessioni fuori sandbox dopo accesso negato al temporaneo: 252 ulteriori derivati rimossi e 992 file storici compressi e verificati. Nel completamento trovati dodici file non inclusi dalla prima selezione per i suffissi .prima o la collocazione: aggiunti allo stesso ZIP, tutti i 1004 membri riletti per nome, dimensione e SHA-256 prima delle ultime rimozioni. L'hash precedente del contenitore è conservato nella ricevuta; nessun contenuto storico sovrascritto o perso.
 
@@ -5863,7 +5863,7 @@ La routine -Applica senza lavoro ora non scrive nemmeno una nuova ricevuta. Due 
 
 L'ultima ispezione di build ha trovato sei vecchi rapporti QA rimasti dopo le immagini: tre nel recap, tre nella relazione/preview. Aggiunti insieme al rapporto della prima chiusura fallita allo stesso ZIP storico, con controllo preventivo dell'hash del contenitore e rilettura integrale di tutti i 1011 membri per nome, dimensione e SHA-256 prima di rimuovere i sei espansi. Le cartelle recap-progetto-20261120 e preview-consegna-v5, ormai vuote, sono state rimosse. La copia storica del gate fallito è nel ZIP con il percorso originale _notes/chiudi-autonomia-20261120.txt; il file attivo conserverà l'ultima corsa. Dato finale: ZIP 16568199 byte, SHA-256 bfb76c461a95cf44ce8bf509581e0963634a2aaf07e7ef616b7ba0860f9e5ab6. Espansi rimossi 223076568 byte, derivati eliminati 247522428 byte: recupero netto di questo giro 454030797 byte, 432,998 MiB. La copia del gate fallito conservata anche nel log attivo non è conteggiata come espanso rimosso.
 
-Le autorità di consegna sono univoche: STATO-PROGETTO ingresso del proprietario; 63 progetto tecnico, 61 manuale DSP; PENDING-ACTIONS residui e sospensioni; ADR motivazioni; OPS cronaca e comandi; master didattico apprendimento; fonti-progetto e registro bibliografico provenienza; catalogo inventario dei percorsi. I tre PDF sono in docs/pdf con il manifesto degli input effettivi. Precisazione della dicitura di MS-304: per catalogo iniziale si intendeva la proposta iniziale 55, ora marcata storica; il catalogo generato corrente resta attivo. Pendenze vere del nuovo sviluppo: integrazione API del nucleo, adapter ALSA/clock e interfaccia quotidiana, CAD esecutivo e confronto dei limiti, scelta finale e preventivi; verifiche fisiche sospese per ADR-055. Nessuna conclusione teorica viene promossa a misura fisica.
+Le autorità di consegna sono univoche: STATO-PROGETTO ingresso del proprietario; 63 progetto tecnico, 61 manuale DSP; PENDING-ACTIONS residui e sospensioni; ADR motivazioni; OPS cronaca e comandi; master didattico apprendimento; fonti-progetto e registro bibliografico provenienza; catalogo inventario dei percorsi. I tre PDF sono in docs/latex/pdf con il manifesto degli input effettivi. Precisazione della dicitura di MS-304: per catalogo iniziale si intendeva la proposta iniziale 55, ora marcata storica; il catalogo generato corrente resta attivo. Pendenze vere del nuovo sviluppo: integrazione API del nucleo, adapter ALSA/clock e interfaccia quotidiana, CAD esecutivo e confronto dei limiti, scelta finale e preventivi; verifiche fisiche sospese per ADR-055. Nessuna conclusione teorica viene promossa a misura fisica.
 
 Riletti e aggiornati snapshot, contesto, work-log, ripresa e mappa artefatti nel medesimo giro. La ripetizione completa del controllo avviene dopo queste ultime scritture: il suo codice effettivo e ogni voce sono nel rapporto attivo, non dedotti dal precedente verde dei diciannove comandi. Roadmap da rileggere dal generatore prima della consegna; messaggio manuale entro 72 caratteri pronto in COMMIT-MSG.txt. Nessun add/commit/push/deploy, operazione SSH/J o registrazione anticipata dell'impronta. Le fonti e i prezzi mantengono le date di acquisizione, la sicurezza senza rapporto non è certificata dal controllo documentale.
 
@@ -6091,7 +6091,7 @@ Il controllo degli spazi ha trovato un contesto della mappa fonti troncato subit
 
 Perimetro fasi 5-7. Il calcolo usa quote pubbliche già registrate e dipendenze firmate. Serve a scegliere la piastra dopo il riscontro della luce reale.
 
-MS-326 pubblicata in 175ed91. MS-327 confronta quattro discese sullo ST-120 documentato, con A24 a 30°. Fonte operativa docs/69a-discesa-cavi-st120.md e dati firmati in data/discesa-st120-a24.json. Il modello usa BITNER LP0285, guaina Ø9,1 mm, quattro conduttori da 1,5 mm² e raggio minimo di cinque diametri. Assunto all'intradosso, equivale a 50,05 mm sull'asse. Spina Neutrik W-S, somma cautelativa di flangia e lunghezza libera, tratto rettilineo di 5 mm. Asse della discesa a 144,6 mm dalla piastra. Neutrik NL4FRX risulta fuori produzione nella pagina del produttore.
+MS-326 pubblicata in 175ed91. MS-327 confronta quattro discese sullo ST-120 documentato, con A24 a 30°. Fonte operativa docs/70-realizzazione/69a-discesa-cavi-st120.md e dati firmati in data/discesa-st120-a24.json. Il modello usa BITNER LP0285, guaina Ø9,1 mm, quattro conduttori da 1,5 mm² e raggio minimo di cinque diametri. Assunto all'intradosso, equivale a 50,05 mm sull'asse. Spina Neutrik W-S, somma cautelativa di flangia e lunghezza libera, tratto rettilineo di 5 mm. Asse della discesa a 144,6 mm dalla piastra. Neutrik NL4FRX risulta fuori produzione nella pagina del produttore.
 
 Verificati corpo fermo, discesa oltre bordo e riserva di sgancio di 15 mm assiali. Distinguere l'ingombro modellato dalle misure effettive della mano, del cavo e della parete. Soglie di servizio bordo-parete: centrale 79,911 mm, centrale arretrata 53,930 mm, compatta 32,930 mm. Spostare soltanto la presa porta il cavo 16,4 mm fuori fascia laterale. La compatta usa arretramento 30 mm e posizioni speculari, spazio schermo 540,949 mm. Vano e accesso restano da progettare se necessario. Centrale preferita se la luce reale lo consente. Nessuna scelta esecutiva o acquisto autorizzati.
 
@@ -6188,6 +6188,14 @@ La chiusura dell’utente si è fermata su md-unwrap.py. La riga aggiunta al fil
 Il controllo di ripristino accettava una copia del fascicolo A24 senza distinta o STEP destro quando anche il manifesto ometteva la voce. Lo stesso accadeva con la mappa PC del kit di ascolto. Il generatore del kit includeva inoltre una configurazione locale di prova adiacente agli esempi. Le regressioni hanno riprodotto questi casi. Il manifesto A24 viene confrontato con i 31 percorsi richiesti. Il kit v2 usa una sola lista di 29 file sia per generare sia per verificare la copia.
 
 Verifica: sei test sul kit di ascolto, cinque sul fascicolo e 45 sul controllo audio. I due ZIP sono stati ricostruiti. La verifica del kit estratto ha controllato 29 impronte e quella del fascicolo 31. Le procedure aggiornate si aprono dall’indice di docs. Il lavoro riguarda il rilascio riproducibile di CAD e controllo audio, a supporto della preparazione del prototipo e del recupero software.
+
+## MS-338 - 2026-12-01 - Riordino delle cartelle, delle relazioni e del vault
+
+Base a39320c. Fase: manutenzione delle fonti di progetto e accesso ai risultati. Spostati 26 capitoli nelle cartelle di stanza, progettazione, DSP, home recording, relazioni e realizzazione. Sette file restano in testa a docs. Sorgenti e quattro PDF pubblicati sono raccolti sotto docs/latex. Riferimenti e comandi di consegna usano i nuovi percorsi secondo ADR-063.
+
+Verifica: 324 destinazioni Markdown del commit precedente ritrovate dopo lo spostamento. Ricompilati i quattro report con il flusso Craft e LaTeX esistente, ispezionate otto pagine e verificate le 29 destinazioni locali dei PDF. Il manifest mantiene impronte e pagine ispezionate. Tolte le otto anteprime e cinque cartelle vuote di prova. Il censimento dei derivati ha riportato zero candidati residui.
+
+Verificati gli ZIP prodotti con il layout precedente e rigenerate le consegne A24, ascolto e cabinet nominale. Il vault apre anche la documentazione di home recording tramite una giunzione. Il controllo del blocco condiviso passa su 26 file in entrambi i repository dopo la propagazione dei tre documenti con percorsi aggiornati.
 
 ## Che cosa resta da fare, e da che cosa dipende
 

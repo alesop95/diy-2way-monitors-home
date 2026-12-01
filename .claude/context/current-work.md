@@ -11,6 +11,12 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Struttura documentale e sottoprogetto di registrazione, MS-338
+
+Base a39320c. L’indice tecnico apre i capitoli di stanza, progettazione, DSP e realizzazione dalle rispettive cartelle. L’impianto LaTeX contiene sorgenti tematici, PDF pubblicati, manifesto e relazione complessiva locale. I percorsi di pubblicazione sono aggiornati nei generatori. Il fascicolo A24 v2 e il kit di ascolto v3 conservano la verifica delle copie precedenti.
+
+Nel vault locale, home-recording apre la documentazione del repository adiacente. I 26 documenti Ubuntu coincidono dopo il riallineamento dei tre riferimenti cambiati. La mappa dei punti d’uso è rigenerata a partire dalle anagrafiche e dai capitoli ricollocati.
+
 ## Audit software e avvio autonomo, MS-337
 
 Il controllo su ac7f66e ha trovato il pannello ALSA già implementato e la sua unità di sistema per il Pi mancante dal kit. Il kit v2 include motore e pannello di sistema, con configurazione qualificata richiesta e ascolto abilitato soltanto a comando. Le copie precedenti restano verificabili. La verifica del fascicolo A24 richiede tutti i 31 file della revisione. Il kit v2 usa lo stesso elenco di 29 file per costruire la consegna e controllare il ripristino. Una configurazione privata accanto agli esempi resta fuori dal kit.

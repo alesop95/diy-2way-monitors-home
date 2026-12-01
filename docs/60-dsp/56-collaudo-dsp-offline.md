@@ -2,7 +2,7 @@
 
 ## Piano operativo del 2026-11-18
 
-Scopo: verificare sul vero motore CamillaDSP la trasformazione stereo in quattro vie prima dell'acquisto dell'interfaccia. Specifica di riferimento: architettura di ADR-033, ADR-045 e ADR-047, descritta in `docs/54-amplificazione-e-dsp.md`. È un collaudo sui campioni digitali, distinto dalla misura del diffusore, dalla latenza e dalla stabilità di Ubuntu. L'utente ha chiesto di proseguire il lavoro indipendente dallo schermo, che non è urgente.
+Scopo: verificare sul vero motore CamillaDSP la trasformazione stereo in quattro vie prima dell'acquisto dell'interfaccia. Specifica di riferimento: architettura di ADR-033, ADR-045 e ADR-047, descritta in `docs/60-dsp/54-amplificazione-e-dsp.md`. È un collaudo sui campioni digitali, distinto dalla misura del diffusore, dalla latenza e dalla stabilità di Ubuntu. L'utente ha chiesto di proseguire il lavoro indipendente dallo schermo, che non è urgente.
 
 L'esecuzione resta nella sessione principale. Il binario ufficiale portabile è conservato sotto `_notes/`, con versione e impronta verificate, e non viene installato nel sistema. La configurazione di laboratorio usa soltanto ingresso e uscita su file. I percorsi dei file sono relativi a una cartella di prova creata dallo strumento; non si apre una periferica audio. Commit e pubblicazione restano manuali.
 

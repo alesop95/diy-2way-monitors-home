@@ -1,6 +1,14 @@
 # Proposta del sistema completo per home recording
 
-Stato documentale aggiornato il 2026-11-20: questa è la proposta iniziale del 17 novembre, conservata per ricostruire requisiti e ragioni. Componenti, autonomia, simulazioni e budget correnti hanno una sola fonte: [capitolo 63](63-sistema-autonomo-driver-e-collaudo.md). Le verifiche fisiche sono sospese come stabilito nel [registro delle pendenze](PENDING-ACTIONS.md); le richieste storiche sotto non sono azioni immediate.
+Stato documentale aggiornato il 2026-11-20: questa è la proposta iniziale del 17 novembre, conservata per ricostruire requisiti e ragioni. Componenti, autonomia, simulazioni e budget correnti hanno una sola fonte: [capitolo 63](../latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md). Le verifiche fisiche sono sospese come stabilito nel [registro delle pendenze](../PENDING-ACTIONS.md); le richieste storiche sotto non sono azioni immediate.
+
+## Accesso al sottoprogetto
+
+Nella vista Obsidian del progetto apri `home-recording/README.md`. Il collegamento punta alla documentazione del repository adiacente `home-recording-training-mixing-setup`. Lì trovi [l’indice di registrazione e produzione](../../../home-recording-training-mixing-setup/docs/README.md) e le fonti della catena di ingresso. Nel progetto dei monitor trovi il [sistema Ubuntu condiviso](../10-ambiente/README.md), il [controllo di ascolto](../60-dsp/61-camilladsp-manuale-tecnico.md) e lo [stato del backup](../STATO-PROGETTO.md#macchina-e-backup-verifica-del-30-novembre-2026).
+
+`tools/sync-ambiente.py` aggiorna il blocco comune nel repository di registrazione. Il resto della catena di ingresso e della produzione ha la sua fonte nel sottoprogetto.
+
+## Proposta del 17 novembre
 
 Stato al 2026-11-17: proposta da approvare, non progetto esecutivo e non ordine di acquisto. Il tavolo Stagecaptain ST-120 è acquistato e montato, dichiarazione dell'utente. L'utente delega una proposta dei requisiti per home recording e chiede di valutare anche l'ascolto consumer con gli stessi monitor. Le misure reali della stanza e della posizione d'ascolto restano da consegnare. Prezzi e disponibilità sono fotografie delle pagine lette oggi e vanno ricontrollati al momento dell'ordine; gli importi stimati sono distinti dai prezzi osservati.
 
@@ -16,7 +24,7 @@ L'utente ha chiesto di rivedere l'insieme prima di approvare: entrambi i diffuso
 | Larghezza e posizione dello schermo sul ripiano | cm | Schermo da acquistare; confrontare schede ufficiali e layout, MS-235 |
 | Altezza delle orecchie da seduto nella posizione abituale | cm | Da misurare dall'utente |
 
-Il rilievo successivo colloca tavolo, schermo e seduta rispetto a pareti e soffitto secondo `docs/35-rilievo-geometrico.md`: servono distanze dalle pareti, orientamento, aperture e ostacoli. Solo allora si possono confrontare posizione dei centri acustici, orientamento verso le orecchie, distanze dalla parete e riflessioni del piano. Un CAD che entra nel ripiano non dimostra da solo una buona posizione acustica.
+Il rilievo successivo colloca tavolo, schermo e seduta rispetto a pareti e soffitto secondo `docs/30-stanza/35-rilievo-geometrico.md`: servono distanze dalle pareti, orientamento, aperture e ostacoli. Solo allora si possono confrontare posizione dei centri acustici, orientamento verso le orecchie, distanze dalla parete e riflessioni del piano. Un CAD che entra nel ripiano non dimostra da solo una buona posizione acustica.
 
 
 ### Quote pubbliche verificate e primo vincolo geometrico
@@ -61,7 +69,7 @@ La spesa per lo schermo va aggiunta al totale della catena audio già indicato; 
 
 ## La scelta che raccomando
 
-Aggiornamento 2026-11-20, ADR-051: l'utente richiede esplicitamente ascolto da CD o riproduttori con PC spento. Si sviluppano modalità PC e Raspberry Pi, riusando l'interfaccia fra i due host. Il [progetto aggiornato](63-sistema-autonomo-driver-e-collaudo.md) propone driver, finali, cassa chiusa nei volumi esplorati, profili dimostrativi e collaudo DAW, con budget ricalcolato. Prevale sulla precedente esclusione del processore autonomo dalla prima spesa e sull'inviluppo iniziale da 15 litri; le tabelle storiche sotto restano proposte datate, non ordini o risultati acustici.
+Aggiornamento 2026-11-20, ADR-051: l'utente richiede esplicitamente ascolto da CD o riproduttori con PC spento. Si sviluppano modalità PC e Raspberry Pi, riusando l'interfaccia fra i due host. Il [progetto aggiornato](../latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md) propone driver, finali, cassa chiusa nei volumi esplorati, profili dimostrativi e collaudo DAW, con budget ricalcolato. Prevale sulla precedente esclusione del processore autonomo dalla prima spesa e sull'inviluppo iniziale da 15 litri; le tabelle storiche sotto restano proposte datate, non ordini o risultati acustici.
 
 Il sistema serve anche `home-recording-training-mixing-setup`: i due repository hanno storia Git distinta, mentre il blocco `docs/10-ambiente/` nasce qui ed è propagato dal comando `python tools/sync-ambiente.py`. Questo legame è verificato nel sorgente dello strumento e nel `CLAUDE.md` del gemello. I requisiti dell'interfaccia si riconciliano fra i due usi prima dell'acquisto; la fonte degli otto ingressi è la valutazione nel gemello, non un requisito nuovo inventato qui. La ricognizione della macchina è pubblicata nel blocco condiviso come `verifica-prima-del-trasferimento.md`.
 
@@ -108,7 +116,7 @@ La rosa iniziale comprende il woofer [SB16PFCR25-8](https://sbacoustics.com/wp-c
 
 ## Programmi e consegna del 3D
 
-Avanzamento del 2026-11-18: lo schermo è un acquisto differito. Il collaudo CamillaDSP su file descritto in `docs/56-collaudo-dsp-offline.md` è riuscito anche sulla macchina Ubuntu; non è un servizio installato né un crossover acustico validato. FreeCAD 1.1.4 è stato individuato come AppImage ufficiale, senza installazione o prova sulla macchina. Il supporto al progetto e al falegname è già disponibile per dichiarazione dell'utente, PA-037.
+Avanzamento del 2026-11-18: lo schermo è un acquisto differito. Il collaudo CamillaDSP su file descritto in `docs/60-dsp/56-collaudo-dsp-offline.md` è riuscito anche sulla macchina Ubuntu; non è un servizio installato né un crossover acustico validato. FreeCAD 1.1.4 è stato individuato come AppImage ufficiale, senza installazione o prova sulla macchina. Il supporto al progetto e al falegname è già disponibile per dichiarazione dell'utente, PA-037.
 
 La verifica locale trova CADCraft 0.20.1 su Windows. L'aiuto offre DXF/DWG e il catalogo mostra operazioni su regioni, senza un percorso STEP di solidi parametrici identificato nella ricognizione: è candidato per tavole 2D, non è stato dimostrato sufficiente come sorgente del cabinet. Il percorso già previsto dal progetto resta FreeCAD per il solido e Blender per stanza, tavolo e viste d'insieme. Su Ubuntu la ricognizione trova Blender 5.0.1; FreeCAD e CamillaDSP non sono stati trovati dai controlli di pacchetto e PATH, che non escludono un'AppImage o un binario fuori PATH.
 

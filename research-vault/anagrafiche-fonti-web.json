@@ -861,7 +861,7 @@
       "usi_progettuali": "Ricerca preliminare scartata come supporto ai tre attributi; manuale spiega la distinzione.",
       "usi_dichiarati": [
         {
-          "file": "docs/61-camilladsp-manuale-tecnico.md",
+          "file": "docs/60-dsp/61-camilladsp-manuale-tecnico.md",
           "riga": 163,
           "sezione": "SRC-KERNEL-USB-ABI-7"
         }

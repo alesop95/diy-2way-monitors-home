@@ -371,7 +371,7 @@ def controlla_pa010_pa011() -> None:
     print("  APERTA sulla scelta dell'utente, che compera alla fine tutti gli acquisti")
     print("  insieme (decisione del 2026-10-01, MS-176). La valutazione vive nel gemello, la scelta vincola")
     print("  anche la fase 8 di questo. La scelta del microfono dipende da questa")
-    print("  e l'ordine non e' invertibile: vedi docs/20-misura-stanza.md e MS-079.")
+    print("  e l'ordine non e' invertibile: vedi docs/30-stanza/20-misura-stanza.md e MS-079.")
 
     print("\nPA-011  Backup Veeam della macchina, a ricostruzione finita")
     riga("ok", "condizione: corredo installato, resta il solo import GLL di EASE Focus")
@@ -474,7 +474,7 @@ def controlla_voci_recenti() -> None:
     print("  APERTA, e dal 2026-09-22 attende un acquisto e non una verifica, come")
     print("  PA-012. La scansione era un accorciamento e non un requisito, quindi il")
     print("  rilievo torna alla quarta via, cioe' quella manuale, che il protocollo di")
-    print("  docs/35-rilievo-geometrico.md copre gia' senza modifiche. Le tabelle da B")
+    print("  docs/30-stanza/35-rilievo-geometrico.md copre gia' senza modifiche. Le tabelle da B")
     print("  a E si riempiono anche subito con un metro a nastro: riguardano aperture,")
     print("  materiali, arredi e punto di ascolto, che si misurano da vicino. La sola")
     print("  tabella A vuole il laser, perche' le altezze del soffitto spiovente sono")

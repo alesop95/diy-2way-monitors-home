@@ -1,6 +1,6 @@
 # Preparazione del percorso autonomo
 
-Questa cartella prepara l'installazione autonoma del Pi, ADR-051. Il [progetto tecnico](../../docs/63-sistema-autonomo-driver-e-collaudo.md) descrive sorgenti, profili, volume e protocollo di accettazione. La qualifica su Raspberry Pi, ALSA e clock USB resta da eseguire sull'hardware.
+Questa cartella prepara l'installazione autonoma del Pi, ADR-051. Il [progetto tecnico](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md) descrive sorgenti, profili, volume e protocollo di accettazione. La qualifica su Raspberry Pi, ALSA e clock USB resta da eseguire sull'hardware.
 
 La mappa example conserva ipotesi esplicite, verified false e nomi di dispositivo da compilare. La UMC1820 può esporre anche canali digitali: quattro uscite logiche del modello non significano un dispositivo ALSA a soli quattro canali. Il profilo hardware dovrà usare il numero di canali realmente ammesso e lasciare a zero le destinazioni inutilizzate, instradando le quattro vie sui jack misurati. Prima di trasformare un profilo si censiscono formati/rate/controlli e si verifica il clock della sorgente.
 

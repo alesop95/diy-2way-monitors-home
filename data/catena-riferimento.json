@@ -18,7 +18,7 @@
     "dsp": {
       "engine": "CamillaDSP4.1.3",
       "profile_status": "dimostrativo, non calibrato",
-      "software_source": "docs/61-camilladsp-manuale-tecnico.md"
+      "software_source": "docs/60-dsp/61-camilladsp-manuale-tecnico.md"
     },
     "cabinet": {
       "variant": "A24",
@@ -274,7 +274,7 @@
   ],
   "physical_checks_suspended": true,
   "line_wiring_c01": {
-    "specification": "docs/68-cablaggio-quattro-vie.md",
+    "specification": "docs/70-realizzazione/68-cablaggio-quattro-vie.md",
     "hardware_qualified": false,
     "direct_candidate": {
       "priority": "first_if_supported",

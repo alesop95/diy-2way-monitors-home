@@ -34,11 +34,13 @@ Su un TinyTeX già installato ma non aggiornato di recente, `tlmgr install <pacc
 
 ## Capitoli tecnici del progetto
 
+`sorgenti/` raccoglie i tre capitoli Markdown. Qui si trovano i TeX che li impaginano. `pdf/` contiene i quattro PDF pubblicati e il manifesto di verifica. La relazione complessiva ha la propria cartella `relazione/`, con bibliografia e capitoli.
+
 | Documento | Sorgente | PDF |
 |---|---|---|
-| Confronto crossover | [Capitolo 62](../62-confronto-crossover-e-verifica-matematica.md) | [PDF](../pdf/crossover-pc-pi-analogico.pdf) |
-| Sistema autonomo e driver | [Capitolo 63](../63-sistema-autonomo-driver-e-collaudo.md) | [PDF](../pdf/sistema-autonomo-driver-e-collaudo.pdf) |
-| Reflex, direttività e cabinet | [Capitolo 64](../64-reflex-direttivita-e-cabinet-nominale.md) | [PDF](../pdf/reflex-direttivita-cabinet.pdf) |
+| Confronto crossover | [Capitolo 62](sorgenti/62-confronto-crossover-e-verifica-matematica.md) | [PDF](pdf/crossover-pc-pi-analogico.pdf) |
+| Sistema autonomo e driver | [Capitolo 63](sorgenti/63-sistema-autonomo-driver-e-collaudo.md) | [PDF](pdf/sistema-autonomo-driver-e-collaudo.pdf) |
+| Reflex, direttività e cabinet | [Capitolo 64](sorgenti/64-reflex-direttivita-e-cabinet-nominale.md) | [PDF](pdf/reflex-direttivita-cabinet.pdf) |
 | Relazione complessiva in lavorazione | `docs/latex/relazione/main.tex`, capitoli e bibliografia nella stessa cartella | `docs/latex/relazione/main.pdf` |
 
 ### Relazioni tematiche
@@ -53,7 +55,7 @@ python tools/consegna_documenti.py
 python tools/consegna_documenti.py --check
 ```
 
-Dopo una rigenerazione il controllo richiede la conferma visiva. Per registrarla si usano `--conferma-qa nome.pdf --pagine 1,3`, indicando le pagine effettivamente controllate. L’[impronta dei PDF e dei loro input](../pdf/manifest.json) cambia alla compilazione. Il riepilogo generale deriva da WordCraft e usa `config/documenti/personale-tecnico.json`.
+Dopo una rigenerazione il controllo richiede la conferma visiva. Per registrarla si usano `--conferma-qa nome.pdf --pagine 1,3`, indicando le pagine effettivamente controllate. L’[impronta dei PDF e dei loro input](pdf/manifest.json) cambia alla compilazione. Il riepilogo generale deriva da WordCraft e usa `config/documenti/personale-tecnico.json`.
 
 ### Relazione complessiva
 

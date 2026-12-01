@@ -4,7 +4,7 @@ Studio del 2026-11-20, richiesto dall'utente. Il progetto ha scelto il crossover
 
 ## Domanda, metodo e qualità delle prove
 
-La domanda è se il DSP su PC favorisca una coppia utilizzabile per home recording e ascolto e quali costi tecnici comporti rispetto a Raspberry Pi o analogico. Il [protocollo congelato prima dei calcoli](../research-vault/crossover-pc-pi-analogico/scope.md) dichiara modello, confronti e tolleranze. Le [fonti S1-S7](../research-vault/crossover-pc-pi-analogico/sources.md) sono documentazione primaria, Linkwitz Lab, nota applicativa e review scientifica. La ricerca è narrativa e mirata, non sistematica.
+La domanda è se il DSP su PC favorisca una coppia utilizzabile per home recording e ascolto e quali costi tecnici comporti rispetto a Raspberry Pi o analogico. Il [protocollo congelato prima dei calcoli](../../../research-vault/crossover-pc-pi-analogico/scope.md) dichiara modello, confronti e tolleranze. Le [fonti S1-S7](../../../research-vault/crossover-pc-pi-analogico/sources.md) sono documentazione primaria, Linkwitz Lab, nota applicativa e review scientifica. La ricerca è narrativa e mirata, non sistematica.
 
 Tre livelli di prova rimangono distinti: risultati dedotti dal modello ideale e ricalcolati; segnali digitali già acquisiti dal nostro banco; misure ancora mancanti di diffusori, convertitori, stanza, consumi e carico. Le figure qui sono calcoli, non acquisizioni. In particolare 2 kHz è un esempio, non la scelta dei monitor.
 
@@ -12,7 +12,7 @@ Tre livelli di prova rimangono distinti: risultati dedotti dal modello ideale e 
 
 La risposta acustica desiderata è un requisito. Il crossover è una funzione di trasferimento. Analogico e digitale sono modi di realizzarla; PC e Raspberry Pi sono due possibili calcolatori per la realizzazione digitale. Il numero di finali dipende dall'architettura attiva: una coppia stereo a due vie richiede quattro canali di potenza, in entrambi i casi.
 
-Qui l'alternativa analogica è attiva, a livello di linea e prima dei finali. Il [crossover passivo](52-crossover-passivo-o-attivo.md), con componenti fra un finale e i due altoparlanti, è un'altra architettura. La soluzione corrente non prevede quel crossover completo; eventuali protezioni locali del tweeter vanno ancora progettate e non sostituiscono la funzione acustica da ottenere.
+Qui l'alternativa analogica è attiva, a livello di linea e prima dei finali. Il [crossover passivo](../../50-progettazione/52-crossover-passivo-o-attivo.md), con componenti fra un finale e i due altoparlanti, è un'altra architettura. La soluzione corrente non prevede quel crossover completo; eventuali protezioni locali del tweeter vanno ancora progettate e non sostituiscono la funzione acustica da ottenere.
 
 | Aspetto | CamillaDSP sul PC esistente | CamillaDSP su Raspberry Pi dedicato | Crossover analogico attivo |
 |---|---|---|---|
@@ -45,7 +45,7 @@ $$\tau_g(\omega_c)=\frac{2\sqrt{2}}{\omega_c}=0{,}225079\ \mathrm{ms}\quad\text{
 
 Questa proprietà è indipendente dal contenitore elettronico che realizza il filtro. Linkwitz Lab e la review AES sono i riferimenti di contesto; fattorizzazione e valutazione numerica sono riprodotte dal codice del progetto. Per un diffusore reale occorre ancora la risposta degli altoparlanti montati.
 
-![LR4 ideale: modulo e fase](figure/crossover-20261120/lr4-modulo-fase.svg)
+![LR4 ideale: modulo e fase](../../figure/crossover-20261120/lr4-modulo-fase.svg)
 
 Figura prodotta dal nostro modello: due rami, somma coerente e fase della somma. La linea piatta nel pannello superiore non implica fase costante nel pannello inferiore. Modello unitario senza driver, stanza o convertitori.
 
@@ -97,7 +97,7 @@ Con c=343 m/s ipotizzata e delta_d=20 mm si hanno 58,309 microsecondi, 2,798834 
 
 Questi sono controesempi calcolati modificando realmente le funzioni complesse. Il caso a livelli uguali isola il ritardo: non simula da solo la variazione 1/r, la direttività, le riflessioni o un driver reale. Il DSP può correggere un disallineamento misurato su un asse; non rende coincidenti due sorgenti in ogni direzione. Non si deduce la risposta della stanza dai nostri valori elettrici.
 
-![Controesempi con ritardo](figure/crossover-20261120/cammino-e-somma.svg)
+![Controesempi con ritardo](../../figure/crossover-20261120/cammino-e-somma.svg)
 
 Il fondo a -70 dB della figura è un limite di visualizzazione. Non è un rumore misurato. Il valore al nullo è numericamente circa 1,61e-16 nel modello, non la previsione di una cancellazione perfetta nella stanza.
 
@@ -130,7 +130,7 @@ cd E:\diy-2way-monitors-home
 python tools/verifica-matematica-crossover.py --dest build/studio-crossover-20261120-v2
 ```
 
-Il comando richiede una cartella nuova, NumPy, Matplotlib e i font Altro locali indicati dall'opzione --font-dir o dal kit già presente. Non installa dipendenze e non tocca motore DSP o hardware. Se la cartella esiste, scegliere un nuovo percorso: nessun overwrite automatico. Versioni osservate: Python 3.13.14, NumPy 2.2.2, Matplotlib 3.11.0. Il [rapporto completo](../research-vault/crossover-pc-pi-analogico/risultati-modello.json) conserva input, coefficienti, errori, ambiente e hash del sorgente; CSV e formati PDF/PNG/SVG delle figure sono nei derivati build.
+Il comando richiede una cartella nuova, NumPy, Matplotlib e i font Altro locali indicati dall'opzione --font-dir o dal kit già presente. Non installa dipendenze e non tocca motore DSP o hardware. Se la cartella esiste, scegliere un nuovo percorso: nessun overwrite automatico. Versioni osservate: Python 3.13.14, NumPy 2.2.2, Matplotlib 3.11.0. Il [rapporto completo](../../../research-vault/crossover-pc-pi-analogico/risultati-modello.json) conserva input, coefficienti, errori, ambiente e hash del sorgente; CSV e formati PDF/PNG/SVG delle figure sono nei derivati build.
 
 Su 8194 punti deterministici tra 20 e 20000 Hz, incluso fc esatto, errore massimo di modulo LR4 analogico circa 5,56e-16; somma digitale circa 9,11e-15; uguaglianza con l'allpass circa 6,76e-16. Non sono 8194 esperimenti indipendenti e non si ricava un intervallo statistico. I controesempi di polarità e ritardo sono verificati separatamente.
 
@@ -142,7 +142,7 @@ Si sviluppano entrambe le modalità, PC per la DAW e Raspberry Pi per CD/riprodu
 
 La differenza energetica richiede misure. Per un delta di potenza ipotetico DeltaP, l'energia annua è DeltaP*t/1000 kWh: 5 W o 15 W per 8 ore al giorno significano 14,6 o 43,8 kWh/anno. Sono scenari, non consumi di PC o Pi misurati. La spesa totale include elettronica aggiuntiva, integrazione, esercizio e manutenzione: non è dimostrato che la piattaforma con meno watt nominali sia la più economica per tutti gli usi.
 
-Rimandi: [manuale tecnico](61-camilladsp-manuale-tecnico.md), [guida quotidiana](10-ambiente/camilladsp-uso-quotidiano.md), [brief](../research-vault/crossover-pc-pi-analogico/brief.md), [review e limiti](../research-vault/crossover-pc-pi-analogico/review.md), [Linkwitz Lab prioritario](../research-vault/web/linkwitzlab-active-filters.md), [stato del progetto](STATO-PROGETTO.md).
+Rimandi: [manuale tecnico](../../60-dsp/61-camilladsp-manuale-tecnico.md), [guida quotidiana](../../10-ambiente/camilladsp-uso-quotidiano.md), [brief](../../../research-vault/crossover-pc-pi-analogico/brief.md), [review e limiti](../../../research-vault/crossover-pc-pi-analogico/review.md), [Linkwitz Lab prioritario](../../../research-vault/web/linkwitzlab-active-filters.md), [stato del progetto](../../STATO-PROGETTO.md).
 
 [^1]: Infinite Impulse Response: filtro ricorsivo la cui risposta all'impulso può proseguire indefinitamente, pur decadendo se stabile.
 [^2]: Linear Time-Invariant: sistema lineare e invariabile nel tempo. Consente sovrapposizione e descrizione con una funzione di trasferimento fissa.

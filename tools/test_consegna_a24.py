@@ -31,7 +31,7 @@ class FascicoloA24(unittest.TestCase):
         self.assertFalse(record['acquisti_autorizzati'])
         with zipfile.ZipFile(io.BytesIO(result)) as archive:
             names = archive.namelist()
-            self.assertIn('docs/70a-scheda-collaudo-a24.md', names)
+            self.assertIn('docs/70-realizzazione/70a-scheda-collaudo-a24.md', names)
             self.assertTrue(all(kit.ASSEMBLY + '/' + name in names for name in kit.ASSEMBLY_OUTPUTS))
             self.assertFalse(any(name.startswith('build/') for name in names))
             panels = list(csv.DictReader(io.StringIO(archive.read('distinta-pannelli.csv').decode('utf-8'))))

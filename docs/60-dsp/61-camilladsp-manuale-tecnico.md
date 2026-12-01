@@ -1,10 +1,10 @@
 # CamillaDSP: manuale tecnico del setup di progetto
 
-Versione del documento: 2026-11-23. Motore qualificato nel laboratorio: CamillaDSP 4.1.3 su Ubuntu Studio. Questo è il riferimento tecnico per leggere e usare il setup già costruito; il [runbook di installazione e collaudo](10-ambiente/camilladsp-servizio-utente.md) conserva la sequenza eseguita e gli incidenti. Per il significato quotidiano partire dalla [guida breve](10-ambiente/camilladsp-uso-quotidiano.md); per le prove matematiche dal [confronto ingegneristico](62-confronto-crossover-e-verifica-matematica.md).
+Versione del documento: 2026-11-23. Motore qualificato nel laboratorio: CamillaDSP 4.1.3 su Ubuntu Studio. Questo è il riferimento tecnico per leggere e usare il setup già costruito; il [runbook di installazione e collaudo](../10-ambiente/camilladsp-servizio-utente.md) conserva la sequenza eseguita e gli incidenti. Per il significato quotidiano partire dalla [guida breve](../10-ambiente/camilladsp-uso-quotidiano.md); per le prove matematiche dal [confronto ingegneristico](../latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md).
 
 ## Perimetro attuale e stato corretto
 
-Requisito aggiornato ADR-051: l'ascolto senza PC è obbligatorio. Questo manuale descrive l'istanza PC già installata; il [progetto delle due modalità](63-sistema-autonomo-driver-e-collaudo.md) sviluppa anche Raspberry Pi, ingressi CD/analogici, clock e riuso dell'interfaccia. La modalità autonoma non è stata ancora installata su un Pi assente.
+Requisito aggiornato ADR-051: l'ascolto senza PC è obbligatorio. Questo manuale descrive l'istanza PC già installata; il [progetto delle due modalità](../latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md) sviluppa anche Raspberry Pi, ingressi CD/analogici, clock e riuso dell'interfaccia. La modalità autonoma non è stata ancora installata su un Pi assente.
 
 Il motore è un servizio dell'utente che resta disponibile per il controllo, senza aprire una pipeline finale all'avvio. Interrogazione SSH del 23 novembre dopo l'installazione manuale del pannello: versione 4.1.3, Inactive, mute true e volume_db -60.0. Inactive è lo stato della pipeline CamillaDSP; il servizio systemd che ospita il processo può essere contemporaneamente active/running. Il pannello HTTP è anch'esso active/running e non prepara automaticamente un profilo. Questa distinzione impedisce di interpretare l'attesa come un'installazione fallita o, all'opposto, il servizio attivo come audio già elaborato.
 
@@ -66,7 +66,7 @@ Il volume -60 dB iniziale è un guadagno numerico del banco, non un SPL d'ascolt
 
 I ritardi possono correggere un disallineamento misurato delle vie. La versione documentata prevede anche un'opzione subsample con approssimazione allpass; la sua accuratezza non va assunta costante su tutta la banda. Un ritardo del filtro e la latenza totale di acquisizione/riproduzione non sono la stessa misura. La prova attuale non qualifica cuffie per il musicista o monitoring a bassa latenza.
 
-Qualunque aumento di EQ deve entrare nel budget dei livelli: controllo dei picchi digitali, capacità dei convertitori e dei finali, escursione e riscaldamento. Il motore non rende sicuro un boost arbitrario. La [dimostrazione ingegneristica](62-confronto-crossover-e-verifica-matematica.md) mostra un esempio sinusoidale, i limiti della maggiorazione e un controesempio di cancellazione acustica.
+Qualunque aumento di EQ deve entrare nel budget dei livelli: controllo dei picchi digitali, capacità dei convertitori e dei finali, escursione e riscaldamento. Il motore non rende sicuro un boost arbitrario. La [dimostrazione ingegneristica](../latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md) mostra un esempio sinusoidale, i limiti della maggiorazione e un controesempio di cancellazione acustica.
 
 ## Qualifica fisica prima dell'uso sui diffusori
 
@@ -89,15 +89,15 @@ Il profilo di laboratorio contiene anche chunksize=256, verificato dal client. �
 | Prime frazioni del mute non zero | Rampa Main; transitorio e regime misurati separatamente | Collaudo 19 novembre |
 | Interrogazioni audio bloccate | Ripristino osservato di WirePlumber dopo diagnosi; non riavviare durante una registrazione | Troubleshooting del runbook |
 
-Il collaudo automatico rifiuta una pipeline già occupata senza fermarla. Il cleanup riguarda soltanto risorse possedute dalla corsa. Non usare riavvii di servizio, kill o mute globale come risposta automatica a un errore durante lavoro musicale. Il dettaglio dei difetti corretti e dei controlli negativi è nel [deep dive didattico 4](../.claude/context/refactor-04-dsp-prove-e-proprieta.md).
+Il collaudo automatico rifiuta una pipeline già occupata senza fermarla. Il cleanup riguarda soltanto risorse possedute dalla corsa. Non usare riavvii di servizio, kill o mute globale come risposta automatica a un errore durante lavoro musicale. Il dettaglio dei difetti corretti e dei controlli negativi è nel [deep dive didattico 4](../../.claude/context/refactor-04-dsp-prove-e-proprieta.md).
 
 ## Controllo quotidiano completato e prove riproducibili
 
-Aggiornamento del 23 novembre: implementati API reale, osservazione ALSA/clock, percorso PC PipeWire e pannello locale Mix/Ascolto. La qualifica fisica resta sospesa. Il progetto e il piano esecutivo sono in [piani/2026-11-23-controllo-ascolto.md](piani/2026-11-23-controllo-ascolto.md); la [consegna e procedura di avvio](../config/controllo-ascolto/README.md) distingue i comandi già collaudati dall'installazione persistente preparata per esecuzione manuale. Non viene modificato al boot un percorso musicale senza una preparazione esplicita.
+Aggiornamento del 23 novembre: implementati API reale, osservazione ALSA/clock, percorso PC PipeWire e pannello locale Mix/Ascolto. La qualifica fisica resta sospesa. Il progetto e il piano esecutivo sono in [piani/2026-11-23-controllo-ascolto.md](../piani/2026-11-23-controllo-ascolto.md); la [consegna e procedura di avvio](../../config/controllo-ascolto/README.md) distingue i comandi già collaudati dall'installazione persistente preparata per esecuzione manuale. Non viene modificato al boot un percorso musicale senza una preparazione esplicita.
 
 ### Architettura del software
 
-Installazione manuale eseguita e verificata il 23 novembre, MS-317: 24 file coincidono con il manifesto trasferito, unità installata identica al kit, servizio active/running dopo 103,4 secondi e zero riavvii. Pagina, API e due font rispondono HTTP 200; stato atteso Inactive, mute true, -60 dB e nessun errore. La schermata fornita conferma il pannello di laboratorio pronto per la preparazione, senza audio abilitato. Il [rapporto di installazione](../research-vault/sistema-autonomo-20261120/risultati-installazione-controllo.json) conserva impronte e perimetro della verifica. L'avvio automatico ai prossimi accessi è ancora disabled: dopo questa verifica l'utente può eseguire `systemctl --user enable diy-listening-control.service` e controllare `systemctl --user is-enabled diy-listening-control.service`. Nessuna prova di riavvio o qualifica hardware viene dedotta dall'avvio corrente.
+Installazione manuale eseguita e verificata il 23 novembre, MS-317: 24 file coincidono con il manifesto trasferito, unità installata identica al kit, servizio active/running dopo 103,4 secondi e zero riavvii. Pagina, API e due font rispondono HTTP 200; stato atteso Inactive, mute true, -60 dB e nessun errore. La schermata fornita conferma il pannello di laboratorio pronto per la preparazione, senza audio abilitato. Il [rapporto di installazione](../../research-vault/sistema-autonomo-20261120/risultati-installazione-controllo.json) conserva impronte e perimetro della verifica. L'avvio automatico ai prossimi accessi è ancora disabled: dopo questa verifica l'utente può eseguire `systemctl --user enable diy-listening-control.service` e controllare `systemctl --user is-enabled diy-listening-control.service`. Nessuna prova di riavvio o qualifica hardware viene dedotta dall'avvio corrente.
 
 | Modulo | Responsabilità e prova |
 |---|---|
@@ -133,7 +133,7 @@ Il laboratorio PipeWire è distinto: sono ammessi soltanto generatore, DSP e reg
 
 La prova è stata eseguita via SSH su Ubuntu con istanza distinta dal servizio principale, due rate 44,1/48 kHz, due toni per lato e uscita a quattro canali float32. Si misura un passo da -24 a -18 dB, con errore ammesso inferiore a 0,1 dB su ciascuna via. Ogni banda deve ricevere segnale utile; RMS minimo maggiore di 0,000001. I mute iniziale, manuale, dopo perdita software del clock e dopo SIGTERM devono avere RMS inferiore a 0,00000001. Si verifica anche il cambio Mix/Ascolto e il rifiuto del ripristino senza nuova preparazione.
 
-I valori effettivi e l'ambiente sono nel [rapporto corrente](../research-vault/sistema-autonomo-20261120/risultati-controllo.json), insieme a hash delle sorgenti e del binario. Il guasto clock è un predicato software iniettato nel banco file: non simula elettricamente la perdita S/PDIF. I candidati ALSA e PC vengono soltanto normalizzati dal parser reale con ReadConfigJson, senza caricarli. Il servizio principale è stato riletto prima/dopo in stato Inactive, mute true e -60 dB; i temporanei sono rimossi. La prova browser usa la pagina effettiva a 1280/390 px, font caricati e nessun overflow; i due PNG sono stati ispezionati ed eliminati.
+I valori effettivi e l'ambiente sono nel [rapporto corrente](../../research-vault/sistema-autonomo-20261120/risultati-controllo.json), insieme a hash delle sorgenti e del binario. Il guasto clock è un predicato software iniettato nel banco file: non simula elettricamente la perdita S/PDIF. I candidati ALSA e PC vengono soltanto normalizzati dal parser reale con ReadConfigJson, senza caricarli. Il servizio principale è stato riletto prima/dopo in stato Inactive, mute true e -60 dB; i temporanei sono rimossi. La prova browser usa la pagina effettiva a 1280/390 px, font caricati e nessun overflow; i due PNG sono stati ispezionati ed eliminati.
 
 ```powershell
 python tools/test_controllo_ascolto.py
@@ -146,15 +146,15 @@ python tools/test_collaudo_controllo.py
 python tools/collauda-pannello-browser.py --check
 ```
 
-Gli ultimi due controlli di rapporto non aprono periferiche. Il collaudo SSH usa il binario già presente e non installa dipendenze. Il [deep dive 8](../.claude/context/refactor-08-controllo-ascolto.md) spiega i difetti trovati nel passaggio da peer finto a motore reale e i limiti della qualifica. Tutte le verifiche fisiche dell'utente rimangono sospese in PA-041.
+Gli ultimi due controlli di rapporto non aprono periferiche. Il collaudo SSH usa il binario già presente e non installa dipendenze. Il [deep dive 8](../../.claude/context/refactor-08-controllo-ascolto.md) spiega i difetti trovati nel passaggio da peer finto a motore reale e i limiti della qualifica. Tutte le verifiche fisiche dell'utente rimangono sospese in PA-041.
 
 ## Provenienza, backup e riferimenti
 
-Il setup CPU/CAD/DSP/MIDI e il kit hanno un backup finale riletto il 19 novembre, con copia esterna verificata e rotazione conclusa il 20. Non avviare un altro punto per il solo fatto di consultare questo manuale; la conservazione locale è quattro e una quinta corsa richiede riesame. Il registro dei [microstep](OPERATIONS-LOG.md), il [runbook backup](10-ambiente/backup-finale-setup-2026-11.md) e l'[stato del progetto](STATO-PROGETTO.md) distinguono sorgenti, procedure e prove private.
+Il setup CPU/CAD/DSP/MIDI e il kit hanno un backup finale riletto il 19 novembre, con copia esterna verificata e rotazione conclusa il 20. Non avviare un altro punto per il solo fatto di consultare questo manuale; la conservazione locale è quattro e una quinta corsa richiede riesame. Il registro dei [microstep](../OPERATIONS-LOG.md), il [runbook backup](../10-ambiente/backup-finale-setup-2026-11.md) e l'[stato del progetto](../STATO-PROGETTO.md) distinguono sorgenti, procedure e prove private.
 
 Fonti software: [README 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md), [backend PipeWire](https://github.com/HEnquist/camilladsp/blob/v4.1.3/backend_pipewire.md), protocollo e sorgenti del progetto. I risultati numerici del banco derivano dai rapporti locali, non da un esempio prestazionale pubblicato upstream. Nessuna misura acustica, di fruscio o di latenza hardware viene dedotta dall'installazione riuscita.
 
-Fonti primarie della nuova implementazione, identificate nel [pedigree](90-riferimenti/fonti-progetto.md):
+Fonti primarie della nuova implementazione, identificate nel [pedigree](../90-riferimenti/fonti-progetto.md):
 
 - SRC-CAMILLADSP-WEBSOCKET-4-1-3: [protocollo del tag](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), richieste di lettura/validazione e controllo del Main.
 - SRC-CAMILLADSP-SOCKETSERVER-4-1-3: [socketserver.rs](https://github.com/HEnquist/camilladsp/blob/v4.1.3/src/socketserver.rs), lettura mirata delle branche ReadConfigJson, ValidateConfigJson e SetConfigJson. La prima normalizza senza aprire hardware; la validazione può interrogarne le capacità, quindi i candidati vengono soltanto letti finché non qualificati.

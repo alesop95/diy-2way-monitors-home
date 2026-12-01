@@ -1,6 +1,6 @@
 # Discesa dei cavi dietro lo Stagecaptain ST-120
 
-MS-327, 27 novembre 2026. Il confronto conserva l'A24 a 30° e le due coppie sul connettore NL4MPXX del [retro quotato](69-retro-a24-e-passaggio-cavi.md). La decisione dipende dallo spazio fra bordo posteriore del ripiano e parete. Il [rapporto numerico](../data/discesa-st120-a24.json) conserva le quattro alternative e le impronte dei dati di ingresso. Il proprietario riferisce che il ripiano superiore tocca la parete, con luce utile nulla nel punto di contatto.
+MS-327, 27 novembre 2026. Il confronto conserva l'A24 a 30° e le due coppie sul connettore NL4MPXX del [retro quotato](69-retro-a24-e-passaggio-cavi.md). La decisione dipende dallo spazio fra bordo posteriore del ripiano e parete. Il [rapporto numerico](../../data/discesa-st120-a24.json) conserva le quattro alternative e le impronte dei dati di ingresso. Il proprietario riferisce che il ripiano superiore tocca la parete, con luce utile nulla nel punto di contatto.
 
 ## La spina e la curva del cavo
 
@@ -12,7 +12,7 @@ Neutrik indica la spina a gomito NL4FRX come fuori produzione. Nella pagina dell
 
 ## Come leggere le quote sul ripiano
 
-Il ripiano superiore nominale misura 1.180 × 300 mm a quota 930 mm. Si pone `Y=0` al bordo davanti e `Y=300` al bordo dietro. Per il cabinet sinistro `X=0` è il bordo laterale esterno. La cassa destra è speculare. Con `F` distanza del punto anteriore del cabinet dal bordo, `p` coordinata trasversale locale crescente verso il lato più arretrato, `D=190`, `t=3` ed `e` arretramento della piastra, l'asse della discesa è a `Y = F + p sin(30°) + (D+t-e+144,6) cos(30°)`. La formula sul rettangolo dà 274,5 mm di profondità e 285,5 mm di larghezza per il cabinet a 30°. [Dati ST-120](../data/postazione-st120.json).
+Il ripiano superiore nominale misura 1.180 × 300 mm a quota 930 mm. Si pone `Y=0` al bordo davanti e `Y=300` al bordo dietro. Per il cabinet sinistro `X=0` è il bordo laterale esterno. La cassa destra è speculare. Con `F` distanza del punto anteriore del cabinet dal bordo, `p` coordinata trasversale locale crescente verso il lato più arretrato, `D=190`, `t=3` ed `e` arretramento della piastra, l'asse della discesa è a `Y = F + p sin(30°) + (D+t-e+144,6) cos(30°)`. La formula sul rettangolo dà 274,5 mm di profondità e 285,5 mm di larghezza per il cabinet a 30°. [Dati ST-120](../../data/postazione-st120.json).
 
 Si aggiungono 4,55 mm di guaina e 5 mm di margine sia verso il bordo sia verso la parete. Per paragonare lo sgancio si riservano 15 mm di traslazione assiale con una fascia di presa larga 50 mm. Questi valori di progetto distinguono il cavo fermo dallo spazio di manovra. L'effettiva rotazione della ghiera, la presa con le dita e il percorso oltre il ripiano richiedono prova sul posto. Sul ripiano si conservano 10 mm davanti e dietro al rettangolo di appoggio. La sagoma reale e le rientranze restano da riscontrare.
 
@@ -35,7 +35,7 @@ Verificati 101 punti del quarto di cerchio contro il massimo analitico. Tre cont
 
 ## Posizionamento simmetrico degli A24
 
-I due bordi laterali del ripiano fanno da riferimento per le casse. Lo schermo futuro si centra sulla mezzeria a 590 mm da ciascun lato. La base nominale usa il [modello degli ingombri](59-studio-ingombri-cabinet.md) con i frontali ruotati a specchio di 30° verso l'interno.
+I due bordi laterali del ripiano fanno da riferimento per le casse. Lo schermo futuro si centra sulla mezzeria a 590 mm da ciascun lato. La base nominale usa il [modello degli ingombri](../50-progettazione/59-studio-ingombri-cabinet.md) con i frontali ruotati a specchio di 30° verso l'interno.
 
 Su ogni lato il punto più esterno del cabinet già ruotato dista 10 mm dal bordo laterale corrispondente. Il punto più avanzato di ciascuna cassa dista 12,7 mm dal bordo anteriore, con pari margine dietro alla sagoma. I centri geometrici in pianta sono a 152,8 mm dal rispettivo bordo laterale e a 150 mm dal bordo anteriore.
 
@@ -55,7 +55,7 @@ Il 30 novembre 2026 il proprietario ha confermato lo spazio di circa 11 cm oltre
 
 ### Quote nominali per la tavola dei fianchi
 
-La [tavola PDF](figure/fianchi-a24-20261130/fianchi-a24.pdf) mostra i due fianchi e le piastre in vista esterna. Il [DXF](figure/fianchi-a24-20261130/fianchi-a24.dxf) è in millimetri. Il [riscontro CAD](figure/fianchi-a24-20261130/riscontro.json) conserva centri, conteggio dei profili e impronte dei file.
+La [tavola PDF](../figure/fianchi-a24-20261130/fianchi-a24.pdf) mostra i due fianchi e le piastre in vista esterna. Il [DXF](../figure/fianchi-a24-20261130/fianchi-a24.dxf) è in millimetri. Il [riscontro CAD](../figure/fianchi-a24-20261130/riscontro.json) conserva centri, conteggio dei profili e impronte dei file.
 
 Per riprodurre e verificare in una cartella `build` nuova:
 
@@ -82,12 +82,12 @@ La coppia LF passa sotto il rinforzo. Per la HF si riserva un corridoio di raggi
 
 | Cassa | FreeCAD modificabile | STEP |
 |---|---|---|
-| Sinistra | [A24 L](figure/fianchi-a24-20261130/assieme/A24-L-fianco.FCStd) | [STEP L](figure/fianchi-a24-20261130/assieme/A24-L-fianco.step) |
-| Destra | [A24 R](figure/fianchi-a24-20261130/assieme/A24-R-fianco.FCStd) | [STEP R](figure/fianchi-a24-20261130/assieme/A24-R-fianco.step) |
+| Sinistra | [A24 L](../figure/fianchi-a24-20261130/assieme/A24-L-fianco.FCStd) | [STEP L](../figure/fianchi-a24-20261130/assieme/A24-L-fianco.step) |
+| Destra | [A24 R](../figure/fianchi-a24-20261130/assieme/A24-R-fianco.FCStd) | [STEP R](../figure/fianchi-a24-20261130/assieme/A24-R-fianco.step) |
 
 Ogni file contiene sette solidi in legno e la piastra forata sul fianco esterno. Nel foglio `Quote` si possono modificare centro e diametro del foro MDF e ingombro della piastra. La vista salvata mostra il fianco con la presa. Il pannello posteriore rimane pieno secondo la configurazione laterale. Il modello comprende le forature della piastra e lascia al provino la scelta degli inserti e la verifica della tenuta.
 
-FreeCAD 1.1.4 ha riaperto entrambi i nativi e reimportato entrambi gli STEP. Il controllo verifica solidi, volumi, assenza di sovrapposizioni e apertura sul lato corretto. L'inviluppo interno riservato alla presa resta a 11,7 mm dai driver lungo la profondità e il corridoio HF attraversa la finestra del rinforzo. Spostare il centro di 5 mm propaga la modifica al foro, poi il valore nominale viene ripristinato prima del salvataggio. Controllare ciascun modello come se fosse dell'altra cassa fa fallire la prova. [Riscontro e impronte](figure/fianchi-a24-20261130/assieme/riscontro-3d.json).
+FreeCAD 1.1.4 ha riaperto entrambi i nativi e reimportato entrambi gli STEP. Il controllo verifica solidi, volumi, assenza di sovrapposizioni e apertura sul lato corretto. L'inviluppo interno riservato alla presa resta a 11,7 mm dai driver lungo la profondità e il corridoio HF attraversa la finestra del rinforzo. Spostare il centro di 5 mm propaga la modifica al foro, poi il valore nominale viene ripristinato prima del salvataggio. Controllare ciascun modello come se fosse dell'altra cassa fa fallire la prova. [Riscontro e impronte](../figure/fianchi-a24-20261130/assieme/riscontro-3d.json).
 
 Per verificare i file consegnati dalla postazione Windows:
 

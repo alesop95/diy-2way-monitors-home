@@ -2,7 +2,7 @@
 
 Progettazione di una coppia di monitor attivi a due vie e della catena home recording, con Ubuntu Studio per sviluppo e registrazione e un percorso Raspberry Pi per l'ascolto a PC spento. Setup software collaudato, modelli numerici e tre cabinet CAD esplorativi disponibili; driver definitivi, progetto esecutivo, costruzione e taratura ancora da completare. Le verifiche fisiche dell'utente sono sospese dal 2026-11-20; simulazioni, software, CAD parametrico e documentazione proseguono.
 
-Il punto da cui ripartire è [Stato del progetto e guida ai documenti](docs/STATO-PROGETTO.md), disponibile anche come [recap PDF](docs/pdf/recap-progetto.pdf). Riunisce risultati, limiti, componenti candidati, documenti da aprire e lavoro autonomo corrente. Il [catalogo completo](docs/90-riferimenti/catalogo-documentazione.md) elenca i percorsi, mentre il [registro delle sospensioni](docs/PENDING-ACTIONS.md#verifiche-fisiche-sospese-su-richiesta-dellutente) conserva le verifiche da riaprire soltanto su richiesta.
+Il punto da cui ripartire è [Stato del progetto e guida ai documenti](docs/STATO-PROGETTO.md), disponibile anche come [recap PDF](docs/latex/pdf/recap-progetto.pdf). Riunisce risultati, limiti, componenti candidati, documenti da aprire e lavoro autonomo corrente. Il [catalogo completo](docs/90-riferimenti/catalogo-documentazione.md) elenca i percorsi, mentre il [registro delle sospensioni](docs/PENDING-ACTIONS.md#verifiche-fisiche-sospese-su-richiesta-dellutente) conserva le verifiche da riaprire soltanto su richiesta.
 
 ## L'impostazione, che è la cosa che distingue questo progetto
 

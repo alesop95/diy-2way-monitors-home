@@ -6,20 +6,20 @@ Aggiornamento del 2026-12-01. Il dossier riunisce lo stato, i report e le simula
 
 | Funzione | Fonte canonica |
 |---|---|
-| Modelli e relazione tecnica | [Capitolo 63](63-sistema-autonomo-driver-e-collaudo.md) |
-| Catena di riferimento, distinta e budget | [Capitolo 67](67-catena-di-riferimento-e-dipendenze-esecutive.md) |
-| Schema delle quattro vie e conversione di linea | [Capitolo 68](68-cablaggio-quattro-vie.md) |
-| Fianchi A24 e cablaggio | [Tavola dei fianchi](figure/fianchi-a24-20261130/fianchi-a24.pdf), [discesa sullo ST-120](69a-discesa-cavi-st120.md) |
+| Modelli e relazione tecnica | [Capitolo 63](latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md) |
+| Catena di riferimento, distinta e budget | [Capitolo 67](70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md) |
+| Schema delle quattro vie e conversione di linea | [Capitolo 68](70-realizzazione/68-cablaggio-quattro-vie.md) |
+| Fianchi A24 e cablaggio | [Tavola dei fianchi](figure/fianchi-a24-20261130/fianchi-a24.pdf), [discesa sullo ST-120](70-realizzazione/69a-discesa-cavi-st120.md) |
 | Stato Ubuntu e backup | [Ricognizione corrente](#macchina-e-backup-verifica-del-30-novembre-2026) |
-| Uso e controllo del DSP | [Manuale CamillaDSP](61-camilladsp-manuale-tecnico.md) |
-| Montaggio e collaudo | [Procedura 70](70-realizzazione-e-verifica.md), [scheda 70a](70a-scheda-collaudo-a24.md) e [fascicolo A24](70b-fascicolo-a24.md) |
+| Uso e controllo del DSP | [Manuale CamillaDSP](60-dsp/61-camilladsp-manuale-tecnico.md) |
+| Montaggio e collaudo | [Procedura 70](70-realizzazione/70-realizzazione-e-verifica.md), [scheda 70a](70-realizzazione/70a-scheda-collaudo-a24.md) e [fascicolo A24](70-realizzazione/70b-fascicolo-a24.md) |
 | Pendenze e verifiche sospese | [PENDING-ACTIONS.md](PENDING-ACTIONS.md) |
 | Decisioni e motivazioni | [Registro ADR](../.claude/memory/decisions.md) |
 | Cronologia, comandi, errori e prove | [OPERATIONS-LOG.md](OPERATIONS-LOG.md) |
 | Dati numerici e configurazioni | `data/`, `config/` e rapporti del [vault del sistema](../research-vault/sistema-autonomo-20261120/brief.md) |
 | Provenienza delle fonti | [Pedigree e punti d'uso](90-riferimenti/fonti-progetto.md); bibliografia canonica `research-vault/fonti.json` |
 | Lezioni tecnico-didattiche | [Master didattico](../.claude/context/studio-didattico-master.md) |
-| PDF correnti | `docs/pdf/`, quattro documenti e manifesto di impronte; gli intermedi restano in `build/` |
+| PDF correnti | `docs/latex/pdf/`, quattro documenti e manifesto di impronte; gli intermedi restano in `build/` |
 | Relazione complessiva locale | `docs/latex/relazione/main.pdf` e [procedura LaTeX](latex/README.md) |
 
 Il catalogo è un elenco generato, la roadmap è una vista dell'agenda e le pagine di memoria servono alla ripresa tecnica: non sono altre versioni del progetto da scegliere. I PNG di controllo e i PCM sintetici non sono documenti da conservare dopo la verifica. Le fonti originali, i risultati e le decisioni rimangono disponibili.
@@ -53,7 +53,7 @@ Ubuntu 26.04.1 LTS, kernel 7.0.0-43-generic, in funzione da circa undici giorni 
 |---|---|---|
 | CPU e audio di base | Il servizio CPU è abilitato e ha terminato regolarmente con codice 0. PipeWire, WirePlumber e FluidSynth erano attivi. | Usare la postazione per studio, simulazione, MIDI e preparazione di sessioni. Il carico della DAW e la latenza di registrazione vanno misurati con l’interfaccia scelta. |
 | CAD e software Windows | Launcher FreeCAD 1.1.4 eseguibile e pacchetti Wine 10.0, incluso i386, presenti. Apertura e salvataggio CAD già collaudati. | Aprire i modelli A24 e continuare a lavorare con il corredo già installato. Vincoli di licenza e import dei GLL sono nella documentazione dei programmi. |
-| DSP e pannello | Entrambe le unità attive, con zero riavvii contati. Motore abilitato al login, pannello ancora disabilitato al login. API in laboratorio, Inactive, mute attivo e livello -60 dB. | Aprire il pannello per il banco virtuale. Per l’avvio futuro al login è disponibile il comando manuale del [manuale CamillaDSP](61-camilladsp-manuale-tecnico.md). Jack, clock e autonomia del Pi richiedono la qualifica fisica. |
+| DSP e pannello | Entrambe le unità attive, con zero riavvii contati. Motore abilitato al login, pannello ancora disabilitato al login. API in laboratorio, Inactive, mute attivo e livello -60 dB. | Aprire il pannello per il banco virtuale. Per l’avvio futuro al login è disponibile il comando manuale del [manuale CamillaDSP](60-dsp/61-camilladsp-manuale-tecnico.md). Jack, clock e autonomia del Pi richiedono la qualifica fisica. |
 
 ### Che cosa si può recuperare
 
@@ -87,19 +87,19 @@ La documentazione tecnica esiste per ciascun fronte: comandi, risultato atteso e
 | Fronte | Report da aprire |
 |---|---|
 | CPU, servizi e riavvio | [Ricognizione e diagnosi CPU](10-ambiente/verifica-prima-del-trasferimento.md), [collaudo dopo riavvio](10-ambiente/collaudo-dopo-riavvio-2026-11.md) |
-| CAD e formati di scambio | [FreeCAD: installazione e collaudo](10-ambiente/freecad-collaudo-native.md), [studio dei cabinet](59-studio-ingombri-cabinet.md) |
-| DSP, servizio e segnale | [Setup persistente](10-ambiente/camilladsp-servizio-utente.md), [manuale e controllo quotidiano](61-camilladsp-manuale-tecnico.md) |
+| CAD e formati di scambio | [FreeCAD: installazione e collaudo](10-ambiente/freecad-collaudo-native.md), [studio dei cabinet](50-progettazione/59-studio-ingombri-cabinet.md) |
+| DSP, servizio e segnale | [Setup persistente](10-ambiente/camilladsp-servizio-utente.md), [manuale e controllo quotidiano](60-dsp/61-camilladsp-manuale-tecnico.md) |
 | MIDI e FluidSynth | [Diagnosi, correzione e prova funzionale](10-ambiente/fluidsynth-diagnosi-e-collaudo.md) |
 | Backup e conservazione | [Backup di ottimizzazione](10-ambiente/backup-ottimizzazione-2026-11.md), [backup finale](10-ambiente/backup-finale-setup-2026-11.md) |
-| Calcoli, componenti, costruzione | [Relazione tecnica 63](63-sistema-autonomo-driver-e-collaudo.md), [crossover 62](62-confronto-crossover-e-verifica-matematica.md), [realizzazione 70](70-realizzazione-e-verifica.md) |
+| Calcoli, componenti, costruzione | [Relazione tecnica 63](latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), [crossover 62](latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), [realizzazione 70](70-realizzazione/70-realizzazione-e-verifica.md) |
 | Tutti gli interventi e le motivazioni | [Cronologia dei microstep](OPERATIONS-LOG.md), [decisioni ADR](../.claude/memory/decisions.md), [lezioni didattiche](../.claude/context/studio-didattico-master.md) |
 
 ## Come vedere le simulazioni e il 3D
 
-Il [completamento nominale](64-reflex-direttivita-e-cabinet-nominale.md) collega i 108 scenari reflex, le mappe di direttività e il calcolo delle protezioni. La [nuova consegna CAD](../build/consegna-completamento-20261125/README.md) contiene frontali con tagli/incassi, rinforzo, FCStd modificabili, STEP, DXF e tavole. Il [PDF matematico e costruttivo](pdf/reflex-direttivita-cabinet.pdf) raccoglie metodo, risultati e limiti.
+Il [completamento nominale](latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md) collega i 108 scenari reflex, le mappe di direttività e il calcolo delle protezioni. La [nuova consegna CAD](../build/consegna-completamento-20261125/README.md) contiene frontali con tagli/incassi, rinforzo, FCStd modificabili, STEP, DXF e tavole. Il [PDF matematico e costruttivo](latex/pdf/reflex-direttivita-cabinet.pdf) raccoglie metodo, risultati e limiti.
 
 - [Basso, protezione HP35 e trasformazione LT](figure/sistema-autonomo/fattibilita-basso.svg): sei combinazioni driver/cabinet, diciotto curve e intervalli dei 486 scenari. È un modello a piccoli segnali, non una misura dei diffusori.
-- [Modulo e fase LR4](figure/crossover-20261120/lr4-modulo-fase.svg) e [effetti di ritardo e polarità](figure/crossover-20261120/cammino-e-somma.svg): si aprono nel browser; formule leggibili nel [PDF LaTeX](pdf/crossover-pc-pi-analogico.pdf).
+- [Modulo e fase LR4](figure/crossover-20261120/lr4-modulo-fase.svg) e [effetti di ritardo e polarità](figure/crossover-20261120/cammino-e-somma.svg): si aprono nel browser; formule leggibili nel [PDF LaTeX](latex/pdf/crossover-pc-pi-analogico.pdf).
 - [Confronto dei tre cabinet](../build/consegna-cabinet-20261119/confronto.html): pagina locale con viste, dimensioni e collegamenti ai file. Le immagini mostrano viste statiche.
 - Per ruotare davvero il modello in FreeCAD aprire [A24](../build/consegna-cabinet-20261119/cad/A24/studio.FCStd), [B27](../build/consegna-cabinet-20261119/cad/B27/studio.FCStd) oppure [C24](../build/consegna-cabinet-20261119/cad/C24/studio.FCStd). I tre solidi sono esplorativi: non autorizzano il taglio del legno.
 
@@ -121,23 +121,23 @@ CD / sorgente esterna → interfaccia ↔ Raspberry Pi con CamillaDSP
 
 L'ascolto autonomo è obbligatorio. Nella base economica sviluppata, la stessa interfaccia USB appartiene alternativamente al PC o al Pi; i due host non la controllano insieme. Il percorso di registrazione mantiene anche le cuffie su uno stereo a banda intera distinto dalle quattro vie. Gli ingressi digitali del CD richiedono gestione del clock e della frequenza di campionamento.
 
-La proposta è una coppia con profili mix e ascolto. Cambiare profilo può cambiare equalizzazione e livello, ma non elimina limiti di estensione, rumore, escursione o direttività. Un'eventuale seconda coppia consumer rimane una possibilità da motivare, non un acquisto già previsto. Il trasporto può essere bit perfect fino all'ingresso del processore; filtri e volume modificano intenzionalmente i campioni. Il dettaglio è nel [progetto tecnico corrente](63-sistema-autonomo-driver-e-collaudo.md).
+La proposta è una coppia con profili mix e ascolto. Cambiare profilo può cambiare equalizzazione e livello, ma non elimina limiti di estensione, rumore, escursione o direttività. Un'eventuale seconda coppia consumer rimane una possibilità da motivare, non un acquisto già previsto. Il trasporto può essere bit perfect fino all'ingresso del processore; filtri e volume modificano intenzionalmente i campioni. Il dettaglio è nel [progetto tecnico corrente](latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md).
 
 ## Componenti, mobile e schermo: che cosa è una proposta
 
-La [catena consolidata](67-catena-di-riferimento-e-dipendenze-esecutive.md) mantiene UMC1820 per gli otto ingressi condivisi, quattro uscite per le vie, due Fosi V3 stereo e Pi4 completo per l’autonomia. Il proprietario conferma i V3 per priorità al costo, ADR-058. Lo schema numerato delle quattro vie specifica il cavo diretto con ring isolato come prima variante da qualificare. Se serve isolamento, il ramo con due ART DTI aggiunge 154 € per i trasformatori ai prezzi osservati. Livelli, rumore e risposta della linea restano da misurare quando riprenderà il collaudo.
+La [catena consolidata](70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md) mantiene UMC1820 per gli otto ingressi condivisi, quattro uscite per le vie, due Fosi V3 stereo e Pi4 completo per l’autonomia. Il proprietario conferma i V3 per priorità al costo, ADR-058. Lo schema numerato delle quattro vie specifica il cavo diretto con ring isolato come prima variante da qualificare. Se serve isolamento, il ramo con due ART DTI aggiunge 154 € per i trasformatori ai prezzi osservati. Livelli, rumore e risposta della linea restano da misurare quando riprenderà il collaudo.
 
 Il cabinet di riferimento A24 è largo 220 mm, profondo 190 mm e alto 430 mm, in MDF da 18 mm, chiuso. I driver candidati sono SB16PFCR25-8 e SB26STCN-C000-4. L'alternativa B27 è larga 190 mm, profonda 180 mm e alta 430 mm e usa il woofer SB15NRX2C30-8. C24 è il confronto di maggiore volume. I tre assiemi nominali dettagliati includono tagli, incassi e rinforzo; il kit conserva sette solidi modificabili per cassa e distinte per coppia. Fissaggi, lavorazione e tolleranze definitive dipendono dai riscontri sospesi.
 
-Sul ripiano Stagecaptain ST-120 da 118 × 30 cm gli A24 sono a specchio, ruotati di 30° verso il centro. Il punto più esterno di ogni cassa è a 10 mm dal proprio lato. Lo schermo si centra a 590 mm da uno dei bordi, con larghezza nominale fino a circa 569 mm cornice inclusa. La base dello schermo resta da verificare sul modello scelto. Il ripiano tocca la parete e il proprietario ha confermato circa 11 cm liberi per ciascun lato. La [discesa laterale](69a-discesa-cavi-st120.md) richiede circa 108 mm per sganciare la spina nel modello. Sono disponibili la tavola PDF/DXF e gli assiemi L/R in FreeCAD e STEP. Tenuta, fissaggi e manovra con i connettori reali si verificano a secco.
+Sul ripiano Stagecaptain ST-120 da 118 × 30 cm gli A24 sono a specchio, ruotati di 30° verso il centro. Il punto più esterno di ogni cassa è a 10 mm dal proprio lato. Lo schermo si centra a 590 mm da uno dei bordi, con larghezza nominale fino a circa 569 mm cornice inclusa. La base dello schermo resta da verificare sul modello scelto. Il ripiano tocca la parete e il proprietario ha confermato circa 11 cm liberi per ciascun lato. La [discesa laterale](70-realizzazione/69a-discesa-cavi-st120.md) richiede circa 108 mm per sganciare la spina nel modello. Sono disponibili la tavola PDF/DXF e gli assiemi L/R in FreeCAD e STEP. Tenuta, fissaggi e manovra con i connettori reali si verificano a secco.
 
 L'obiettivo storico è circa 60 Hz-20 kHz entro ±2 dB al punto di ascolto, anche nel piccolo intervallo angolare previsto. Non è una prestazione raggiunta. Nel modello chiuso ideale SB16/A24 il volume netto assunto è 9,664 L, la frequenza a -3 dB circa 68 Hz e il livello a 60 Hz circa -4,4 dB: includendo il passa alto protettivo a 35 Hz il risultato è -5,391 dB. La trasformazione nominale sviluppata recupera +3,391 dB a 60 Hz per arrivare a -2 dB, con circa 2,18 volte la potenza a quella frequenza. Dodici casi sono stati collaudati nel motore e 486 scenari mostrano la sensibilità ai parametri: non è una garanzia sugli esemplari non misurati. Le scelte possono cambiare in base al confronto tra volume, emissione, equalizzazione e costo.
 
 ## Caratterizzazione su file aperti
 
-Il [capitolo65](65-caratterizzazione-aperta-e-dati-di-misura.md) aggiunge importazione FRD/OSM, conservazione degli input e controllo di livello, banda, griglia, coerenza e direzioni richieste. Ventisei prove e un esempio sintetico distinguono pacchetto integro da bersaglio rispettato: una curva volutamente fuori limite viene rilevata. Non sono misure del diffusore. La ricerca corregge le vecchie affermazioni su ARTA/GLL e gratuità di SpeakerLab; l’eventuale authoring GLL rimane distinto dall’analisi dei dati.
+Il [capitolo65](50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md) aggiunge importazione FRD/OSM, conservazione degli input e controllo di livello, banda, griglia, coerenza e direzioni richieste. Ventisei prove e un esempio sintetico distinguono pacchetto integro da bersaglio rispettato: una curva volutamente fuori limite viene rilevata. Non sono misure del diffusore. La ricerca corregge le vecchie affermazioni su ARTA/GLL e gratuità di SpeakerLab; l’eventuale authoring GLL rimane distinto dall’analisi dei dati.
 
-La [somma dei driver dopo il crossover](66-somma-acustica-e-crossover-su-file.md) collega le curve importate a filtri, guadagno, polarità e ritardo espliciti. Ventidue prove e tre casi analitici verificano somma coerente, cancellazione e ritardo; input inaffidabili bloccano il dataset risultante. Il calcolo non modifica il servizio audio e non qualifica il diffusore.
+La [somma dei driver dopo il crossover](50-progettazione/66-somma-acustica-e-crossover-su-file.md) collega le curve importate a filtri, guadagno, polarità e ritardo espliciti. Ventidue prove e tre casi analitici verificano somma coerente, cancellazione e ritardo; input inaffidabili bloccano il dataset risultante. Il calcolo non modifica il servizio audio e non qualifica il diffusore.
 
 ## Quali prove ingegneristiche esistono
 
@@ -167,16 +167,16 @@ Le scansioni e gli appunti originali acquisiti restano privati. Reverse engineer
 
 Tutti i percorsi seguenti partono dalla radice locale `E:\diy-2way-monitors-home`. I collegamenti del sorgente Markdown aprono i file nel repository; il catalogo conserva l'elenco completo con percorsi assoluti. Per riprendere non occorre leggere l'intera cronologia.
 
-I capitoli numerati e gli indici tecnici sono sotto `docs/`. Le tre relazioni sono nella cartella `docs/pdf/`, file `crossover-pc-pi-analogico.pdf`, `sistema-autonomo-driver-e-collaudo.pdf` e `reflex-direttivita-cabinet.pdf`; il master didattico è `.claude/context/studio-didattico-master.md`. Il PDF di questo recap è una copia di lettura: per la navigazione cliccabile usare questo Markdown e il catalogo.
+I capitoli numerati e gli indici tecnici sono sotto `docs/`. Le tre relazioni sono nella cartella `docs/latex/pdf/`, file `crossover-pc-pi-analogico.pdf`, `sistema-autonomo-driver-e-collaudo.pdf` e `reflex-direttivita-cabinet.pdf`; il master didattico è `.claude/context/studio-didattico-master.md`. Il PDF di questo recap è una copia di lettura: per la navigazione cliccabile usare questo Markdown e il catalogo.
 
 | Serve per | Documento da aprire |
 |---|---|
-| Leggere i modelli e il sistema autonomo | [63-sistema-autonomo-driver-e-collaudo.md](63-sistema-autonomo-driver-e-collaudo.md) |
-| Usare e capire CamillaDSP nel nostro setup | [61-camilladsp-manuale-tecnico.md](61-camilladsp-manuale-tecnico.md) |
-| Leggere la matematica del crossover | [PDF LaTeX crossover](pdf/crossover-pc-pi-analogico.pdf), sei pagine |
-| Leggere componenti, autonomia e protocollo | [PDF LaTeX sistema autonomo](pdf/sistema-autonomo-driver-e-collaudo.pdf), aggiornato con fattibilità del basso |
+| Leggere i modelli e il sistema autonomo | [63-sistema-autonomo-driver-e-collaudo.md](latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md) |
+| Usare e capire CamillaDSP nel nostro setup | [61-camilladsp-manuale-tecnico.md](60-dsp/61-camilladsp-manuale-tecnico.md) |
+| Leggere la matematica del crossover | [PDF LaTeX crossover](latex/pdf/crossover-pc-pi-analogico.pdf), sei pagine |
+| Leggere componenti, autonomia e protocollo | [PDF LaTeX sistema autonomo](latex/pdf/sistema-autonomo-driver-e-collaudo.pdf), aggiornato con fattibilità del basso |
 | Compilare le due relazioni | [Sorgenti e procedura LaTeX](latex/README.md) |
-| Confrontare i tre cabinet e gli ingombri | [59-studio-ingombri-cabinet.md](59-studio-ingombri-cabinet.md) |
+| Confrontare i tre cabinet e gli ingombri | [59-studio-ingombri-cabinet.md](50-progettazione/59-studio-ingombri-cabinet.md) |
 | Vedere CAD, viste e file esportati | [Kit CAD: confronto.html](../build/consegna-cabinet-20261119/confronto.html) |
 | Trovare tutti i documenti | [catalogo completo dei percorsi](90-riferimenti/catalogo-documentazione.md) |
 | Trovare PDF, CAD, manuali e prove private | [Mappa degli artefatti](90-riferimenti/artefatti-e-prove.md) |
@@ -200,10 +200,10 @@ La mappa registra 233 riferimenti, con 69 schede curate e 164 riferimenti storic
 
 ## Sviluppo e attività residue
 
-Il basso protetto e la trasformazione nominale sono calcolati e verificati nel motore su file. Il controllo comune comprende API reale, osservazione ALSA, percorso PC PipeWire, pannello e sorveglianza: il [manuale](61-camilladsp-manuale-tecnico.md) collega codice, prove e misure. Il pannello è installato e attivo; restano abilitazione al login e qualifica hardware. Il software non certifica diffusori, jack, clock o livelli acustici reali. Il modulo WebSocket già presente su Ubuntu viene riusato senza aggiungere dipendenze al Python Windows.
+Il basso protetto e la trasformazione nominale sono calcolati e verificati nel motore su file. Il controllo comune comprende API reale, osservazione ALSA, percorso PC PipeWire, pannello e sorveglianza: il [manuale](60-dsp/61-camilladsp-manuale-tecnico.md) collega codice, prove e misure. Il pannello è installato e attivo; restano abilitazione al login e qualifica hardware. Il software non certifica diffusori, jack, clock o livelli acustici reali. Il modulo WebSocket già presente su Ubuntu viene riusato senza aggiungere dipendenze al Python Windows.
 
-Il [fascicolo nominale A24](70b-fascicolo-a24.md) riunisce gli assiemi con il foro sul fianco esterno, la distinta dei pannelli, le quattro vie e i report. La scheda si compila con i componenti effettivi, dalla prova a secco al collaudo acustico.
+Il [fascicolo nominale A24](70-realizzazione/70b-fascicolo-a24.md) riunisce gli assiemi con il foro sul fianco esterno, la distinta dei pannelli, le quattro vie e i report. La scheda si compila con i componenti effettivi, dalla prova a secco al collaudo acustico.
 
 Le attività residue hanno una sola lista operativa: [PENDING-ACTIONS.md, pendenze correnti](PENDING-ACTIONS.md#pendenze-correnti-dopo-lo-sviluppo-autonomo). Il blocco teorico e software autorizzato è sviluppato: controllo DSP, reflex/direttività, livelli e cabinet nominali. Restano scelta esecutiva, spesa, fonti e versionamento, con lavorazione e qualifica fisica sospese. La roadmap generata legge gli stessi fronti dai dati di pianificazione, senza diventare un secondo registro di pendenze.
 
-I PDF finali sono in `docs/pdf/`, con provenienza e impronte in `docs/pdf/manifest.json`. Le anteprime PNG sono soltanto controlli visivi temporanei: si elimina ogni immagine dopo l'ispezione. `build/` conserva intermedi di compilazione e risultati simulativi rigenerabili, non una seconda consegna dei PDF. Le viste del CAD sono figure di progetto e conservano una funzione distinta dalle anteprime delle pagine.
+I PDF finali sono in `docs/latex/pdf/`, con provenienza e impronte in `docs/latex/pdf/manifest.json`. Le anteprime PNG sono soltanto controlli visivi temporanei: si elimina ogni immagine dopo l'ispezione. `build/` conserva intermedi di compilazione e risultati simulativi rigenerabili, non una seconda consegna dei PDF. Le viste del CAD sono figure di progetto e conservano una funzione distinta dalle anteprime delle pagine.

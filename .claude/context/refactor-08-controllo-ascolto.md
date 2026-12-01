@@ -1,6 +1,6 @@
 # Dal nucleo finto al controllo del motore reale
 
-L'utente chiede di completare il controllo di ascolto e ritrovare ogni passaggio. Il risultato è il [manuale 61](../../docs/61-camilladsp-manuale-tecnico.md), con runtime comune PC/Pi e prove che distinguono contratto software, motore audio, browser e qualifica fisica. La decisione è ADR-057; la cronologia è MS-308 e successivi. Nessuna verifica fisica è riaperta.
+L'utente chiede di completare il controllo di ascolto e ritrovare ogni passaggio. Il risultato è il [manuale 61](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), con runtime comune PC/Pi e prove che distinguono contratto software, motore audio, browser e qualifica fisica. La decisione è ADR-057; la cronologia è MS-308 e successivi. Nessuna verifica fisica è riaperta.
 
 ## Com'era e dove la prova era debole
 
