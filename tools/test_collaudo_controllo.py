@@ -10,6 +10,10 @@ module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
 
 
 class RecordedEvidence(unittest.TestCase):
+    def test_banco_su_file_usa_solo_sorgenti(self):
+        self.assertTrue(module.SOURCES)
+        self.assertTrue(all(path.startswith(('tools/','config/')) for path in module.SOURCES),module.SOURCES)
+
     def test_actual_report_detects_changed_metrics_claims_rates_and_sources(self):
         original=json.loads((ROOT/'research-vault/sistema-autonomo-20261120/risultati-controllo.json').read_text(encoding='utf-8'))
         hashes=original['source_sha256']

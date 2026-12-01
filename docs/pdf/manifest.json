@@ -1,14 +1,14 @@
 {
   "schema": "documenti-consegna-1",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "documenti": [
     {
       "pdf": "docs/pdf/recap-progetto.pdf",
-      "sha256": "c748dde8c702386f8da4bb3b1c194b980b3327ec7413e78749f04b5a48f43526",
-      "bytes": 171124,
+      "sha256": "58de88f96f835098f2cfcaa19891c2aa65ed51976118c6356f438163a9511b40",
+      "bytes": 171184,
       "pagine": 9,
       "sorgenti": {
-        "docs/STATO-PROGETTO.md": "c103d2937e8ad33654024b9ae81e5436b3e2b63e8f71eafb201e9cb32a8da3e9",
+        "docs/STATO-PROGETTO.md": "cc7234d836c5b996b816a239e8c15a2c2e089850137a0d6179b29a3fc40561b9",
         "config/documenti/personale-tecnico.json": "fa0eb6fa69354a65f78862211857c1fd98914bf87a8f4a54a3d73bce7e6070c2",
         "tools/consegna_documenti.py": "f50f4546b7dfc796425e06a7a990a41034733261cdf122510b3d08ae2eb47d74"
       },
@@ -23,15 +23,16 @@
       },
       "ispezione_visiva": {
         "pagine_correnti": [
-          1
+          1,
+          3
         ],
         "esito": "Testo, formule e tabelle leggibili nelle pagine ispezionate; nessun taglio rilevato.",
         "png_conservate": false,
-        "data": "2026-11-30"
+        "data": "2026-12-01"
       },
       "collegamenti_pdf": 3,
       "limiti": "Il recap è copia di lettura senza link; la navigazione completa resta nel Markdown.",
-      "rigenerazione": "2026-11-30"
+      "rigenerazione": "2026-12-01"
     },
     {
       "pdf": "docs/pdf/crossover-pc-pi-analogico.pdf",
@@ -73,7 +74,7 @@
     },
     {
       "pdf": "docs/pdf/sistema-autonomo-driver-e-collaudo.pdf",
-      "sha256": "14334297ff7a30a98291033b6b0cc92ebcc148414bc1e1b20194668b7f53022e",
+      "sha256": "f199a2af05068ae4f58fa9b1d72a61284184c403d6248bea535d74fe44ea44d9",
       "bytes": 140813,
       "pagine": 9,
       "sorgenti": {
@@ -90,7 +91,7 @@
         "data/driver-candidati.json": "9eb2d3b543e05afb79ee7c83d69df4bf8bf07e2d1468616b454b7f0ffad61588",
         "config/cabinet/studio-st120.json": "f1b2af052d5c80692eb569e7f88ba97978045f0c4593722ebe85c66eb6c64b5a",
         "tools/consegna_documenti.py": "f50f4546b7dfc796425e06a7a990a41034733261cdf122510b3d08ae2eb47d74",
-        "research-vault/sistema-autonomo-20261120/risultati-controllo.json": "fcb59043bd4877ea78d86261db66d7dfbc6c48d09eeb8355ddba95d2f0818141"
+        "research-vault/sistema-autonomo-20261120/risultati-controllo.json": "aec45da55d1d184b5cad7c52f5019afe206a0d6e12dd9535a780df23afe50e3e"
       },
       "controllo_testo": {
         "strumento": "PdfCraft 0.23.0",
@@ -99,6 +100,8 @@
           "486",
           "-5,391",
           "868,80",
+          "WebSocket",
+          "SIGTERM",
           "WebSocket",
           "SIGTERM",
           "WebSocket",
@@ -125,11 +128,11 @@
         ],
         "esito": "Testo, formule e tabelle leggibili nelle pagine ispezionate; nessun taglio rilevato.",
         "png_conservate": false,
-        "data": "2026-11-30"
+        "data": "2026-12-01"
       },
       "collegamenti_pdf": 33,
       "limiti": "Non certifica diffusori o hardware.",
-      "rigenerazione": "2026-11-30"
+      "rigenerazione": "2026-12-01"
     },
     {
       "pdf": "docs/pdf/reflex-direttivita-cabinet.pdf",

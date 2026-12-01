@@ -1,5 +1,11 @@
 # Snapshot di sincronizzazione
 
+## Ripristino del pannello da sorgenti e chiusura verificata, MS-335
+
+MS-334 pubblicata in d260cc3. Il commit si era fermato a lungo nel controllo HTML sulla timeline. La scansione delle regole CSS parte ora da ogni confine fra blocchi, e l’analisi dell’intera timeline passa in circa 0,13 secondi sulla postazione. Il test copre anche contrasto e classi in HTML.
+
+Il kit del pannello risolve i font di account, si rigenera da una copia senza build e rifiuta un manifesto incompleto. Il banco file riusa soltanto codice e configurazioni ed è stato ripetuto su Ubuntu a 44,1 e 48 kHz con esito positivo. Il servizio principale è rimasto nello stesso stato. Resta la prova di ripartenza completa dopo guasto. Le verifiche fisiche degli A24 seguono ADR-055.
+
 ## Chiusura e parità dei client, MS-334
 
 Il 1 dicembre il commit di allineamento 49b41bf ha aggiornato i due script di chiusura. Il controllo di parità è passato nel tentativo dell’utente. Il perimetro di 46 file è stato verificato sul nuovo HEAD, con i tre percorsi del template già riservati.

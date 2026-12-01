@@ -6163,6 +6163,14 @@ Commit: 49b41bf. Legame con il progetto: rendere tracciabile la chiusura dopo l�
 
 Verificato con: confronto dei percorsi tra b860d48 e 49b41bf, riproduzione del difetto con lint-memoria.py e nuovo preflight della milestone. I 46 file del progetto sono disgiunti da quell’allineamento. Registrata la ricevuta del 1 dicembre e mantenuto il perimetro sul nuovo HEAD. I tre file già riservati al template conservano il loro marcatore.
 
+## MS-335 - 2026-12-01 - Kit del pannello da sorgenti e controllo HTML
+
+Commit: d260cc3. Legame con il progetto: rendere ripetibile la preparazione del pannello dopo il ripristino e la chiusura del lavoro sul dossier. Il commit del proprietario attendeva a lungo dopo il messaggio anti-slop sull’interfaccia. Riprodotto un timeout di quattro secondi con lint-ui.py su TIMELINE.html, mentre il controllo prosa dei documenti terminava. La regex del CSS riprovava da ogni carattere nella coda senza graffe. Vincolata ai confini già presenti nella grammatica, la scansione completa ha richiesto circa 0,13 secondi sulla postazione. La correzione è nella copia locale del pacchetto.
+
+Il kit del pannello prende i font installati tramite il risolutore del progetto. Tre prove in una copia senza build verificano ricostruzione ed estrazione, assenza di font e rifiuto di un manifesto troncato. L’archivio viene sostituito dopo la scrittura completa. Il banco file trascinava due font che non usava. Ora l’elenco delle sorgenti comprende soltanto codice e configurazioni.
+
+Verificato con: test_consegna_controllo.py, test_lint_ui.py, test_collaudo_controllo.py e ripetizione del banco con CamillaDSP reale tramite SSH su Ubuntu. Le misure a 44,1 e 48 kHz, le azioni HTTP e l’arresto in mute sono riusciti. Il servizio principale ha restituito lo stesso stato prima e dopo e i temporanei sono stati rimossi. Impatti sul setup fisico e prova di ripristino completo restano da qualificare.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

@@ -46,3 +46,7 @@ Il [piano](../../docs/piani/2026-11-23-controllo-ascolto.md) elenca i passi e i 
 La data del Full e quella del rilascio stabiliscono come ricostruire il pannello. La copia esterna coincide con le impronte del 19 novembre. Nel ripristino dei file si parte da quel punto e si riapplica il kit installato il 23 novembre, verificando poi che l’API risponda in attesa silenziata.
 
 Il controllo prima cercava un archivio già ruotato. Ora la ricevuta indica i due file e i loro byte attesi. La prova cambia l’archivio mantenendo la stessa dimensione. La lettura rapida passa e la lettura con SHA-256 rileva la modifica.
+
+## La consegna parte dai sorgenti, MS-335
+
+Il kit leggeva due font da un altro artefatto in build. La prova in una copia pulita ha rilevato la dipendenza. Adesso si usa la cartella dei font risolta dall’account o indicata esplicitamente. La verifica controlla anche che il manifesto elenchi i componenti essenziali. Il banco su file può essere ricostruito con codice e configurazioni, e la prova reale è stata ripetuta su Ubuntu nelle due frequenze.
