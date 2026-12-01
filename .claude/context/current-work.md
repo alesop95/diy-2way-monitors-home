@@ -11,6 +11,12 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Riordino, fonti e prove della tesi, MS-336
+
+[Indice documentale](../../docs/README.md), [prove e metodo](../../docs/90-riferimenti/artefatti-e-prove.md) e [ingresso del vault](../../research-vault/00-START.md) sono i tre accessi correnti. Il vault locale usa il pacchetto del template e cinque giunzioni. La biblioteca su J conserva i suoi originali. Nel registro web sono distinte 69 letture parziali documentate e 164 voci da riconciliare. I dieci PDF del manifesto sono stati verificati per impronta.
+
+Dieci cartelle superate di CAD e figure sono state tolte da build dopo verifica di tutti i 150 file nel relativo ZIP. La tesi resta in docs/latex/relazione, con pdfLaTeX e Biber. L’home recording è collegato come sottoprogetto con storia propria. I documenti comuni sull’ambiente sono 26 e il controllo non rileva deriva. Il prototipo e le misure fisiche seguono ADR-055.
+
 ## Ripristino del pannello da sorgenti e chiusura verificata, MS-335
 
 MS-334 pubblicata in d260cc3. Il commit si era fermato a lungo nel controllo HTML sulla timeline. La scansione delle regole CSS parte ora da ogni confine fra blocchi, e l’analisi dell’intera timeline passa in circa 0,13 secondi sulla postazione. Il test copre anche contrasto e classi in HTML.

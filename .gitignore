@@ -145,3 +145,6 @@ __guardtest.md
 # nasconderebbe: la negazione lo riporta nell'indice. E' lo stesso caso che il
 # commento in testa a questo file cita per la copia modello dello stesso file.
 !/tex-packages.txt
+
+# vista Obsidian del progetto: si ricrea con vault-progetto.py crea
+_vault/

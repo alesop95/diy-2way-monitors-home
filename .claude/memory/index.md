@@ -1,5 +1,11 @@
 # Snapshot di sincronizzazione
 
+## Riordino, fonti e prove della tesi, MS-336
+
+Base 2cf14b6. L’indice in docs/README.md porta alla tesi, alla mappa delle prove e alla ricerca. Aprire _vault per navigare in Obsidian. La ricognizione ha trovato 8.194 record bibliografici completi locali, 7.822 schede nel vault su J e 69 letture web parziali con copertura. Gli altri 164 riferimenti web hanno uno stato da accertare. I 150 intermedi rimossi da build sono recuperabili dallo ZIP con manifesto.
+
+Il progetto gemello mantiene registrazione, produzione e fonti della catena di ingresso. I 26 documenti ambiente rimangono sincronizzati secondo ADR-005. La tesi usa pdfLaTeX e Biber e i tre PDF tematici mantengono il proprio preambolo storico. Le prove acustiche e il ripristino completo richiedono esecuzione fisica.
+
 ## Ripristino del pannello da sorgenti e chiusura verificata, MS-335
 
 MS-334 pubblicata in d260cc3. Il commit si era fermato a lungo nel controllo HTML sulla timeline. La scansione delle regole CSS parte ora da ogni confine fra blocchi, e l’analisi dell’intera timeline passa in circa 0,13 secondi sulla postazione. Il test copre anche contrasto e classi in HTML.

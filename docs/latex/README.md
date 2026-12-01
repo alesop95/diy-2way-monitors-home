@@ -57,7 +57,7 @@ Dopo una rigenerazione il controllo richiede la conferma visiva. Per registrarla
 
 ### Relazione complessiva
 
-La cartella `relazione/` contiene tutti i 14 sorgenti locali e rimane ignorata da Git secondo ADR-032. Il documento usa la classe `report`, pdfLaTeX, Latin Modern e Biber. Gli ausiliari vanno in `build/relazione-complessiva/`. Per produrre `main.pdf` accanto ai sorgenti:
+La cartella `relazione/` contiene capitoli, preambolo, bibliografia e verificatore locale. È ignorata da Git secondo ADR-032. Il documento usa la classe `report`, pdfLaTeX, Latin Modern e Biber. Il clone e il backup Veeam di Ubuntu coprono perimetri distinti da questa cartella Windows. Per conservare la tesi serve una copia della cartella completa, inclusi i sorgenti. Gli ausiliari vanno in `build/relazione-complessiva/`. Per produrre `main.pdf` accanto ai sorgenti:
 
 ```powershell
 cd "E:/diy-2way-monitors-home"

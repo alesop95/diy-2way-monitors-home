@@ -6171,6 +6171,12 @@ Il kit del pannello prende i font installati tramite il risolutore del progetto.
 
 Verificato con: test_consegna_controllo.py, test_lint_ui.py, test_collaudo_controllo.py e ripetizione del banco con CamillaDSP reale tramite SSH su Ubuntu. Le misure a 44,1 e 48 kHz, le azioni HTTP e l’arresto in mute sono riusciti. Il servizio principale ha restituito lo stesso stato prima e dopo e i temporanei sono stati rimossi. Impatti sul setup fisico e prova di ripristino completo restano da qualificare.
 
+## MS-336 - 2026-12-01 - Riordino del progetto e prove della tesi
+
+Commit di base: 2cf14b6. L’ingresso della documentazione collega il report, le prove matematiche e la biblioteca. Il vault locale è stato creato col pacchetto del template e con plugin corrispondenti alle impronte fissate. Cinque giunzioni raggiungono i file originari. Riconciliato l’ingresso della ricerca con i registri effettivi. Dieci PDF del manifesto corrispondono per byte e SHA-256. Le 69 letture web parziali conservano la copertura, 164 riferimenti storici restano da accertare.
+
+Accorpati 150 elaborati intermedi da dieci cartelle in un archivio con manifesto. Ogni membro è stato verificato per dimensione e hash prima della rimozione dell’espanso. Aggiornati domanda della tesi, criteri di prova e riferimenti CAD. Il progetto di home recording è collegato alla postazione e mantiene la propria storia Git. Il controllo dei documenti comuni conta 26 corrispondenze e zero orfani.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

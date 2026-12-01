@@ -23,7 +23,7 @@ Il primo è il modello dell'altoparlante e del cabinet: parametri di Thiele e Sm
 | Orizzonte temporale | Nessun limite per i lavori fondativi (dal 1950 in poi); per lo stato dell'arte sulla correzione digitale, preferenza agli ultimi vent'anni | 2026-10-02 |
 | Lingue | Inglese e italiano | 2026-10-02 |
 | Libreria bibliografica | Da zero, solo `.bib`: `research-vault/bibliography.bib`, validato a mano in JabRef prima di ogni consegna; nessun server MCP, coerente con ADR-031 | 2026-10-02 |
-| Formato di uscita | LaTeX, con `biber`, nel progetto `report/` che diventa la tesi | 2026-10-02 |
+| Formato di uscita | LaTeX con Biber, ora in `docs/latex/relazione/` | 2026-10-02 |
 | Autonomia | Propongo, l'utente conferma: ogni lotto di candidati si presenta e si procede solo dopo il sì | 2026-10-02 |
 | Abbonamenti istituzionali | AES E-Library, IEEE Xplore, ASA (JASA), più l'open access | 2026-10-02 |
 | Dove stanno i PDF | `research-vault/papers/`, ignorata da git perché molti testi sono sotto diritti dell'editore e il repository è pubblico; li scarica l'utente con i propri accessi | 2026-10-02 |
