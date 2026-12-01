@@ -6139,6 +6139,30 @@ Consegna locale build/fascicolo-a24.zip. Generazione, confronto e verifica del m
 
 Guida Dayton EMM-6 recuperata e verificata per alimentazione, ingresso XLR e file individuale. La fase E della scheda 70a registra il riscontro sullo strumento. La roadmap chiude l’OCR del perimetro verificato in MS-231 e identifica le prove sul prototipo che sbloccano taglio, banco e taratura. Le pendenze rimangono nel registro corrente e rispettano ADR-055.
 
+## MS-332 - 2026-11-30 - Ricognizione Ubuntu e prova della copia esterna
+
+Base 850b5cc. Via SSH in sola lettura osservati Ubuntu Studio 26.04.1, kernel 7.0.0-43, 49 GiB liberi su radice e 264 GiB su home. Il servizio CPU oneshot termina con successo, PipeWire, WirePlumber e FluidSynth restano attivi. FreeCAD 1.1.4 con launcher eseguibile e Wine 10.0 con supporto i386. Entrambe le unità DSP risultano attive. Il motore è abilitato al login, il pannello è disabilitato al login. API di laboratorio Inactive, mute true, -60 dB, hardware false.
+
+Su veeam-nosnap 6.3.2.1405 il lavoro a file conserva quattro Full, tutti Success e Is corrupt false. Deposito su home, stesso SSD di radice. Limite quattro, schedulazione e health check disattivati. SHA-256 ricalcolato per l’intero archivio esterno del 19 novembre (20 995 842 048 byte) e il descrittore (35 790 byte), entrambi corrispondenti alla ricevuta. La precedente prova di montaggio sul punto locale copre otto file e 82 elementi CAD. Il pannello del 23 novembre è successivo al Full e si riapplica dal kit versionato.
+
+Sostituito il riferimento fisso al Full già ruotato del 18 novembre con la lettura della ricevuta. Prove sul filesystem per coppia valida, alterazione a pari dimensione, dato incompleto o fuori cartella e descrittore con dimensione diversa. Il recap in stile personale copre operatività, continuità e ricostruzione. Nuova corsa e prova di ripristino su disco sostitutivo restano decisioni operative.
+
+## MS-333 - 2026-11-30 - Riordino dei documenti, timeline e tipografia LaTeX
+
+Legame con il progetto: rendere consultabili i risultati e preparare la chiusura della verifica Ubuntu. Il perimetro scritto su 850b5cc è scaduto quando l’allineamento b860d48 ha cambiato HEAD. Il confronto dei percorsi conferma che l’allineamento non ha assorbito i 18 file di MS-332. Il perimetro viene ricalcolato sul nuovo HEAD dopo i controlli.
+
+Rimosse le due cartelle vuote create dai test tipografici. Il passaggio per SHA-256 su docs, data, config e tools ha trovato una coppia intenzionale di voci FRD con contenuto identico. Depennato l’indice di solo rinvio dopo l’aggiornamento dei collegamenti. Il piano DSP eseguito passa in docs/piani. Docs/README indica ora percorsi per uso di Ubuntu, audio, costruzione, relazioni e storico.
+
+Il generatore generico riconosceva il registro a tre cancelletti con campo Data e saltava il formato recente con la data nel titolo. Il punto d’ingresso locale tools/aggiorna-timeline.py riusa il generatore e include le voci datate del registro. Il controllo ordinario confronta l’HTML con la rigenerazione.
+
+L’applicazione del profilo personale a LaTeX in MS-329 è stata corretta per indicazione del proprietario, ADR-062. I tre PDF tematici sono ricompilati con il preambolo che precedeva MS-329. La relazione complessiva conserva i sorgenti privati, trasferiti dopo il confronto SHA-256 in docs/latex/relazione, poi ricompilati in 17 pagine con pdfLaTeX e Biber. Verificati frontespizio, bibliografia e identità del crossover. Harmony-book è stato letto senza scritture. Il confronto tra 32a0457 e b329016 mostra soltanto il nuovo allineamento sotto .claude.
+
+## MS-334 - 2026-12-01 - Ricevuta della parità client in chiusura
+
+Commit: 49b41bf. Legame con il progetto: rendere tracciabile la chiusura dopo l’allineamento dal template f443644. Il commit aggiorna gli script PowerShell e Bash affinché in ogni progetto eseguano il controllo codex-parita.py --check. Il primo tentativo del proprietario ha superato la parità e si è fermato su lint-memoria.py, perché la memoria si fermava al 30 novembre.
+
+Verificato con: confronto dei percorsi tra b860d48 e 49b41bf, riproduzione del difetto con lint-memoria.py e nuovo preflight della milestone. I 46 file del progetto sono disgiunti da quell’allineamento. Registrata la ricevuta del 1 dicembre e mantenuto il perimetro sul nuovo HEAD. I tre file già riservati al template conservano il loro marcatore.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

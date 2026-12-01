@@ -49,3 +49,7 @@ Un manifesto creato dopo il collaudo può firmare un file cambiato nel frattempo
 Lo stesso confine vale per il PDF: avere i byte del PDF non dimostra che rappresenti il Markdown corrente. Il kit riusa inspect_document per verificare anche le sorgenti dichiarate. La prova cambia l'impronta della sorgente e ottiene il rifiuto, pur lasciando intatto il PDF.
 
 Questo pattern si estende ad altri risultati del progetto: conservare l'input, verificare l'uscita con un metodo indipendente e controllare che la copia consegnata sia ancora quella della prova. Non trasforma un modello in una misura fisica. È proprio la distinzione mantenuta fino al manifesto a permettere di proseguire lo sviluppo senza pretendere hardware o tagli già qualificati.
+
+## Le impostazioni di un impaginato hanno un perimetro, MS-333
+
+Una regola comune per i PDF aveva esteso anche ai sorgenti LaTeX il profilo scelto per il riepilogo. La correzione ripristina il preambolo tematico già collaudato e il motore della relazione lunga. Il manifesto lega ogni PDF agli input effettivi. Per la timeline, il controllo sull’HTML confronta la resa corrente con una rigenerazione che include anche le voci datate del registro.

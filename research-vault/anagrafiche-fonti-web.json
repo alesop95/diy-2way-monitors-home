@@ -1437,6 +1437,66 @@
         "stato": "parziale",
         "copertura": "Salvataggio mdat, export risposta e impulso. L’help avverte dello zero di fase in mancanza del dato."
       }
+    },
+    {
+      "id": "SRC-F89A383016D35EAF",
+      "url": "https://helpcenter.veeam.com/docs/agentforlinux/userguide/file_backup.html",
+      "aliases": [],
+      "titolo": "File-Level Backup",
+      "ente": "Veeam",
+      "tipo": "manuale_produttore",
+      "versione": "Veeam Agent for Linux 13, consultata il 2026-11-30",
+      "spiegazione": "Perimetro dei file, directory incluse ed esclusioni.",
+      "usi_progettuali": "MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-11-30",
+        "nota": "Guida del produttore. Comandi dell’installazione locale riletti con Veeam 6.3."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Perimetro dei file, directory incluse ed esclusioni."
+      }
+    },
+    {
+      "id": "SRC-ADFF2EBF07AC0863",
+      "url": "https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_file.html",
+      "aliases": [],
+      "titolo": "File-Level Restore",
+      "ente": "Veeam",
+      "tipo": "manuale_produttore",
+      "versione": "Veeam Agent for Linux 13, consultata il 2026-11-30",
+      "spiegazione": "Montaggio del punto e recupero di file in una destinazione separata.",
+      "usi_progettuali": "MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-11-30",
+        "nota": "Guida del produttore. Comandi dell’installazione locale riletti con Veeam 6.3."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Montaggio del punto e recupero di file in una destinazione separata."
+      }
+    },
+    {
+      "id": "SRC-750CD33C2E011BDE",
+      "url": "https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_volume.html",
+      "aliases": [],
+      "titolo": "Volume-Level Restore",
+      "ente": "Veeam",
+      "tipo": "manuale_produttore",
+      "versione": "Veeam Agent for Linux 13, consultata il 2026-11-30",
+      "spiegazione": "Prerequisito del backup a livello di volume per recuperare un volume completo.",
+      "usi_progettuali": "MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-11-30",
+        "nota": "Guida del produttore. Comandi dell’installazione locale riletti con Veeam 6.3."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Prerequisito del backup a livello di volume per recuperare un volume completo."
+      }
     }
   ]
 }

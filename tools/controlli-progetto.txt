@@ -5,6 +5,9 @@ sync-ambiente.py --check
 check-copie-modelli.py
 Test-Allineamento.py
 check-privato.py
+test_backup_ubuntu.py
+aggiorna-timeline.py --self-test
+aggiorna-timeline.py --check
 lint-md-tables.py .
 test_monitor_dsp.py
 test_dsp_pipewire.py

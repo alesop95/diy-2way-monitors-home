@@ -220,7 +220,7 @@ voci:
     dove: "macchina Ubuntu e rete di casa"
     titolo: "Traguardo intermedio: macchina pronta da portare a casa"
     stato: "SOSPESA su richiesta dell’utente il 2026-11-20. CPU, CAD e DSP collaudati dopo riavvio, MIDI corretto. Backup finale riletto e copia J del 19 novembre verificata; pulizia dei due file esterni del 18 conclusa il 20 novembre, MS-277. Quattro punti locali conservati. CamillaDSP interrogabile, in attesa silenziata; hardware e carico reale non qualificati."
-    passo: "Trasferimento e verifica della rete a casa: sospesi. Setup software e backup già collaudati non si ripetono."
+    passo: "Il 30 novembre Ubuntu risponde e i due SHA-256 della copia esterna del 19 novembre coincidono. Per una copia che includa il pannello del 23 novembre serve un nuovo Full da pianificare rispettando i quattro punti. Rete e trasferimento fisico restano sospesi."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35
     livello: 4

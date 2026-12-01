@@ -150,7 +150,7 @@ Gli ultimi due controlli di rapporto non aprono periferiche. Il collaudo SSH usa
 
 ## Provenienza, backup e riferimenti
 
-Il setup CPU/CAD/DSP/MIDI e il kit hanno un backup finale riletto il 19 novembre, con copia esterna verificata e rotazione conclusa il 20. Non avviare un altro punto per il solo fatto di consultare questo manuale; la conservazione locale è quattro e una quinta corsa richiede riesame. Il registro dei [microstep](OPERATIONS-LOG.md), il [runbook backup](10-ambiente/backup-finale-setup-2026-11.md) e l'[indice ragionato](INDICE-RAGIONATO.md) distinguono sorgenti, procedure e prove private.
+Il setup CPU/CAD/DSP/MIDI e il kit hanno un backup finale riletto il 19 novembre, con copia esterna verificata e rotazione conclusa il 20. Non avviare un altro punto per il solo fatto di consultare questo manuale; la conservazione locale è quattro e una quinta corsa richiede riesame. Il registro dei [microstep](OPERATIONS-LOG.md), il [runbook backup](10-ambiente/backup-finale-setup-2026-11.md) e l'[stato del progetto](STATO-PROGETTO.md) distinguono sorgenti, procedure e prove private.
 
 Fonti software: [README 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md), [backend PipeWire](https://github.com/HEnquist/camilladsp/blob/v4.1.3/backend_pipewire.md), protocollo e sorgenti del progetto. I risultati numerici del banco derivano dai rapporti locali, non da un esempio prestazionale pubblicato upstream. Nessuna misura acustica, di fruscio o di latenza hardware viene dedotta dall'installazione riuscita.
 

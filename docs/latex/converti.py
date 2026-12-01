@@ -115,11 +115,11 @@ def convert(chapter, docs):
     command = [
         "pandoc", "-f", "markdown", "-t", "latex", "--standalone", "--columns=92",
         "--syntax-highlighting=none", "--shift-heading-level-by=-1",
-        "-V", r"header-includes=\input{personale-header.tex}", "-V", "documentclass=article",
+        "-V", r"header-includes=\input{Org-A-header.tex}", "-V", "documentclass=article",
         "-V", "papersize=a4", "-V", "geometry:margin=22mm", "-V", "fontsize=11pt",
-        "-V", "colorlinks=true", "-V", "linkcolor=personalSlate",
-        "-V", "urlcolor=personalSlate", "-V", "citecolor=personalSlate",
-        "-V", "filecolor=personalSlate",
+        "-V", "colorlinks=true", "-V", "linkcolor=Org-AViolet",
+        "-V", "urlcolor=Org-AViolet", "-V", "citecolor=Org-AViolet",
+        "-V", "filecolor=Org-AViolet",
         "-M", "lang=it-IT",
     ]
     output = subprocess.run(

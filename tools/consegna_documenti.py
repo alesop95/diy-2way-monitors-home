@@ -55,7 +55,7 @@ def rebuild(record,cli,version):
     if sha(staged)!=sha(final): raise RuntimeError('Copia PDF diversa')
     staged.unlink()
     replacements={'config/documenti/Org-A-tecnico.json':'config/documenti/personale-tecnico.json',
-                  'docs/latex/Org-A-header.tex':'docs/latex/personale-header.tex'}
+                  'docs/latex/personale-header.tex':'docs/latex/Org-A-header.tex'}
     sources=[replacements.get(path,path) for path in record['sorgenti']]
     sources.append('tools/consegna_documenti.py')
     if name.startswith('sistema'): sources.append('research-vault/sistema-autonomo-20261120/risultati-controllo.json')

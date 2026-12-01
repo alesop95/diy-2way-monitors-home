@@ -34,50 +34,47 @@ Su un TinyTeX già installato ma non aggiornato di recente, `tlmgr install <pacc
 
 ## Capitoli tecnici del progetto
 
-La relazione complessiva si compila dai sorgenti locali in `report/`. Dalla radice del progetto, creare la cache dei font nel `build` e compilare con bibliografia e indice:
+| Documento | Sorgente | PDF |
+|---|---|---|
+| Confronto crossover | [Capitolo 62](../62-confronto-crossover-e-verifica-matematica.md) | [PDF](../pdf/crossover-pc-pi-analogico.pdf) |
+| Sistema autonomo e driver | [Capitolo 63](../63-sistema-autonomo-driver-e-collaudo.md) | [PDF](../pdf/sistema-autonomo-driver-e-collaudo.pdf) |
+| Reflex, direttività e cabinet | [Capitolo 64](../64-reflex-direttivita-e-cabinet-nominale.md) | [PDF](../pdf/reflex-direttivita-cabinet.pdf) |
+| Relazione complessiva in lavorazione | `docs/latex/relazione/main.tex`, capitoli e bibliografia nella stessa cartella | `docs/latex/relazione/main.pdf` |
+
+### Relazioni tematiche
+
+Si corregge il Markdown. [converti.py](converti.py) genera i tre TeX con Pandoc e il [preambolo tematico originario](Org-A-header.tex). Questi tre documenti usano LuaLaTeX. Il preambolo cerca i font Altro del design system installato sulla postazione. La compilazione richiede anche i grafici PDF vettoriali citati dai capitoli 62, 63 e 64. I comandi nei capitoli rigenerano i grafici a partire dai loro modelli.
+
+Dalla radice Windows, compilazione e controllo dei PDF consegnati:
 
 ```powershell
-$cacheTex = 'E:/diy-2way-monitors-home/build/cache-tex-personale'
-New-Item -ItemType Directory -Path $cacheTex -Force | Out-Null
-$env:TEXMFCACHE = $cacheTex
-$env:TEXMFVAR = $cacheTex
-$env:TEXMFCONFIG = $cacheTex
-latexmk -cd -g -lualatex -interaction=nonstopmode -halt-on-error -file-line-error 'report/main.tex'
+cd "E:/diy-2way-monitors-home"
+python tools/consegna_documenti.py
+python tools/consegna_documenti.py --check
 ```
 
-Il PDF rimane in `report/main.pdf` con i suoi sorgenti locali. Per il recap e le tre relazioni tematiche, `python tools/consegna_documenti.py` salva invece i PDF correnti in `docs/pdf/` e aggiorna le impronte.
+Dopo una rigenerazione il controllo richiede la conferma visiva. Per registrarla si usano `--conferma-qa nome.pdf --pagine 1,3`, indicando le pagine effettivamente controllate. L’[impronta dei PDF e dei loro input](../pdf/manifest.json) cambia alla compilazione. Il riepilogo generale deriva da WordCraft e usa `config/documenti/personale-tecnico.json`.
 
-Le fonti editoriali sono il [confronto fra crossover](../62-confronto-crossover-e-verifica-matematica.md) il [progetto delle modalità PC e autonoma](../63-sistema-autonomo-driver-e-collaudo.md) e il [completamento reflex e CAD](../64-reflex-direttivita-e-cabinet-nominale.md). Modificare il Markdown e rigenerare i rispettivi file TeX con [converti.py](converti.py). La rigenerazione sostituisce eventuali modifiche fatte direttamente ai TeX.
+### Relazione complessiva
 
-Il preambolo `personale-header.tex` usa lo stile tecnico privato. La postazione usa Georgia per il corpo, Segoe UI per i titoli, Consolas per il codice e Latin Modern Math per le formule. Per compilare si usano Pandoc, TinyTeX, latexmk e LuaLaTeX. I grafici incorporati provengono dalle simulazioni citate in ciascun capitolo.
-
-Il capitolo 62 incorpora `lr4-modulo-fase.pdf` e `cammino-e-somma.pdf` da `build/studio-crossover-20261120-v2/`. Il capitolo 63 incorpora `confronto-driver.pdf` da `build/sistema-autonomo-20261120-v5/`. Il capitolo 64 incorpora quattro grafici da build/completamento-20261125-figure. I comandi di riproduzione nei capitoli sorgente generano i grafici vettoriali con i dati dei modelli, quando le rispettive directory non sono ancora presenti.
-
-Eseguire dalla radice del repository con PowerShell.
+La cartella `relazione/` contiene tutti i 14 sorgenti locali e rimane ignorata da Git secondo ADR-032. Il documento usa la classe `report`, pdfLaTeX, Latin Modern e Biber. Gli ausiliari vanno in `build/relazione-complessiva/`. Per produrre `main.pdf` accanto ai sorgenti:
 
 ```powershell
-python docs/latex/converti.py 62 63 64
-if ($LASTEXITCODE -ne 0) { throw 'Conversione Pandoc fallita' }
-New-Item -ItemType Directory -Force -Path build/relazione-audio-20261120
-$cacheTexPrecedente = $env:TEXMFCACHE
-Push-Location docs/latex
+cd "E:/diy-2way-monitors-home"
+$staging = New-Item -ItemType Directory -Force -Path "build/relazione-complessiva"
+New-Item -ItemType Directory -Force -Path (Join-Path $staging.FullName "capitoli") | Out-Null
+Push-Location "docs/latex/relazione"
 try {
-    $env:TEXMFCACHE = (Resolve-Path '../../build/relazione-audio-20261120').Path
-    latexmk -lualatex -interaction=nonstopmode -halt-on-error -file-line-error '-outdir=../../build/relazione-audio-20261120' crossover-pc-pi-analogico.tex sistema-autonomo-driver-e-collaudo.tex reflex-direttivita-cabinet.tex
-    if ($LASTEXITCODE -ne 0) { throw 'Compilazione LuaLaTeX fallita' }
+    latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error "-outdir=$($staging.FullName)" main.tex
+    if ($LASTEXITCODE -ne 0) { throw "Compilazione della relazione fallita" }
+    Copy-Item -LiteralPath (Join-Path $staging.FullName "main.pdf") -Destination "main.pdf"
 } finally {
-    $env:TEXMFCACHE = $cacheTexPrecedente
     Pop-Location
 }
 ```
 
-Il compilatore usa `build/relazione-audio-20261120/` soltanto per intermedi, log e cache font. I PDF correnti consegnati sono `docs/pdf/crossover-pc-pi-analogico.pdf` e `docs/pdf/sistema-autonomo-driver-e-collaudo.pdf`; dopo compilazione si copiano, si confrontano le impronte e si rimuovono i PDF intermedi. Il quarto PDF, `docs/pdf/recap-progetto.pdf`, deriva da STATO-PROGETTO.md con WordCraft. Il manifesto in docs/pdf registra i sorgenti e le impronte. I collegamenti sono relativi alla collocazione finale. Le immagini renderizzate per il controllo sono temporanee e vengono eliminate dopo l'ispezione.
+### Problemi osservati nel progetto
 
-### Problemi osservati su Windows
-
-Il comando corrente che orchestra anche la copia verificata e il manifesto è `python tools/consegna_documenti.py`. Riusa WordCraft per il recap, Pandoc/LuaLaTeX per le relazioni e PdfCraft per metadati/testo; rigenera soltanto le consegne con input cambiati. I comandi sopra restano la compilazione LaTeX elementare. `python tools/consegna_documenti.py --check` richiede impronte correnti e QA visivo registrato. Dopo avere realmente ispezionato le pagine cambiate si usa `--conferma-qa nome.pdf --pagine 1,3`; il comando registra il gesto, non lo esegue. Non vengono prodotte immagini di ogni pagina: le singole immagini eventualmente renderizzate si eliminano dopo l'ispezione. La nuova compilazione può cambiare il numero di pagine; il manifesto conserva quello effettivo.
-
-- `no writeable cache path` indica che LuaLaTeX richiede una cache font scrivibile. Il comando imposta `TEXMFCACHE` nella directory di build per la durata della compilazione.
-- Se latexmk tenta di aprire `../../build/` come directory di lavoro, controllare che l'intero argomento `'-outdir=…'` sia racchiuso tra apici. Windows PowerShell 5.1 altrimenti lo può dividere in due argomenti.
-
-La selezione dei font dei grafici e delle tavole usa tools/font_Org-A.py, con risorsa esplicita, Org-A_FONT_DIR oppure installazione di account/sistema; non richiede una copia nel vecchio kit build. tools/test_ricostruzione_sorgenti.py esercita il caso da sorgenti isolati. I PDF correnti usano il preambolo personale. I generatori delle figure storiche conservano le risorse necessarie alla riproduzione delle prove. Le prove autonome del manifesto usano byte costruiti; la produzione del kit richiede i file CAD e PDF realmente verificati.
+- **Cache dei font senza permesso di scrittura.** Nel build dei capitoli tematici si imposta `TEXMFCACHE` sotto `build/`. Il generatore dei PDF lo configura prima di lanciare LuaLaTeX.
+- **Compilazione nella cartella sbagliata.** Avvia latexmk dalla directory del `main.tex` quando il documento usa capitoli e bibliografia con percorsi relativi.
+- **Font o pacchetto mancante.** Per il bootstrap e il manifesto dei pacchetti si usa la [procedura TinyTeX](../../.claude/templates/latex/README.md).

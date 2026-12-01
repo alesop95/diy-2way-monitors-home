@@ -2,7 +2,7 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ricognizione del 2026-11-20: 230 identità nei 160 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ricognizione del 2026-11-20: 233 identità nei 159 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -88,6 +88,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-728DC04502254CF7](#src-728dc04502254cf7) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-7452AE3470D6DF68](#src-7452ae3470d6df68) | EMM-6 Quick Reference Guide | manuale_produttore | verificata | 2 |
 | [SRC-74A4A45C25E5D2E0](#src-74a4a45c25e5d2e0) | ubuntustudio.org | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-750CD33C2E011BDE](#src-750cd33c2e011bde) | Volume-Level Restore | manuale_produttore | verificata | 1 |
 | [SRC-7575484C9D5F58C7](#src-7575484c9d5f58c7) | www.kirstein.de | riferimento_storico_da_classificare | da_verificare | 3 |
 | [SRC-76785B7EC0211534](#src-76785b7ec0211534) | aes.org | riferimento_storico_da_classificare | da_verificare | 5 |
 | [SRC-77107B9A34C92A4B](#src-77107b9a34c92a4b) | github.com | riferimento_storico_da_classificare | da_verificare | 2 |
@@ -129,6 +130,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-ACCA8D5FD302DF98](#src-acca8d5fd302df98) | cdn-data.motu.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-AD2D5898AF4727CC](#src-ad2d5898af4727cc) | crystalmark.info | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-ADF730F89F23D89F](#src-adf730f89f23d89f) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-ADFF2EBF07AC0863](#src-adff2ebf07ac0863) | File-Level Restore | manuale_produttore | verificata | 1 |
 | [SRC-AES-CROSSOVER-REVIEW-2023](#src-aes-crossover-review-2023) | Crossover Networks: A Review | articolo_review | verificata | 1 |
 | [SRC-AFMG-FOCUS-GLL-AUTH](#src-afmg-focus-gll-auth) | Installer EASE Focus e autorizzazione dei propri GLL | documentazione_tecnica_primaria | verificata | 2 |
 | [SRC-AFMG-SPEAKERLAB-20261126](#src-afmg-speakerlab-20261126) | EASE SpeakerLab | documentazione_tecnica_primaria | verificata | 2 |
@@ -193,6 +195,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-F5078198525D1342](#src-f5078198525d1342) | www.diyaudio.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-F6489F680938A008](#src-f6489f680938a008) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-F76D539A38C56585](#src-f76d539a38c56585) | www.afmg.eu | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-F89A383016D35EAF](#src-f89a383016d35eaf) | File-Level Backup | manuale_produttore | verificata | 1 |
 | [SRC-F8AF1EB59952D5FE](#src-f8af1eb59952d5fe) | cdimage.ubuntu.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-F938A767D3D0E1AA](#src-f938a767d3d0e1aa) | www.behringer.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-FC31BF0DE8D082C2](#src-fc31bf0de8d082c2) | sound-au.com | riferimento_storico_da_classificare | da_verificare | 1 |
@@ -945,7 +948,7 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 
 Uso in [docs/57-dsp-persistente.md](../../docs/57-dsp-persistente.md), sezione «Implementazione e fonti», riga 30.
 
-Contesto locale: Il piano è in 58-piano-dsp-persistente.md. Il protocollo applicativo viene dalla documentazione WebSocket CamillaDSP 4.1.3, i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/v4
+Contesto locale: Il piano è in piano del 19 novembre. Il protocollo applicativo viene dalla documentazione WebSocket CamillaDSP 4.1.3, i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/
 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «Fonti del servizio DSP e del banco, verificate il 2026-11-19», riga 175.
 
@@ -1829,6 +1832,29 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: Distribuzione e download: `https://ubuntustudio.org/download/`
 
 
+## SRC-750CD33C2E011BDE
+
+Volume-Level Restore
+
+Prerequisito del backup a livello di volume per recuperare un volume completo.
+
+Fonte canonica: [https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_volume.html](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_volume.html).
+
+Responsabile: Veeam.
+
+Versione: Veeam Agent for Linux 13, consultata il 2026-11-30.
+
+Verifica: verificata, data 2026-11-30. Guida del produttore. Comandi dell’installazione locale riletti con Veeam 6.3.
+
+Lettura: parziale. Prerequisito del backup a livello di volume per recuperare un volume completo.
+
+Usi progettuali dichiarati: MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.
+
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 60.
+
+Contesto locale: Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux
+
+
 ## SRC-7575484C9D5F58C7
 
 www.kirstein.de
@@ -1874,7 +1900,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 652.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 653.
 
 Contesto locale: Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato 
 
@@ -2648,6 +2674,29 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: Dal 2026-10-01 i tre strumenti non sono più nel progetto, per ADR-031; le fonti restano registrate perché sono quelle su cui la scelta è stata presa. Le fonti operative dei tre strumenti, elencate dal runbook `INTEGRAZIONI-TOOL.md` del pacchetto `academic-researcher` e non lette: il server MCP ufficiale di OpenAlex, `h
 
 
+## SRC-ADFF2EBF07AC0863
+
+File-Level Restore
+
+Montaggio del punto e recupero di file in una destinazione separata.
+
+Fonte canonica: [https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_file.html](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_file.html).
+
+Responsabile: Veeam.
+
+Versione: Veeam Agent for Linux 13, consultata il 2026-11-30.
+
+Verifica: verificata, data 2026-11-30. Guida del produttore. Comandi dell’installazione locale riletti con Veeam 6.3.
+
+Lettura: parziale. Montaggio del punto e recupero di file in una destinazione separata.
+
+Usi progettuali dichiarati: MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.
+
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Come procedere», riga 71.
+
+Contesto locale: - **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la procedura già provata. Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restor
+
+
 ## SRC-AES-CROSSOVER-REVIEW-2023
 
 Crossover Networks: A Review
@@ -3201,7 +3250,7 @@ Contesto locale: Il collegamento previsto farà passare il mix della DAW o la mu
 
 Uso in [docs/57-dsp-persistente.md](../../docs/57-dsp-persistente.md), sezione «Implementazione e fonti», riga 30.
 
-Contesto locale: Il piano è in 58-piano-dsp-persistente.md. Il protocollo applicativo viene dalla documentazione WebSocket CamillaDSP 4.1.3, i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/v4
+Contesto locale: Il piano è in piano del 19 novembre. Il protocollo applicativo viene dalla documentazione WebSocket CamillaDSP 4.1.3, i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/
 
 Uso in [docs/61-camilladsp-manuale-tecnico.md](../../docs/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 155.
 
@@ -3318,7 +3367,7 @@ Usi progettuali dichiarati: RpcPeer e controllo comune, manuale61, caricamento c
 
 Uso in [docs/57-dsp-persistente.md](../../docs/57-dsp-persistente.md), sezione «Implementazione e fonti», riga 30.
 
-Contesto locale: Il piano è in 58-piano-dsp-persistente.md. Il protocollo applicativo viene dalla documentazione WebSocket CamillaDSP 4.1.3, i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/v4
+Contesto locale: Il piano è in piano del 19 novembre. Il protocollo applicativo viene dalla documentazione WebSocket CamillaDSP 4.1.3, i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/
 
 Uso in [docs/61-camilladsp-manuale-tecnico.md](../../docs/61-camilladsp-manuale-tecnico.md), sezione «Configurazione, pipeline e ordine dei canali», riga 61.
 
@@ -4004,6 +4053,29 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «Famiglia EASE», riga 79.
 
 Contesto locale: Download gratuito di EASE Focus 3: `https://www.afmg.eu/en/ease-focus-3-free-download`
+
+
+## SRC-F89A383016D35EAF
+
+File-Level Backup
+
+Perimetro dei file, directory incluse ed esclusioni.
+
+Fonte canonica: [https://helpcenter.veeam.com/docs/agentforlinux/userguide/file_backup.html](https://helpcenter.veeam.com/docs/agentforlinux/userguide/file_backup.html).
+
+Responsabile: Veeam.
+
+Versione: Veeam Agent for Linux 13, consultata il 2026-11-30.
+
+Verifica: verificata, data 2026-11-30. Guida del produttore. Comandi dell’installazione locale riletti con Veeam 6.3.
+
+Lettura: parziale. Perimetro dei file, directory incluse ed esclusioni.
+
+Usi progettuali dichiarati: MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.
+
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 60.
+
+Contesto locale: Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux
 
 
 ## SRC-F8AF1EB59952D5FE

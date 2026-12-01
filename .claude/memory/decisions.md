@@ -735,3 +735,11 @@ La base nominale a 30° adotta 10 mm di margine esterno per ciascuna cassa. Il c
 Data: 2026-11-30. Stato: indicazione esplicita del proprietario.
 
 La reportistica dei monitor e le nuove tavole usano lo stile tecnico personale con accento blu ardesia. Il profilo della postazione usa Georgia per il corpo, Consolas per il codice e Segoe UI per i titoli, come sostituto di Inter. La configurazione WordCraft è in `config/documenti/personale-tecnico.json` e il preambolo LaTeX in `docs/latex/personale-header.tex`.
+
+## ADR-062 - Tipografia LaTeX e collocazione della relazione
+
+Data: 2026-11-30. Stato: precisazione esplicita del proprietario.
+
+Lo stile personale di ADR-061 rimane per il riepilogo WordCraft e le tavole adottate. L’estensione alle relazioni LaTeX fatta in MS-329 eccedeva la richiesta. I tre capitoli tematici riprendono il preambolo che avevano prima di quella estensione. La relazione complessiva riprende pdfLaTeX con Biber, usando Latin Modern. Il sorgente locale, la bibliografia, i capitoli e la verifica numerica vivono in docs/latex/relazione, continuando a essere esclusi da Git secondo ADR-032.
+
+Ogni progetto conserva la propria tipografia. Il sopralluogo su harmony-book ha verificato che l’allineamento b329016 ha interessato soltanto file .claude. La tipografia editoriale e la sua compilazione sono responsabilità di quel repository.
