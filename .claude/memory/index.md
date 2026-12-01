@@ -4,7 +4,7 @@
 
 Base 0e4978d. Il lavoro applicativo per home recording vive in docs/home-recording. I requisiti degli ingressi e lo studio del 30 settembre sono conservati con le fonti originali. PA-012 riunisce acquisto e qualifica della catena. Il metodo di gain staging, la letteratura di produzione, la scelta SoundCraft e la proposta Pico sono visibili nella roadmap unica.
 
-Il precedente repository è recuperabile dall’archivio privato verificato. Il ripristino ha confermato 97 commit e lo stato locale con 12 modifiche. I suoi rimandi operativi e la giunzione esterna sono sostituiti dai percorsi interni.
+L’unificazione è pubblicata nel commit 664e819. MS-340 ha chiuso il ritiro della vecchia cartella e del repository GitHub. Lo storico è recuperabile dall’archivio privato verificato. Il ripristino ha confermato 97 commit e lo stato locale con 12 modifiche.
 
 ## Struttura documentale e relazioni, MS-338
 
