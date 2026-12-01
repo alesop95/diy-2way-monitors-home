@@ -1,6 +1,7 @@
 """Contratto del fascicolo A24, responsabilità e integrità dei file consegnati."""
 import csv
 import io
+import json
 from pathlib import Path
 import unittest
 from unittest.mock import patch
@@ -60,6 +61,20 @@ class FascicoloA24(unittest.TestCase):
                 result.writestr(name, b'alterata' if name == 'distinta-pannelli.csv' else source.read(name))
         with self.assertRaisesRegex(ValueError, 'distinta-pannelli.csv'):
             kit.verify_bundle(modified.getvalue())
+
+    def test_rifiuta_la_perdita_di_distinta_o_cad_anche_se_il_manifesto_concorda(self):
+        with zipfile.ZipFile(io.BytesIO(kit.bundle())) as source:
+            for missing in ('distinta-pannelli.csv', kit.ASSEMBLY + '/A24-R-fianco.step'):
+                with self.subTest(missing=missing):
+                    record = json.loads(source.read('manifest.json'))
+                    del record['file'][missing]
+                    modified = io.BytesIO()
+                    with zipfile.ZipFile(modified, 'w') as archive:
+                        for name in record['file']:
+                            archive.writestr(name, source.read(name))
+                        archive.writestr('manifest.json', json.dumps(record))
+                    with self.assertRaisesRegex(ValueError, missing):
+                        kit.verify_bundle(modified.getvalue())
 
 
 if __name__ == '__main__':

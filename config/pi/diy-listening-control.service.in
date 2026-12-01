@@ -1,0 +1,19 @@
+# Modello per il servizio di sistema del Pi. Compilare l'utente dopo la qualifica.
+[Unit]
+Description=Pannello locale per i monitor DIY autonomi
+Wants=diy-monitor-autonomo.service
+After=diy-monitor-autonomo.service
+ConditionPathExists=/etc/diy-listening-control/pannello.json
+
+[Service]
+Type=simple
+User=<UTENTE_AUDIO>
+SupplementaryGroups=audio
+ExecStart=/opt/diy-listening-control/venv/bin/python /opt/diy-listening-control/tools/pannello_ascolto.py --config /etc/diy-listening-control/pannello.json --fonts /opt/diy-listening-control/assets --port 12342
+NoNewPrivileges=true
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target

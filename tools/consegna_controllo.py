@@ -14,21 +14,33 @@ TARGET=ROOT/'build/controllo-ascolto/controllo-ascolto.zip'
 RUNTIME=('controllo_ascolto.py','monitor_dsp.py','ascolto_alsa.py','ascolto_pipewire.py',
          'dsp_pipewire.py','pannello_ascolto.py','consegna_controllo.py')
 SERVICE='config/systemd/user/diy-listening-control.service'
+PI_FILES=('config/pi/diy-monitor-autonomo.service.in','config/pi/diy-listening-control.service.in',
+          'config/pi/mappa-hardware.example.json','config/pi/README.md')
 REQUIRED={*(f'tools/{name}' for name in RUNTIME), SERVICE,
           *(f'assets/{name}' for name in FONT_FILES),
           *(f'config/controllo-ascolto/{name}' for name in
             ('index.html','pannello-pipewire.example.json','mix-pipewire.json','ascolto-pipewire.json'))}
+CONTROL_FILES = (
+    'README.md', 'index.html', 'requirements.txt',
+    'ascolto-file.json', 'ascolto-pipewire.json', 'mix-file.json', 'mix-pipewire.json',
+    'mappa-alsa.example.json', 'mappa-pc.example.json',
+    'pannello-alsa.example.json', 'pannello-file.example.json',
+    'pannello-pc.example.json', 'pannello-pipewire.example.json',
+)
+PROJECT_FILES = {
+    *(f'tools/{name}' for name in (*RUNTIME, 'font_Org-A.py')),
+    *(f'config/controllo-ascolto/{name}' for name in CONTROL_FILES),
+    SERVICE, *PI_FILES, 'docs/61-camilladsp-manuale-tecnico.md',
+}
+REQUIRED_V2 = PROJECT_FILES | {f'assets/{name}' for name in FONT_FILES}
 
 
 def bundle(font_dir=None):
     font_dir=resolve_fonts(font_dir)
-    files={f'tools/{n}':(ROOT/'tools'/n).read_bytes() for n in (*RUNTIME,'font_Org-A.py')}
-    files.update({p.relative_to(ROOT).as_posix():p.read_bytes() for p in sorted((ROOT/'config/controllo-ascolto').iterdir()) if p.is_file()})
-    files[SERVICE]=(ROOT/SERVICE).read_bytes()
-    manual='docs/61-camilladsp-manuale-tecnico.md'; files[manual]=(ROOT/manual).read_bytes()
+    files = {name: (ROOT / name).read_bytes() for name in PROJECT_FILES}
     for name in FONT_FILES:
         files['assets/'+name]=(font_dir/name).read_bytes()
-    manifest={'schema':'kit-ascolto-1','hardware_qualified':False,'auto_deploy':False,
+    manifest={'schema':'kit-ascolto-2','hardware_qualified':False,'auto_deploy':False,
               'files':{p:hashlib.sha256(raw).hexdigest() for p,raw in sorted(files.items())}}
     files['manifest.json']=(json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=2)+'\n').encode()
     output=io.BytesIO()
@@ -43,10 +55,12 @@ def verify_installed(folder, *, control_kit=False):
     manifest=json.loads((folder/'manifest.json').read_text(encoding='utf-8'))
     entries=manifest['files']
     if control_kit:
-        if (manifest.get('schema')!='kit-ascolto-1' or manifest.get('hardware_qualified') is not False
+        schema=manifest.get('schema')
+        if (schema not in ('kit-ascolto-1','kit-ascolto-2') or manifest.get('hardware_qualified') is not False
                 or manifest.get('auto_deploy') is not False or not isinstance(entries,dict)):
             raise ValueError('Manifesto del kit non valido')
-        missing=REQUIRED-entries.keys()
+        required=REQUIRED_V2 if schema=='kit-ascolto-2' else REQUIRED
+        missing=required-entries.keys()
         if missing:
             raise ValueError('File richiesti assenti dal manifesto: '+', '.join(sorted(missing)))
     folder=folder.resolve()

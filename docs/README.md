@@ -7,7 +7,7 @@ Apri il [report di progetto](STATO-PROGETTO.md) per lo stato attuale, i risultat
 | Per fare cosa | Documenti |
 |---|---|
 | Usare Ubuntu e recuperare i file | [Ambiente Ubuntu Studio](10-ambiente/README.md), [stato e ripristino](STATO-PROGETTO.md#macchina-e-backup-verifica-del-30-novembre-2026) |
-| Capire e ripetere il percorso audio | [Manuale DSP](61-camilladsp-manuale-tecnico.md), [architettura PC/Pi](63-sistema-autonomo-driver-e-collaudo.md), [progetto del cablaggio](68-cablaggio-quattro-vie.md) |
+| Capire e ripetere il percorso audio | [Manuale DSP](61-camilladsp-manuale-tecnico.md), [architettura PC/Pi](63-sistema-autonomo-driver-e-collaudo.md), [kit e verifica dopo il ripristino](../config/controllo-ascolto/README.md), [servizi del Pi](../config/pi/README.md), [progetto del cablaggio](68-cablaggio-quattro-vie.md) |
 | Preparare la costruzione degli A24 | [Fascicolo](70b-fascicolo-a24.md), [distinta della catena](67-catena-di-riferimento-e-dipendenze-esecutive.md), [montaggio e verifica](70-realizzazione-e-verifica.md), [scheda di collaudo](70a-scheda-collaudo-a24.md) |
 | Ripetere un calcolo e capire che cosa dimostra | [Risultati, metodi ed evidenze](90-riferimenti/artefatti-e-prove.md#risultati-numerici-e-pipeline) |
 | Consultare le relazioni o rigenerare il PDF | [Sorgenti e compilazione LaTeX](latex/README.md#capitoli-tecnici-del-progetto), [PDF correnti](pdf/manifest.json) |

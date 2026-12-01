@@ -1631,3 +1631,15 @@ Commit di base: 2cf14b6, chiusura confermata. Creato il vault locale con il pacc
 Accorpate dieci cartelle di intermedi CAD e figure in un archivio con 150 file verificati. L’indice delle prove collega modello, metodo, ingressi e criterio di validazione. La tesi è aggiornata sulla domanda di progetto e sui due assiemi A24 correnti. L’home recording è documentato come sottoprogetto separato in Git e i 26 file comuni passano il controllo di sincronizzazione.
 
 File toccati: .gitignore, docs/README.md, docs/90-riferimenti/artefatti-e-prove.md, docs/latex/README.md, research-vault/00-START.md, research-vault/scope.md, registro operativo, timeline, schede di contesto, memoria e ripresa. Localmente: relazioni LaTeX in docs/latex/relazione, vault e archivio degli intermedi. Una modifica alla pagina docs/README.md del gemello.
+
+## 2026-12-01 - Audit software e kit di avvio autonomo, MS-337
+
+**Template:** nessuna propagazione. Servizi e collaudi appartengono al progetto.
+
+Commit di base: ac7f66e, chiusura confermata. La suite passava già, ma la rilettura del percorso sui due host ha trovato il servizio del pannello Pi assente. I test su una copia pulita hanno riprodotto l'omissione. Aggiunto il modello di sistema, con ordine fra motore e pannello e file di sessione ALSA richiesto. Il motore avvia in attesa silenziata.
+
+La prova del kit v2 elimina modello e voce del manifesto per accertare che il verificatore respinga comunque il pacchetto incompleto. Il test indipendente del kit v1 continua a passare. Il controllo Ubuntu WSL ha verificato la sintassi dei due modelli con systemd-analyze ed eseguibili sostitutivi. Nessun servizio installato e hardware ancora da qualificare. Riletto il fascicolo A24 da 31 file.
+
+La chiusura si è fermata su una riga di _notes/RESUME-PROMPT.md aggiunta dopo la verifica. Corretto il paragrafo. I test delle due consegne hanno riprodotto quattro casi: mappa PC mancante, configurazione locale inclusa, distinta A24 mancante e STEP destro mancante. Dopo la correzione passano sei test sul kit PC/Pi e cinque sul fascicolo. Le 45 prove di controller, pannello, ALSA e PipeWire passano sulla postazione. I due ZIP sono stati ricostruiti e verificati. La roadmap delle fonti ora rimanda al censimento corrente del vault e riconosce la lettura parziale già registrata. Il criterio di completezza è illustrato in [Sorgenti e risorse](../context/refactor-10-sorgenti-e-risorse.md#un-manifesto-coerente-può-descrivere-una-consegna-incompleta).
+
+File toccati: config/pi/README.md e unità del pannello, config/controllo-ascolto/README.md, tools/consegna_controllo.py, tools/test_consegna_controllo.py, tools/consegna_a24.py, tools/test_consegna_a24.py, tools/roadmap-items.yml, docs/70b-fascicolo-a24.md, docs/README.md, registro operativo, timeline, contesto, studio didattico, memoria e ripresa.

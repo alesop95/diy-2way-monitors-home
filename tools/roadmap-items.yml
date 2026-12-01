@@ -141,9 +141,9 @@ voci:
     livello: 2
     dove: questo repository
     titolo: Bibliografia della tesi, PDF da scaricare e lettura dei paper
-    stato: "10 paper scaricati e registrati, 18 lavori AES ancora da scaricare con i collegamenti verificati (MS-195); nessun paper ancora letto e promosso. E PA-025."
-    passo: "L'utente scarica i PDF di research-vault/04-Paper-da-scaricare.md; l'agente estrae il testo (OCR per i due Thiele), scrive la scheda di lettura, verifica e porta in bibliography.bib."
-    fonte: "research-vault/06-Registro-fonti.md"
+    stato: "MS-336 ha censito 29 schede con riscontro dei metadati, 10 PDF verificati per impronta e cinque PDF locali da ricondurre alla loro acquisizione. La lettura parziale del W3C Audio EQ Cookbook è già registrata."
+    passo: "Proseguire le acquisizioni e le letture per capitolo. Registrare pagine o sezioni consultate, copertura e uso prima di aggiornare la bibliografia della tesi."
+    fonte: "research-vault/00-START.md"
   - id: 22
     livello: 1
     dove: "questo repository e J:"
@@ -185,7 +185,7 @@ voci:
     dove: "macchina Ubuntu e catena audio"
     titolo: "03. Avvio al login e collaudo hardware di CamillaDSP"
     stato: "Ascolto autonomo obbligatorio ADR-051: sviluppati percorsi PC/Pi con interfaccia condivisa fra host, manuale e relazione LaTeX. Dodici profili su file verificati a 44,1/48 kHz, non calibrazione acustica o prova ARM/ALSA. Base driver SB16/SB26 in A24, finali due V3 proposti e alternativa SB15/B27 simulata; hardware e carico DAW da qualificare."
-    passo: "Controllo API/ALSA/PipeWire e pannello completati, 46 test e banco file reale 44,1/48 kHz; pannello installato e verificato in MS-317, avvio al login da abilitare. Carico DAW e qualifica del routing fisico sospesi."
+    passo: "Pannello PC installato e verificato in MS-317, avvio al login da abilitare. Kit con motore e pannello di sistema del Pi verificato in MS-337. Carico DAW e qualifica del routing fisico sospesi."
     fonte: "docs/63-sistema-autonomo-driver-e-collaudo.md"
   - id: 30
     livello: 4
@@ -247,8 +247,8 @@ voci:
     livello: 4
     dove: "PC, Raspberry Pi e interfaccia condivisa"
     titolo: "PA-041, qualificare autonomia, clock e quattro vie fisiche"
-    stato: "SOSPESA su richiesta dell’utente il 2026-11-20. Ascolto con PC spento obbligatorio. Progetto, candidati, unità/mappa example e profili su file preparati; due PDF LaTeX leggibili. Controller API/ALSA/PipeWire e pannello completati sul banco file e verificati nel browser; pannello installato e attivo, avvio al login da abilitare, hardware non qualificato."
-    passo: "Interfaccia/Pi fisici, jack, clock, volume, guasti e DAW reale: sospesi. Software e protocollo su file completati; installazione persistente manuale conclusa, resta enable per l’avvio al login."
+    stato: "SOSPESA su richiesta dell’utente il 2026-11-20. Ascolto con PC spento obbligatorio. Controller API/ALSA/PipeWire e pannello provati su file e nel browser. Kit aggiornato con motore e pannello di sistema del Pi, modelli verificati in ambiente Linux. Sul PC il pannello è stato installato e verificato."
+    passo: "Avvio al login del PC, installazione sul Pi e qualifica di jack, clock, volume, guasti e DAW sulla catena effettiva restano operazioni distinte."
     fonte: "docs/63-sistema-autonomo-driver-e-collaudo.md"
   - id: 40
     livello: 2

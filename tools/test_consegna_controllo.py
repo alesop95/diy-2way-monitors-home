@@ -22,7 +22,7 @@ class KitControllo(unittest.TestCase):
         self.root.mkdir(parents=True)
         self.addCleanup(self.cleanup)
         self.source = self.root / 'sorgenti'
-        for folder in ('config/controllo-ascolto', 'config/systemd/user'):
+        for folder in ('config/controllo-ascolto', 'config/systemd/user', 'config/pi'):
             shutil.copytree(ROOT / folder, self.source / folder)
         for name in ('consegna_controllo', 'controllo_ascolto', 'monitor_dsp', 'ascolto_alsa',
                      'ascolto_pipewire', 'dsp_pipewire', 'pannello_ascolto', 'font_Org-A'):
@@ -60,6 +60,11 @@ class KitControllo(unittest.TestCase):
         with ZipFile(self.zip) as archive:
             for name in FONT_FILES:
                 self.assertEqual(archive.read('assets/' + name), (self.fonts / name).read_bytes())
+            self.assertIn('config/pi/diy-monitor-autonomo.service.in', archive.namelist())
+            unit = archive.read('config/pi/diy-listening-control.service.in').decode()
+            self.assertIn('After=diy-monitor-autonomo.service', unit)
+            self.assertIn('WantedBy=multi-user.target', unit)
+            self.assertIn(' --config /etc/diy-listening-control/pannello.json ', unit)
             archive.extractall(output)
         result = self.run_kit('--verify-installed', '.', cwd=output, fonts=self.root / 'inesistente')
         self.assertEqual(result.returncode, 0, result.stderr)
@@ -70,6 +75,14 @@ class KitControllo(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn('Org-A_FONT_DIR', result.stderr)
         self.assertFalse(self.zip.exists())
+
+    def test_il_kit_distribuisce_solo_le_configurazioni_previste(self):
+        local = 'config/controllo-ascolto/qualifica-locale.json'
+        (self.source / local).write_text('{"esemplare": "prova"}', encoding='utf-8')
+        self.assertEqual(self.run_kit().returncode, 0)
+        with ZipFile(self.zip) as archive:
+            self.assertNotIn(local, archive.namelist())
+            self.assertIn('config/controllo-ascolto/mappa-pc.example.json', archive.namelist())
 
     def test_manifesto_troncato_non_verifica_un_ripristino(self):
         self.assertEqual(self.run_kit().returncode, 0)
@@ -83,6 +96,40 @@ class KitControllo(unittest.TestCase):
         result = self.run_kit('--verify-installed', '.', cwd=output)
         self.assertNotEqual(result.returncode, 0)
         self.assertIn('diy-listening-control.service', result.stderr)
+
+    def test_il_kit_corrente_richiede_servizio_pi_e_mappa_pc(self):
+        self.assertEqual(self.run_kit().returncode, 0)
+        output = self.root / 'estratto-senza-pannello-pi'
+        manifest_path = output / 'manifest.json'
+        for missing in ('config/pi/diy-listening-control.service.in',
+                        'config/controllo-ascolto/mappa-pc.example.json'):
+            with self.subTest(missing=missing):
+                with ZipFile(self.zip) as archive:
+                    archive.extractall(output)
+                manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+                self.assertEqual(manifest['schema'], 'kit-ascolto-2')
+                (output / missing).unlink()
+                del manifest['files'][missing]
+                manifest_path.write_text(json.dumps(manifest), encoding='utf-8')
+                result = self.run_kit('--verify-installed', '.', cwd=output)
+                self.assertNotEqual(result.returncode, 0)
+                self.assertIn(missing, result.stderr)
+
+    def test_le_installazioni_dal_kit_precedente_restano_verificabili(self):
+        self.assertEqual(self.run_kit().returncode, 0)
+        output = self.root / 'estratto-pc'
+        with ZipFile(self.zip) as archive:
+            archive.extractall(output)
+        manifest_path = output / 'manifest.json'
+        manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+        manifest['schema'] = 'kit-ascolto-1'
+        for name in list(manifest['files']):
+            if name.startswith('config/pi/'):
+                (output / name).unlink()
+                del manifest['files'][name]
+        manifest_path.write_text(json.dumps(manifest), encoding='utf-8')
+        result = self.run_kit('--verify-installed', '.', cwd=output)
+        self.assertEqual(result.returncode, 0, result.stderr)
 
 
 if __name__ == '__main__':

@@ -1,5 +1,11 @@
 # Snapshot di sincronizzazione
 
+## Audit software e avvio autonomo, MS-337
+
+Base ac7f66e. Il kit del pannello include da questa revisione i due modelli systemd per il Pi, con dipendenza dal motore, avvio senza login e configurazione ALSA qualificata richiesta. Restano verificabili i kit PC precedenti. Il generatore confronta lo ZIP corrente e il suo manifesto richiede entrambe le unità sui kit v2. Procedura in config/pi/README.md. systemd-analyze su Ubuntu WSL ha verificato entrambe le unità con eseguibili sostitutivi.
+
+L'installazione e la qualifica del Raspberry Pi e della catena USB reale sono differite. Le prove di ripristino coprono anche la perdita contemporanea di un file e della sua voce nel manifesto. Sono richiesti 31 file nel fascicolo A24 e 29 nel kit di ascolto v2. La guida operativa è in config/controllo-ascolto/README.md, quella del fascicolo in docs/70b-fascicolo-a24.md.
+
 ## Riordino, fonti e prove della tesi, MS-336
 
 Base 2cf14b6. L’indice in docs/README.md porta alla tesi, alla mappa delle prove e alla ricerca. Aprire _vault per navigare in Obsidian. La ricognizione ha trovato 8.194 record bibliografici completi locali, 7.822 schede nel vault su J e 69 letture web parziali con copertura. Gli altri 164 riferimenti web hanno uno stato da accertare. I 150 intermedi rimossi da build sono recuperabili dallo ZIP con manifesto.
