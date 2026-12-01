@@ -1,6 +1,6 @@
 # Artefatti, originali e prove conservate
 
-Radice locale: `E:\diy-2way-monitors-home`. I percorsi sotto sono relativi alla radice. L'unico ingresso di lettura è [STATO-PROGETTO.md](../STATO-PROGETTO.md); il [catalogo](catalogo-documentazione.md) elenca i documenti senza duplicarne contenuti o pendenze. Questa pagina risolve i percorsi degli artefatti e delle prove private.
+I percorsi senza collegamento sono relativi alla radice del progetto. Per il quadro d’insieme apri [STATO-PROGETTO.md](../STATO-PROGETTO.md). Per cercare un percorso, usa il [catalogo](catalogo-documentazione.md).
 
 ## Consegne e sorgenti
 
@@ -14,7 +14,7 @@ Radice locale: `E:\diy-2way-monitors-home`. I percorsi sotto sono relativi alla 
 | Relazione tecnica corrente | `docs/pdf/sistema-autonomo-driver-e-collaudo.pdf` | `docs/63-sistema-autonomo-driver-e-collaudo.md`, TeX in `docs/latex/`. |
 | Relazione reflex e cabinet | `docs/pdf/reflex-direttivita-cabinet.pdf` | `docs/64-reflex-direttivita-e-cabinet-nominale.md`, quattro figure e TeX. |
 | Kit nominale dettagliato | `build/consegna-completamento-20261125.zip` | 55 file con manifesto; estratto nello stesso percorso senza estensione. Tre FCStd, STEP, DXF, tavole, distinte e viste; nessun ordine di taglio. |
-| Somma dei driver su file | `build/somma-acustica-20261126/` | Tre casi analitici di8 file ciascuno; input in data/somma-acustica-demo, rapporti durevoli in research-vault/somma-acustica-20261126. Dataset allineato analizzato in build/caratterizzazione-somma-20261126; nessuna misura. |
+| Somma dei driver su file | `build/somma-acustica-20261126/` | Tre casi analitici di otto file ciascuno. Input in `data/somma-acustica-demo/`, rapporti in `research-vault/somma-acustica-20261126/`, analisi del caso allineato in `build/caratterizzazione-somma-20261126/`. |
 | Montaggio e collaudo | [Procedura 70](../70-realizzazione-e-verifica.md) e [scheda 70a](../70a-scheda-collaudo-a24.md) | Evidenze e condizioni di avanzamento dal preventivo alla misura. Scheda vuota per le prove future. |
 | Discesa sullo ST-120 | [Studio del cavo](../69a-discesa-cavi-st120.md) | Dati e impronte in `data/discesa-st120-a24.json`. Quattro proiezioni con raggio del cavo e margine di sgancio. |
 | Retro A24 | [Capitolo69](../69-retro-a24-e-passaggio-cavi.md) | Piastra e passaggio a quattro poli, [tavola](../figure/retro-a24-20261127/retro-a24.pdf), [DXF](../figure/retro-a24-20261127/retro-a24.dxf) e riscontro CAD con prova della diagonale. |
@@ -28,6 +28,18 @@ Radice locale: `E:\diy-2way-monitors-home`. I percorsi sotto sono relativi alla 
 | Configurazioni d'uso futuro | `config/pi/README.md` | Esempi PC/Pi, senza installazione né qualifica hardware. |
 
 ## Risultati numerici e pipeline
+
+| Relazione | Come si ottiene il risultato | Che cosa dimostra |
+|---|---|---|
+| [62 · Crossover PC, Pi e analogico](../62-confronto-crossover-e-verifica-matematica.md) · [PDF](../pdf/crossover-pc-pi-analogico.pdf) | Funzioni di trasferimento e somma complessa; verifica di modulo, fase, ritardo e polarità con `tools/verifica-matematica-crossover.py` | Proprietà del crossover ideale e sensibilità al disallineamento temporale. |
+| [63 · Sistema autonomo, driver e collaudo](../63-sistema-autonomo-driver-e-collaudo.md) · [PDF](../pdf/sistema-autonomo-driver-e-collaudo.pdf) | Modello a piccoli segnali da parametri Thiele-Small, analisi di sensibilità di volume, escursione ed equalizzazione HP35/LT, segnali noti nel motore CamillaDSP a 44,1 e 48 kHz | Livelli ed escursione stimati per i driver candidati. Comportamento elettrico dei filtri digitali, volume e mute su file. |
+| [64 · Reflex, direttività e cabinet nominale](../64-reflex-direttivita-e-cabinet-nominale.md) · [PDF](../pdf/reflex-direttivita-cabinet.pdf) | 108 scenari reflex, 27 angolari e 18 elettrici. Modello del condotto, somma delle vie in funzione dell’angolo, stima di tensione e potenza, controlli delle quote e dei solidi in CAD | Confronto delle alternative nelle condizioni dichiarate e coerenza geometrica del cabinet nominale. |
+| [65 · Caratterizzazione aperta](../65-caratterizzazione-aperta-e-dati-di-misura.md) | Importazione di cinque curve sintetiche, verifica di copertura, griglia, fase e riferimento temporale | La procedura di importazione e controllo è esercitata su dati noti ed è pronta a ricevere file di misura. |
+| [66 · Somma acustica su file](../66-somma-acustica-e-crossover-su-file.md) | Interpolazione e somma complessa delle vie; confronto fra caso allineato, polarità invertita e ritardo di sei campioni | Segno ed effetto attesi delle perturbazioni su fase e somma; base per usare FRD misurati con riferimento comune. |
+| [68 · Cablaggio](../68-cablaggio-quattro-vie.md), [69 · Retro](../69-retro-a24-e-passaggio-cavi.md) e [69a · Fianchi](../69a-discesa-cavi-st120.md) | Bilancio dei livelli, pinout, proiezioni di ingombro e raggio del cavo; tavole e riscontro indipendente FreeCAD/STEP | Coerenza dello schema e compatibilità nominale dei fianchi A24. Il collaudo C-01 e la prova a secco completano la qualifica. |
+| [70 · Realizzazione e verifica](../70-realizzazione-e-verifica.md) e [70a · Scheda di collaudo](../70a-scheda-collaudo-a24.md) | Procedura e criteri per prova a secco, continuità, polarità, livelli, acquisizione delle vie e risposta al punto d’ascolto | Contratto per le evidenze fisiche da raccogliere sul prototipo. |
+
+Il [procedimento stanza in GNU Octave](../40-analisi-octave.md) documenta il calcolo a partire dalle misure. Il risultato finale della tesi richiede geometria verificata, risposta all’impulso della stanza e misure dei diffusori al punto d’ascolto. La [scheda di collaudo](../70a-scheda-collaudo-a24.md) è il posto in cui si registrano.
 
 | Passaggio | Codice | Rapporto di riferimento |
 |---|---|---|
@@ -46,6 +58,7 @@ Radice locale: `E:\diy-2way-monitors-home`. I percorsi sotto sono relativi alla 
 | CAD nominale e consegna | `tools/collauda-cabinet-dettagli.py`, `tools/consegna_completamento.py` | `research-vault/completamento-20261125/consegna.json`; prove native in `build/completamento-20261125-freecad-verificato/`, tavole in `build/completamento-20261125-cadcraft-verificato/`. |
 | Pedigree e punti d'uso | `tools/mappa_fonti_progetto.py` | `research-vault/usi-fonti-progetto.json`, vista `docs/90-riferimenti/fonti-progetto.md`. |
 | Caratterizzazione su file | `tools/caratterizzazione.py` | `data/caratterizzazione-demo/manifest.json`, rapporto versionato `research-vault/caratterizzazione-aperta-20261126/risultati-esempio.json`; pacchetto in `build/caratterizzazione-20261126/`, con 17 file firmati più manifesto. Cinque curve sintetiche, non misure hardware. |
+| Somma su file e riferimento temporale | `tools/somma_acustica.py` | `research-vault/somma-acustica-20261126/risultati.json`, con ingressi in `data/somma-acustica-demo/`. |
 | Catalogo dei percorsi | `tools/catalogo_documentazione.py` | `data/catalogo-documentazione.csv`, vista `docs/90-riferimenti/catalogo-documentazione.md`. |
 
 Il modello elettrico e il calcolo di escursione non sono misure della risposta acustica. Ogni rapporto conserva ipotesi e limiti. Il primo kit CAD è esplorativo; il nuovo aggiunge frontali e rinforzo nominali. Fissaggi, giunzioni e quote esecutive dipendono dai componenti definitivi e dai riscontri sospesi.
@@ -55,8 +68,6 @@ Il modello elettrico e il calcolo di escursione non sono misure della risposta a
 Per il setup, i report completi sono `docs/10-ambiente/verifica-prima-del-trasferimento.md` (ricognizione/CPU), `collaudo-dopo-riavvio-2026-11.md`, `freecad-collaudo-native.md`, `camilladsp-servizio-utente.md`, `fluidsynth-diagnosi-e-collaudo.md`, `backup-ottimizzazione-2026-11.md` e `backup-finale-setup-2026-11.md`, tutti nella stessa cartella. Contengono sequenze, errori e criteri; OPS conserva i microstep e [tracciabilita-microstep.md](tracciabilita-microstep.md) la ricerca per fase. Le prove storiche possono essere nel ZIP delle sessioni sotto il percorso originale: non sono andate perdute quando sono stati rimossi gli espansi.
 
 Per le simulazioni aprire nel browser `docs/figure/crossover-20261120/lr4-modulo-fase.svg`, `cammino-e-somma.svg` nella stessa cartella e la figura basso sopra. Per ruotare i cabinet usare FreeCAD e `build/consegna-cabinet-20261119/cad/A24/studio.FCStd`, oppure B27/C24 nello stesso schema; il confronto HTML usa viste statiche. Riferimenti cliccabili riuniti in [STATO-PROGETTO.md](../STATO-PROGETTO.md#come-vedere-le-simulazioni-e-il-3d).
-
-Su Ubuntu FreeCAD è già predisposto come `~/.local/bin/freecad-1.1.4`; la copia persistente delle viste native è in `~/electroacoustics/progetti/cabinet-st120-20261119/viste/`, verificata nel [collaudo dopo riavvio](../10-ambiente/collaudo-dopo-riavvio-2026-11.md). Dalla sessione grafica si apre FreeCAD e si sceglie il file FCStd di A24, B27 o C24 da quella cartella. Un collegamento FCStd da Windows richiede FreeCAD sul computer che lo apre: HTML, SVG e PDF invece si consultano già dal browser della postazione. Nessuna nuova applicazione viene installata per leggere le viste statiche.
 
 Su Ubuntu FreeCAD è già predisposto come `~/.local/bin/freecad-1.1.4`; la copia persistente delle viste native è in `~/electroacoustics/progetti/cabinet-st120-20261119/viste/`, verificata nel [collaudo dopo riavvio](../10-ambiente/collaudo-dopo-riavvio-2026-11.md). Dalla sessione grafica si apre FreeCAD e si sceglie il file FCStd di A24, B27 o C24 da quella cartella. Un collegamento FCStd da Windows richiede FreeCAD sul computer che lo apre: HTML, SVG e PDF invece si consultano già dal browser della postazione. Nessuna nuova applicazione viene installata per leggere le viste statiche.
 
@@ -77,6 +88,7 @@ Il manuale originale del tavolo è `_notes/fonti-postazione/Stagecaptain-ST-120-
 | 340 prove di run superati | `_notes/archivio-prove/20261120/prove-superate.zip` | Percorsi originali build nel ZIP; impronte in `manifest.json`, rimozioni in `ricevuta-riordino.json` della stessa cartella. |
 | Sessioni e script ad uso singolo | `_notes/archivio-prove/sessioni-storiche.zip` | Percorsi originali _notes nel ZIP; elenco e SHA-256 nella ricevuta corrente. Comprende i vecchi censimenti e le copie degli snapshot prima del consolidamento. |
 | Pulizia corrente | `_notes/archivio-prove/riordino-corrente.json` | File eliminati o archiviati, byte e hash; la ricevuta precedente incorporata conserva le prime 81 rimozioni. |
+| Intermedi CAD e figure del 25 novembre | `_notes/archivio-prove/completamento-20261125-intermedi.zip` | Dieci cartelle e 150 file. Il manifesto interno conserva percorso, byte e SHA-256. Tutti i membri sono stati verificati prima di rimuovere i corrispondenti espansi in `build/`. |
 | Ultimo controllo completo | `_notes/chiudi-autonomia-20261120.txt` | Uscita effettiva di chiudi in sola verifica; nessun commit eseguito. |
 | Ripresa locale | `_notes/RESUME-PROMPT.md` | Puntatore allo snapshot versionato, senza una seconda cronologia. |
 

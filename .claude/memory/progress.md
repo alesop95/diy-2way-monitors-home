@@ -1621,3 +1621,13 @@ Chiusura precedente confermata su d260cc3. Riprodotto il rallentamento dell’an
 Il kit del pannello usa il risolutore dei font di account, verifica i file essenziali e sostituisce lo ZIP solo a scrittura completata. Tre prove in una copia isolata, compreso un manifesto senza unità. Rimosse le risorse grafiche inutilizzate dal banco file. CamillaDSP reale a 44,1 e 48 kHz ha superato il collaudo con servizio principale invariato e pulizia dei temporanei.
 
 File toccati: copia locale del linter, generatore del kit, banco e rapporto, test, documentazione del ripristino, stato, pacchetti PDF, timeline, memoria, contesto e ripresa.
+
+## 2026-12-01 - Riordino documentale, biblioteca e prove della tesi, MS-336
+
+**Template:** la vista a giunzioni richiede il marcatore locale .md-unwrap-ignore perché i controlli leggano i soli percorsi originali.
+
+Commit di base: 2cf14b6, chiusura confermata. Creato il vault locale con il pacchetto del template e i plugin verificati già disponibili nella vista di retrogame. Il vault collega documenti, memoria, contesto, ricerca e wiki con giunzioni. Aggiornati i conteggi della ricerca e separati inventario, acquisizione e lettura. I dieci PDF del manifesto coincidono per impronta e dimensione.
+
+Accorpate dieci cartelle di intermedi CAD e figure in un archivio con 150 file verificati. L’indice delle prove collega modello, metodo, ingressi e criterio di validazione. La tesi è aggiornata sulla domanda di progetto e sui due assiemi A24 correnti. L’home recording è documentato come sottoprogetto separato in Git e i 26 file comuni passano il controllo di sincronizzazione.
+
+File toccati: .gitignore, docs/README.md, docs/90-riferimenti/artefatti-e-prove.md, docs/latex/README.md, research-vault/00-START.md, research-vault/scope.md, registro operativo, timeline, schede di contesto, memoria e ripresa. Localmente: relazioni LaTeX in docs/latex/relazione, vault e archivio degli intermedi. Una modifica alla pagina docs/README.md del gemello.

@@ -1,10 +1,10 @@
 ---
 tipo: indice
-aggiornato: 2026-10-02
+aggiornato: 2026-12-01
 ---
 # Vault di ricerca dei monitor a due vie
 
-Aprire questa cartella, `research-vault/`, come vault Obsidian. È il centro della ricerca bibliografica della tesi di ADR-034: domanda, protocollo, registro delle fonti, schede dei paper. La configurazione e i plugin riprendono il vault `whitepaper-vault` del progetto `X:\progetto-lavoro-3`, come ha chiesto l'utente il 2026-10-02 (ADR-035).
+Qui si trovano domanda, protocollo bibliografico, schede di lettura e prove della tesi dei monitor (ADR-034). Per sfogliare anche i documenti tecnici e la memoria si può aprire [la vista Obsidian del progetto](#vista-obsidian-del-progetto).
 
 ## Percorso breve
 
@@ -17,28 +17,40 @@ Aprire questa cartella, `research-vault/`, come vault Obsidian. È il centro del
 7. [[07-Analisi-corpus]]: che cosa sostiene ciascun capitolo della tesi, le lacune e le scansioni da leggere.
 8. [[08-Piano-ricerca-online]]: i dodici filoni e le query del primo giro della ricerca online.
 
-## Che cosa c'è nella cartella
+## Dove sono fonti, letture e originali
 
-| Percorso | Contenuto | Versionato |
+| Percorso | Contenuto verificato il 1 dicembre 2026 | Conservazione |
 |---|---|---|
-| `paper/` | una scheda per fonte selezionata: riferimento, collegamenti, perché serve, che cosa è stato letto | sì |
-| `papers/` | i PDF scaricati dall'utente; `manifest.json` ne registra impronta e dimensione | solo il manifest |
-| `fonti.json` | il registro completo, una voce per fonte con le provenienze | sì |
-| `fonti-proposte.json` | i candidati dell'agente, riscontrati in MS-186 | sì |
-| `bibliography.bib` | le sole fonti verificate, per la tesi | sì, quando esisterà |
-| `fonti-locali/` | l'indice del materiale di studio, che resta su `J:` (ADR-036): `lotto-NN-origine.json` con posizione e impronta di ogni file, i manifesti dei lotti, il piano e i tre censimenti | no, ADR-028 |
-| `basi/` | la libreria JabRef di terzi, la bibliografia estratta della tesi e i resoconti di verifica | no |
-| `reference/` | il documento di riferimento del pacchetto `academic-researcher` | sì |
-| `.obsidian/` | configurazione; i plugin comunitari e lo stato dell'interfaccia restano locali | solo la configurazione |
+| [Registro condivisibile](fonti.json) | 5.085 riferimenti bibliografici con provenienza e stato del PDF | Git |
+| `_notes/biblioteca/fonti-completo.json`, `fonti-locali/` e `basi/` | Registro completo di 8.194 voci, inventari dei lotti, basi JabRef e bibliografia della tesi del 2020 | File locali |
+| [Schede dei paper](paper/) | 29 schede selezionate con riscontro dei metadati. Una scheda registra anche la lettura parziale del W3C Audio EQ Cookbook con sezione e copertura | Git |
+| `papers/` | 15 PDF locali. Tutti i 10 file del [manifesto](papers/manifest.json) coincidono per dimensione e SHA-256. Gli altri cinque sono conservati come copie locali da ricondurre al loro percorso di acquisizione | PDF locali, manifesto in Git |
+| [Registro web](anagrafiche-fonti-web.json) e [mappa degli usi](usi-fonti-progetto.json) | 233 riferimenti usati nei documenti, di cui 69 con sezioni lette dichiarate e 164 da ricondurre alle evidenze storiche | Git |
+| [Note e fonti della ricerca](../docs/90-riferimenti/fonti-progetto.md) | La mappa risale dal punto d’uso alle note tematiche di questo vault, ai manuali, ai paper e alle evidenze | Git, copie originali secondo le note di acquisizione |
+| `J:\MAIN\LOUDSPEAKERS & ELECTROACOUSTIC\_VAULT FONTI\` | Biblioteca JabRef `Biblioteca.bib` e 7.822 schede Obsidian osservate in `Fonti/`. Gli originali sono nell’archivio `J:\MAIN` | Archivio personale, struttura in [Tassonomia](09-Biblioteca-tassonomia.md) |
+| `_notes/.tmp-doc-cache/fonti/` e [wiki](../knowledge/wiki/) | Testi estratti, indice e sintesi. La cache è materiale di studio conservato | Cache privata e schede secondo il catalogo |
+| `docs/latex/relazione/` | Il file BibLaTeX usato da Biber si trova accanto al preambolo e ai capitoli | Bozza locale, [istruzioni LaTeX](../docs/latex/README.md#relazione-complessiva) |
 
-I plugin comunitari sono tre, come in strumento-interno: `new-3d-graph` 2.5.0 per il grafo tridimensionale, `embed-html` 1.1.9 e `obsidian42-brat` 2.0.4, che serve a reinstallare gli altri due su un clone, perché la loro cartella non si versiona.
+L’estrazione di testo e il riscontro dell’identità di un PDF sono riscontri distinti dalla lettura. Per una lettura si conserva nella scheda della fonte la sezione o le pagine consultate, il contenuto usato e il punto di progetto che ne dipende. Le intestazioni originali del vault privato e le note tematiche già scritte restano al loro posto. [Protocollo bibliografico](03-Protocollo-bibliografico.md) · [Registro con le provenienze](06-Registro-fonti.md).
 
-## Stato al 2026-10-02
+## Vista Obsidian del progetto
 
-Il registro conta 6145 voci dopo l'unione dei doppioni:
-- 29 proposte dell'agente, di cui 17 già nella libreria JabRef e una già su `J:`;
-- 5124 voci lette dalla libreria;
-- 119 dalla bibliografia della tesi del 2020;
-- 1153 documenti indicizzati su `J:`, dai nove lotti e dai dieci archivi.
+Apri `E:\diy-2way-monitors-home\_vault` come cartella vault. Come in retrogame, la vista usa giunzioni verso i file originali. Parti da `docs/README.md` per il progetto e da `research-vault/00-START.md` per la ricerca. Puoi ancora aprire direttamente `research-vault/` per concentrarti sulla bibliografia del progetto o il vault di `J:` per consultare la biblioteca personale.
 
-1135 voci hanno un documento su `J:`. L'indice conta 4039 file indicizzati, per 5,62 GiB, con 1889 doppioni scartati per impronta (MS-189); i file restano in `J:\MAIN`, e quelli estratti dagli archivi in `J:\MAIN\_ESTRATTI ARCHIVI TESI` (MS-190, ADR-036). Il testo convertito sta in `_notes/.tmp-doc-cache/fonti/`, con l'indice `_INDEX.md`. Nessun PDF è ancora scaricato in `papers/`, quindi nessuna fonte è verificata.
+Su questa postazione la vista si ricrea con il pacchetto `vault-di-progetto` e i plugin già disponibili nel vault di retrogame. Il pacchetto verifica versione e impronta dei plugin.
+
+Il marcatore locale esclude le giunzioni dalla scansione del Markdown. I controlli leggono ciascun documento nel suo percorso canonico.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+$vaultTool = ".claude/templates/vault-di-progetto/tools/vault-progetto.py"
+python -B $vaultTool crea --da-vault "E:/retrogame-mod-pok-dev/_vaultretrogame-mod-pok-dev"
+foreach ($cartella in @("research-vault", "knowledge")) {
+    $link = Join-Path "_vault" $cartella
+    if (-not (Test-Path -LiteralPath $link)) {
+        New-Item -ItemType Junction -Path $link -Target (Resolve-Path -LiteralPath $cartella).Path
+    }
+}
+Set-Content -LiteralPath "_vault/.md-unwrap-ignore" -Value "I controlli leggono i documenti nei percorsi canonici."
+python -B $vaultTool verifica
+```
