@@ -1611,3 +1611,13 @@ Commit: 49b41bf. La passata dal template f443644 ha aggiornato i due script di c
 Il confronto fra b860d48 e 49b41bf non ha percorsi in comune con i 46 file della milestone. Perimetro riallineato al nuovo HEAD dopo il confronto. Lo stage è vuoto e il marcatore conserva le due skill GRC e CLAUDE.md per la consegna precedente.
 
 File toccati: tools/chiudi-sessione.ps1 e tools/chiudi-sessione.sh nel commit di allineamento. Ricevuta nelle schede di contesto, memoria, registro operativo, timeline e ripresa.
+
+## 2026-12-01 - Kit ricostruibile e controllo HTML rapido, MS-335
+
+**Template:** nessuna propagazione. Correzione del linter nella copia del pacchetto di questo progetto.
+
+Chiusura precedente confermata su d260cc3. Riprodotto il rallentamento dell’analisi HTML sulla timeline, mentre l’analisi dei Markdown terminava. Circa 0,13 secondi dopo la correzione, con test su CSS e intero documento.
+
+Il kit del pannello usa il risolutore dei font di account, verifica i file essenziali e sostituisce lo ZIP solo a scrittura completata. Tre prove in una copia isolata, compreso un manifesto senza unità. Rimosse le risorse grafiche inutilizzate dal banco file. CamillaDSP reale a 44,1 e 48 kHz ha superato il collaudo con servizio principale invariato e pulizia dei temporanei.
+
+File toccati: copia locale del linter, generatore del kit, banco e rapporto, test, documentazione del ripristino, stato, pacchetti PDF, timeline, memoria, contesto e ripresa.

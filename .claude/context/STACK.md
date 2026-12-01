@@ -10,6 +10,8 @@ last-verified-commit: 0d95d2efec703c8605e398eca9de6403b941f441
 
 # Stack del progetto
 
+MS-335 verifica il kit del pannello da una copia pulita con tools/test_consegna_controllo.py. Il generatore riusa font_Org-A.py e il banco file legge solo sorgenti. tools/test_lint_ui.py verifica il controllo HTML sulla timeline e il riconoscimento del CSS.
+
 Dal commit 49b41bf gli script di chiusura PowerShell e Bash eseguono codex-parita.py --check, cercandolo anche sotto .claude/templates/tools. Le verifiche estese della matrice valgono per la chiusura del template.
 
 MS-333 usa tools/aggiorna-timeline.py per leggere le voci datate, riusando il generatore storico. La relazione complessiva è locale in docs/latex/relazione, con pdfLaTeX e Biber. I capitoli tematici usano il preambolo precedente a MS-329.

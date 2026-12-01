@@ -26,9 +26,7 @@ ROOT=Path(__file__).resolve().parents[1]
 SOURCES=('tools/collauda-controllo-ascolto.py','tools/controllo_ascolto.py','tools/monitor_dsp.py',
          'tools/pannello_ascolto.py','tools/ascolto_alsa.py','tools/ascolto_pipewire.py','tools/dsp_pipewire.py',
          'config/controllo-ascolto/index.html',
-         'config/controllo-ascolto/mix-file.json','config/controllo-ascolto/ascolto-file.json',
-         'build/consegna-cabinet-20261119/assets/Altro-Grotesk-Book.ttf',
-         'build/consegna-cabinet-20261119/assets/Altro-Serif-Light.ttf')
+         'config/controllo-ascolto/mix-file.json','config/controllo-ascolto/ascolto-file.json')
 
 
 def valid_report(report,hashes):

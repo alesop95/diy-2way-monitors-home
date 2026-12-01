@@ -1,6 +1,6 @@
 # Progetto audio domestico: stato e documenti
 
-Aggiornamento del 2026-11-30. Il dossier riunisce lo stato, i report e le simulazioni. Controllo DSP, confronto reflex e direttività, cabinet nominali e tavola delle uscite laterali A24 sono sviluppati e verificati nel modello o su file. La costruzione, la taratura acustica e la qualifica dei dispositivi si completano sul prototipo secondo le prove già definite.
+Aggiornamento del 2026-12-01. Il dossier riunisce lo stato, i report e le simulazioni. Controllo DSP, confronto reflex e direttività, cabinet nominali e tavola delle uscite laterali A24 sono sviluppati e verificati nel modello o su file. La costruzione, la taratura acustica e la qualifica dei dispositivi si completano sul prototipo secondo le prove già definite.
 
 ## Fonti di verità: una per funzione
 
@@ -63,7 +63,7 @@ Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il de
 |---|---|---|
 | Deposito Veeam su Ubuntu | Quattro Full del 17 e 21 settembre e del 18 e 19 novembre. Ognuno risulta completato e con Is corrupt false nell’elenco attuale. Limite quattro, avvio automatico e health check disabilitati. | Recupero locale di un file o di una configurazione precedente se il disco è leggibile. |
 | Full esterno su J: | Coppia del 19 novembre riletta oggi per intero. Archivio da 20 995 842 048 byte e descrittore da 35 790 byte, con SHA-256 corrispondenti alla ricevuta. | Recupero dei file inclusi anche in caso di guasto dell’SSD interno. Il punto locale è stato montato il 19 novembre e verificato con otto file del setup e 82 voci CAD. Il montaggio diretto della copia esterna resta da provare. |
-| Sorgenti Git | Codice, configurazioni, CAD e kit di controllo. | Reinstallazione del pannello del 23 novembre e rigenerazione A24. |
+| Sorgenti Git | Codice, configurazioni, CAD e kit di controllo rigenerato da una copia pulita. | Reinstallazione del pannello del 23 novembre e rigenerazione A24. |
 
 ### Come procedere
 

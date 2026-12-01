@@ -83,7 +83,9 @@ SEMAFORO = [re.compile(p, re.I) for p in (r"#ff5f56|#ff5f57|bg-red-(400|500)",
                                           r"#27c93f|#28c840|bg-green-(400|500)")]
 SEZIONE_INTERA = re.compile(r"<section\b[^>]*>(.*?)</section>", re.I | re.S)
 APERTURA = re.compile(r"<([a-zA-Z][\w-]*)\b")
-REGOLA_CSS = re.compile(r"([^{}]+)\{([^{}]*)\}")
+# Una regola può cominciare soltanto all'inizio del testo o dopo una graffa.
+# Così una lunga coda HTML senza graffe viene attraversata una volta sola.
+REGOLA_CSS = re.compile(r"(?<![^{}])([^{}]+)\{([^{}]*)\}")
 FONT = re.compile(r"font-family\s*:\s*['\"]?(Inter|Roboto|Arial|Space Grotesk|Fraunces|Instrument Serif)\b"
                   r"|\bfont-\[?['\"]?(Inter|Fraunces)\b", re.I)
 FONT_NEXT = re.compile(r"import\s*\{[^}]*\b(Inter|Roboto|Space_Grotesk|Fraunces|Instrument_Serif)\b[^}]*\}"

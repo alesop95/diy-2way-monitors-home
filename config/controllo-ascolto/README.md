@@ -36,10 +36,13 @@ La prova via SSH usa Python e il motore già presenti sulla macchina: invia un b
 Il kit locale viene prodotto e verificato con `python tools/consegna_controllo.py`; contiene runtime, configurazioni, pagina, font locali e unità utente. Nessun binario DSP e nessuna prova privata di identità. La destinazione deve essere nuova: se esiste già, fermarsi e confrontare prima di aggiornare. Dalla radice del progetto su Windows:
 
 ```powershell
+python tools/consegna_controllo.py
 python tools/consegna_controllo.py --check
 scp build/controllo-ascolto/controllo-ascolto.zip studio:controllo-ascolto.zip
 ssh -t studio
 ```
+
+La generazione parte dai sorgenti e dai due font Altro già disponibili. Se il risolutore non li trova, indicare la loro cartella con `--font-dir` o `Org-A_FONT_DIR`. La verifica dopo l’estrazione usa il manifesto del kit e richiede anche servizio, profili di laboratorio e font.
 
 Nella shell Ubuntu aperta con SSH, questi sono i comandi di installazione proposti, non dichiarati eseguiti:
 

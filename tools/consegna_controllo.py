@@ -4,21 +4,30 @@ import hashlib
 import io
 import json
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 import zipfile
+
+from font_Org-A import FONT_FILES, resolve_fonts
 
 ROOT=Path(__file__).resolve().parents[1]
 TARGET=ROOT/'build/controllo-ascolto/controllo-ascolto.zip'
 RUNTIME=('controllo_ascolto.py','monitor_dsp.py','ascolto_alsa.py','ascolto_pipewire.py',
          'dsp_pipewire.py','pannello_ascolto.py','consegna_controllo.py')
+SERVICE='config/systemd/user/diy-listening-control.service'
+REQUIRED={*(f'tools/{name}' for name in RUNTIME), SERVICE,
+          *(f'assets/{name}' for name in FONT_FILES),
+          *(f'config/controllo-ascolto/{name}' for name in
+            ('index.html','pannello-pipewire.example.json','mix-pipewire.json','ascolto-pipewire.json'))}
 
 
-def bundle():
-    files={f'tools/{n}':(ROOT/'tools'/n).read_bytes() for n in RUNTIME}
+def bundle(font_dir=None):
+    font_dir=resolve_fonts(font_dir)
+    files={f'tools/{n}':(ROOT/'tools'/n).read_bytes() for n in (*RUNTIME,'font_Org-A.py')}
     files.update({p.relative_to(ROOT).as_posix():p.read_bytes() for p in sorted((ROOT/'config/controllo-ascolto').iterdir()) if p.is_file()})
-    service='config/systemd/user/diy-listening-control.service'; files[service]=(ROOT/service).read_bytes()
+    files[SERVICE]=(ROOT/SERVICE).read_bytes()
     manual='docs/61-camilladsp-manuale-tecnico.md'; files[manual]=(ROOT/manual).read_bytes()
-    for name in ('Altro-Grotesk-Book.ttf','Altro-Serif-Light.ttf'):
-        files['assets/'+name]=(ROOT/'build/consegna-cabinet-20261119/assets'/name).read_bytes()
+    for name in FONT_FILES:
+        files['assets/'+name]=(font_dir/name).read_bytes()
     manifest={'schema':'kit-ascolto-1','hardware_qualified':False,'auto_deploy':False,
               'files':{p:hashlib.sha256(raw).hexdigest() for p,raw in sorted(files.items())}}
     files['manifest.json']=(json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=2)+'\n').encode()
@@ -30,26 +39,46 @@ def bundle():
     return output.getvalue()
 
 
-def verify_installed(folder):
+def verify_installed(folder, *, control_kit=False):
     manifest=json.loads((folder/'manifest.json').read_text(encoding='utf-8'))
-    for name,expected in manifest['files'].items():
+    entries=manifest['files']
+    if control_kit:
+        if (manifest.get('schema')!='kit-ascolto-1' or manifest.get('hardware_qualified') is not False
+                or manifest.get('auto_deploy') is not False or not isinstance(entries,dict)):
+            raise ValueError('Manifesto del kit non valido')
+        missing=REQUIRED-entries.keys()
+        if missing:
+            raise ValueError('File richiesti assenti dal manifesto: '+', '.join(sorted(missing)))
+    folder=folder.resolve()
+    for name,expected in entries.items():
         path=(folder/name).resolve()
-        if not path.is_relative_to(folder.resolve()) or hashlib.sha256(path.read_bytes()).hexdigest()!=expected:
+        if not path.is_relative_to(folder) or hashlib.sha256(path.read_bytes()).hexdigest()!=expected:
             raise ValueError('File diverso o fuori kit: '+name)
-    return len(manifest['files'])
+    return len(entries)
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check',action='store_true'); parser.add_argument('--verify-installed',type=Path)
+    parser.add_argument('--font-dir',type=Path,help='Cartella dei font Altro già disponibili')
     args=parser.parse_args()
     if args.verify_installed:
-        print(json.dumps({'verified_files':verify_installed(args.verify_installed),'hardware_qualified':False})); return
-    raw=bundle()
+        count=verify_installed(args.verify_installed,control_kit=True)
+        print(json.dumps({'verified_files':count,'hardware_qualified':False})); return
+    raw=bundle(args.font_dir)
     if args.check:
         valid=TARGET.exists() and TARGET.read_bytes()==raw
         print('Kit controllo: '+('coerente' if valid else 'da rigenerare')); raise SystemExit(0 if valid else 1)
-    TARGET.parent.mkdir(parents=True,exist_ok=True); TARGET.write_bytes(raw)
+    TARGET.parent.mkdir(parents=True,exist_ok=True)
+    with NamedTemporaryFile(dir=TARGET.parent,delete=False) as handle:
+        temporary=Path(handle.name)
+        try:
+            handle.write(raw)
+            handle.close()
+            temporary.replace(TARGET)
+        finally:
+            handle.close()
+            temporary.unlink(missing_ok=True)
     print(json.dumps({'zip':TARGET.relative_to(ROOT).as_posix(),'bytes':len(raw),
                       'sha256':hashlib.sha256(raw).hexdigest(),'auto_deploy':False}))
 

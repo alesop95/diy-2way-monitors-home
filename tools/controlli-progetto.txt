@@ -26,6 +26,8 @@ test_ascolto_alsa.py
 test_ascolto_pipewire.py
 test_pannello_ascolto.py
 test_collaudo_controllo.py
+test_consegna_controllo.py
+test_lint_ui.py
 collauda-controllo-ascolto.py --check
 collauda-pannello-browser.py --check
 visualizza_simulazioni.py --check
