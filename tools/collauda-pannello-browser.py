@@ -63,7 +63,13 @@ def main():
     stop=threading.Event(); watcher=threading.Thread(target=session.supervise,args=(stop,),daemon=True)
     http=threading.Thread(target=server.serve_forever,daemon=True); watcher.start(); http.start()
     OUT.mkdir(parents=True,exist_ok=True)
-    edge=Path('C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe')
+    # chrome-headless-shell di Playwright e non msedge.exe: Edge, a ogni avvio su un profilo nuovo,
+    # prova un accesso a Windows con password vuota e ogni lancio conta come tentativo fallito;
+    # sei di fila bloccano l'account per 30 minuti (diagnosi del 2026-12-02).
+    shell=sorted((Path.home()/'AppData/Local/ms-playwright').glob('chromium_headless_shell-*/chrome-headless-shell-win64/chrome-headless-shell.exe'),
+        key=lambda p:int(p.parts[-3].rsplit('-',1)[1]))
+    if not shell: raise SystemExit('chrome-headless-shell assente: npx playwright install chromium-headless-shell')
+    edge=shell[-1]
     with tempfile.TemporaryDirectory(prefix='pannello-qa-',dir=ROOT/'build') as tmp:
         proc=subprocess.Popen([str(edge),'--headless=new','--no-first-run','--no-default-browser-check','--disable-background-networking',
             '--disable-extensions','--disable-component-update','--remote-debugging-port=0',f'--user-data-dir={tmp}','about:blank'],
