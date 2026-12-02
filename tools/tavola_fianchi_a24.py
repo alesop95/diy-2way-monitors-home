@@ -35,7 +35,8 @@ def main():
     params = load(FIANCHI)
     mounting = load(params['riferimento_piastra'])
     style = load(STILE)
-    if style['font_titoli'] != 'Segoe UI':
+    # CADCraft vuole un TrueType: font_tavole, se c'e', prevale sul font dei titoli dei documenti.
+    if style.get('font_tavole', style['font_titoli']) != 'Segoe UI':
         raise ValueError('Indicare il file TrueType del font titoli nella tavola')
     plate = mounting['plate_design']
     cabinet, drivers = load_project()

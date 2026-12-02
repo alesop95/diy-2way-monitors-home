@@ -1,10 +1,12 @@
 {
   "nome": "personale-tecnico",
-  "descrizione": "Stile privato tecnico sobrio. Segoe UI sostituisce Inter sulla postazione, Georgia per il testo e Consolas per il codice.",
-  "font_titoli": "Segoe UI",
-  "font_testo": "Georgia",
+  "descrizione": "Brand privato del proprietario (privato-tecnico-sobrio del template), riallineato il 2026-12-02 alla palette e ai caratteri del CV: titoli in Roboto Slab blu navy, testo in Lato blu scuro, codice in Consolas. Le tavole CADCraft vogliono un TrueType per i titoli e Roboto Slab qui e' solo OpenType: per loro vale font_tavole.",
+  "font_titoli": "Roboto Slab",
+  "font_testo": "Lato",
   "font_codice": "Consolas",
-  "colore_titoli": "1F3A5F",
-  "colore_testo": "1A1A1A",
-  "dimensioni": {"Title": 26, "Heading 1": 20, "Heading 2": 16, "Heading 3": 13, "Normal": 11, "Code": 10}
+  "font_tavole": "Segoe UI",
+  "colore_titoli": "091F3A",
+  "colore_testo": "172B45",
+  "dimensioni": {"Title": 26, "Heading 1": 20, "Heading 2": 16, "Heading 3": 13, "Normal": 11, "Code": 10},
+  "colori_slide": {"dk1": "#172B45", "lt1": "#FFFFFF", "dk2": "#091F3A", "lt2": "#F2F4F7", "accent1": "#2E4A7D", "accent2": "#8AA7CC", "hlink": "#2E4A7D"}
 }
