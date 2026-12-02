@@ -2,7 +2,9 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ricognizione del 2026-11-20: 303 identità nei 160 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-01. La mappa contiene 305 identità e 499 punti d’uso nei 160 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+
+Letture documentate: 116 (1 a copertura integrale, 115 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 159.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -298,6 +300,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-PRICE-SB16-SOUNDIMPORTS](#src-price-sb16-soundimports) | SB16PFCR25-8, offerta SoundImports | offerta_commerciale | verificata | 5 |
 | [SRC-PRICE-SB26-SOUNDIMPORTS](#src-price-sb26-soundimports) | SB26STCN-C000-4, offerta SoundImports | offerta_commerciale | verificata | 5 |
 | [SRC-PRICE-UMC1820-THOMANN](#src-price-umc1820-thomann) | UMC1820, offerta Thomann Italia | offerta_commerciale | verificata | 6 |
+| [SRC-RANE-NOTE135](#src-rane-note135) | Setting Sound System Level Controls | nota_tecnica_autore | verificata | 1 |
 | [SRC-REW-FILE-MENU](#src-rew-file-menu) | File Menu | manuale_produttore | verificata | 1 |
 | [SRC-REW-MAKING-MEASUREMENTS](#src-rew-making-measurements) | Making Measurements | manuale_produttore | verificata | 1 |
 | [SRC-RUSSELL-BAFFLED-PISTON](#src-russell-baffled-piston) | Radiation from a Circular Baffled Piston | pagina_didattica_autore | verificata | 1 |
@@ -305,13 +308,14 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-SB16PFCR25-8](#src-sb16pfcr25-8) | SB16PFCR25-8 datasheet | datasheet_trasduttore | verificata | 8 |
 | [SRC-SB26STCN-C000-4](#src-sb26stcn-c000-4) | SB26STCN-C000-4 datasheet | datasheet_trasduttore | verificata | 8 |
 | [SRC-SMALL-VENTED-1973](#src-small-vented-1973) | Vented-Box Loudspeaker Systems--Part 1: Small-Signal Analysis | articolo_metadati_e_abstract | verificata | 1 |
+| [SRC-SMPTE-ST2095-1-2023](#src-smpte-st2095-1-2023) | Calibration Reference Wideband Digital Pink Noise Signal | standard_primario | verificata | 1 |
 | [SRC-ST120-DIMENSION-IMAGE](#src-st120-dimension-image) | Stagecaptain ST-120, immagine quotata ufficiale | disegno_quotato_produttore | verificata | 3 |
 | [SRC-ST120-MANUAL-2025](#src-st120-manual-2025) | Stagecaptain ST-120 manuale inglese | manuale_produttore | verificata | 3 |
 | [SRC-TI-SLOA049D](#src-ti-sloa049d) | Active Low-Pass Filter Design, SLOA049D | nota_applicativa | verificata | 1 |
 | [SRC-TI-SLOA068A](#src-ti-sloa068a) | Guidelines for Measuring Audio Power Amplifier Performance | nota_applicativa_produttore | verificata | 1 |
 | [SRC-TI-TPA3255](#src-ti-tpa3255) | TPA3255 datasheet | datasheet_componente | verificata | 2 |
 | [SRC-UMC1820-PRODUCT](#src-umc1820-product) | UMC1820, pagina e specifiche del produttore | scheda_prodotto | verificata | 6 |
-| [SRC-UMC1820-QSG](#src-umc1820-qsg) | UMC1820 Quick Start Guide multilingue | manuale_produttore | verificata | 4 |
+| [SRC-UMC1820-QSG](#src-umc1820-qsg) | UMC1820 Quick Start Guide multilingue | manuale_produttore | verificata | 5 |
 | [SRC-W3C-EQ-2021](#src-w3c-eq-2021) | Audio EQ Cookbook | nota_tecnica | verificata | 1 |
 
 ## SRC-LINKWITZ-ACTIVE-FILTERS
@@ -6330,6 +6334,29 @@ Uso in [research-vault/sistema-autonomo-20261120/sources.md](../../research-vaul
 Contesto locale: / UMC1820 Thomann / Prezzo 175 € IVA inclusa e disponibilità della pagina italiana. /
 
 
+## SRC-RANE-NOTE135
+
+Setting Sound System Level Controls
+
+Descrive la regolazione del primo guadagno rispetto ai picchi effettivi e al margine disponibile.
+
+Fonte canonica: [https://www.ranecommercial.com/legacy/note135.html](https://www.ranecommercial.com/legacy/note135.html).
+
+Responsabile: Dennis Bohn, Rane.
+
+Versione: RaneNote 135, 1997, revisione 2005-04.
+
+Verifica: verificata, data 2026-12-01. Autore, revisione e sezioni pertinenti riscontrati sulla pagina Rane.
+
+Lettura: parziale. Sezioni Headroom e Console/Mic Preamp Gain Settings. Gli esempi di progetto sono calcolati a parte.
+
+Usi progettuali dichiarati: PA-021, criterio di verifica del guadagno del preamplificatore.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Gain staging», riga 15.
+
+Contesto locale: - Il guadagno del primo stadio riprende le schede EEASE già elaborate nella wiki e i passaggi sul preamplificatore d’ingresso della RaneNote 135.
+
+
 ## SRC-REW-FILE-MENU
 
 File Menu
@@ -6565,6 +6592,29 @@ Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../d
 Contesto locale: Il contesto bibliografico è il lavoro di Small, 1973, verificato presso AES. In questa sessione sono stati letti metadati e abstract; non si dichiara una lettura integrale dell'articolo. Il circuito qui è derivato esplicitamente e provato sui casi analitic
 
 
+## SRC-SMPTE-ST2095-1-2023
+
+Calibration Reference Wideband Digital Pink Noise Signal
+
+Esplicita la differenza di riferimento fra RMS rispetto all'ampiezza digitale massima e RMS riferito alla sinusoide a fondo scala.
+
+Fonte canonica: [https://pub.smpte.org/pub/st2095-1/st2095-1-2023.pdf](https://pub.smpte.org/pub/st2095-1/st2095-1-2023.pdf).
+
+Responsabile: Society of Motion Picture and Television Engineers.
+
+Versione: ST 2095-1:2023, approvato 2023-09-27.
+
+Verifica: verificata, data 2026-12-01. Titolo, revisione e struttura verificati sul PDF ufficiale.
+
+Lettura: parziale. Definizioni da §4.2 a §4.8, pp. 4 e 5. AES17 è richiamato come citato dallo standard.
+
+Usi progettuali dichiarati: PA-021, convenzione di scala e metrologia del report gain staging.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Gain staging», riga 17.
+
+Contesto locale: - Le convenzioni di picco e RMS sono documentate nelle sezioni da 4.2 a 4.8 dello standard. SMPTE ST 2095-1:2023.
+
+
 ## SRC-ST120-DIMENSION-IMAGE
 
 Stagecaptain ST-120, immagine quotata ufficiale
@@ -6761,11 +6811,11 @@ Responsabile: Behringer.
 
 Versione: V8.0.
 
-Verifica: verificata, data 2026-11-26. Rilette le sezioni pertinenti; Main e linee restano distinti.
+Verifica: verificata, data 2026-12-01. Riscontrati livelli massimi Mic/Line/Instrument, carichi Mic/Instrument e bancate phantom. La tabella non riporta la taratura dBu/0 dBFS, l'impedenza di linea o l'EIN per modalità.
 
-Lettura: parziale. Controlli, specifiche e Digital I/O Routing, pagina PDF21; nessuna nuova prova ALSA.
+Lettura: parziale. Controlli, specifiche di ingresso/uscita e Digital I/O Routing, p. 40 a stampa (p. 21 del PDF).
 
-Usi progettuali dichiarati: Catena di riferimento e budget, MS-323, capitolo67.
+Usi progettuali dichiarati: Catena di riferimento e budget, MS-323, capitolo67. Valori nominali degli ingressi nel gain staging di PA-021.
 
 Uso in [docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md](../../docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md), sezione «Percorsi completi e proprietà dell'interfaccia», riga 41.
 
@@ -6774,6 +6824,10 @@ Contesto locale: Il QSG UMC1820 V8 distingue S/PDIF[^2] ottico e coassiale secon
 Uso in [docs/70-realizzazione/68-cablaggio-quattro-vie.md](../../docs/70-realizzazione/68-cablaggio-quattro-vie.md), sezione «Variante D, collegamento diretto da qualificare per primo», riga 31.
 
 Contesto locale: Behringer dichiara TRS bilanciato e massimo +16 dBu. Il resoconto su un esemplare con solo tip pilotato rende il diretto plausibile. Va ancora accertato il comportamento delle uscite effettive fra tip, ring e sleeve sotto carico di linea. Un'uscita flottante può richiedere un ricevitore differenziale per chiudere il pe
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Gain staging», riga 16.
+
+Contesto locale: - Le specifiche nominali dell’interfaccia sono nella guida del costruttore, p. 40 a stampa. UMC1820 Quick Start Guide v8.
 
 Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Ingressi digitali, clock e significato di bit perfect», riga 24.
 

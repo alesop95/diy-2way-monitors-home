@@ -1673,3 +1673,15 @@ Commit di base: 664e819, verificato su origin/main. Dopo la conferma del proprie
 GitHub CLI è passata temporaneamente all’account personale. Il conteggio iniziale di PowerShell interpretava la risposta vuota come un elemento; il conteggio API e la verifica Git hanno confermato zero tag. Corretta anche la sintassi del primo rilancio. Verificati bersaglio, permesso, ramo, assenza di contenuti GitHub da migrare e cancellazione con risposta HTTP 404. L’account aziendale è stato riattivato e verificato via API.
 
 File toccati: contesto corrente, indice e registro della memoria, ADR-064, registro operativo, timeline e ripresa.
+
+## 2026-12-01 - Gain staging e tracciabilità delle letture, MS-341
+
+**Template:** nessuna propagazione. Il metodo e la bibliografia servono questo progetto.
+
+Base 48bcee1. Il proprietario ha chiesto quali opere alimentano i risultati e se i registri sono aggiornati. Rilevati due riepiloghi con conteggi superati e una data fissa nella mappa degli usi. La mappa calcola ora i conteggi per stato e mostra l’ultima verifica registrata. L’indice del vault collega le 450 schede dei lotti, il vault privato con 7.822 schede e la relazione locale. Le ricevute esaminate attestano OCR ed elaborazioni a lotti. L’attribuzione dei singoli lotti alla GPU richiede una ricevuta specifica.
+
+Il report PA-021 riusa gli appunti EEASE, la nota di Bohn, lo standard SMPTE e la guida UMC1820. Il modello individua nell’esempio della batteria circa 1,90 dB oltre il massimo nominale e 2,90 dB oltre la taratura illustrativa. I calcoli verificano perdita di carico, conversione di picco, guadagno, rumore e somma. Taratura, percorso analogico e livelli effettivi restano dipendenti da PA-012.
+
+STACK.md riletta dopo il rilievo di Test-Allineamento sulla modifica in 664e819. Verificati comando dell’ambiente, collocazione delle relazioni e stato del repository precedente. Aggiornata su 48bcee1 con il metodo corrente.
+
+File toccati: docs/latex con TeX, PDF e manifesto, indice home recording, pendenze, stato, artefatti, log e timeline, anagrafiche web e usi, catalogo documentale, tools/gain_staging.py e generatori, controlli, roadmap, memoria, contesto e ripresa.

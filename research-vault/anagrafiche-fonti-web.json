@@ -285,15 +285,55 @@
       "tipo": "manuale_produttore",
       "versione": "V8.0",
       "spiegazione": "Definisce volume delle linee e clock nominali, senza assumere la qualifica della scheda.",
-      "usi_progettuali": "Catena di riferimento e budget, MS-323, capitolo67.",
+      "usi_progettuali": "Catena di riferimento e budget, MS-323, capitolo67. Valori nominali degli ingressi nel gain staging di PA-021.",
       "verifica": {
         "stato": "verificata",
-        "data": "2026-11-26",
-        "nota": "Rilette le sezioni pertinenti; Main e linee restano distinti."
+        "data": "2026-12-01",
+        "nota": "Riscontrati livelli massimi Mic/Line/Instrument, carichi Mic/Instrument e bancate phantom. La tabella non riporta la taratura dBu/0 dBFS, l'impedenza di linea o l'EIN per modalità."
       },
       "lettura": {
         "stato": "parziale",
-        "copertura": "Controlli, specifiche e Digital I/O Routing, pagina PDF21; nessuna nuova prova ALSA."
+        "copertura": "Controlli, specifiche di ingresso/uscita e Digital I/O Routing, p. 40 a stampa (p. 21 del PDF)."
+      }
+    },
+    {
+      "id": "SRC-SMPTE-ST2095-1-2023",
+      "url": "https://pub.smpte.org/pub/st2095-1/st2095-1-2023.pdf",
+      "aliases": [],
+      "titolo": "Calibration Reference Wideband Digital Pink Noise Signal",
+      "ente": "Society of Motion Picture and Television Engineers",
+      "tipo": "standard_primario",
+      "versione": "ST 2095-1:2023, approvato 2023-09-27",
+      "spiegazione": "Esplicita la differenza di riferimento fra RMS rispetto all'ampiezza digitale massima e RMS riferito alla sinusoide a fondo scala.",
+      "usi_progettuali": "PA-021, convenzione di scala e metrologia del report gain staging.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-01",
+        "nota": "Titolo, revisione e struttura verificati sul PDF ufficiale."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Definizioni da §4.2 a §4.8, pp. 4 e 5. AES17 è richiamato come citato dallo standard."
+      }
+    },
+    {
+      "id": "SRC-RANE-NOTE135",
+      "url": "https://www.ranecommercial.com/legacy/note135.html",
+      "aliases": [],
+      "titolo": "Setting Sound System Level Controls",
+      "ente": "Dennis Bohn, Rane",
+      "tipo": "nota_tecnica_autore",
+      "versione": "RaneNote 135, 1997, revisione 2005-04",
+      "spiegazione": "Descrive la regolazione del primo guadagno rispetto ai picchi effettivi e al margine disponibile.",
+      "usi_progettuali": "PA-021, criterio di verifica del guadagno del preamplificatore.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-01",
+        "nota": "Autore, revisione e sezioni pertinenti riscontrati sulla pagina Rane."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Sezioni Headroom e Console/Mic Preamp Gain Settings. Gli esempi di progetto sono calcolati a parte."
       }
     },
     {

@@ -1,0 +1,102 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+\usepackage{lmodern}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\input{../../build/relazione-audio-20261120/gain-staging-risultati.tex}
+
+\title{Gain staging per la registrazione multitraccia}
+\author{Monitor A24 e home recording}
+\date{1 dicembre 2026}
+
+\begin{document}
+\maketitle
+
+\section{Catena e riferimenti di livello}
+
+La catena nominale acquisisce batteria elettronica stereo, chitarra, basso e voce con una UMC1820 e tracce mono in Ardour. I cinque ingressi usano lo stesso clock del convertitore. Il budget di otto ingressi rimane un requisito. Le quattro vie di ascolto dei monitor e l'ingresso di riferimento per le misure acustiche si verificano anche a routing di registrazione attivo.
+
+Il corso EEASE~\cite{eease} e la nota di Bohn~\cite{rane} guidano la scelta di dove porre il guadagno. La guida UMC1820 v8~\cite{behringer} dichiara \textit{Max. input level} di \(+11\,\mathrm{dBu}\) per microfono e linea e \(+18\,\mathrm{dBu}\) per strumento, \(3\,\mathrm{k\Omega}\) per microfono e \(1\,\mathrm{M\Omega}\) per strumento. Per stimare il margine effettivo servono il guadagno, il PAD, la posizione del primo stadio che satura e una taratura. La tabella del costruttore non specifica l'impedenza di linea né il rumore equivalente riferito all'ingresso per ciascuna modalità.
+
+Per una sorgente di Thévenin resistiva, con resistenza \(R_s\) e ingresso \(R_i\), il livello RMS di circuito aperto \(L_\mathrm{rms}\) e la perdita di carico \(D\) sono
+\[
+ L_\mathrm{rms}=20\log_{10}\!\left(\frac{V_\mathrm{rms}}{0{,}775\,\mathrm V}\right),
+ \qquad D=20\log_{10}\!\left(\frac{R_i}{R_s+R_i}\right).
+\]
+Un pickup passivo richiede \(Z_s(f)\), \(Z_i(f)\) e la capacità del cavo per stimare la risposta in frequenza. Qui si calcola soltanto l'attenuazione resistiva.
+
+\section{Dal picco analogico alla scala del convertitore}
+
+Con \(C=20\log_{10}(V_\mathrm{pk}/V_\mathrm{rms})\), il livello RMS della sinusoide che ha lo stesso picco del segnale caricato è \(L_\mathrm{eq}\). Se la catena è lineare e \(L_\mathrm{FS}\) è il livello RMS della sinusoide a fondo scala, riferito allo stesso ingresso,
+\[
+ L_\mathrm{eq}=L_\mathrm{rms}+D+C-20\log_{10}\sqrt 2,\qquad
+ P_\mathrm{ADC}=L_\mathrm{eq}-L_\mathrm{FS}.
+\]
+\(P_\mathrm{ADC}\) è una stima del picco normalizzato alla massima ampiezza campionabile. Per la sinusoide ideale, l'RMS riferito a tale ampiezza vale \(P_\mathrm{ADC}-3{,}0103\) dB. La convenzione RMS AES17 usa come riferimento l'RMS della sinusoide a fondo scala, come esplicitato in SMPTE ST 2095-1~\cite{smpte}. Registrare la convenzione del misuratore, soprattutto quando si confrontano rumore e livelli di file diversi.
+
+\clearpage
+\section{Esempi calcolati e margine sul bus}
+
+Le tabelle riportano gli input e i risultati per ogni via. \(R_s\), \(L_\mathrm{rms}\), \(C\), \(L_\mathrm{FS}\) e \(R_i\) di linea sono assunzioni illustrative. Gli altri \(R_i\) e \(L_\mathrm{max}\) provengono dalla guida. Ogni canale della batteria ha gli stessi valori nell'esempio.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Ingresso & \(R_s\) & \(R_i\) & \(L_\mathrm{rms}\) & \(C\) & \(L_\mathrm{FS}\) & \(L_\mathrm{max}\) \\
+ & \(\Omega\) & \(\Omega\) & dBu & dB & dBu & dBu \\
+\midrule
+\IngressiEsempio
+\bottomrule
+\end{tabular}
+
+\vspace{1em}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Ingresso & \(D\) & \(L_\mathrm{eq}\) & \(L_\mathrm{max}-L_\mathrm{eq}\) & \(P_\mathrm{ADC}\) \\
+ & dB & dBu & dB & dBFS \\
+\midrule
+\RisultatiEsempio
+\bottomrule
+\end{tabular}
+\end{center}
+
+Il confronto con \(L_\mathrm{max}\) usa la specifica nominale come riferimento e assume un limite di picco equivalente. In batteria l'esempio oltrepassa sia il valore nominale sia la taratura ipotetica. Un picco ADC calcolato sopra zero segnala un sovraccarico nel modello. I campioni acquisiti saturano entro scala; può saturare prima anche uno stadio analogico. L'esempio consente di individuare il problema e quantificare il margine da recuperare. Sul banco si interviene sul livello alla sorgente, sul PAD o sul guadagno secondo lo stadio che satura.
+
+\subsection*{Rumore riferito allo stesso punto}
+
+Per contributi non correlati, espressi in RMS con la stessa banda, pesatura e riferimento, si sommano le potenze. Tre contributi illustrativi di \(-112\), \(-118\) e \(-120\) dBu danno \(\RumoreEsempio\) dBu. A un segnale RMS di \(-44\) dBu sul medesimo piano corrispondono \(\RapportoEsempio\) dB di rapporto segnale-rumore.
+\[
+ N_\mathrm{tot}=10\log_{10}\!\left(\sum_i 10^{N_i/10}\right),
+ \qquad \mathrm{SNR}=L_\mathrm{segnale,RMS}-N_\mathrm{tot}.
+\]
+Il rumore dell'ambiente e quello a ingresso terminato rispondono a domande diverse. Per stimare l'EIN servono la terminazione, la banda, l'allineamento e la misura di rumore a quella posizione del guadagno. La dinamica complessiva dichiarata dal costruttore non fornisce da sola questo dato.
+
+\subsection*{Somma digitale}
+
+Al punto di somma, includendo i guadagni di canale e del pan, il limite superiore in caso di picchi coincidenti è \(20\log_{10}(\sum_i 10^{P_i/20})\). Cinque contributi di \(-18\) dBFS ciascuno possono arrivare a \(\PiccoCinque\) dBFS e otto a \(\PiccoOtto\) dBFS. Il calcolo è un limite per ampiezza, con downstream a guadagno unitario. In Ardour si ispezionano i picchi all'ingresso pre-fader e sul bus prima dell'uscita o dell'esportazione. Il true peak richiede una misura che stimi i picchi fra campioni.
+
+\clearpage
+\section{Scheda di misura per la qualifica}
+
+\begin{enumerate}
+ \item Identificare modulo, microfono, pickup o DI. Registrare per ogni via modello, connettore, modalità, impedenza, PAD e guadagno. Identificare le uscite effettive della batteria. Verificare sui manuali la compatibilità con il phantom e le bancate 1--4 e 5--8 prima di attivarlo.
+ \item Con l'ascolto silenziato, misurare la tensione RMS di una sinusoide di riferimento all'ingresso caricato e il picco campionato su un'acquisizione a guadagno fissato. Usare un attenuatore adatto quando serve, rispettando la modalità e l'alimentazione del connettore. Stimare \(L_\mathrm{FS}=L_\mathrm{rif}-P_\mathrm{rif}\). Ripetere a più livelli nella regione lineare alla stessa frequenza. Associare l'esito a canale, PAD, guadagno, frequenza e frequenza di campionamento.
+ \item Registrare livelli realistici, inclusi i colpi più forti della batteria. Misurare picchi, RMS e rumore con la stessa finestra e annotare banda e pesatura. Per rintracciare il rumore elettronico effettuare una seconda misura con l'ingresso terminato in modo rappresentativo. Se si cambia guadagno o PAD, ripetere la taratura. Documentare la risposta del pickup con il cavo effettivo se il carico modifica la banda.
+ \item Verificare separatamente il picco del master e quello di ogni ingresso con la configurazione reale di Ardour. Chiudere la mappa degli otto ingressi, la riserva per il riferimento acustico e la convivenza con le quattro uscite DSP. Salvare i valori per esemplare e impostazione con le evidenze di PA-012.
+\end{enumerate}
+
+I risultati del documento sono calcoli nominali o illustrativi. La qualifica richiede i dati appena elencati. Il calcolo riproducibile è in \texttt{tools/gain\_staging.py}. La bibliografia qui riporta le fonti effettivamente utilizzate per questo report.
+
+\begin{thebibliography}{9}
+\bibitem{eease} Corso EEASE, schede di lettura locali \emph{Impostazione del guadagno}, \emph{dBu e livelli} e \emph{Rumore elettronico}. Indice della fonte \nolinkurl{knowledge/wiki/sources/eease-1.md}.
+\bibitem{behringer} Behringer, \emph{UMC1820 Quick Start Guide}, v8.0, controlli e specifiche, p. 40 a stampa. \href{https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726c18a4d0/QSG_BE_0805-AAN_UMC1820_WW.pdf}{Guida UMC1820}.
+\bibitem{smpte} SMPTE ST 2095-1:2023, \emph{Calibration Reference Wideband Digital Pink Noise Signal}, sezioni 4.2--4.8. \href{https://pub.smpte.org/pub/st2095-1/st2095-1-2023.pdf}{Standard SMPTE}.
+\bibitem{rane} Dennis Bohn, \emph{Setting Sound System Level Controls}, RaneNote 135, rev. aprile 2005, sezione sul preamplificatore d'ingresso. \href{https://www.ranecommercial.com/legacy/note135.html}{Nota tecnica Rane}.
+\end{thebibliography}
+
+\end{document}

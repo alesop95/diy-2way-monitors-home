@@ -18,6 +18,8 @@ hyperref
 listings
 float
 xcolor
+babel-italian
+hyphen-italian
 
 # Font T1 (se si usa \usepackage[T1]{fontenc})
 lm

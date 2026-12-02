@@ -11,11 +11,17 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Gain staging e stato delle fonti, MS-341
+
+Base 48bcee1. Il report PA-021 usa pdfLaTeX e Latin Modern. Livelli, carico, margine, rumore e picco del bus provengono da tools/gain_staging.py. Le specifiche nominali UMC1820 e gli esempi hanno colonne distinte. La taratura degli ingressi, il rumore effettivo e la prova del routing si completano con i dati di PA-012.
+
+Il riepilogo delle fonti deriva dalla mappa generata. Letta la parte pertinente di SMPTE ST 2095-1:2023, RaneNote 135 e della guida UMC1820 v8. Il vault collega il materiale dei lotti e gli usi nei capitoli. L’inventario bibliografico del 5 ottobre resta datato. Il registro conserva lotti e OCR con evidenze separate. L’associazione dei lotti alla GPU non ha un dato nel materiale verificato.
+
 ## Registrazione, mixing e monitor nello stesso progetto, MS-339
 
 Base 0e4978d. Importato per intero lo studio della catena di ingresso, comprese le fonti e lo stato delle letture. Ambiente, ingresso, ascolto e misura condividono la stessa documentazione operativa. In Obsidian si parte da docs/home-recording/README.md. Il comando ordinario di verifica dell’ambiente lavora dalla radice di questo repository.
 
-Roadmap aggiornata su PA-012, PA-021, PA-033, PA-034 e PA-043. La prossima parte eseguibile per home recording è il metodo di gain staging in LaTeX. L’archivio privato della copia precedente è stato ripristinato in prova con 97 commit e 12 modifiche locali. Unificazione pubblicata nel commit 664e819. MS-340 registra il ritiro della vecchia cartella e del repository GitHub.
+Roadmap aggiornata su PA-012, PA-021, PA-033, PA-034 e PA-043. L’archivio privato della copia precedente è stato ripristinato in prova con 97 commit e 12 modifiche locali. Unificazione pubblicata nel commit 664e819. MS-340 registra il ritiro della vecchia cartella e del repository GitHub.
 
 ## Struttura documentale e sottoprogetto di registrazione, MS-338
 

@@ -1,6 +1,6 @@
 {
   "schema": "fonti-usi-audio-1",
-  "data": "2026-11-20",
+  "data": "2026-12-01",
   "perimetro": {
     "file": 160,
     "radici": [
@@ -8368,6 +8368,34 @@
       ]
     },
     {
+      "id": "SRC-RANE-NOTE135",
+      "url": "https://www.ranecommercial.com/legacy/note135.html",
+      "aliases": [],
+      "titolo": "Setting Sound System Level Controls",
+      "ente": "Dennis Bohn, Rane",
+      "tipo": "nota_tecnica_autore",
+      "versione": "RaneNote 135, 1997, revisione 2005-04",
+      "spiegazione": "Descrive la regolazione del primo guadagno rispetto ai picchi effettivi e al margine disponibile.",
+      "usi_progettuali": "PA-021, criterio di verifica del guadagno del preamplificatore.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-01",
+        "nota": "Autore, revisione e sezioni pertinenti riscontrati sulla pagina Rane."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Sezioni Headroom e Console/Mic Preamp Gain Settings. Gli esempi di progetto sono calcolati a parte."
+      },
+      "usi": [
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 15,
+          "sezione": "Gain staging",
+          "contesto": "- Il guadagno del primo stadio riprende le [schede EEASE](../../knowledge/wiki/sources/eease-1.md) già elaborate nella wiki e i passaggi sul preamplificatore d’ingresso della [RaneNote 135](https://www.ranecommercial.com/legacy/note135.html)."
+        }
+      ]
+    },
+    {
       "id": "SRC-REW-FILE-MENU",
       "url": "https://www.roomeqwizard.com/help/help_en-GB/html/file.html",
       "aliases": [],
@@ -8674,6 +8702,34 @@
       ]
     },
     {
+      "id": "SRC-SMPTE-ST2095-1-2023",
+      "url": "https://pub.smpte.org/pub/st2095-1/st2095-1-2023.pdf",
+      "aliases": [],
+      "titolo": "Calibration Reference Wideband Digital Pink Noise Signal",
+      "ente": "Society of Motion Picture and Television Engineers",
+      "tipo": "standard_primario",
+      "versione": "ST 2095-1:2023, approvato 2023-09-27",
+      "spiegazione": "Esplicita la differenza di riferimento fra RMS rispetto all'ampiezza digitale massima e RMS riferito alla sinusoide a fondo scala.",
+      "usi_progettuali": "PA-021, convenzione di scala e metrologia del report gain staging.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-01",
+        "nota": "Titolo, revisione e struttura verificati sul PDF ufficiale."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Definizioni da §4.2 a §4.8, pp. 4 e 5. AES17 è richiamato come citato dallo standard."
+      },
+      "usi": [
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 17,
+          "sezione": "Gain staging",
+          "contesto": "- Le convenzioni di picco e RMS sono documentate nelle sezioni da 4.2 a 4.8 dello standard. [SMPTE ST 2095-1:2023](https://pub.smpte.org/pub/st2095-1/st2095-1-2023.pdf)."
+        }
+      ]
+    },
+    {
       "id": "SRC-ST120-DIMENSION-IMAGE",
       "url": "https://img.kirstein.de/out/pictures/generated/product/9/2000_2000_75/6570c468a762c122194f883e11b84239_9.jpg",
       "aliases": [],
@@ -8916,15 +8972,15 @@
       "tipo": "manuale_produttore",
       "versione": "V8.0",
       "spiegazione": "Definisce volume delle linee e clock nominali, senza assumere la qualifica della scheda.",
-      "usi_progettuali": "Catena di riferimento e budget, MS-323, capitolo67.",
+      "usi_progettuali": "Catena di riferimento e budget, MS-323, capitolo67. Valori nominali degli ingressi nel gain staging di PA-021.",
       "verifica": {
         "stato": "verificata",
-        "data": "2026-11-26",
-        "nota": "Rilette le sezioni pertinenti; Main e linee restano distinti."
+        "data": "2026-12-01",
+        "nota": "Riscontrati livelli massimi Mic/Line/Instrument, carichi Mic/Instrument e bancate phantom. La tabella non riporta la taratura dBu/0 dBFS, l'impedenza di linea o l'EIN per modalità."
       },
       "lettura": {
         "stato": "parziale",
-        "copertura": "Controlli, specifiche e Digital I/O Routing, pagina PDF21; nessuna nuova prova ALSA."
+        "copertura": "Controlli, specifiche di ingresso/uscita e Digital I/O Routing, p. 40 a stampa (p. 21 del PDF)."
       },
       "usi": [
         {
@@ -8938,6 +8994,12 @@
           "riga": 31,
           "sezione": "Variante D, collegamento diretto da qualificare per primo",
           "contesto": "Behringer dichiara TRS bilanciato e massimo +16 dBu. Il resoconto su un esemplare con solo tip pilotato rende il diretto plausibile. Va ancora accertato il comportamento delle uscite effettive fra tip, ring e sleeve sotto carico di linea. Un'uscita flottante può richiedere un ricevitore differenziale per chiudere il pe"
+        },
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 16,
+          "sezione": "Gain staging",
+          "contesto": "- Le specifiche nominali dell’interfaccia sono nella guida del costruttore, p. 40 a stampa. [UMC1820 Quick Start Guide v8](https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726c18a4d0/QSG_BE_0805-AAN_UMC1820_WW.pdf)."
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",

@@ -34,15 +34,16 @@ Su un TinyTeX già installato ma non aggiornato di recente, `tlmgr install <pacc
 
 ## Capitoli tecnici del progetto
 
-`sorgenti/` raccoglie i tre capitoli Markdown. Qui si trovano i TeX che li impaginano. `pdf/` contiene i quattro PDF pubblicati e il manifesto di verifica. La relazione complessiva ha la propria cartella `relazione/`, con bibliografia e capitoli.
+`sorgenti/` raccoglie i tre capitoli Markdown. Qui si trovano i TeX che li impaginano e il TeX del gain staging. `pdf/` contiene i PDF pubblicati e il manifesto di verifica. La relazione complessiva ha la propria cartella `relazione/`, con bibliografia e capitoli.
 
-Il report sul gain staging di PA-021 userà lo stesso impianto. Requisiti degli ingressi, confronto storico e conferme richieste sul banco partono da [Home recording](../home-recording/README.md).
+Il report sul gain staging di PA-021 usa pdfLaTeX e Latin Modern. Lo stesso comando di consegna genera le tabelle da [gain_staging.py](../../tools/gain_staging.py) e registra le loro sorgenti nel manifesto PDF. La scheda degli ingressi e il confronto storico si aprono da [Home recording](../home-recording/README.md).
 
 | Documento | Sorgente | PDF |
 |---|---|---|
 | Confronto crossover | [Capitolo 62](sorgenti/62-confronto-crossover-e-verifica-matematica.md) | [PDF](pdf/crossover-pc-pi-analogico.pdf) |
 | Sistema autonomo e driver | [Capitolo 63](sorgenti/63-sistema-autonomo-driver-e-collaudo.md) | [PDF](pdf/sistema-autonomo-driver-e-collaudo.pdf) |
 | Reflex, direttività e cabinet | [Capitolo 64](sorgenti/64-reflex-direttivita-e-cabinet-nominale.md) | [PDF](pdf/reflex-direttivita-cabinet.pdf) |
+| Gain staging multitraccia | [TeX](gain-staging.tex) e [calcolo](../../tools/gain_staging.py) | [PDF](pdf/gain-staging.pdf) |
 | Relazione complessiva in lavorazione | `docs/latex/relazione/main.tex`, capitoli e bibliografia nella stessa cartella | `docs/latex/relazione/main.pdf` |
 
 ### Relazioni tematiche

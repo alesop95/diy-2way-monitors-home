@@ -8,11 +8,19 @@ Il requisito dichiarato era di otto ingressi simultanei. Il minimo di cinque com
 
 Lo studio del 30 settembre confronta interfacce multicanale, mixer analogici, mixer digitali e moduli di batteria USB. La raccomandazione di allora era la Scarlett 18i20 di quarta generazione. La base di progetto successiva usa UMC1820 per la catena condivisa, secondo la distinta corrente. La scelta d'acquisto e il comportamento dei suoi ingressi strumento sul banco si chiudono con PA-012. [Confronto storico e fonti](20-catena-di-ingresso.md) · [Distinta corrente](../70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md).
 
+## Gain staging
+
+Il [report PA-021 in PDF](../latex/pdf/gain-staging.pdf) calcola il carico d’ingresso, la corrispondenza dBu/dBFS, il margine, il rumore e il picco sul bus. Le tabelle distinguono le specifiche nominali dagli input illustrativi. Il protocollo finale descrive come sostituire le ipotesi con dati delle sorgenti e tarature per ciascun ingresso.
+
+- Il guadagno del primo stadio riprende le [schede EEASE](../../knowledge/wiki/sources/eease-1.md) già elaborate nella wiki e i passaggi sul preamplificatore d’ingresso della [RaneNote 135](https://www.ranecommercial.com/legacy/note135.html).
+- Le specifiche nominali dell’interfaccia sono nella guida del costruttore, p. 40 a stampa. [UMC1820 Quick Start Guide v8](https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726c18a4d0/QSG_BE_0805-AAN_UMC1820_WW.pdf).
+- Le convenzioni di picco e RMS sono documentate nelle sezioni da 4.2 a 4.8 dello standard. [SMPTE ST 2095-1:2023](https://pub.smpte.org/pub/st2095-1/st2095-1-2023.pdf).
+
 ## Lavoro aperto
 
 | Voce | Criterio di completamento |
 |---|---|
-| [PA-021 · Gain staging in LaTeX](../PENDING-ACTIONS.md#pa-021---studio-della-catena-di-ingresso-e-report-sul-gain-staging-in-latex) | Calcolare impedenze, livelli, headroom, rumore e corrispondenza fra dBu e dBFS. Rendere espliciti i dati mancanti. Per chiudere il report servono i valori degli apparecchi scelti tracciati a scheda tecnica o misura. |
+| [PA-021 · Qualifica del gain staging](../PENDING-ACTIONS.md#pa-021---studio-della-catena-di-ingresso-e-report-sul-gain-staging-in-latex) | Applicare il metodo del report alle sorgenti scelte e registrare taratura, margine e rumore con la catena reale, dopo PA-012. |
 | [PA-033 · Fonti di produzione musicale](../PENDING-ACTIONS.md#pa-033---le-fonti-di-produzione-musicale-per-il-progetto) | Censire e acquisire i documenti ammessi dal protocollo del vault. Conservare sezione o pagine lette, copertura e uso. |
 | [PA-034 · SoundCraft per la formazione](../PENDING-ACTIONS.md#pa-034---soundcraft-sulla-macchina-ubuntu-studio-valutare-poi-decidere-se-serve-un-fork) | Decidere se il rilascio ufficiale basta per esercizi di mixing e bounce comandati oppure se serve un fork. |
 | [PA-043 · Analizzatore con Raspberry Pi Pico](../PENDING-ACTIONS.md#pa-043---analizzatore-di-spettro-con-raspberry-pi-pico) | Decidere se aprire il filone didattico o da banco. Se si apre, verificare prima la licenza e il formato del software. |
