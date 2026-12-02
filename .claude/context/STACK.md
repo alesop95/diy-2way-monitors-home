@@ -5,10 +5,12 @@ generated-date: 2026-09-04
 covers-paths:
   - tools/**
   - docs/**
-last-verified-commit: 0d95d2efec703c8605e398eca9de6403b941f441
+last-verified-commit: 48bcee1ea6f5000028c8bba84014aa3f76220c25
 ---
 
 # Stack del progetto
+
+MS-341 aggiunge il report di gain staging in `docs/latex` con pdfLaTeX e Latin Modern. `tools/gain_staging.py` calcola le tabelle e verifica carico, conversione di picco, sovraccarico e somma. Il manifesto registra i cinque PDF e gli input. Il fascicolo A24 include i suoi quattro PDF e il corrispondente estratto del manifesto. La mappa della ricerca calcola gli stati di lettura e l’ultima data di verifica registrata.
 
 MS-335 verifica il kit del pannello da una copia pulita con tools/test_consegna_controllo.py. Il generatore riusa font_Org-A.py e il banco file legge solo sorgenti. tools/test_lint_ui.py verifica il controllo HTML sulla timeline e il riconoscimento del CSS.
 
@@ -129,7 +131,7 @@ La biblioteca completa delle fonti e il vault su `J:`, arrivati il 2026-10-05 co
 
 ## Rapporto con gli altri progetti
 
-Il blocco `docs/10-ambiente/` serve la stessa macchina Ubuntu Studio per registrazione, mixing, ascolto e misura. Dal consolidamento MS-339 l’intero percorso operativo vive qui. Il confronto ingressi è in `docs/home-recording/` e il report sul gain staging usa l’impianto in `docs/latex/`.
+Il blocco `docs/10-ambiente/` serve la stessa macchina Ubuntu Studio per registrazione, mixing, ascolto e misura. Dal consolidamento MS-339 l’intero percorso operativo vive qui. Lo studio degli ingressi è in `docs/home-recording/` e il gain staging in `docs/latex/`. MS-340 registra il ritiro del repository precedente e l’archivio privato da cui recuperare lo storico.
 
 Il sistema sotto `.claude/` è istanziato da `template-claude-developing`, che è la sua sorgente, e si riallinea con lo strumento `allinea-tutti.ps1` del template, che registra l'ultimo allineamento in `.claude/allineamento-template.json`. Le due divergenze che questa scheda dichiarava fino al 2026-09-12 non esistono più: la negazione nel `.gitignore` sui modelli `_notes` è stata portata al template il 2026-09-17, e gli strumenti tipografici sono identici ai modelli, come misura `check-copie-modelli.py`. Le copie che divergono per mestiere sono dichiarate in quello strumento, cioè `tools/dashes-exclude.txt` e `tools/lint-memoria.py`.
 

@@ -19,7 +19,7 @@ Aggiornamento del 2026-12-01. Il dossier riunisce lo stato, i report e le simula
 | Dati numerici e configurazioni | `data/`, `config/` e rapporti del [vault del sistema](../research-vault/sistema-autonomo-20261120/brief.md) |
 | Provenienza delle fonti | [Pedigree e punti d'uso](90-riferimenti/fonti-progetto.md); bibliografia canonica `research-vault/fonti.json` |
 | Lezioni tecnico-didattiche | [Master didattico](../.claude/context/studio-didattico-master.md) |
-| PDF correnti | `docs/latex/pdf/`, quattro documenti e manifesto di impronte; gli intermedi restano in `build/` |
+| PDF correnti | `docs/latex/pdf/`, cinque documenti e manifesto di impronte; gli intermedi restano in `build/` |
 | Relazione complessiva locale | `docs/latex/relazione/main.pdf` e [procedura LaTeX](latex/README.md) |
 
 Il catalogo è un elenco generato, la roadmap è una vista dell'agenda e le pagine di memoria servono alla ripresa tecnica: non sono altre versioni del progetto da scegliere. I PNG di controllo e i PCM sintetici non sono documenti da conservare dopo la verifica. Le fonti originali, i risultati e le decisioni rimangono disponibili.
@@ -92,6 +92,7 @@ La documentazione tecnica esiste per ciascun fronte: comandi, risultato atteso e
 | MIDI e FluidSynth | [Diagnosi, correzione e prova funzionale](10-ambiente/fluidsynth-diagnosi-e-collaudo.md) |
 | Backup e conservazione | [Backup di ottimizzazione](10-ambiente/backup-ottimizzazione-2026-11.md), [backup finale](10-ambiente/backup-finale-setup-2026-11.md) |
 | Calcoli, componenti, costruzione | [Relazione tecnica 63](latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), [crossover 62](latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), [realizzazione 70](70-realizzazione/70-realizzazione-e-verifica.md) |
+| Registrazione e gain staging | [Report PA-021](latex/pdf/gain-staging.pdf), [fonti e pendenze](home-recording/README.md) |
 | Tutti gli interventi e le motivazioni | [Cronologia dei microstep](OPERATIONS-LOG.md), [decisioni ADR](../.claude/memory/decisions.md), [lezioni didattiche](../.claude/context/studio-didattico-master.md) |
 
 ## Come vedere le simulazioni e il 3D
@@ -196,7 +197,9 @@ La documentazione e il codice canonici sono nel repository Windows. Ubuntu conti
 
 I risultati correnti sono in `build/studio-crossover-20261120-v2/`, `build/sistema-autonomo-20261120-v5/` e `build/collaudo-profili-autonomi-20261120-finale-v5/`. I rapporti leggibili sono copiati nei due topic del vault. I tentativi precedenti, anche falliti, sono nel ZIP `_notes/archivio-prove/20261120/prove-superate.zip`, con 340 file e manifesto dei percorsi originali. La rimozione dei soli espansi ha ridotto di circa 190 MiB lordi le copie, conservando la prova delle correzioni.
 
-La mappa registra 233 riferimenti, con 69 schede curate e 164 riferimenti storici ancora da riconciliare. La guida Dayton EMM-6 è stata recuperata e verificata per calibrazione e alimentazione. Il file individuale si acquisirà al collaudo. Linkwitz Lab e OpenCV sono prioritari per indicazione dell'utente. Sette lezioni per il template sono disponibili e ancora da recepire; il percorso didattico comprende tredici approfondimenti. Non sono stati importati contenuti aziendali; rimane PA-042 per la valutazione manuale dei vecchi identificatori nelle revisioni Git precedenti.
+La [mappa delle fonti](90-riferimenti/fonti-progetto.md) calcola il totale e lo stato delle letture dagli usi registrati. L’[indice del vault](../research-vault/00-START.md) indica dove si conservano bibliografia, lotti e testi estratti. Linkwitz Lab e OpenCV sono prioritari per indicazione del proprietario. La guida Dayton EMM-6 è stata verificata per calibrazione e alimentazione. Il file individuale si acquisirà al collaudo.
+
+Il [report gain staging](latex/pdf/gain-staging.pdf) documenta formule, dati nominali, esempi e protocollo per la catena multitraccia. Restano le misure della catena reale. Sette lezioni per il template attendono recepimento. PA-042 conserva la valutazione manuale degli identificatori nelle revisioni Git precedenti.
 
 ## Sviluppo e attività residue
 

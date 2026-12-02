@@ -13,7 +13,7 @@ last-verified-commit: 0d95d2efec703c8605e398eca9de6403b941f441
 
 Realizzare una postazione per registrazione multitraccia, formazione al mixing, misura e ascolto autonomo a PC spento con due monitor attivi A24. Il target storico al punto di ascolto è 60 Hz-20 kHz entro ±2 dB, da dimostrare sugli esemplari. L’[indice home recording](../../docs/home-recording/README.md) porta agli ingressi e alla produzione. Lo [stato tecnico](../../docs/STATO-PROGETTO.md) collega modelli numerici, macchina e backup.
 
-Il prossimo sviluppo documentale di registrazione è PA-021. Il metodo per calcolare il gain staging parte dai dati di targa. La scelta e le misure degli apparecchi seguono PA-012. Per le letture di produzione vale PA-033. SoundCraft per la formazione e il Pico da banco hanno criteri e decisioni propri, PA-034 e PA-043.
+MS-341 consegna il metodo PA-021 per il gain staging multitraccia. La scelta degli apparecchi e le misure seguono PA-012. Per le letture di produzione vale PA-033. SoundCraft per la formazione e il Pico da banco hanno criteri e decisioni propri, PA-034 e PA-043.
 
 ## Stato del percorso
 

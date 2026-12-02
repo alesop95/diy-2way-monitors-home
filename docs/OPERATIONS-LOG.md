@@ -6213,6 +6213,14 @@ Confrontati nuovamente tutti i 2673 file con lo ZIP privato prima della rimozion
 
 Il repository unificato risponde ancora con il commit 664e819. Dipendenze operative: archivio per il recupero dello storico, home recording nel progetto unificato, PA-021 per il seguito documentale.
 
+## MS-341 - 2026-12-01 - Calcolo del gain staging e fonti usate
+
+Base 48bcee1. Consegna del metodo PA-021 in LaTeX e del calcolo delle tabelle. La guida UMC1820 identifica specifiche nominali e bancate phantom. Il corso EEASE e la nota di Bohn motivano il guadagno a monte. SMPTE distingue le scale di RMS. Gli esempi verificano la perdita di carico, il superamento del limite analogico e il margine digitale, la somma di rumori non correlati e il tetto di picco del bus.
+
+Verifica numerica con formule analitiche e risultati riprodotti nel PDF. Il riepilogo delle letture è ricavato dagli stati delle anagrafiche a ogni rigenerazione. Gli inventari storici sono datati e collegati a originali, estrazioni e schede. Lotti di analisi e OCR restano individuabili nel registro. L’associazione dei risultati alla GPU resta da documentare.
+
+Il metodo è eseguibile su file. La misura del rumore e della taratura effettivi per canale rimane in PA-021 dopo PA-012. Le consegne di home recording e dei monitor condividono l’impianto LaTeX. Il fascicolo A24 include i PDF pertinenti al suo perimetro.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

@@ -23,7 +23,8 @@ def inspect_document(record,reader):
 def main():
     manifest=json.loads((ROOT/'docs/latex/pdf/manifest.json').read_text(encoding='utf-8'))
     errors=[]
-    expected={'recap-progetto.pdf','crossover-pc-pi-analogico.pdf','sistema-autonomo-driver-e-collaudo.pdf','reflex-direttivita-cabinet.pdf'}
+    expected={'recap-progetto.pdf','crossover-pc-pi-analogico.pdf','sistema-autonomo-driver-e-collaudo.pdf',
+              'reflex-direttivita-cabinet.pdf','gain-staging.pdf'}
     if {Path(r['pdf']).name for r in manifest['documenti']}!=expected:
         errors.append('Elenco PDF diverso dai documenti correnti')
     for record in manifest['documenti']:

@@ -37,6 +37,10 @@ def rebuild(record,cli,version):
     if name=='recap-progetto.pdf':
         run([sys.executable,ROOT/'.claude/templates/craft-apps/tools/craft-documento.py','documento',
              ROOT/'docs/STATO-PROGETTO.md','--out',staged,'--stile',ROOT/'config/documenti/personale-tecnico.json'])
+    elif name=='gain-staging.pdf':
+        run([sys.executable,ROOT/'tools/gain_staging.py','--latex',BUILD/'gain-staging-risultati.tex'])
+        run(['latexmk','-pdf','-interaction=nonstopmode','-halt-on-error','-file-line-error',
+             '-outdir='+str(BUILD),'gain-staging.tex'],cwd=ROOT/'docs/latex')
     else:
         chapter={'crossover-pc-pi-analogico.pdf':'62','sistema-autonomo-driver-e-collaudo.pdf':'63',
                  'reflex-direttivita-cabinet.pdf':'64'}[name]
@@ -71,12 +75,12 @@ def rebuild(record,cli,version):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check',action='store_true')
-    parser.add_argument('--conferma-qa',choices=['recap-progetto.pdf','crossover-pc-pi-analogico.pdf','sistema-autonomo-driver-e-collaudo.pdf','reflex-direttivita-cabinet.pdf'])
-    parser.add_argument('--pagine',help='Numeri delle sole pagine effettivamente ispezionate, separati da virgole')
-    args=parser.parse_args()
     manifest_bytes=MANIFEST.read_bytes()
     manifest_eol='\r\n' if b'\r\n' in manifest_bytes else '\n'
     manifest=json.loads(manifest_bytes.decode('utf-8'))
+    parser.add_argument('--conferma-qa',choices=[Path(r['pdf']).name for r in manifest['documenti']])
+    parser.add_argument('--pagine',help='Numeri delle sole pagine effettivamente ispezionate, separati da virgole')
+    args=parser.parse_args()
     if args.conferma_qa:
         record=next(r for r in manifest['documenti'] if Path(r['pdf']).name==args.conferma_qa)
         if inspect_document(record,lambda p:(ROOT/p).read_bytes()): raise ValueError('Consegna o input non correnti')

@@ -162,9 +162,12 @@ def verify_bundle(raw):
 def bundle():
     files = cad_artifacts()
     files.update({name: read(name) for name in (*DOCUMENTS, *INPUTS, PDF_MANIFEST)})
-    reports = json.loads(files[PDF_MANIFEST])['documenti']
+    manifest = json.loads(files[PDF_MANIFEST])
+    reports = [record for record in manifest['documenti'] if record['pdf'] in REPORTS]
     if len(reports) != len(REPORTS) or {record['pdf'] for record in reports} != REPORTS:
-        raise ValueError('Elenco dei PDF correnti incompleto o inatteso')
+        raise ValueError('Elenco dei PDF A24 incompleto o inatteso')
+    manifest['documenti'] = reports
+    files[PDF_MANIFEST] = (json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
     for record in reports:
         if any(not archive_path(name) for name in record['sorgenti']):
             raise ValueError('Percorso non relativo nelle sorgenti PDF')

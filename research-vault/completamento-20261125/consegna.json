@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T15:49:30+01:00",
+  "generated_at": "2026-12-02T09:09:04+01:00",
   "directory": "build/consegna-completamento-20261125",
   "zip": "build/consegna-completamento-20261125.zip",
-  "zip_sha256": "123c67987691cf4a18e63b8094bc746c335bd781ed6dd7575a974e0741ef0804",
+  "zip_sha256": "f0e3e786d893075da92d56d26de03aa90451e1d4d9d12c5497232c44109afb1e",
   "verified_files": 55,
   "hardware_qualified": false,
   "manufacturing_release": false,

@@ -1,5 +1,11 @@
 # Snapshot di sincronizzazione
 
+## Gain staging e bibliografia, MS-341
+
+Base 48bcee1. Metodo PA-021 in docs/latex/pdf/gain-staging.pdf e calcolo in tools/gain_staging.py. I livelli reali, il carico di linea, il rumore e la taratura per via richiedono i dati e i riscontri di PA-012. Le schede EEASE già elaborate servono al metodo. Registrati i passaggi consultati di SMPTE, Rane e Behringer. L’indice del vault porta ai contatori generati e agli originali, alle sintesi e alla bibliografia locale della tesi.
+
+STACK.md verificata su 48bcee1 per il percorso unificato, il ritiro del repository precedente e la consegna PA-021.
+
 ## Registrazione e mixing nel progetto, MS-339
 
 Base 0e4978d. Il lavoro applicativo per home recording vive in docs/home-recording. I requisiti degli ingressi e lo studio del 30 settembre sono conservati con le fonti originali. PA-012 riunisce acquisto e qualifica della catena. Il metodo di gain staging, la letteratura di produzione, la scelta SoundCraft e la proposta Pico sono visibili nella roadmap unica.

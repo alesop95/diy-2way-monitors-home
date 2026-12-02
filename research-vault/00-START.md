@@ -21,17 +21,25 @@ Qui si trovano domanda, protocollo bibliografico, schede di lettura e prove dell
 
 | Percorso | Contenuto verificato il 1 dicembre 2026 | Conservazione |
 |---|---|---|
-| [Registro condivisibile](fonti.json) | 5.085 riferimenti bibliografici con provenienza e stato del PDF | Git |
+| [Registro condivisibile](fonti.json) | 5.085 riferimenti nell’inventario bibliografico del 5 ottobre 2026, con provenienza e stato del PDF | Git |
 | `_notes/biblioteca/fonti-completo.json`, `fonti-locali/` e `basi/` | Registro completo di 8.194 voci, inventari dei lotti, basi JabRef e bibliografia della tesi del 2020 | File locali |
 | [Schede dei paper](paper/) | 29 schede selezionate con riscontro dei metadati. Una scheda registra anche la lettura parziale del W3C Audio EQ Cookbook con sezione e copertura | Git |
 | `papers/` | 15 PDF locali. Tutti i 10 file del [manifesto](papers/manifest.json) coincidono per dimensione e SHA-256. Gli altri cinque sono conservati come copie locali da ricondurre al loro percorso di acquisizione | PDF locali, manifesto in Git |
-| [Registro web](anagrafiche-fonti-web.json) e [mappa degli usi](usi-fonti-progetto.json) | 233 riferimenti usati nei documenti, di cui 69 con sezioni lette dichiarate e 164 da ricondurre alle evidenze storiche | Git |
+| [Registro web](anagrafiche-fonti-web.json) e [mappa degli usi](usi-fonti-progetto.json) | Gli esiti delle letture si aggiornano con il lavoro sulle fonti. Ultima verifica registrata e contatori sono calcolati nella [mappa leggibile](../docs/90-riferimenti/fonti-progetto.md) | Git |
 | [Note e fonti della ricerca](../docs/90-riferimenti/fonti-progetto.md) | La mappa risale dal punto d’uso alle note tematiche di questo vault, ai manuali, ai paper e alle evidenze | Git, copie originali secondo le note di acquisizione |
 | `J:\MAIN\LOUDSPEAKERS & ELECTROACOUSTIC\_VAULT FONTI\` | Biblioteca JabRef `Biblioteca.bib` e 7.822 schede Obsidian osservate in `Fonti/`. Gli originali sono nell’archivio `J:\MAIN` | Archivio personale, struttura in [Tassonomia](09-Biblioteca-tassonomia.md) |
-| `_notes/.tmp-doc-cache/fonti/` e [wiki](../knowledge/wiki/) | Testi estratti, indice e sintesi. La cache è materiale di studio conservato | Cache privata e schede secondo il catalogo |
-| `docs/latex/relazione/` | Il file BibLaTeX usato da Biber si trova accanto al preambolo e ai capitoli | Bozza locale, [istruzioni LaTeX](../docs/latex/README.md#relazione-complessiva) |
+| `_notes/.tmp-doc-cache/fonti/` e [wiki](../knowledge/wiki/) | Testi estratti, indice e sintesi. Le 450 schede sotto `knowledge/wiki/schede/` sono prodotti dei lotti documentati nel registro operativo | Cache privata e schede secondo il catalogo |
+| `docs/latex/relazione/` | Il file BibLaTeX usato da Biber si trova accanto al preambolo e ai capitoli. Le sei voci osservate il 1 dicembre coprono le citazioni del capitolo crossover | Bozza locale, [istruzioni LaTeX](../docs/latex/README.md#relazione-complessiva) |
 
 L’estrazione di testo e il riscontro dell’identità di un PDF sono riscontri distinti dalla lettura. Per una lettura si conserva nella scheda della fonte la sezione o le pagine consultate, il contenuto usato e il punto di progetto che ne dipende. Le intestazioni originali del vault privato e le note tematiche già scritte restano al loro posto. [Protocollo bibliografico](03-Protocollo-bibliografico.md) · [Registro con le provenienze](06-Registro-fonti.md).
+
+## Fonti che alimentano i calcoli
+
+- **Crossover e DSP.** Linkwitz Lab per il passaggio da filtro elettrico a somma acustica. Cecchi e colleghi (JAES, 2023) per il confronto fra IIR, FIR, fase e ritardo, con pagine consultate. Il W3C Audio EQ Cookbook fornisce i coefficienti dei biquad. Il capitolo crossover della tesi locale cita anche il lavoro JAES di Linkwitz del 1976 e i due volumi di Douglas Self sugli stadi audio e sui crossover attivi. [Scheda di lettura e uso del crossover](crossover-pc-pi-analogico/sources.md).
+- **Reflex e direttività.** Richard H. Small (JAES, 1973) inquadra il modello del reflex. La scheda attesta metadati e abstract. Daniel A. Russell (Penn State) documenta il modello del pistone per la direttività ideale. Derivazioni, input e limiti sono nel [capitolo sul cabinet](../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md).
+- **Gain staging.** Le schede EEASE già elaborate documentano guadagno, livelli e rumore. Il report registra le sezioni usate della RaneNote e dello standard SMPTE e la tabella nominale Behringer. [Catena di ingresso e fonti PA-021](../docs/home-recording/README.md#gain-staging).
+
+Il [registro operativo](../docs/OPERATIONS-LOG.md) distingue i lotti di analisi e sintesi, da MS-212 a MS-220, dall’OCR di MS-231. I riscontri consultati qui identificano fonti, testi estratti e risultati. L’associazione dei singoli lotti alla GPU resta da documentare.
 
 ## Vista Obsidian del progetto
 

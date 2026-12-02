@@ -117,8 +117,8 @@ voci:
     livello: 1
     dove: docs/home-recording e docs/latex
     titolo: PA-021, studio della catena di ingresso e report sul gain staging
-    stato: "Confronto degli ingressi con fonti trasferito in MS-339. Report sul gain staging da sviluppare nell'impianto LaTeX esistente."
-    passo: "Definire calcoli ripetibili per livelli, impedenze, headroom, rumore e dBu/dBFS. Usare dati dichiarati e annotare le misure richieste per completarlo dopo PA-012."
+    stato: "MS-341 consegna il metodo LaTeX, i calcoli ripetibili e lo stato delle fonti. La qualifica sui valori reali resta aperta."
+    passo: "Dopo PA-012 registrare sorgenti e modalità, taratura ADC, livelli e rumore per via. Verificare insieme bus Ardour e routing DSP."
     fonte: "docs/PENDING-ACTIONS.md"
 
   - id: 18

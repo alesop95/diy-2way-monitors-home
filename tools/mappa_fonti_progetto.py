@@ -5,6 +5,7 @@ Non apre rete, materiale personale, altri repository o dischi esterni.
 """
 from pathlib import Path
 import argparse
+from collections import Counter
 import hashlib
 import importlib.util
 import ipaddress
@@ -122,7 +123,9 @@ def build(root=ROOT):
     records = sorted(by_id.values(),key=lambda s:(not s.get('prioritaria',False),s['id']))
     if len({s['id'] for s in records}) != len(records):
         raise ValueError('Identità duplicate')
-    return {'schema':'fonti-usi-audio-1','data':'2026-11-20',
+    verified_dates = [s['verifica']['data'] for s in records
+                      if s['verifica']['stato'] == 'verificata' and s['verifica'].get('data')]
+    return {'schema':'fonti-usi-audio-1','data':max(verified_dates, default='2026-11-20'),
             'perimetro':{'file':len(files),'radici':['docs','.claude/context','decisioni','config','data','topic di ricerca autorati'],
                          'esclusi':['template e guide ereditate','corpus/biblioteca privata','_notes','altri repository','rete'],
                          'non_fonti_locali':sorted(ignored)},
@@ -137,9 +140,12 @@ def context_text(text):
 
 def render(report):
     records = report['fonti']
+    statuses = Counter(source['lettura']['stato'] for source in records)
+    usages = sum(len(source['usi']) for source in records)
     lines = ['# Fonti del progetto: identità, pedigree e punti di uso','',
              '<!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->','',
-             f"Ricognizione del {report['data']}: {len(records)} identità nei {report['perimetro']['file']} file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.",'',
+             f"Ultima data di verifica registrata: {report['data']}. La mappa contiene {len(records)} identità e {usages} punti d’uso nei {report['perimetro']['file']} file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.",'',
+             f"Letture documentate: {statuses['integrale'] + statuses['parziale']} ({statuses['integrale']} a copertura integrale, {statuses['parziale']} a copertura parziale). Fonti con stato non letto: {statuses['non_letta']}. Riferimenti da ricondurre alle evidenze storiche: {statuses['da_riconciliare']}.",'',
              'Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.','',
              'Il perimetro esclude template, guide ereditate, testi privati, appunti, altri repository e nuove letture web. Il contenuto aziendale non è una fonte importata. Gli endpoint locali sono esclusi; pagine di prezzo e scaricamento rimangono distinte dalle evidenze tecniche.','',
              '| ID permanente | Fonte/etichetta locale | Tipo | Stato verifica | Usi rilevati |','|---|---|---|---|---|']
