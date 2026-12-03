@@ -1,6 +1,6 @@
 {
   "schema": "fonti-usi-audio-1",
-  "data": "2026-12-01",
+  "data": "2026-12-03",
   "perimetro": {
     "file": 160,
     "radici": [
@@ -58,10 +58,34 @@
           "contesto": "[Linkwitz Lab, Active Filters](https://www.linkwitzlab.com/filters.htm) è fonte tecnica prioritaria per indicazione esplicita dell'utente, ADR-050. Lettura delle sezioni LR2/LR4 e riferimenti alla correzione del ritardo; non dichiarata la lettura dell'intero sito. Scheda con copertura e studio successivo in [linkwitzla"
         },
         {
+          "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
+          "riga": 46,
+          "sezione": "Dimostrazione 1: lo stesso LR4 esiste in analogico e digitale",
+          "contesto": "La topologia e le condizioni acustiche per l'incrocio sono discusse da Linkwitz e da Cecchi et al. La fattorizzazione e il riscontro numerico valgono per i rami ideali. Occorre la risposta degli altoparlanti montati per applicare il modello al diffusore. [Linkwitz, §2](https://www.linkwitzlab.com/filters.htm#2) · [Cecc"
+        },
+        {
+          "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
+          "riga": 90,
+          "sezione": "Dimostrazione 4: il filtro elettrico non garantisce la somma acustica",
+          "contesto": "Per un lato stereo, in regime lineare, raccogliamo driver montato, guadagni, direttività, cammino e ambiente nelle funzioni complesse Gw e Gt. [Linkwitz, §2, confronto tra risposta elettrica e acustica](https://www.linkwitzlab.com/filters.htm#2)."
+        },
+        {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 154,
+          "riga": 162,
           "sezione": "Basso protetto, trasformazione e sensibilità: risultati verificati",
           "contesto": "La trasformazione di Linkwitz viene sviluppata come confronto nominale. [Linkwitz Lab, sezione 9](https://www.linkwitzlab.com/filters.htm#9) descrive la sostituzione delle coppie di poli del sistema chiuso. Il [README CamillaDSP 4.1.3, IIR](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md#iir) documenta Lin"
+        },
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 7,
+          "sezione": "Risultato e scelta di continuità",
+          "contesto": "A24 chiusa con SB16/SB26 rimane la base di studio già proposta. La trasformazione LT nominale più HP35 raggiunge il bersaglio matematico a 60 Hz. Il confronto quantifica le alternative reflex attraverso ingombro, occupazione e velocità del condotto. C24 offre più volume nominale di A24. [Trasformazione per la cassa chi"
+        },
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 74,
+          "sezione": "Direttività e centri acustici",
+          "contesto": "Alla somma LR4 si applicano la proiezione dell'interasse verticale e un offset di profondità ipotetico. Nel piano orizzontale la proiezione dell'interasse verticale è nulla. [Linkwitz Lab, filtri LR4](https://www.linkwitzlab.com/filters.htm#3) · [Implementazione della somma angolare](../../../tools/acustica_cabinet.py)"
         },
         {
           "file": "research-vault/crossover-pc-pi-analogico/sources.md",
@@ -102,7 +126,7 @@
       "usi": [
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 144,
+          "riga": 152,
           "sezione": "Fotografia e quote: cosa possiamo stimare",
           "contesto": "Una foto con il tavolo intero può fornire una prima stima di ingombri e collocazione. Sul piano del ripiano, quattro punti riconoscibili e le dimensioni 1180 × 300 mm consentono una rettifica prospettica. La [documentazione OpenCV sull'omografia](https://docs.opencv.org/4.13.0/d9/dab/tutorial_homography.html), teoria e"
         },
@@ -899,7 +923,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 843,
+          "riga": 855,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -4624,6 +4648,30 @@
       ]
     },
     {
+      "id": "SRC-A66749EBF48495CE",
+      "url": "https://www.rfc-editor.org/rfc/rfc1740.html#appendix-B",
+      "aliases": [],
+      "usi": [
+        {
+          "file": "docs/90-riferimenti/biblioteca-e-vault-fonti.md",
+          "riga": 140,
+          "sezione": "Recupero degli estratti storici",
+          "contesto": "**Estensione PDF con firma AppleDouble.** Otto file `._`, per sei impronte distinte, avevano intestazione AppleDouble, record Finder e resource fork vuoto. Il contenuto stava in otto PDF distinti, verificati nello ZIP insieme alle copie identiche dei metadati. I file ausiliari estratti sono stati rimossi e l’inventario"
+        }
+      ],
+      "titolo": "RFC 1740, appendice B",
+      "tipo": "riferimento_storico_da_classificare",
+      "spiegazione": "Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.",
+      "verifica": {
+        "stato": "da_verificare",
+        "nota": "La ricognizione non promuove i riscontri storici a verifiche correnti."
+      },
+      "lettura": {
+        "stato": "da_riconciliare",
+        "copertura": "Consultare i microstep e la scheda della fonte per le eventuali letture precedenti."
+      }
+    },
+    {
       "id": "SRC-A7057EF1FBAD2294",
       "url": "https://github.com/storytold/soundcraft/blob/main/crates/playback/src/devices.rs",
       "aliases": [],
@@ -4935,7 +4983,7 @@
       "usi": [
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 71,
+          "riga": 73,
           "sezione": "Come procedere",
           "contesto": "- **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la [procedura già provata](10-ambiente/veeam-agent-linux.md). Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restor"
         }
@@ -4965,6 +5013,18 @@
         "copertura": "Abstract e paginePDF1,4-7,11-12; non lettura integrale delle26 pagine o delle opere citate."
       },
       "usi": [
+        {
+          "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
+          "riga": 46,
+          "sezione": "Dimostrazione 1: lo stesso LR4 esiste in analogico e digitale",
+          "contesto": "La topologia e le condizioni acustiche per l'incrocio sono discusse da Linkwitz e da Cecchi et al. La fattorizzazione e il riscontro numerico valgono per i rami ideali. Occorre la risposta degli altoparlanti montati per applicare il modello al diffusore. [Linkwitz, §2](https://www.linkwitzlab.com/filters.htm#2) · [Cecc"
+        },
+        {
+          "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
+          "riga": 124,
+          "sezione": "Headroom, escursione, rumore e latenza",
+          "contesto": "Un intervallo di 1024 campioni a 48 kHz dura 21,333 ms. Un FIR[^3] causale a fase lineare con N=1025 coefficienti ha ritardo di gruppo (N-1)/(2fs)=10,667 ms, cui si aggiunge il resto del percorso. Un IIR può avere fase e ritardo dipendenti dalla frequenza. Anche l'analogico ha ritardo di gruppo. Il progetto riserva un "
+        },
         {
           "file": "research-vault/crossover-pc-pi-analogico/sources.md",
           "riga": 13,
@@ -5066,6 +5126,31 @@
           "contesto": "Alla verifica odierna [AFMG presenta SpeakerLab](https://www.afmg.eu/en/ease-speakerlab) come authoring GLL a licenza commerciale. Per Focus i modelli richiedono [autorizzazione](https://www.afmg.eu/en/we-are-loudspeaker-manufacturer-can-we-get-installer-ease-focus-only-our-own-glls-it). Il limite non si risolve acquis"
         }
       ]
+    },
+    {
+      "id": "SRC-ALLEN-BERKLEY-1979",
+      "url": "https://jontallen.ece.illinois.edu/uploads/537.F18/Papers/Public/Allen-PDFs/AllenBerkley79.pdf",
+      "aliases": [
+        "https://doi.org/10.1121/1.382599",
+        "https://jontalle.web.engr.illinois.edu/Public/Allen-pdf/AllenBerkley79.pdf"
+      ],
+      "titolo": "Image Method for Efficiently Simulating Small-Room Acoustics",
+      "ente": "Jont B. Allen e David A. Berkley, Journal of the Acoustical Society of America 65(4), 943-950, 1979",
+      "tipo": "articolo_scientifico",
+      "versione": "Copia del lavoro originale presso la pagina accademica dell'autore",
+      "citekey_esistente": "allen1979image",
+      "spiegazione": "Soluzione modale e metodo delle sorgenti immagine per una stanza rettangolare.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Titolo, autori, pagine e passi consultati sul facsimile."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Sezione I.A, equazioni (1)-(4); appendice A, equazioni (A2)-(A4)."
+      },
+      "usi_progettuali": "Frequenze modali ideali e confronto dei cammini diretto e riflesso nel capitolo sulla stanza.",
+      "usi": []
     },
     {
       "id": "SRC-ALSAUTILS-AMIXER-1-2-14",
@@ -5838,8 +5923,14 @@
           "contesto": "Il [protocollo WebSocket CamillaDSP 4.1.3](https://github.com/HEnquist/camilladsp/blob/v4.1.3/websocket.md), il [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/blob/v4.1.3/backend_pipewire.md) e il [README fissato alla versione](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.m"
         },
         {
+          "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
+          "riga": 28,
+          "sezione": "Tre scelte diverse da non sovrapporre",
+          "contesto": "CamillaDSP documenta i binari x86 e ARM. La documentazione Raspberry Pi descrive le uscite audio disponibili. La mappa dei canali per l'interfaccia candidata resta da verificare. [CamillaDSP 4.1.3, Downloads](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md#downloads) · [Raspberry Pi, Change audio output](h"
+        },
+        {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 154,
+          "riga": 162,
           "sezione": "Basso protetto, trasformazione e sensibilità: risultati verificati",
           "contesto": "La trasformazione di Linkwitz viene sviluppata come confronto nominale. [Linkwitz Lab, sezione 9](https://www.linkwitzlab.com/filters.htm#9) descrive la sostituzione delle coppie di poli del sistema chiuso. Il [README CamillaDSP 4.1.3, IIR](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md#iir) documenta Lin"
         },
@@ -6447,7 +6538,7 @@
       "usi": [
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 20,
+          "riga": 22,
           "sezione": "Architettura scelta per proseguire",
           "contesto": "Un [Delock 87482](https://www.delock.com/produkt/87482/pdf.html?sprache=en) è un riferimento di switch due host/un dispositivo: il datasheet documenta questa topologia, non il collaudo di una UMC1820 in trasferimento isocrono. Il collegamento diretto resta il riferimento della prova. Si controllano enumerazione, stabil"
         },
@@ -6817,7 +6908,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 843,
+          "riga": 855,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -7422,7 +7513,7 @@
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 81,
+          "riga": 87,
           "sezione": "Finali, livelli e protezioni",
           "contesto": "La base economica proposta è due Fosi V3 stereo con alimentatore 32 V/5 A ciascuno: quattro canali completi, nessuna scheda nuda o alimentazione di rete da costruire. Il [manuale del produttore](https://fosiaudio.com/pages/user-instruction-v3) documenta ingresso RCA, carichi e alimentazione; le potenze commerciali mass"
         },
@@ -7468,7 +7559,7 @@
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 16,
+          "riga": 18,
           "sezione": "Architettura scelta per proseguire",
           "contesto": "La condivisione riguarda due modalità alternative. Se in futuro si volesse registrare sul PC mentre un altro contenuto suona autonomamente, servirebbero un'interfaccia aggiuntiva o il Pi come processore permanente con collegamento digitale dal PC. Quest'ultima soluzione aggiunge gestione dei clock e latenza al monitori"
         },
@@ -7699,6 +7790,45 @@
       "usi": []
     },
     {
+      "id": "SRC-MUELLER-MASSARANI-SWEEPS",
+      "url": "https://aes.org/publications/elibrary/elibrary-page/?id=10189",
+      "aliases": [
+        "https://aes.org/publications/elibrary-page/?id=10189",
+        "https://publications.rwth-aachen.de/record/192865",
+        "https://www.kanedayyy.jp/asp/thesis/zTransfer-Function_Measurement_with_Sweeps_AES_2001443.PDF"
+      ],
+      "titolo": "Transfer-Function Measurement with Sweeps",
+      "ente": "Swen Müller e Paulo Massarani, Journal of the Audio Engineering Society",
+      "tipo": "articolo_scientifico",
+      "versione": "JAES 49(6), giugno 2001, pp. 443-471",
+      "citekey_esistente": "mueller2001sweeps",
+      "spiegazione": "Metodo di misura per risposte all'impulso e condizioni della separazione della distorsione armonica.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Verificati scheda AES, catalogo RWTH e facsimile di 29 pagine, da p. 443 a p. 471. Copia locale con impronta in papers/manifest.json."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "pp. 444 e 452, risposta all'impulso nella stanza e separazione della distorsione armonica dopo deconvoluzione. Pagine PDF 2 e 10."
+      },
+      "usi_progettuali": "Protocollo di misura della stanza e capitolo 1 della relazione. Conservazione dell'impulso originale e condizioni per la separazione temporale.",
+      "usi": [
+        {
+          "file": "docs/30-stanza/20-misura-stanza.md",
+          "riga": 9,
+          "sezione": "Che cosa si sta misurando, e che cosa no",
+          "contesto": "Il modello modale fornisce frequenze attese da confrontare con più risposte rilevate a posizioni dichiarate. Un picco coincidente è un riscontro locale. La verifica della geometria usa anche le quote e la coerenza dei modi osservati al variare delle posizioni di sorgente e microfono. In caso di scarti, controllare quot"
+        },
+        {
+          "file": "docs/30-stanza/20-misura-stanza.md",
+          "riga": 15,
+          "sezione": "Lo strumento",
+          "contesto": "La deconvoluzione di uno sweep consente, con durata e finestra adeguate, di separare i contributi armonici dalla risposta lineare. Per confrontare le vie conviene mantenere costanti geometria, durata dello sweep e riferimento temporale, conservando l'impulso originale e la finestra applicata. [Müller e Massarani, p. 45"
+        }
+      ]
+    },
+    {
       "id": "SRC-NEUTRIK-20002406",
       "url": "https://www.neutrik.com/media/14283/download/20002406.pdf?v=2",
       "aliases": [],
@@ -7907,6 +8037,62 @@
       ]
     },
     {
+      "id": "SRC-NIST-DLMF-BESSEL-DEFINITION",
+      "url": "https://dlmf.nist.gov/10.2.E2",
+      "aliases": [],
+      "titolo": "NIST Digital Library of Mathematical Functions: Bessel Function of the First Kind",
+      "ente": "National Institute of Standards and Technology",
+      "tipo": "riferimento_matematico",
+      "versione": "Equazione 10.2.2",
+      "spiegazione": "Serie usata per un riferimento indipendente dal calcolo per quadratura.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Equazione e convenzione consultate sul riferimento NIST."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Equazione 10.2.2 in ordine uno."
+      },
+      "usi_progettuali": "Riferimento per la risposta del pistone a ka sin(theta) = 1.",
+      "usi": [
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 72,
+          "sezione": "Direttività e centri acustici",
+          "contesto": "Per continuità il valore sull'asse è uno. La somma complessa conserva anche il segno oltre il primo nullo. Il programma integra l'apertura con quadratura deterministica. La prova usa $2J_1(1)=0{,}88010117149$ e il primo zero positivo a 3,83170597021. [NIST DLMF, § 10.2.2, serie di $J_\\nu$](https://dlmf.nist.gov/10.2.E2"
+        }
+      ]
+    },
+    {
+      "id": "SRC-NIST-DLMF-BESSEL-ZEROS",
+      "url": "https://dlmf.nist.gov/10.21",
+      "aliases": [],
+      "titolo": "NIST Digital Library of Mathematical Functions: Zeros of Bessel Functions",
+      "ente": "National Institute of Standards and Technology",
+      "tipo": "riferimento_matematico",
+      "versione": "Sezione 10.21",
+      "spiegazione": "Notazione e ordinamento degli zeri positivi delle funzioni di Bessel.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Consultata la definizione degli zeri positivi della prima specie."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Sezione 10.21(i), definizione e proprietà degli zeri."
+      },
+      "usi_progettuali": "Definizione del primo nullo del pistone ideale nel capitolo 64.",
+      "usi": [
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 72,
+          "sezione": "Direttività e centri acustici",
+          "contesto": "Per continuità il valore sull'asse è uno. La somma complessa conserva anche il segno oltre il primo nullo. Il programma integra l'apertura con quadratura deterministica. La prova usa $2J_1(1)=0{,}88010117149$ e il primo zero positivo a 3,83170597021. [NIST DLMF, § 10.2.2, serie di $J_\\nu$](https://dlmf.nist.gov/10.2.E2"
+        }
+      ]
+    },
+    {
       "id": "SRC-OSM-152-EXPORT",
       "url": "https://github.com/psmokotnin/osm/blob/1e08de2322f5e8849e1ba39e1d3993187a7cc75c/src/source/stored.cpp",
       "aliases": [],
@@ -8011,8 +8197,14 @@
       },
       "usi": [
         {
+          "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
+          "riga": 28,
+          "sezione": "Tre scelte diverse da non sovrapporre",
+          "contesto": "CamillaDSP documenta i binari x86 e ARM. La documentazione Raspberry Pi descrive le uscite audio disponibili. La mappa dei canali per l'interfaccia candidata resta da verificare. [CamillaDSP 4.1.3, Downloads](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md#downloads) · [Raspberry Pi, Change audio output](h"
+        },
+        {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 46,
+          "riga": 50,
           "sezione": "Interfaccia, canali e volume",
           "contesto": "La prima versione autonoma usa Raspberry Pi OS Lite 64 bit e CamillaDSP 4.1.3 ALSA, con unità di sistema dedicata e utente audio. L'avvio non dipende dal desktop. Si riusa la regola di attesa silenziata a -60 dB; il supervisore abilita l'ascolto soltanto dopo identità della scheda, clock, quattro canali e profilo verif"
         },
@@ -8052,7 +8244,7 @@
       "usi": [
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 18,
+          "riga": 20,
           "sezione": "Architettura scelta per proseguire",
           "contesto": "Per il Pi propongo un Raspberry Pi 4 Model B da 1 o 2 GB, alimentatore ufficiale compatibile, microSD affidabile e contenitore passivo ventilato. È una scelta di risorse per un crossover IIR, da verificare con CPU, temperatura e xrun; non una prestazione già misurata. La [documentazione ufficiale](https://www.raspberry"
         },
@@ -8166,7 +8358,7 @@
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 191,
+          "riga": 199,
           "sezione": "Spesa del 20 novembre, conservata come riferimento storico",
           "contesto": "| Due Fosi V3 con alimentatori | 2 | 99 € ciascuno IVA francese inclusa, [Audiophonics](https://www.audiophonics.fr/fr/amplificateurs-integre/fosi-audio-v3-32v-p-21697.html), riferimento 198 €, disponibilità da confermare |"
         },
@@ -8245,7 +8437,7 @@
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 189,
+          "riga": 197,
           "sezione": "Spesa del 20 novembre, conservata come riferimento storico",
           "contesto": "| SB16PFCR25-8 | 2 | 31,45 € ciascuno, [SoundImports](https://www.soundimports.eu/en/sb-acoustics-sb16pfcr25-8.html), 62,90 € visualizzati |"
         },
@@ -8297,7 +8489,7 @@
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 190,
+          "riga": 198,
           "sezione": "Spesa del 20 novembre, conservata come riferimento storico",
           "contesto": "| SB26STCN-C000-4 | 2 | 36,45 € ciascuno, [SoundImports](https://www.soundimports.eu/en/sb-acoustics-sb26stcn-c000-4.html), 72,90 €, esaurito/backorder |"
         },
@@ -8355,7 +8547,7 @@
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 188,
+          "riga": 196,
           "sezione": "Spesa del 20 novembre, conservata come riferimento storico",
           "contesto": "| UMC1820 | 1 | 175 € IVA inclusa, [Thomann Italia](https://www.thomann.it/behringer_umc1820.htm), disponibile nella pagina letta |"
         },
@@ -8444,6 +8636,18 @@
       },
       "usi": [
         {
+          "file": "docs/30-stanza/20-misura-stanza.md",
+          "riga": 13,
+          "sezione": "Lo strumento",
+          "contesto": "REW misura la risposta all'impulso con uno sweep logaritmico. Calcola i parametri di decadimento T20, T30 e Topt, l'early decay time (EDT) e i parametri di chiarezza C50 e C80. Mostra il decadimento in waterfall e spettrogramma. [Manuale REW, Making Measurements](https://www.roomeqwizard.com/help/help_en-GB/html/making"
+        },
+        {
+          "file": "docs/30-stanza/20-misura-stanza.md",
+          "riga": 15,
+          "sezione": "Lo strumento",
+          "contesto": "La deconvoluzione di uno sweep consente, con durata e finestra adeguate, di separare i contributi armonici dalla risposta lineare. Per confrontare le vie conviene mantenere costanti geometria, durata dello sweep e riferimento temporale, conservando l'impulso originale e la finestra applicata. [Müller e Massarani, p. 45"
+        },
+        {
           "file": "docs/70-realizzazione/70-realizzazione-e-verifica.md",
           "riga": 48,
           "sezione": "E. Acquisizione, somma e taratura",
@@ -8473,9 +8677,9 @@
       "usi": [
         {
           "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
-          "riga": 58,
+          "riga": 68,
           "sezione": "Direttività e centri acustici",
-          "contesto": "Per ciascun driver si considera un pistone di area equivalente alla $S_d$ pubblicata. Il modello di apertura circolare è il punto di partenza descritto da [Daniel A. Russell, Penn State](https://www.acs.psu.edu/drussell/demos/baffledpiston/baffledpiston.html); non ne vengono riprodotte immagini o animazioni. Il diagram"
+          "contesto": "Per ciascun driver si considera un pistone di area equivalente alla superficie efficace $S_d$. Il diagramma normalizzato usa l'approssimazione dell'apertura circolare su baffle rigido. [Modello di Russell](https://www.acs.psu.edu/drussell/demos/baffledpiston/baffledpiston.html) · [Geometrie e aree efficaci usate](../.."
         }
       ]
     },
@@ -8513,15 +8717,15 @@
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 52,
+          "riga": 58,
           "sezione": "Driver e cabinet: una base concreta e un'alternativa",
           "contesto": "L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità son"
         },
         {
           "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
-          "riga": 92,
+          "riga": 102,
           "sezione": "Cabinet, frontali e distinta",
-          "contesto": "I disegni ufficiali di [SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf), [SB15](https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf) e [SB26](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf) sono stati riletti e ispezionati. Il diametro posterio"
+          "contesto": "Il diametro posteriore del cestello e il cerchio dei fissaggi provengono dai disegni del produttore. Il gioco diametrale di 1 mm e la profondità di incasso pari alla flangia sono ipotesi di lavorazione. La tabella applica tali ipotesi alle quote lette. [Disegno SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -8583,15 +8787,27 @@
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 52,
+          "riga": 54,
+          "sezione": "Driver e cabinet: una base concreta e un'alternativa",
+          "contesto": "La base SB16PFCR25-8 e SB26STCN-C000-4 usa il cabinet chiuso A24 in MDF da 18 mm, con il C24 di maggior volume come confronto. Il diametro esterno del woofer è 176 mm, quello del tweeter 72 mm. A24 misura 220 × 190 × 430 mm, lascia circa 22 mm per lato al telaio del woofer e ammette l'orientamento studiato a 30°. [Sche"
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 58,
           "sezione": "Driver e cabinet: una base concreta e un'alternativa",
           "contesto": "L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità son"
         },
         {
           "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
-          "riga": 92,
+          "riga": 58,
+          "sezione": "Lunghezza, volume e velocità del condotto",
+          "contesto": "Small collega il volume spostato $V_d=S_dx_{\\max}$ al limite di escursione e mostra che il massimo può cadere sotto la banda utile. Ricalcolando lo scenario A24/40 Hz/30 mm con $Q_p=10$ e lo stesso livello di riferimento, il picco di corsa senza passa-alto è 8,37 mm a 20 Hz, al bordo inferiore della griglia. Con HP35 i"
+        },
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 102,
           "sezione": "Cabinet, frontali e distinta",
-          "contesto": "I disegni ufficiali di [SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf), [SB15](https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf) e [SB26](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf) sono stati riletti e ispezionati. Il diametro posterio"
+          "contesto": "Il diametro posteriore del cestello e il cerchio dei fissaggi provengono dai disegni del produttore. Il gioco diametrale di 1 mm e la profondità di incasso pari alla flangia sono ipotesi di lavorazione. La tabella applica tali ipotesi alle quote lette. [Disegno SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -8653,15 +8869,39 @@
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 52,
+          "riga": 54,
+          "sezione": "Driver e cabinet: una base concreta e un'alternativa",
+          "contesto": "La base SB16PFCR25-8 e SB26STCN-C000-4 usa il cabinet chiuso A24 in MDF da 18 mm, con il C24 di maggior volume come confronto. Il diametro esterno del woofer è 176 mm, quello del tweeter 72 mm. A24 misura 220 × 190 × 430 mm, lascia circa 22 mm per lato al telaio del woofer e ammette l'orientamento studiato a 30°. [Sche"
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 58,
           "sezione": "Driver e cabinet: una base concreta e un'alternativa",
           "contesto": "L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità son"
         },
         {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 91,
+          "sezione": "Finali, livelli e protezioni",
+          "contesto": "Il livello massimo pubblicato delle uscite UMC1820 è +16 dBu, pari a circa 4,89 Vrms con riferimento 0,775 Vrms. Il protocollo prevede di partire da guadagno software basso e carico di prova, misurare il guadagno elettrico del finale e fissare la taratura prima di collegare i driver. La relazione $P=V_{rms}^2/R$ vale p"
+        },
+        {
           "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
-          "riga": 92,
+          "riga": 84,
+          "sezione": "Condensatore e livelli: che cosa ora è calcolato",
+          "contesto": "Il condensatore da 47 µF entra nel modello con un carico puramente resistivo di 3,2 ohm, pari alla resistenza DC di targa. Il polo vale 1058,21 Hz. A 2,6 kHz il ramo perde 0,666 dB e anticipa di 22,15°. La somma ideale scende di 0,489 dB sull'asse. La taratura deve includere l'effetto del condensatore sul ramo reale. ["
+        },
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 98,
+          "sezione": "Condensatore e livelli: che cosa ora è calcolato",
+          "contesto": "Con alimentazione 32 V, il limite teorico di una sinusoide differenziale BTL con picco pari all'alimentazione è $32/\\sqrt{2}=22{,}63$ Vrms. La domanda di 44,99 Vrms eccede quel tetto. I 63,56 W della tabella sono il calcolo su 8 ohm resistivi, prima di cadute, limiti di corrente e comportamento del driver. La potenza d"
+        },
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 102,
           "sezione": "Cabinet, frontali e distinta",
-          "contesto": "I disegni ufficiali di [SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf), [SB15](https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf) e [SB26](https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf) sono stati riletti e ispezionati. Il diametro posterio"
+          "contesto": "Il diametro posteriore del cestello e il cerchio dei fissaggi provengono dai disegni del produttore. Il gioco diametrale di 1 mm e la profondità di incasso pari alla flangia sono ipotesi di lavorazione. La tabella applica tali ipotesi alle quote lette. [Disegno SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -8679,25 +8919,127 @@
       ],
       "titolo": "Vented-Box Loudspeaker Systems--Part 1: Small-Signal Analysis",
       "ente": "Richard H. Small, Journal of the Audio Engineering Society 21(5), 363-372, June 1973",
-      "tipo": "articolo_metadati_e_abstract",
-      "versione": "Record AES 1967 consultato 2026-11-25",
-      "spiegazione": "Inquadramento del reflex come sistema del quarto ordine e rilevanza delle perdite; non usato come fulltext letto.",
+      "tipo": "articolo_scientifico",
+      "versione": "Record AES 1967 e facsimile locale del numero 21(5)",
+      "spiegazione": "Circuito del reflex del quarto ordine e contributi distinti delle perdite acustiche.",
       "verifica": {
         "stato": "verificata",
-        "data": "2026-11-25",
-        "nota": "Autore, titolo, anno, volume e pagine verificati sul record dell'editore AES."
+        "data": "2026-12-03",
+        "nota": "Metadati AES e facsimile locale registrato nel manifesto dei paper."
       },
       "lettura": {
         "stato": "parziale",
-        "copertura": "Soli metadati e abstract. PDF integrale non consultato; circuito e casi B4 sono derivati esplicitamente nel progetto."
+        "copertura": "Abstract, p. 365, figura 1 ed equazione (3)."
       },
-      "usi_progettuali": "Contesto bibliografico del confronto reflex in docs/64, senza attribuire una lettura integrale.",
+      "usi_progettuali": "Confronto fra il circuito equivalente e il modello reflex nominale a sola perdita resistiva del condotto.",
       "usi": [
         {
           "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
           "riga": 23,
           "sezione": "Il circuito reflex e la sua verifica",
-          "contesto": "Il contesto bibliografico è il lavoro di [Small, 1973, verificato presso AES](https://aes.org/publications/elibrary/elibrary-page/?id=1967). In questa sessione sono stati letti metadati e abstract; non si dichiara una lettura integrale dell'articolo. Il circuito qui è derivato esplicitamente e provato sui casi analitic"
+          "contesto": "Il circuito equivalente di Small distingue assorbimento, fughe e perdita del condotto. Qui si modella la sola resistenza del condotto con $Q_p$ ipotetico pari a 5, 10 o 20. Rimangono fuori dal modello induttanza di bobina, compressione e turbolenza. Dagli appunti EEASE II, capitoli 4-5, le relazioni $F=Bl\\,i$ ed $e_m=B"
+        }
+      ]
+    },
+    {
+      "id": "SRC-SMALL-VENTED-II-1973",
+      "url": "https://aes.org/publications/elibrary/elibrary-page/?id=1959",
+      "aliases": [
+        "https://aes2.org/publications/elibrary-page/?id=1959"
+      ],
+      "titolo": "Vented-Box Loudspeaker Systems-Part 2: Large-Signal Analysis",
+      "ente": "Richard H. Small, Journal of the Audio Engineering Society 21(6), 438-444, agosto 1973",
+      "tipo": "articolo_scientifico",
+      "versione": "Record AES 1959 e facsimile locale",
+      "spiegazione": "Volume spostato e influenza della componente di eccitazione sotto la banda utile.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Metadati AES e facsimile locale verificati."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Pagine 438-439, equazioni (37)-(41) e figure 17-18."
+      },
+      "usi_progettuali": "Controllo della corsa di picco con e senza HP35 nel confronto A24 reflex.",
+      "usi": [
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 58,
+          "sezione": "Lunghezza, volume e velocità del condotto",
+          "contesto": "Small collega il volume spostato $V_d=S_dx_{\\max}$ al limite di escursione e mostra che il massimo può cadere sotto la banda utile. Ricalcolando lo scenario A24/40 Hz/30 mm con $Q_p=10$ e lo stesso livello di riferimento, il picco di corsa senza passa-alto è 8,37 mm a 20 Hz, al bordo inferiore della griglia. Con HP35 i"
+        },
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 62,
+          "sezione": "Lunghezza, volume e velocità del condotto",
+          "contesto": "Il caso C24/40 Hz rientra nel bersaglio nominale a 60 Hz. Il numero di Mach 0,05 è una soglia ipotizzata nello studio. Il confronto riguarda un modello concentrato e geometrie rettilinee, con gli esiti di ingombro nel rapporto numerico. [Soglia tracciata nella figura](../../../tools/figure_completamento.py) · [Risultat"
+        }
+      ]
+    },
+    {
+      "id": "SRC-SMALL-VENTED-III-1973",
+      "url": "https://aes.org/publications/elibrary/elibrary-page/?id=1951",
+      "aliases": [
+        "https://aes2.org/publications/elibrary-page/?id=1951"
+      ],
+      "titolo": "Vented-Box Loudspeaker Systems-Part 3: Synthesis",
+      "ente": "Richard H. Small, Journal of the Audio Engineering Society 21(7), 549-554, settembre 1973",
+      "tipo": "articolo_scientifico",
+      "versione": "Record AES 1951 e facsimile locale",
+      "spiegazione": "Sequenza di verifica dei parametri del driver e del sistema assemblato.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Metadati AES e facsimile locale verificati."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Pagina 553, sezione 13 e figura 23."
+      },
+      "usi_progettuali": "Motivazione dei due riscontri previsti nel collaudo del prototipo.",
+      "usi": [
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 60,
+          "sezione": "Lunghezza, volume e velocità del condotto",
+          "contesto": "Small indica di misurare prima i parametri del driver e poi quelli del sistema assemblato. I due riscontri entrano nella scheda del prototipo. [Small, parte III, p. 553, § 13](https://aes.org/publications/elibrary/elibrary-page/?id=1951) · [Scheda di collaudo](../../70-realizzazione/70a-scheda-collaudo-a24.md)"
+        }
+      ]
+    },
+    {
+      "id": "SRC-SMALL-VENTED-IV-1973",
+      "url": "https://aes.org/publications/elibrary/elibrary-page/?id=1941",
+      "aliases": [
+        "https://aes2.org/publications/elibrary-page/?id=1941"
+      ],
+      "titolo": "Vented-Box Loudspeaker Systems-Part 4: Appendices",
+      "ente": "Richard H. Small, Journal of the Audio Engineering Society 21(8), 635-639, ottobre 1973",
+      "tipo": "articolo_scientifico",
+      "versione": "Record AES 1941 e facsimile locale",
+      "spiegazione": "Coefficienti esatti del Butterworth B4 e parametri dell’allineamento ideale.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Metadati AES e facsimile locale verificati. Il decimale stampato di a2 diverge dalla forma esatta."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Pagina 636, coefficienti B4 ed equazioni (69)-(72)."
+      },
+      "usi_progettuali": "Riferimento indipendente per la prova complessa del modello senza perdite.",
+      "usi": [
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 25,
+          "sezione": "Il circuito reflex e la sua verifica",
+          "contesto": "La parte IV di Small fornisce i coefficienti del B4. Eliminando le frazioni da $H_{tot}$ nel caso senza perdite si ottiene il denominatore seguente. [Small, parte IV, p. 636](https://aes.org/publications/elibrary/elibrary-page/?id=1941)"
+        },
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 29,
+          "sezione": "Il circuito reflex e la sua verifica",
+          "contesto": "Per $a_2$, nel facsimile il valore decimale stampato è 3,1412. La forma esatta vale 3,41421356. Usare il decimale stampato darebbe -1,15 dB alla frequenza di accordo, contro -3,01 dB della forma esatta. Il test confronta $H_{tot}$ e $z^4/P(z)$ in modulo e fase su 161 frequenze da 4 a 400 Hz. Lo scarto complesso massimo"
         }
       ]
     },
@@ -8726,6 +9068,34 @@
           "riga": 17,
           "sezione": "Gain staging",
           "contesto": "- Le convenzioni di picco e RMS sono documentate nelle sezioni da 4.2 a 4.8 dello standard. [SMPTE ST 2095-1:2023](https://pub.smpte.org/pub/st2095-1/st2095-1-2023.pdf)."
+        }
+      ]
+    },
+    {
+      "id": "SRC-SOUNDCRAFT-0210-CLI",
+      "url": "https://github.com/storytold/soundcraft/blob/v0.21.0/README.md",
+      "aliases": [],
+      "titolo": "SoundCraft v0.21.0, README",
+      "ente": "storytold e contributori",
+      "tipo": "documentazione_software",
+      "versione": "Tag v0.21.0",
+      "spiegazione": "Contratto del comando di bounce e dell'ispezione del mixer, esercitato sulla demo ufficiale.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Tag pubblico e binario Windows locale soundcraft-cli 0.21.0."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "For agents and scripts, avvio demo, modifica del mixer, bounce e variabile SOUNDCRAFT_NO_PREFS."
+      },
+      "usi_progettuali": "PA-034, esercizio offline con differenza rispetto alla base e ripetibilità a pari impostazioni.",
+      "usi": [
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 36,
+          "sezione": "Bounce didattico ripetibile",
+          "contesto": "Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. [SoundCraft 0.21.0, For agents and scripts](https://github.com/storytold/soundcraft/blob/v0.21.0/README.md#for-agents-and-scripts)."
         }
       ]
     },
@@ -8812,6 +9182,27 @@
       ]
     },
     {
+      "id": "SRC-TI-SLOA024B",
+      "url": "https://www.ti.com/lit/an/sloa024b/sloa024b.pdf",
+      "aliases": [],
+      "titolo": "Analysis of the Sallen-Key Architecture",
+      "ente": "James Karki, Texas Instruments",
+      "tipo": "nota_applicativa_produttore",
+      "versione": "SLOA024B, revisione di settembre 2002",
+      "spiegazione": "Derivazione del trasferimento Sallen-Key a guadagno unitario. I nomi dei due condensatori differiscono dalla notazione del progetto.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "PDF originale TI e notazione del circuito controllati."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Sezione 3, figura 5 ed equazione (9); riferimento del secondo ordine."
+      },
+      "usi_progettuali": "Derivazione della sezione analogica e ricontrollo della relazione sul crossover.",
+      "usi": []
+    },
+    {
       "id": "SRC-TI-SLOA049D",
       "url": "https://www.ti.com/lit/an/sloa049d/sloa049d.pdf",
       "aliases": [],
@@ -8831,6 +9222,12 @@
         "copertura": "Secondo ordine, cascate e appendice A.1.4, pagina stampata19; nessun PCB esecutivo progettato."
       },
       "usi": [
+        {
+          "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
+          "riga": 76,
+          "sezione": "Dimostrazione 3: l'analogico richiede Q e guadagno corretti",
+          "contesto": "Per la cella Sallen-Key passa-basso con resistenze e capacità a coppie uguali, si ricavano frequenza e Q dalle equazioni dell'appendice A.1.4. [Karki, TI SLOA049D, p. 19](https://www.ti.com/lit/an/sloa049d/sloa049d.pdf#page=19)."
+        },
         {
           "file": "research-vault/crossover-pc-pi-analogico/sources.md",
           "riga": 11,
@@ -8864,6 +9261,12 @@
           "riga": 38,
           "sezione": "D. Banco elettrico con quattro carichi fittizi",
           "contesto": "Il carico di prova va fra `+` e `-` di ciascun finale. I finali a ponte richiedono misura differenziale idonea alla tensione di modo comune e ai residui di commutazione. Verificare portata, banda e isolamento dell'ingresso di misura. Il filtro dello strumento deve permettere il confronto nella banda scelta. Tenere i tr"
+        },
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 98,
+          "sezione": "Condensatore e livelli: che cosa ora è calcolato",
+          "contesto": "Con alimentazione 32 V, il limite teorico di una sinusoide differenziale BTL con picco pari all'alimentazione è $32/\\sqrt{2}=22{,}63$ Vrms. La domanda di 44,99 Vrms eccede quel tetto. I 63,56 W della tabella sono il calcolo su 8 ohm resistivi, prima di cadute, limiti di corrente e comportamento del driver. La potenza d"
         }
       ]
     },
@@ -8889,7 +9292,7 @@
       "usi": [
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 81,
+          "riga": 87,
           "sezione": "Finali, livelli e protezioni",
           "contesto": "La base economica proposta è due Fosi V3 stereo con alimentatore 32 V/5 A ciascuno: quattro canali completi, nessuna scheda nuda o alimentazione di rete da costruire. Il [manuale del produttore](https://fosiaudio.com/pages/user-instruction-v3) documenta ingresso RCA, carichi e alimentazione; le potenze commerciali mass"
         },
@@ -8949,7 +9352,7 @@
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 34,
+          "riga": 36,
           "sezione": "Interfaccia, canali e volume",
           "contesto": "UMC1820 è la candidata di sistema per gli otto ingressi richiesti dall'home recording e per le uscite/digitali; sostituisce nella proposta corrente la precedente candidata a quattro ingressi, senza fingere un acquisto già compiuto. [Produttore](https://behringer.com/en/products/0805-AAN) e manuale documentano connettiv"
         },
@@ -9003,9 +9406,27 @@
         },
         {
           "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
-          "riga": 24,
+          "riga": 26,
           "sezione": "Ingressi digitali, clock e significato di bit perfect",
           "contesto": "Il [manuale UMC1820 ufficiale](https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726c18a4d0/QSG_BE_0805-AAN_UMC1820_WW.pdf), sezioni controlli e Digital I/O Routing, impone una distinzione decisiva: con OPT I/O in S/PDIF l'ingresso è ottico e il coassiale è disabilitato; in modalità ADAT il coassiale riceve S/PD"
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 46,
+          "sezione": "Interfaccia, canali e volume",
+          "contesto": "Le Line Out 3-10 hanno livello indipendente dalla manopola Main. [Guida UMC1820, sezione Controls, Line Out](https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726c18a4d0/QSG_BE_0805-AAN_UMC1820_WW.pdf)."
+        },
+        {
+          "file": "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md",
+          "riga": 91,
+          "sezione": "Finali, livelli e protezioni",
+          "contesto": "Il livello massimo pubblicato delle uscite UMC1820 è +16 dBu, pari a circa 4,89 Vrms con riferimento 0,775 Vrms. Il protocollo prevede di partire da guadagno software basso e carico di prova, misurare il guadagno elettrico del finale e fissare la taratura prima di collegare i driver. La relazione $P=V_{rms}^2/R$ vale p"
+        },
+        {
+          "file": "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md",
+          "riga": 88,
+          "sezione": "Condensatore e livelli: che cosa ora è calcolato",
+          "contesto": "Le ipotesi partono da +16 dBu di massimo dichiarato per l'interfaccia, preguadagno -12 dB e limite software di sviluppo Main -6 dB. Le richieste teoriche in tabella includono il massimo della LT+HP35 nominale e il margine dello shelving di ascolto, con guadagni di amplificazione ipotizzati di 20/26/32 dB. [Guida UMC182"
         },
         {
           "file": "research-vault/sistema-autonomo-20261120/sources.md",
@@ -9038,6 +9459,12 @@
         "copertura": "Sezione2, forma generale e coefficienti LPF/HPF; non ogni famiglia del cookbook."
       },
       "usi": [
+        {
+          "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
+          "riga": 58,
+          "sezione": "Dimostrazione 2: biquad digitale e frequenza normalizzata",
+          "contesto": "Con w0=2*pi*fc/fs e alpha=sin(w0)/(2Q), i coefficienti LPF/HPF del cookbook W3C si normalizzano dividendo per a0. Due sezioni identiche per ramo producono il LR4. [Bristow-Johnson, Audio EQ Cookbook, §2](https://www.w3.org/TR/2021/NOTE-audio-eq-cookbook-20210608/)."
+        },
         {
           "file": "research-vault/crossover-pc-pi-analogico/sources.md",
           "riga": 10,

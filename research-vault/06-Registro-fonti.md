@@ -1,6 +1,6 @@
 ---
 tipo: registro
-aggiornato: 2026-10-05
+aggiornato: 2026-12-03
 generato-da: tools/registro-fonti.py
 ---
 # Registro delle fonti
@@ -14,15 +14,15 @@ generato-da: tools/registro-fonti.py
 | proposta | 29 |
 | libreria | 4986 |
 | tesi2020 | 119 |
-| locale | 3300 |
-| scaricata | 10 |
-| totale dopo l'unione | 8194 |
+| locale | 3281 |
+| scaricata | 16 |
+| totale dopo l'unione | 8176 |
 
-Voci lette per provenienza prima dell'unione: proposte 29, libreria nei gruppi pertinenti 5124, bibliografia della tesi 119, copie locali 3338, PDF scaricati 10.
+Voci lette per provenienza prima dell'unione: proposte 29, libreria nei gruppi pertinenti 5124, bibliografia della tesi 119, copie locali 3319, PDF scaricati 16.
 
 ## Fonti selezionate per la tesi
 
-Sono le proposte dell'agente e i PDF scaricati. Da scaricare: 18.
+Sono le proposte dell'agente e i PDF scaricati. Da scaricare: 13.
 
 | Scheda | Filone | Provenienze | PDF |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Sono le proposte dell'agente e i PDF scaricati. Da scaricare: 18.
 | [[kirkeby1999inversion]] | 3 correzione | proposta | assente |
 | [[leach2002inductance]] | 1 modello | libreria, proposta, scaricata | scaricato |
 | [[lipshitz1982audibility]] | 4 percezione | proposta | assente |
-| [[mueller2001sweeps]] | 5 misura | libreria, proposta | assente |
+| [[mueller2001sweeps]] | 5 misura | libreria, proposta, scaricata | scaricato |
 | [[norcross2004inverse]] | 3 correzione | libreria, proposta | assente |
 | [[olive2004preference1]] | 4 percezione | libreria, locale, proposta, tesi2020 | su J: |
 | [[olive2004preference2]] | 4 percezione | libreria, proposta | assente |
@@ -44,10 +44,11 @@ Sono le proposte dell'agente e i PDF scaricati. Da scaricare: 18.
 | [[radlovic2000robustness]] | 3 correzione | proposta, scaricata | scaricato |
 | [[regalia1987tunable]] | 7 implementazione | libreria, proposta, scaricata | scaricato |
 | [[rife1989mls]] | 5 misura | libreria, proposta | assente |
-| [[small1973vented1]] | 1 modello | libreria, proposta | assente |
-| [[small1973vented2]] | 1 modello | libreria, proposta | assente |
-| [[small1973vented3]] | 1 modello | libreria, proposta | assente |
-| [[small1973vented4]] | 1 modello | libreria, proposta | assente |
+| [[small1971system]] |  | scaricata | scaricato |
+| [[small1973vented1]] | 1 modello | libreria, proposta, scaricata | scaricato |
+| [[small1973vented2]] | 1 modello | libreria, proposta, scaricata | scaricato |
+| [[small1973vented3]] | 1 modello | libreria, proposta, scaricata | scaricato |
+| [[small1973vented4]] | 1 modello | libreria, proposta, scaricata | scaricato |
 | [[struck1994freefield]] | 5 misura | libreria, proposta, tesi2020 | assente |
 | [[thiele1971vented1]] | 1 modello | libreria, proposta, scaricata | scaricato |
 | [[thiele1971vented2]] | 1 modello | libreria, proposta, scaricata | scaricato |

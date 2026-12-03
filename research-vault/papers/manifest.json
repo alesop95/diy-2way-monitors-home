@@ -30,6 +30,12 @@
   "byte": 650731
  },
  {
+  "file": "mueller2001sweeps.pdf",
+  "citekey": "mueller2001sweeps",
+  "sha256": "4519cb904296ae272e5bde4b4c48af339ecf7ab4809390c868ca06873b0af8ae",
+  "byte": 7178976
+ },
+ {
   "file": "radlovic2000robustness.pdf",
   "citekey": "radlovic2000robustness",
   "sha256": "7471ff38148087d8dee85d1e7244f688e3e7c43dd6bd468a4da0f3ded0c67606",
@@ -40,6 +46,36 @@
   "citekey": "regalia1987tunable",
   "sha256": "da4a6e96ae1c489a1722c6e1539025e65bb10cfbf4152911d5333009fe63b85e",
   "byte": 299836
+ },
+ {
+  "file": "small1971system.pdf",
+  "citekey": "small1971system",
+  "sha256": "063be6dafb56a91fd8a2426226843064236ebfbdbc4a6a7d28e89ddce3c203dc",
+  "byte": 1007932
+ },
+ {
+  "file": "small1973vented1.pdf",
+  "citekey": "small1973vented1",
+  "sha256": "1f5600a9adb4a89415b56057b128d650fdd6110d9b52d8a43bd4e7c65ba19de5",
+  "byte": 483207
+ },
+ {
+  "file": "small1973vented2.pdf",
+  "citekey": "small1973vented2",
+  "sha256": "a7ed4d90b51c6923ac540dfb587e6a6c56f90036f6ca2fb64fb55aed3099c95f",
+  "byte": 399578
+ },
+ {
+  "file": "small1973vented3.pdf",
+  "citekey": "small1973vented3",
+  "sha256": "695ed8a7fbad1a29c799e99527651886b731677dd19c63b80bead3f3d3ee6143",
+  "byte": 291425
+ },
+ {
+  "file": "small1973vented4.pdf",
+  "citekey": "small1973vented4",
+  "sha256": "9152abdaabd53c51b459229a82c226cf81f6920af4849caa83e6741708af9d53",
+  "byte": 231865
  },
  {
   "file": "thiele1971vented1.pdf",

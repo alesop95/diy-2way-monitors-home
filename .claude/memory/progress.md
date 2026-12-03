@@ -1685,3 +1685,65 @@ Il report PA-021 riusa gli appunti EEASE, la nota di Bohn, lo standard SMPTE e l
 STACK.md riletta dopo il rilievo di Test-Allineamento sulla modifica in 664e819. Verificati comando dell’ambiente, collocazione delle relazioni e stato del repository precedente. Aggiornata su 48bcee1 con il metodo corrente.
 
 File toccati: docs/latex con TeX, PDF e manifesto, indice home recording, pendenze, stato, artefatti, log e timeline, anagrafiche web e usi, catalogo documentale, tools/gain_staging.py e generatori, controlli, roadmap, memoria, contesto e ripresa.
+
+## 2026-12-02 - Letture PA-033 offline e riuso del BibTeX, MS-342
+
+**Template:** nessuna propagazione. Riutilizzate localmente le funzioni del template per la conversione e la cache.
+
+Base 12c0cfa. Il proprietario ha autorizzato sei fonti e la verifica della libreria ELE. Catturati cinque documenti di studio e un campione di preset, 1.097.301 byte di estratti verificati. La seconda acquisizione ha riutilizzato tutti e sei. Il formato XPS del campione ha restituito un errore al primo tentativo. La firma ha identificato un preset XML. Ora ogni estratto valido aggiorna il manifesto senza aspettare la fine del lotto.
+
+I passaggi letti sono collegati all’esercizio Ardour. SHA-256 della libreria su J uguale alla copia locale. Le parti I e II di Small sono candidate per funzione di trasferimento, perdite, escursione e condotto. Metadati e abstract riscontrati presso AES. Il PDF Allen e Berkley è già registrato come scaricato.
+
+File toccati: strumenti offline, test e controlli, indice home recording, biblioteca e vault, pendenze, roadmap, registro operativo, timeline, stack, memoria, contesto e ripresa.
+
+## 2026-12-02 - Recupero degli estratti storici e spoglio acustico, MS-343
+
+**Template:** nessuna propagazione. Il controllo di parità passa fuori dal sandbox Windows dopo il blocco di accesso sulla directory temporanea, poi rimossa.
+
+Base 0c15525. Nei due ultimi lotti 45 estratti superano la soglia e 19 fonti restano senza estratto. Verificati indice e registro comune per impronta. Registrate tre ulteriori letture del lotto pilota. Copia di appoggio aggiornata e ricontrollata sul Desktop. L’OCR e il confronto degli usi proseguono localmente.
+
+File toccati: biblioteca e vault delle fonti, pendenze e roadmap, registro operativo e timeline, stack, contesto e memoria, ricevute private, indice della cache e ripresa.
+
+## 2026-12-02 - OCR completo e rimozione dei metadati AppleDouble, MS-344
+
+**Template:** nessuna propagazione. Esecuzione locale con Tesseract, PyMuPDF e cache per pagina.
+
+Base 0c15525. Elaborati 58 PDF e 6.878 pagine, riviste per impronta e presenza nell’indice. Il censimento esclude otto metadati rimossi dopo verifica di copie identiche e otto PDF leggibili nello ZIP. Il rilancio dell’indicizzatore conserva l’esclusione. Verificato il registro comune e aggiornato il PDF di appoggio con misure sintetiche e totali aggregati.
+
+File toccati: tools/indicizza-lotti.py, biblioteca e vault, roadmap e pendenze, registro e timeline, stack, contesto e memoria, cache e ricevute private, ripresa e copia di appoggio.
+
+## 2026-12-02 - Basi EEASE e Small per la modellazione dei diffusori, MS-345
+
+**Template:** riusati book-digest, senior-researcher, citation-tracker e la parità dei client. La skill EEASE è privata nel progetto.
+
+Base 0c15525. Esclusi 13 PDF protetti e verificati gli originali per hash. Due revisioni di appunti con testo identico e 52 commenti recuperati. OCR su 28 pagine di Small e riscontro visuale dei passaggi citati nelle parti I e II. Verifica del termine motorio su sei punti e dodici prove del cabinet superate. Coda di 56 richieste preparata. L’account GPU richiede autenticazione interattiva per il blocco della sospensione.
+
+File toccati: indicizzatore e inventari privati, registro comune, cache e commenti EEASE, skill privata e wrapper, vault, schede Small e manifesto, pendenze e roadmap, registro operativo, timeline, memoria, contesto e ripresa.
+
+## 2026-12-03 - Riscontro Small ed EEASE nel modello reflex, MS-346
+
+**Template:** L-010, refuso verificato sul facsimile e prova con mutazione. Usati PdfCraft e le procedure LaTeX già istanziate. Le prove del rapporto richiedono l'esecuzione fuori dal sandbox Windows per leggere le directory temporanee create dai test.
+
+Base 0c15525. Riscontro in Small pp. 439, 553 e 636. La prova complessa B4 su 161 frequenze respinge il decimale 3,1412 e la fase coniugata con mutazioni in memoria. 12 prove acustiche e 6 prove del rapporto completate. A24 reflex 40 Hz, 30 mm e Qp 10 a 90 dB nominali, da 8,37 mm a 2,47 mm di picco con HP35. Nessun aggiornamento dei coefficienti operativi dal confronto nominale.
+
+File toccati: `tools/test_acustica_cabinet.py`, capitolo 64 e PDF, tesi LaTeX e bibliografia privata, mappa delle fonti, schede Small, registro operativo e timeline, contesto e memoria.
+
+## 2026-12-03 - Fonti citate nel punto d’uso, MS-347
+
+**Template:** L-008 e L-009 raccolte nel template. Usati il controllo locale dei documenti, la mappa delle fonti e la compilazione LaTeX già istanziata.
+
+La richiesta del proprietario diventa criterio per ogni nuova consegna tecnica. Verificati gli ID GPU delle cinque pagine Small citate e dei quattro estratti EEASE II. La tesi ora cita i passaggi sul modello della stanza e sui filtri e lega misure previste, quote e risultati nominali ai riscontri locali. Il capitolo 64 cita le sorgenti degli scenari, dei calcoli, dei datasheet e delle prove CAD, con il ruolo di ciascuna fonte esplicitato.
+
+File toccati: protocollo bibliografico, guida LaTeX, relazione e bibliografia private, capitolo 64 e PDF, anagrafiche web e mappa delle fonti, registro operativo e timeline, contesto e memoria.
+
+Aggiornate le voci operative che riportavano ancora il lotto in attesa. Il raccoglitore del template ha rilevato L-008-L-010 nel registro del progetto.
+
+## 2026-12-03 - Relazione verificata, fonti e prove offline, MS-348
+
+**Template:** usati PdfCraft, il registro bibliografico e l'impianto LaTeX esistente.
+
+Acquisito il facsimile Müller e Massarani e lette le due pagine citate. Aggiornati i report 62 e 63 con i riferimenti puntuali e corretta la descrizione dei profili già implementati. La relazione risolve 23 voci in 18 pagine. SoundCraft ufficiale 0.21.0 ha prodotto due bounce identici in una prova di 192.000 frame stereo. Il controllo delle pendenze leggeva la differenza rispetto ai vecchi inventari come coda OCR. Espone ora il conteggio osservato e rimanda alle ricevute per gli esiti.
+
+File toccati: capitoli LaTeX e PDF, protocollo di misura, vault e mappa delle fonti, stato, pendenze, home recording, `tools/check-pending-actions.py`, roadmap, registro operativo, timeline, contesto e memoria.
+
+La suite ha rilevato le impronte delle consegne A24 rimaste al tema precedente. Le tavole e gli assiemi sono stati rifatti e confrontati con le quote e i riscontri originari. Le consegne aggiornate hanno 31 e 55 file verificati. Aggiornati i relativi CAD, i due manifesti di riscontro, la ricevuta della consegna nominale e il catalogo.

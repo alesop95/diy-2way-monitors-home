@@ -34,6 +34,7 @@ visualizza_simulazioni.py --check
 consegna_controllo.py --check
 consegna_documenti.py --check
 gain_staging.py --self-test
+test_fonti_offline.py
 
 test_acustica_cabinet.py
 test_progetto_cabinet.py

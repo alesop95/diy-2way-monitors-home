@@ -2,9 +2,9 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-01. La mappa contiene 305 identità e 499 punti d’uso nei 160 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-03. La mappa contiene 315 identità e 532 punti d’uso nei 160 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
-Letture documentate: 116 (1 a copertura integrale, 115 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 159.
+Letture documentate: 125 (1 a copertura integrale, 124 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -12,7 +12,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 
 | ID permanente | Fonte/etichetta locale | Tipo | Stato verifica | Usi rilevati |
 |---|---|---|---|---|
-| [SRC-LINKWITZ-ACTIVE-FILTERS](#src-linkwitz-active-filters) | Active Filters | fonte_tecnica_primaria | verificata | 5 |
+| [SRC-LINKWITZ-ACTIVE-FILTERS](#src-linkwitz-active-filters) | Active Filters | fonte_tecnica_primaria | verificata | 9 |
 | [SRC-OPENCV-HOMOGRAPHY-4-13](#src-opencv-homography-4-13) | Basic concepts of the homography explained with code | documentazione_primaria | verificata | 2 |
 | [SRC-00754F3282551E4C](#src-00754f3282551e4c) | L-20 su Linux | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-0078744AC219F0D5](#src-0078744ac219f0d5) | www.aes.org | riferimento_storico_da_classificare | da_verificare | 4 |
@@ -176,6 +176,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-A4A6317BBC922433](#src-a4a6317bbc922433) | scheda CQ-18T | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-A561BACC12C5BF66](#src-a561bacc12c5bf66) | pagina ufficiale pw-cli | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-A5B79BD8EB9E426C](#src-a5b79bd8eb9e426c) | EMM-6, offerta SoundImports | offerta_commerciale | verificata | 3 |
+| [SRC-A66749EBF48495CE](#src-a66749ebf48495ce) | RFC 1740, appendice B | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-A7057EF1FBAD2294](#src-a7057ef1fbad2294) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-A7842FFBD745C845](#src-a7842ffbd745c845) | www.audiosciencereview.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-A7C740CDAAEA025B](#src-a7c740cdaaea025b) | www.hifiberry.com | riferimento_storico_da_classificare | da_verificare | 2 |
@@ -188,10 +189,11 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-AD2D5898AF4727CC](#src-ad2d5898af4727cc) | crystalmark.info | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-ADF730F89F23D89F](#src-adf730f89f23d89f) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-ADFF2EBF07AC0863](#src-adff2ebf07ac0863) | File-Level Restore | manuale_produttore | verificata | 1 |
-| [SRC-AES-CROSSOVER-REVIEW-2023](#src-aes-crossover-review-2023) | Crossover Networks: A Review | articolo_review | verificata | 1 |
+| [SRC-AES-CROSSOVER-REVIEW-2023](#src-aes-crossover-review-2023) | Crossover Networks: A Review | articolo_review | verificata | 3 |
 | [SRC-AF56F6BDD3EC7479](#src-af56f6bdd3ec7479) | voci per interi produttori, Roland compresa | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-AFMG-FOCUS-GLL-AUTH](#src-afmg-focus-gll-auth) | Installer EASE Focus e autorizzazione dei propri GLL | documentazione_tecnica_primaria | verificata | 2 |
 | [SRC-AFMG-SPEAKERLAB-20261126](#src-afmg-speakerlab-20261126) | EASE SpeakerLab | documentazione_tecnica_primaria | verificata | 2 |
+| [SRC-ALLEN-BERKLEY-1979](#src-allen-berkley-1979) | Image Method for Efficiently Simulating Small-Room Acoustics | articolo_scientifico | verificata | 0 |
 | [SRC-ALSAUTILS-AMIXER-1-2-14](#src-alsautils-amixer-1-2-14) | amixer manual | documentazione_software_primaria | verificata | 2 |
 | [SRC-ART-DTI-MANUAL](#src-art-dti-manual) | DTI Dual Transformer/Isolator | manuale_produttore | verificata | 1 |
 | [SRC-ARTA-MANUAL-198](#src-arta-manual-198) | ARTA User Manual | documentazione_tecnica_primaria | verificata | 1 |
@@ -216,7 +218,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-CAMERATIM-UMC1820](#src-cameratim-umc1820) | Review of Behringer U-PHORIA UMC1820 | osservazione_originale | verificata | 2 |
 | [SRC-CAMILLADSP-ALSA-4-1-3](#src-camilladsp-alsa-4-1-3) | CamillaDSP ALSA backend | documentazione_software_primaria | verificata | 2 |
 | [SRC-CAMILLADSP-PIPEWIRE-4-1-3](#src-camilladsp-pipewire-4-1-3) | CamillaDSP PipeWire backend | documentazione_software | verificata | 5 |
-| [SRC-CAMILLADSP-README-4-1-3](#src-camilladsp-readme-4-1-3) | CamillaDSP README | documentazione_software | verificata | 8 |
+| [SRC-CAMILLADSP-README-4-1-3](#src-camilladsp-readme-4-1-3) | CamillaDSP README | documentazione_software | verificata | 9 |
 | [SRC-CAMILLADSP-SOCKETSERVER-4-1-3](#src-camilladsp-socketserver-4-1-3) | CamillaDSP socketserver.rs | documentazione_software_primaria | verificata | 2 |
 | [SRC-CAMILLADSP-WEBSOCKET-4-1-3](#src-camilladsp-websocket-4-1-3) | CamillaDSP WebSocket protocol | documentazione_software | verificata | 5 |
 | [SRC-CB54AF485AE5625A](#src-cb54af485ae5625a) | www.analog.com | riferimento_storico_da_classificare | da_verificare | 1 |
@@ -281,6 +283,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-KERNEL-USB-SYSFS-7](#src-kernel-usb-sysfs-7) | USB sysfs attributes | documentazione_software_primaria | verificata | 2 |
 | [SRC-MARSHALL-MG10MG15-USER-PDF](#src-marshall-mg10mg15-user-pdf) | MG10 & MG15 Owners Manual | manuale_locale_fornito | verificata | 2 |
 | [SRC-MATAA-README-5FD77C0](#src-mataa-readme-5fd77c0) | MATAA README | documentazione_tecnica_primaria | verificata | 0 |
+| [SRC-MUELLER-MASSARANI-SWEEPS](#src-mueller-massarani-sweeps) | Transfer-Function Measurement with Sweeps | articolo_scientifico | verificata | 2 |
 | [SRC-NEUTRIK-20002406](#src-neutrik-20002406) | NL4MPXX, disegno 20002406 | disegno_produttore | verificata | 1 |
 | [SRC-NEUTRIK-20003841](#src-neutrik-20003841) | NL4FXX-W-S, disegno 20003841 | disegno_produttore | verificata | 2 |
 | [SRC-NEUTRIK-BDA594](#src-neutrik-bda594) | speakON NL4MPXX e NL4MPXX-3, istruzioni | manuale_produttore | verificata | 2 |
@@ -288,10 +291,12 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-NEUTRIK-NL4FRX](#src-neutrik-nl4frx) | NL4FRX | pagina_produttore | verificata | 1 |
 | [SRC-NEUTRIK-NL4FXX-WS](#src-neutrik-nl4fxx-ws) | NL4FXX-W-S | pagina_produttore | verificata | 1 |
 | [SRC-NEUTRIK-NL4MPXX](#src-neutrik-nl4mpxx) | NL4MPXX | pagina_produttore | verificata | 1 |
+| [SRC-NIST-DLMF-BESSEL-DEFINITION](#src-nist-dlmf-bessel-definition) | NIST Digital Library of Mathematical Functions: Bessel Function of the First Kind | riferimento_matematico | verificata | 1 |
+| [SRC-NIST-DLMF-BESSEL-ZEROS](#src-nist-dlmf-bessel-zeros) | NIST Digital Library of Mathematical Functions: Zeros of Bessel Functions | riferimento_matematico | verificata | 1 |
 | [SRC-OSM-152-EXPORT](#src-osm-152-export) | Stored export functions | documentazione_tecnica_primaria | verificata | 1 |
 | [SRC-OSM-152-RELEASE](#src-osm-152-release) | Open Sound Meter v1.5.2 | documentazione_tecnica_primaria | verificata | 1 |
 | [SRC-OSM-EULA-20260925](#src-osm-eula-20260925) | Terms and Conditions and EULA | documentazione_tecnica_primaria | verificata | 1 |
-| [SRC-PI-CONFIGURATION](#src-pi-configuration) | Raspberry Pi Configuration documentation | documentazione_primaria | verificata | 3 |
+| [SRC-PI-CONFIGURATION](#src-pi-configuration) | Raspberry Pi Configuration documentation | documentazione_primaria | verificata | 4 |
 | [SRC-PI4-PRODUCT](#src-pi4-product) | Raspberry Pi 4 Model B | scheda_prodotto | verificata | 2 |
 | [SRC-PIPEWIRE-PW-LINK](#src-pipewire-pw-link) | pw-link | documentazione_software_primaria | verificata | 2 |
 | [SRC-PRICE-ART-DTI-THOMANN](#src-price-art-dti-thomann) | ART DTI | offerta_venditore | verificata | 1 |
@@ -302,21 +307,26 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-PRICE-UMC1820-THOMANN](#src-price-umc1820-thomann) | UMC1820, offerta Thomann Italia | offerta_commerciale | verificata | 6 |
 | [SRC-RANE-NOTE135](#src-rane-note135) | Setting Sound System Level Controls | nota_tecnica_autore | verificata | 1 |
 | [SRC-REW-FILE-MENU](#src-rew-file-menu) | File Menu | manuale_produttore | verificata | 1 |
-| [SRC-REW-MAKING-MEASUREMENTS](#src-rew-making-measurements) | Making Measurements | manuale_produttore | verificata | 1 |
+| [SRC-REW-MAKING-MEASUREMENTS](#src-rew-making-measurements) | Making Measurements | manuale_produttore | verificata | 3 |
 | [SRC-RUSSELL-BAFFLED-PISTON](#src-russell-baffled-piston) | Radiation from a Circular Baffled Piston | pagina_didattica_autore | verificata | 1 |
 | [SRC-SB15NRX2C30-8](#src-sb15nrx2c30-8) | SB15NRX2C30-8 datasheet | datasheet_trasduttore | verificata | 5 |
-| [SRC-SB16PFCR25-8](#src-sb16pfcr25-8) | SB16PFCR25-8 datasheet | datasheet_trasduttore | verificata | 8 |
-| [SRC-SB26STCN-C000-4](#src-sb26stcn-c000-4) | SB26STCN-C000-4 datasheet | datasheet_trasduttore | verificata | 8 |
-| [SRC-SMALL-VENTED-1973](#src-small-vented-1973) | Vented-Box Loudspeaker Systems--Part 1: Small-Signal Analysis | articolo_metadati_e_abstract | verificata | 1 |
+| [SRC-SB16PFCR25-8](#src-sb16pfcr25-8) | SB16PFCR25-8 datasheet | datasheet_trasduttore | verificata | 10 |
+| [SRC-SB26STCN-C000-4](#src-sb26stcn-c000-4) | SB26STCN-C000-4 datasheet | datasheet_trasduttore | verificata | 12 |
+| [SRC-SMALL-VENTED-1973](#src-small-vented-1973) | Vented-Box Loudspeaker Systems--Part 1: Small-Signal Analysis | articolo_scientifico | verificata | 1 |
+| [SRC-SMALL-VENTED-II-1973](#src-small-vented-ii-1973) | Vented-Box Loudspeaker Systems-Part 2: Large-Signal Analysis | articolo_scientifico | verificata | 2 |
+| [SRC-SMALL-VENTED-III-1973](#src-small-vented-iii-1973) | Vented-Box Loudspeaker Systems-Part 3: Synthesis | articolo_scientifico | verificata | 1 |
+| [SRC-SMALL-VENTED-IV-1973](#src-small-vented-iv-1973) | Vented-Box Loudspeaker Systems-Part 4: Appendices | articolo_scientifico | verificata | 2 |
 | [SRC-SMPTE-ST2095-1-2023](#src-smpte-st2095-1-2023) | Calibration Reference Wideband Digital Pink Noise Signal | standard_primario | verificata | 1 |
+| [SRC-SOUNDCRAFT-0210-CLI](#src-soundcraft-0210-cli) | SoundCraft v0.21.0, README | documentazione_software | verificata | 1 |
 | [SRC-ST120-DIMENSION-IMAGE](#src-st120-dimension-image) | Stagecaptain ST-120, immagine quotata ufficiale | disegno_quotato_produttore | verificata | 3 |
 | [SRC-ST120-MANUAL-2025](#src-st120-manual-2025) | Stagecaptain ST-120 manuale inglese | manuale_produttore | verificata | 3 |
-| [SRC-TI-SLOA049D](#src-ti-sloa049d) | Active Low-Pass Filter Design, SLOA049D | nota_applicativa | verificata | 1 |
-| [SRC-TI-SLOA068A](#src-ti-sloa068a) | Guidelines for Measuring Audio Power Amplifier Performance | nota_applicativa_produttore | verificata | 1 |
+| [SRC-TI-SLOA024B](#src-ti-sloa024b) | Analysis of the Sallen-Key Architecture | nota_applicativa_produttore | verificata | 0 |
+| [SRC-TI-SLOA049D](#src-ti-sloa049d) | Active Low-Pass Filter Design, SLOA049D | nota_applicativa | verificata | 2 |
+| [SRC-TI-SLOA068A](#src-ti-sloa068a) | Guidelines for Measuring Audio Power Amplifier Performance | nota_applicativa_produttore | verificata | 2 |
 | [SRC-TI-TPA3255](#src-ti-tpa3255) | TPA3255 datasheet | datasheet_componente | verificata | 2 |
 | [SRC-UMC1820-PRODUCT](#src-umc1820-product) | UMC1820, pagina e specifiche del produttore | scheda_prodotto | verificata | 6 |
-| [SRC-UMC1820-QSG](#src-umc1820-qsg) | UMC1820 Quick Start Guide multilingue | manuale_produttore | verificata | 5 |
-| [SRC-W3C-EQ-2021](#src-w3c-eq-2021) | Audio EQ Cookbook | nota_tecnica | verificata | 1 |
+| [SRC-UMC1820-QSG](#src-umc1820-qsg) | UMC1820 Quick Start Guide multilingue | manuale_produttore | verificata | 8 |
+| [SRC-W3C-EQ-2021](#src-w3c-eq-2021) | Audio EQ Cookbook | nota_tecnica | verificata | 2 |
 
 ## SRC-LINKWITZ-ACTIVE-FILTERS
 
@@ -344,17 +354,31 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Linkwitz Lab, Active Filters è fonte tecnica prioritaria per indicazione esplicita dell'utente, ADR-050. Lettura delle sezioni LR2/LR4 e riferimenti alla correzione del ritardo; non dichiarata la lettura dell'intero sito. Scheda con copertura e studio successivo in [linkwitzla
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Basso protetto, trasformazione e sensibilità: risultati verificati», riga 154.
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Dimostrazione 1: lo stesso LR4 esiste in analogico e digitale», riga 46.
+
+Contesto locale: La topologia e le condizioni acustiche per l'incrocio sono discusse da Linkwitz e da Cecchi et al. La fattorizzazione e il riscontro numerico valgono per i rami ideali. Occorre la risposta degli altoparlanti montati per applicare il modello al diffusore. Linkwitz, §2 · [Cecc
+
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Dimostrazione 4: il filtro elettrico non garantisce la somma acustica», riga 90.
+
+Contesto locale: Per un lato stereo, in regime lineare, raccogliamo driver montato, guadagni, direttività, cammino e ambiente nelle funzioni complesse Gw e Gt. Linkwitz, §2, confronto tra risposta elettrica e acustica.
+
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Basso protetto, trasformazione e sensibilità: risultati verificati», riga 162.
 
 Contesto locale: La trasformazione di Linkwitz viene sviluppata come confronto nominale. Linkwitz Lab, sezione 9 descrive la sostituzione delle coppie di poli del sistema chiuso. Il README CamillaDSP 4.1.3, IIR documenta Lin
+
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Risultato e scelta di continuità», riga 7.
+
+Contesto locale: A24 chiusa con SB16/SB26 rimane la base di studio già proposta. La trasformazione LT nominale più HP35 raggiunge il bersaglio matematico a 60 Hz. Il confronto quantifica le alternative reflex attraverso ingombro, occupazione e velocità del condotto. C24 offre più volume nominale di A24. [Trasformazione per la cassa chi
+
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Direttività e centri acustici», riga 74.
+
+Contesto locale: Alla somma LR4 si applicano la proiezione dell'interasse verticale e un offset di profondità ipotetico. Nel piano orizzontale la proiezione dell'interasse verticale è nulla. Linkwitz Lab, filtri LR4 · Implementazione della somma angolare
 
 Uso in [research-vault/crossover-pc-pi-analogico/sources.md](../../research-vault/crossover-pc-pi-analogico/sources.md), sezione «Fonti dello studio», riga 7.
 
 Contesto locale: / S1 / Siegfried Linkwitz, Active Filters, pagina senza data editoriale univoca / Contenuto verificato per introduzione e sezioni 2-4; sezioni successive consultate solo dove indicato nella scheda dedicata / Fonte prioritaria richiesta dall'utente. Crossover analogici e rispos
 
-Uso in [research-vault/web/linkwitzlab-active-filters.md](../../research-vault/web/linkwitzlab-active-filters.md), sezione «Linkwitz Lab: fonte tecnica prioritaria», riga 3.
-
-Contesto locale: URL canonico: Active Filters. Autore: Siegfried Linkwitz. Accesso: 2026-11-20. Priorità esplicita assegnata dall'utente durante la ricerca sul crossover. Fonte primaria di progetto e didattica; la priorità non equivale a verifica di tutto il sito.
+Altri punti d’uso sono nel JSON completo indicato in apertura.
 
 
 ## SRC-OPENCV-HOMOGRAPHY-4-13
@@ -377,7 +401,7 @@ Lettura: parziale. Teoria iniziale, omografia 3x3, punti coplanari e rettifica; 
 
 Usi progettuali dichiarati: Rilievo geometrico, modello della postazione e collocazione; doc63 e protocollo della futura foto.
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Fotografia e quote: cosa possiamo stimare», riga 144.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Fotografia e quote: cosa possiamo stimare», riga 152.
 
 Contesto locale: Una foto con il tavolo intero può fornire una prima stima di ingombri e collocazione. Sul piano del ripiano, quattro punti riconoscibili e le dimensioni 1180 × 300 mm consentono una rettifica prospettica. La documentazione OpenCV sull'omografia, teoria e
 
@@ -945,7 +969,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 843.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 855.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -3608,6 +3632,23 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 Contesto locale: / Microfono XLR calibrato EMM-6 / 1 / 78,45 € osservati / Esaurito, rientro indicato 18 dicembre; non promettere consegna immediata /
 
 
+## SRC-A66749EBF48495CE
+
+RFC 1740, appendice B
+
+Riferimento rilevato nei documenti sotto elencati; titolo e funzione derivano dal contesto locale, non da una nuova lettura web.
+
+Fonte canonica: [https://www.rfc-editor.org/rfc/rfc1740.html#appendix-B](https://www.rfc-editor.org/rfc/rfc1740.html#appendix-B).
+
+Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i riscontri storici a verifiche correnti.
+
+Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
+
+Uso in [docs/90-riferimenti/biblioteca-e-vault-fonti.md](../../docs/90-riferimenti/biblioteca-e-vault-fonti.md), sezione «Recupero degli estratti storici», riga 140.
+
+Contesto locale: **Estensione PDF con firma AppleDouble.** Otto file `._`, per sei impronte distinte, avevano intestazione AppleDouble, record Finder e resource fork vuoto. Il contenuto stava in otto PDF distinti, verificati nello ZIP insieme alle copie identiche dei metadati. I file ausiliari estratti sono stati rimossi e l’inventario
+
+
 ## SRC-A7057EF1FBAD2294
 
 github.com
@@ -3835,7 +3876,7 @@ Lettura: parziale. Montaggio del punto e recupero di file in una destinazione se
 
 Usi progettuali dichiarati: MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Come procedere», riga 71.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Come procedere», riga 73.
 
 Contesto locale: - **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la procedura già provata. Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restor
 
@@ -3859,6 +3900,14 @@ Verifica: verificata, data 2026-11-20. Titolo/autori/anno/volume/pagine/DOI risc
 Lettura: parziale. Abstract e paginePDF1,4-7,11-12; non lettura integrale delle26 pagine o delle opere citate.
 
 Usi progettuali dichiarati: Confronto62 e review del topic crossover; requisiti della fase4a e limiti del collaudo.
+
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Dimostrazione 1: lo stesso LR4 esiste in analogico e digitale», riga 46.
+
+Contesto locale: La topologia e le condizioni acustiche per l'incrocio sono discusse da Linkwitz e da Cecchi et al. La fattorizzazione e il riscontro numerico valgono per i rami ideali. Occorre la risposta degli altoparlanti montati per applicare il modello al diffusore. Linkwitz, §2 · [Cecc
+
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Headroom, escursione, rumore e latenza», riga 124.
+
+Contesto locale: Un intervallo di 1024 campioni a 48 kHz dura 21,333 ms. Un FIR[^3] causale a fase lineare con N=1025 coefficienti ha ritardo di gruppo (N-1)/(2fs)=10,667 ms, cui si aggiunge il resto del percorso. Un IIR può avere fase e ritardo dipendenti dalla frequenza. Anche l'analogico ha ritardo di gruppo. Il progetto riserva un
 
 Uso in [research-vault/crossover-pc-pi-analogico/sources.md](../../research-vault/crossover-pc-pi-analogico/sources.md), sezione «Fonti dello studio», riga 13.
 
@@ -3936,6 +3985,31 @@ Contesto locale: Rettifica del 26 novembre 2026: AFMG presenta SpeakerLab come a
 Uso in [docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md](../../docs/50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md), sezione «Misura, file di confronto e modello GLL», riga 7.
 
 Contesto locale: Alla verifica odierna AFMG presenta SpeakerLab come authoring GLL a licenza commerciale. Per Focus i modelli richiedono autorizzazione. Il limite non si risolve acquis
+
+
+## SRC-ALLEN-BERKLEY-1979
+
+Image Method for Efficiently Simulating Small-Room Acoustics
+
+Soluzione modale e metodo delle sorgenti immagine per una stanza rettangolare.
+
+Fonte canonica: [https://jontallen.ece.illinois.edu/uploads/537.F18/Papers/Public/Allen-PDFs/AllenBerkley79.pdf](https://jontallen.ece.illinois.edu/uploads/537.F18/Papers/Public/Allen-PDFs/AllenBerkley79.pdf).
+
+Alias dichiarati: [https://doi.org/10.1121/1.382599](https://doi.org/10.1121/1.382599), [https://jontalle.web.engr.illinois.edu/Public/Allen-pdf/AllenBerkley79.pdf](https://jontalle.web.engr.illinois.edu/Public/Allen-pdf/AllenBerkley79.pdf).
+
+Responsabile: Jont B. Allen e David A. Berkley, Journal of the Acoustical Society of America 65(4), 943-950, 1979.
+
+Versione: Copia del lavoro originale presso la pagina accademica dell'autore.
+
+Chiave bibliografica esistente: allen1979image.
+
+Verifica: verificata, data 2026-12-03. Titolo, autori, pagine e passi consultati sul facsimile.
+
+Lettura: parziale. Sezione I.A, equazioni (1)-(4); appendice A, equazioni (A2)-(A4).
+
+Usi progettuali dichiarati: Frequenze modali ideali e confronto dei cammini diretto e riflesso nel capitolo sulla stanza.
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
 
 
 ## SRC-ALSAUTILS-AMIXER-1-2-14
@@ -4494,13 +4568,15 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Il protocollo WebSocket CamillaDSP 4.1.3, il backend PipeWire della stessa versione e il [README fissato alla versione](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.m
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Basso protetto, trasformazione e sensibilità: risultati verificati», riga 154.
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Tre scelte diverse da non sovrapporre», riga 28.
+
+Contesto locale: CamillaDSP documenta i binari x86 e ARM. La documentazione Raspberry Pi descrive le uscite audio disponibili. La mappa dei canali per l'interfaccia candidata resta da verificare. CamillaDSP 4.1.3, Downloads · [Raspberry Pi, Change audio output](h
+
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Basso protetto, trasformazione e sensibilità: risultati verificati», riga 162.
 
 Contesto locale: La trasformazione di Linkwitz viene sviluppata come confronto nominale. Linkwitz Lab, sezione 9 descrive la sostituzione delle coppie di poli del sistema chiuso. Il README CamillaDSP 4.1.3, IIR documenta Lin
 
-Uso in [research-vault/crossover-pc-pi-analogico/sources.md](../../research-vault/crossover-pc-pi-analogico/sources.md), sezione «Fonti dello studio», riga 8.
-
-Contesto locale: / S2 / HEnquist e contributori, CamillaDSP README v4.1.3 / Contenuto verificato: system requirements, binari ARM/x86, configurazione e Delay / Portabilità e funzioni; esempi prestazionali riferiti a vecchie versioni non trasferiti al nostro hardware /
+Altri punti d’uso sono nel JSON completo indicato in apertura.
 
 
 ## SRC-CAMILLADSP-SOCKETSERVER-4-1-3
@@ -4931,7 +5007,7 @@ Lettura: parziale. Topologia, connettori e alimentazione; nessuna prova della ca
 
 Usi progettuali dichiarati: Commutazione del63, confronto con cavo diretto e costo opzionale.
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Architettura scelta per proseguire», riga 20.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Architettura scelta per proseguire», riga 22.
 
 Contesto locale: Un Delock 87482 è un riferimento di switch due host/un dispositivo: il datasheet documenta questa topologia, non il collaudo di una UMC1820 in trasferimento isocrono. Il collegamento diretto resta il riferimento della prova. Si controllano enumerazione, stabil
 
@@ -5196,7 +5272,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 843.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 855.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -5623,7 +5699,7 @@ Uso in [docs/70-realizzazione/68-cablaggio-quattro-vie.md](../../docs/70-realizz
 
 Contesto locale: Con il riferimento di 0,775 V RMS, +16 dBu equivale a 4,890 V RMS. Se questo massimo corrispondesse a 0 dBFS sul percorso selezionato, -40 e -20 dBFS varrebbero rispettivamente 48,9 e 489 mV RMS. Sono riferimenti di calcolo per impostare l'acquisizione. Il rapporto reale fra campione e tensione dipende dal percorso, da
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Finali, livelli e protezioni», riga 81.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Finali, livelli e protezioni», riga 87.
 
 Contesto locale: La base economica proposta è due Fosi V3 stereo con alimentatore 32 V/5 A ciascuno: quattro canali completi, nessuna scheda nuda o alimentazione di rete da costruire. Il manuale del produttore documenta ingresso RCA, carichi e alimentazione; le potenze commerciali mass
 
@@ -5658,7 +5734,7 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 
 Contesto locale: - `https://www.hifiberry.com/shop/boards/hifiberry-dac8x/` e `https://www.hifiberry.com/docs/data-sheets/datasheet-dac8x/` (pagina e scheda del DAC8x, lette il 2026-10-06)
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Architettura scelta per proseguire», riga 16.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Architettura scelta per proseguire», riga 18.
 
 Contesto locale: La condivisione riguarda due modalità alternative. Se in futuro si volesse registrare sul PC mentre un altro contenuto suona autonomamente, servirebbero un'interfaccia aggiuntiva o il Pi come processore permanente con collegamento digitale dal PC. Quest'ultima soluzione aggiunge gestione dei clock e latenza al monitori
 
@@ -5811,6 +5887,37 @@ Lettura: parziale. README consultato, GNU Octave/Matlab e GPL; identificazione G
 Usi progettuali dichiarati: Caratterizzazione su file e correzione delle affermazioni nelle pagine30/70 e PA-014.
 
 Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
+## SRC-MUELLER-MASSARANI-SWEEPS
+
+Transfer-Function Measurement with Sweeps
+
+Metodo di misura per risposte all'impulso e condizioni della separazione della distorsione armonica.
+
+Fonte canonica: [https://aes.org/publications/elibrary/elibrary-page/?id=10189](https://aes.org/publications/elibrary/elibrary-page/?id=10189).
+
+Alias dichiarati: [https://aes.org/publications/elibrary-page/?id=10189](https://aes.org/publications/elibrary-page/?id=10189), [https://publications.rwth-aachen.de/record/192865](https://publications.rwth-aachen.de/record/192865), [https://www.kanedayyy.jp/asp/thesis/zTransfer-Function_Measurement_with_Sweeps_AES_2001443.PDF](https://www.kanedayyy.jp/asp/thesis/zTransfer-Function_Measurement_with_Sweeps_AES_2001443.PDF).
+
+Responsabile: Swen Müller e Paulo Massarani, Journal of the Audio Engineering Society.
+
+Versione: JAES 49(6), giugno 2001, pp. 443-471.
+
+Chiave bibliografica esistente: mueller2001sweeps.
+
+Verifica: verificata, data 2026-12-03. Verificati scheda AES, catalogo RWTH e facsimile di 29 pagine, da p. 443 a p. 471. Copia locale con impronta in papers/manifest.json.
+
+Lettura: parziale. pp. 444 e 452, risposta all'impulso nella stanza e separazione della distorsione armonica dopo deconvoluzione. Pagine PDF 2 e 10.
+
+Usi progettuali dichiarati: Protocollo di misura della stanza e capitolo 1 della relazione. Conservazione dell'impulso originale e condizioni per la separazione temporale.
+
+Uso in [docs/30-stanza/20-misura-stanza.md](../../docs/30-stanza/20-misura-stanza.md), sezione «Che cosa si sta misurando, e che cosa no», riga 9.
+
+Contesto locale: Il modello modale fornisce frequenze attese da confrontare con più risposte rilevate a posizioni dichiarate. Un picco coincidente è un riscontro locale. La verifica della geometria usa anche le quote e la coerenza dei modi osservati al variare delle posizioni di sorgente e microfono. In caso di scarti, controllare quot
+
+Uso in [docs/30-stanza/20-misura-stanza.md](../../docs/30-stanza/20-misura-stanza.md), sezione «Lo strumento», riga 15.
+
+Contesto locale: La deconvoluzione di uno sweep consente, con durata e finestra adeguate, di separare i contributi armonici dalla risposta lineare. Per confrontare le vie conviene mantenere costanti geometria, durata dello sweep e riferimento temporale, conservando l'impulso originale e la finestra applicata. [Müller e Massarani, p. 45
 
 
 ## SRC-NEUTRIK-20002406
@@ -5982,6 +6089,52 @@ Uso in [docs/70-realizzazione/69-retro-a24-e-passaggio-cavi.md](../../docs/70-re
 Contesto locale: Il candidato è Neutrik NL4MPXX, flangia D con quattro contatti e linguette piatte per capicorda. La spina candidata NL4FXX-W-S ammette, secondo il costruttore, guaina da 6 a 12 mm e conduttori da 1,5 a 4 mm². Si prevede un cavo a quattro conduttori per cassa e una diramazione nei pressi dei finali. Guaina, sezione effe
 
 
+## SRC-NIST-DLMF-BESSEL-DEFINITION
+
+NIST Digital Library of Mathematical Functions: Bessel Function of the First Kind
+
+Serie usata per un riferimento indipendente dal calcolo per quadratura.
+
+Fonte canonica: [https://dlmf.nist.gov/10.2.E2](https://dlmf.nist.gov/10.2.E2).
+
+Responsabile: National Institute of Standards and Technology.
+
+Versione: Equazione 10.2.2.
+
+Verifica: verificata, data 2026-12-03. Equazione e convenzione consultate sul riferimento NIST.
+
+Lettura: parziale. Equazione 10.2.2 in ordine uno.
+
+Usi progettuali dichiarati: Riferimento per la risposta del pistone a ka sin(theta) = 1.
+
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Direttività e centri acustici», riga 72.
+
+Contesto locale: Per continuità il valore sull'asse è uno. La somma complessa conserva anche il segno oltre il primo nullo. Il programma integra l'apertura con quadratura deterministica. La prova usa $2J_1(1)=0{,}88010117149$ e il primo zero positivo a 3,83170597021. [NIST DLMF, § 10.2.2, serie di $J_\nu$](https://dlmf.nist.gov/10.2.E2
+
+
+## SRC-NIST-DLMF-BESSEL-ZEROS
+
+NIST Digital Library of Mathematical Functions: Zeros of Bessel Functions
+
+Notazione e ordinamento degli zeri positivi delle funzioni di Bessel.
+
+Fonte canonica: [https://dlmf.nist.gov/10.21](https://dlmf.nist.gov/10.21).
+
+Responsabile: National Institute of Standards and Technology.
+
+Versione: Sezione 10.21.
+
+Verifica: verificata, data 2026-12-03. Consultata la definizione degli zeri positivi della prima specie.
+
+Lettura: parziale. Sezione 10.21(i), definizione e proprietà degli zeri.
+
+Usi progettuali dichiarati: Definizione del primo nullo del pistone ideale nel capitolo 64.
+
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Direttività e centri acustici», riga 72.
+
+Contesto locale: Per continuità il valore sull'asse è uno. La somma complessa conserva anche il segno oltre il primo nullo. Il programma integra l'apertura con quadratura deterministica. La prova usa $2J_1(1)=0{,}88010117149$ e il primo zero positivo a 3,83170597021. [NIST DLMF, § 10.2.2, serie di $J_\nu$](https://dlmf.nist.gov/10.2.E2
+
+
 ## SRC-OSM-152-EXPORT
 
 Stored export functions
@@ -6069,7 +6222,11 @@ Lettura: parziale. Configurazione, audio e sistema headless; nessuna lettura int
 
 Usi progettuali dichiarati: Pi Lite, avvio senza desktop e disegno dell'installazione futura nel63/config/pi.
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Interfaccia, canali e volume», riga 46.
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Tre scelte diverse da non sovrapporre», riga 28.
+
+Contesto locale: CamillaDSP documenta i binari x86 e ARM. La documentazione Raspberry Pi descrive le uscite audio disponibili. La mappa dei canali per l'interfaccia candidata resta da verificare. CamillaDSP 4.1.3, Downloads · [Raspberry Pi, Change audio output](h
+
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Interfaccia, canali e volume», riga 50.
 
 Contesto locale: La prima versione autonoma usa Raspberry Pi OS Lite 64 bit e CamillaDSP 4.1.3 ALSA, con unità di sistema dedicata e utente audio. L'avvio non dipende dal desktop. Si riusa la regola di attesa silenziata a -60 dB; il supervisore abilita l'ascolto soltanto dopo identità della scheda, clock, quattro canali e profilo verif
 
@@ -6100,7 +6257,7 @@ Lettura: parziale. Specifiche della piattaforma e collegamenti; nessun Pi fisico
 
 Usi progettuali dichiarati: Host autonomo del63, distinto da interfaccia e filtri, ADR-051/053.
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Architettura scelta per proseguire», riga 18.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Architettura scelta per proseguire», riga 20.
 
 Contesto locale: Per il Pi propongo un Raspberry Pi 4 Model B da 1 o 2 GB, alimentatore ufficiale compatibile, microSD affidabile e contenitore passivo ventilato. È una scelta di risorse per un crossover IIR, da verificare con CPU, temperatura e xrun; non una prestazione già misurata. La [documentazione ufficiale](https://www.raspberry
 
@@ -6183,7 +6340,7 @@ Uso in [docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md
 
 Contesto locale: / V3-32V, Audiophonics /2 /99,00€ TTC;82,50€ HT /198,00€ / Ultimi pezzi indicati; quantità 2 da confermare /
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 191.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 199.
 
 Contesto locale: / Due Fosi V3 con alimentatori / 2 / 99 € ciascuno IVA francese inclusa, Audiophonics, riferimento 198 €, disponibilità da confermare /
 
@@ -6243,7 +6400,7 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 
 Contesto locale: / SB16PFCR25-8 / 2 / 62,90 € osservati / 31,45 € ciascuno, disponibile; da simulare /
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 189.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 197.
 
 Contesto locale: / SB16PFCR25-8 / 2 / 31,45 € ciascuno, SoundImports, 62,90 € visualizzati /
 
@@ -6282,7 +6439,7 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 
 Contesto locale: / SB26STCN-C000-4 / 2 / 72,90 € osservati / 36,45 € ciascuno, esaurito; reperire o confrontare alternativa /
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 190.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 198.
 
 Contesto locale: / SB26STCN-C000-4 / 2 / 36,45 € ciascuno, SoundImports, 72,90 €, esaurito/backorder /
 
@@ -6325,7 +6482,7 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 
 Contesto locale: Propongo per il sistema completo la Behringer UMC1820, con otto ingressi e uscite di linea bilanciate 3-10 oltre alle principali. Il prezzo osservato su Thomann Italia è 175 €, disponibile; la [UMC404HD](https://www.thomann.it
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 188.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 196.
 
 Contesto locale: / UMC1820 / 1 / 175 € IVA inclusa, Thomann Italia, disponibile nella pagina letta /
 
@@ -6398,6 +6555,14 @@ Lettura: parziale. Timing reference. Loopback e riferimento acustico, offset e p
 
 Usi progettuali dichiarati: Protocollo MS-328, docs/70.
 
+Uso in [docs/30-stanza/20-misura-stanza.md](../../docs/30-stanza/20-misura-stanza.md), sezione «Lo strumento», riga 13.
+
+Contesto locale: REW misura la risposta all'impulso con uno sweep logaritmico. Calcola i parametri di decadimento T20, T30 e Topt, l'early decay time (EDT) e i parametri di chiarezza C50 e C80. Mostra il decadimento in waterfall e spettrogramma. [Manuale REW, Making Measurements](https://www.roomeqwizard.com/help/help_en-GB/html/making
+
+Uso in [docs/30-stanza/20-misura-stanza.md](../../docs/30-stanza/20-misura-stanza.md), sezione «Lo strumento», riga 15.
+
+Contesto locale: La deconvoluzione di uno sweep consente, con durata e finestra adeguate, di separare i contributi armonici dalla risposta lineare. Per confrontare le vie conviene mantenere costanti geometria, durata dello sweep e riferimento temporale, conservando l'impulso originale e la finestra applicata. [Müller e Massarani, p. 45
+
 Uso in [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-realizzazione/70-realizzazione-e-verifica.md), sezione «E. Acquisizione, somma e taratura», riga 48.
 
 Contesto locale: Per la fase usare loopback di linea o riferimento acustico fisso qualificato, con offset annotato. Conservare lo stesso zero temporale per i due driver. REW, Making Measurements.
@@ -6421,9 +6586,9 @@ Lettura: parziale. Pagina di spiegazione, dipendenza da ka e limiti dell'appross
 
 Usi progettuali dichiarati: Modello del pistone e limiti della direttivita ideale in tools/acustica_cabinet.py e docs/64.
 
-Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Direttività e centri acustici», riga 58.
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Direttività e centri acustici», riga 68.
 
-Contesto locale: Per ciascun driver si considera un pistone di area equivalente alla $S_d$ pubblicata. Il modello di apertura circolare è il punto di partenza descritto da Daniel A. Russell, Penn State; non ne vengono riprodotte immagini o animazioni. Il diagram
+Contesto locale: Per ciascun driver si considera un pistone di area equivalente alla superficie efficace $S_d$. Il diagramma normalizzato usa l'approssimazione dell'apertura circolare su baffle rigido. Modello di Russell · [Geometrie e aree efficaci usate](../..
 
 
 ## SRC-SB15NRX2C30-8
@@ -6452,13 +6617,13 @@ Uso in [data/driver-geometria.json](../../data/driver-geometria.json), sezione �
 
 Contesto locale: "source_url": "https://sbacoustics.com/wp-content/uploads/2020/02/5in-SB15NRX2C30-8.pdf",
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Driver e cabinet: una base concreta e un'alternativa», riga 52.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Driver e cabinet: una base concreta e un'alternativa», riga 58.
 
 Contesto locale: L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità son
 
-Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Cabinet, frontali e distinta», riga 92.
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Cabinet, frontali e distinta», riga 102.
 
-Contesto locale: I disegni ufficiali di SB16, SB15 e SB26 sono stati riletti e ispezionati. Il diametro posterio
+Contesto locale: Il diametro posteriore del cestello e il cerchio dei fissaggi provengono dai disegni del produttore. Il gioco diametrale di 1 mm e la profondità di incasso pari alla flangia sono ipotesi di lavorazione. La tabella applica tali ipotesi alle quote lette. [Disegno SB16](https://sbacoustics.com/wp-content/uploads/2024/01/6
 
 Uso in [research-vault/sistema-autonomo-20261120/sources.md](../../research-vault/sistema-autonomo-20261120/sources.md), sezione «Fonti dello sviluppo autonomo e dei componenti», riga 9.
 
@@ -6503,17 +6668,19 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 
 Contesto locale: La rosa iniziale comprende il woofer SB16PFCR25-8 e il tweeter SB26STCN-C000-4. Il primo dichiara Fs 38 Hz, Qts 0,40, Vas 27 litri, Sd 124 cm² e corsa lineare totale 9 mm:
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Driver e cabinet: una base concreta e un'alternativa», riga 52.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Driver e cabinet: una base concreta e un'alternativa», riga 54.
+
+Contesto locale: La base SB16PFCR25-8 e SB26STCN-C000-4 usa il cabinet chiuso A24 in MDF da 18 mm, con il C24 di maggior volume come confronto. Il diametro esterno del woofer è 176 mm, quello del tweeter 72 mm. A24 misura 220 × 190 × 430 mm, lascia circa 22 mm per lato al telaio del woofer e ammette l'orientamento studiato a 30°. [Sche
+
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Driver e cabinet: una base concreta e un'alternativa», riga 58.
 
 Contesto locale: L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità son
 
-Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Cabinet, frontali e distinta», riga 92.
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Lunghezza, volume e velocità del condotto», riga 58.
 
-Contesto locale: I disegni ufficiali di SB16, SB15 e SB26 sono stati riletti e ispezionati. Il diametro posterio
+Contesto locale: Small collega il volume spostato $V_d=S_dx_{\max}$ al limite di escursione e mostra che il massimo può cadere sotto la banda utile. Ricalcolando lo scenario A24/40 Hz/30 mm con $Q_p=10$ e lo stesso livello di riferimento, il picco di corsa senza passa-alto è 8,37 mm a 20 Hz, al bordo inferiore della griglia. Con HP35 i
 
-Uso in [research-vault/sistema-autonomo-20261120/sources.md](../../research-vault/sistema-autonomo-20261120/sources.md), sezione «Fonti dello sviluppo autonomo e dei componenti», riga 8.
-
-Contesto locale: / SB16PFCR25-8 / Una pagina: parametri T/S, escursione picco-picco e disegno quotato. Dati del modello in data/driver-candidati.json; non curve misurate sul nostro baffle. /
+Altri punti d’uso sono nel JSON completo indicato in apertura.
 
 
 ## SRC-SB26STCN-C000-4
@@ -6554,24 +6721,26 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 
 Contesto locale: La rosa iniziale comprende il woofer SB16PFCR25-8 e il tweeter SB26STCN-C000-4. Il primo dichiara Fs 38 Hz, Qts 0,40, Vas 27 litri, Sd 124 cm² e corsa lineare totale 9 mm:
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Driver e cabinet: una base concreta e un'alternativa», riga 52.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Driver e cabinet: una base concreta e un'alternativa», riga 54.
+
+Contesto locale: La base SB16PFCR25-8 e SB26STCN-C000-4 usa il cabinet chiuso A24 in MDF da 18 mm, con il C24 di maggior volume come confronto. Il diametro esterno del woofer è 176 mm, quello del tweeter 72 mm. A24 misura 220 × 190 × 430 mm, lascia circa 22 mm per lato al telaio del woofer e ammette l'orientamento studiato a 30°. [Sche
+
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Driver e cabinet: una base concreta e un'alternativa», riga 58.
 
 Contesto locale: L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha minore prodotto area/corsa. Le dichiarazioni del produttore su motore e bassa induttanza motivano un confronto in gamma media; la qualità son
 
-Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Cabinet, frontali e distinta», riga 92.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Finali, livelli e protezioni», riga 91.
 
-Contesto locale: I disegni ufficiali di SB16, SB15 e SB26 sono stati riletti e ispezionati. Il diametro posterio
+Contesto locale: Il livello massimo pubblicato delle uscite UMC1820 è +16 dBu, pari a circa 4,89 Vrms con riferimento 0,775 Vrms. Il protocollo prevede di partire da guadagno software basso e carico di prova, misurare il guadagno elettrico del finale e fissare la taratura prima di collegare i driver. La relazione $P=V_{rms}^2/R$ vale p
 
-Uso in [research-vault/sistema-autonomo-20261120/sources.md](../../research-vault/sistema-autonomo-20261120/sources.md), sezione «Fonti dello sviluppo autonomo e dei componenti», riga 10.
-
-Contesto locale: / SB26STCN-C000-4 / Una pagina: diametro, risonanza, Re e sensibilità. Nessuna autorizzazione al segnale a banda intera dedotta dalla potenza IEC. /
+Altri punti d’uso sono nel JSON completo indicato in apertura.
 
 
 ## SRC-SMALL-VENTED-1973
 
 Vented-Box Loudspeaker Systems--Part 1: Small-Signal Analysis
 
-Inquadramento del reflex come sistema del quarto ordine e rilevanza delle perdite; non usato come fulltext letto.
+Circuito del reflex del quarto ordine e contributi distinti delle perdite acustiche.
 
 Fonte canonica: [https://aes.org/publications/elibrary/elibrary-page/?id=1967](https://aes.org/publications/elibrary/elibrary-page/?id=1967).
 
@@ -6579,17 +6748,100 @@ Alias dichiarati: [https://aes.org/publications/elibrary-page/?id=1967](https://
 
 Responsabile: Richard H. Small, Journal of the Audio Engineering Society 21(5), 363-372, June 1973.
 
-Versione: Record AES 1967 consultato 2026-11-25.
+Versione: Record AES 1967 e facsimile locale del numero 21(5).
 
-Verifica: verificata, data 2026-11-25. Autore, titolo, anno, volume e pagine verificati sul record dell'editore AES.
+Verifica: verificata, data 2026-12-03. Metadati AES e facsimile locale registrato nel manifesto dei paper.
 
-Lettura: parziale. Soli metadati e abstract. PDF integrale non consultato; circuito e casi B4 sono derivati esplicitamente nel progetto.
+Lettura: parziale. Abstract, p. 365, figura 1 ed equazione (3).
 
-Usi progettuali dichiarati: Contesto bibliografico del confronto reflex in docs/64, senza attribuire una lettura integrale.
+Usi progettuali dichiarati: Confronto fra il circuito equivalente e il modello reflex nominale a sola perdita resistiva del condotto.
 
 Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Il circuito reflex e la sua verifica», riga 23.
 
-Contesto locale: Il contesto bibliografico è il lavoro di Small, 1973, verificato presso AES. In questa sessione sono stati letti metadati e abstract; non si dichiara una lettura integrale dell'articolo. Il circuito qui è derivato esplicitamente e provato sui casi analitic
+Contesto locale: Il circuito equivalente di Small distingue assorbimento, fughe e perdita del condotto. Qui si modella la sola resistenza del condotto con $Q_p$ ipotetico pari a 5, 10 o 20. Rimangono fuori dal modello induttanza di bobina, compressione e turbolenza. Dagli appunti EEASE II, capitoli 4-5, le relazioni $F=Bl\,i$ ed $e_m=B
+
+
+## SRC-SMALL-VENTED-II-1973
+
+Vented-Box Loudspeaker Systems-Part 2: Large-Signal Analysis
+
+Volume spostato e influenza della componente di eccitazione sotto la banda utile.
+
+Fonte canonica: [https://aes.org/publications/elibrary/elibrary-page/?id=1959](https://aes.org/publications/elibrary/elibrary-page/?id=1959).
+
+Alias dichiarati: [https://aes2.org/publications/elibrary-page/?id=1959](https://aes2.org/publications/elibrary-page/?id=1959).
+
+Responsabile: Richard H. Small, Journal of the Audio Engineering Society 21(6), 438-444, agosto 1973.
+
+Versione: Record AES 1959 e facsimile locale.
+
+Verifica: verificata, data 2026-12-03. Metadati AES e facsimile locale verificati.
+
+Lettura: parziale. Pagine 438-439, equazioni (37)-(41) e figure 17-18.
+
+Usi progettuali dichiarati: Controllo della corsa di picco con e senza HP35 nel confronto A24 reflex.
+
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Lunghezza, volume e velocità del condotto», riga 58.
+
+Contesto locale: Small collega il volume spostato $V_d=S_dx_{\max}$ al limite di escursione e mostra che il massimo può cadere sotto la banda utile. Ricalcolando lo scenario A24/40 Hz/30 mm con $Q_p=10$ e lo stesso livello di riferimento, il picco di corsa senza passa-alto è 8,37 mm a 20 Hz, al bordo inferiore della griglia. Con HP35 i
+
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Lunghezza, volume e velocità del condotto», riga 62.
+
+Contesto locale: Il caso C24/40 Hz rientra nel bersaglio nominale a 60 Hz. Il numero di Mach 0,05 è una soglia ipotizzata nello studio. Il confronto riguarda un modello concentrato e geometrie rettilinee, con gli esiti di ingombro nel rapporto numerico. Soglia tracciata nella figura · [Risultat
+
+
+## SRC-SMALL-VENTED-III-1973
+
+Vented-Box Loudspeaker Systems-Part 3: Synthesis
+
+Sequenza di verifica dei parametri del driver e del sistema assemblato.
+
+Fonte canonica: [https://aes.org/publications/elibrary/elibrary-page/?id=1951](https://aes.org/publications/elibrary/elibrary-page/?id=1951).
+
+Alias dichiarati: [https://aes2.org/publications/elibrary-page/?id=1951](https://aes2.org/publications/elibrary-page/?id=1951).
+
+Responsabile: Richard H. Small, Journal of the Audio Engineering Society 21(7), 549-554, settembre 1973.
+
+Versione: Record AES 1951 e facsimile locale.
+
+Verifica: verificata, data 2026-12-03. Metadati AES e facsimile locale verificati.
+
+Lettura: parziale. Pagina 553, sezione 13 e figura 23.
+
+Usi progettuali dichiarati: Motivazione dei due riscontri previsti nel collaudo del prototipo.
+
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Lunghezza, volume e velocità del condotto», riga 60.
+
+Contesto locale: Small indica di misurare prima i parametri del driver e poi quelli del sistema assemblato. I due riscontri entrano nella scheda del prototipo. Small, parte III, p. 553, § 13 · Scheda di collaudo
+
+
+## SRC-SMALL-VENTED-IV-1973
+
+Vented-Box Loudspeaker Systems-Part 4: Appendices
+
+Coefficienti esatti del Butterworth B4 e parametri dell’allineamento ideale.
+
+Fonte canonica: [https://aes.org/publications/elibrary/elibrary-page/?id=1941](https://aes.org/publications/elibrary/elibrary-page/?id=1941).
+
+Alias dichiarati: [https://aes2.org/publications/elibrary-page/?id=1941](https://aes2.org/publications/elibrary-page/?id=1941).
+
+Responsabile: Richard H. Small, Journal of the Audio Engineering Society 21(8), 635-639, ottobre 1973.
+
+Versione: Record AES 1941 e facsimile locale.
+
+Verifica: verificata, data 2026-12-03. Metadati AES e facsimile locale verificati. Il decimale stampato di a2 diverge dalla forma esatta.
+
+Lettura: parziale. Pagina 636, coefficienti B4 ed equazioni (69)-(72).
+
+Usi progettuali dichiarati: Riferimento indipendente per la prova complessa del modello senza perdite.
+
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Il circuito reflex e la sua verifica», riga 25.
+
+Contesto locale: La parte IV di Small fornisce i coefficienti del B4. Eliminando le frazioni da $H_{tot}$ nel caso senza perdite si ottiene il denominatore seguente. Small, parte IV, p. 636
+
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Il circuito reflex e la sua verifica», riga 29.
+
+Contesto locale: Per $a_2$, nel facsimile il valore decimale stampato è 3,1412. La forma esatta vale 3,41421356. Usare il decimale stampato darebbe -1,15 dB alla frequenza di accordo, contro -3,01 dB della forma esatta. Il test confronta $H_{tot}$ e $z^4/P(z)$ in modulo e fase su 161 frequenze da 4 a 400 Hz. Lo scarto complesso massimo
 
 
 ## SRC-SMPTE-ST2095-1-2023
@@ -6613,6 +6865,29 @@ Usi progettuali dichiarati: PA-021, convenzione di scala e metrologia del report
 Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Gain staging», riga 17.
 
 Contesto locale: - Le convenzioni di picco e RMS sono documentate nelle sezioni da 4.2 a 4.8 dello standard. SMPTE ST 2095-1:2023.
+
+
+## SRC-SOUNDCRAFT-0210-CLI
+
+SoundCraft v0.21.0, README
+
+Contratto del comando di bounce e dell'ispezione del mixer, esercitato sulla demo ufficiale.
+
+Fonte canonica: [https://github.com/storytold/soundcraft/blob/v0.21.0/README.md](https://github.com/storytold/soundcraft/blob/v0.21.0/README.md).
+
+Responsabile: storytold e contributori.
+
+Versione: Tag v0.21.0.
+
+Verifica: verificata, data 2026-12-03. Tag pubblico e binario Windows locale soundcraft-cli 0.21.0.
+
+Lettura: parziale. For agents and scripts, avvio demo, modifica del mixer, bounce e variabile SOUNDCRAFT_NO_PREFS.
+
+Usi progettuali dichiarati: PA-034, esercizio offline con differenza rispetto alla base e ripetibilità a pari impostazioni.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 36.
+
+Contesto locale: Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. SoundCraft 0.21.0, For agents and scripts.
 
 
 ## SRC-ST120-DIMENSION-IMAGE
@@ -6679,6 +6954,27 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 Contesto locale: Correzione del 2026-11-17, MS-234. Le tre quote del tavolo sopra erano pubbliche e la richiesta di farle rimisurare dall'utente è ritirata. Il manuale ufficiale, versione 01.2025, pagina 7, identifica il pannello superiore
 
 
+## SRC-TI-SLOA024B
+
+Analysis of the Sallen-Key Architecture
+
+Derivazione del trasferimento Sallen-Key a guadagno unitario. I nomi dei due condensatori differiscono dalla notazione del progetto.
+
+Fonte canonica: [https://www.ti.com/lit/an/sloa024b/sloa024b.pdf](https://www.ti.com/lit/an/sloa024b/sloa024b.pdf).
+
+Responsabile: James Karki, Texas Instruments.
+
+Versione: SLOA024B, revisione di settembre 2002.
+
+Verifica: verificata, data 2026-12-03. PDF originale TI e notazione del circuito controllati.
+
+Lettura: parziale. Sezione 3, figura 5 ed equazione (9); riferimento del secondo ordine.
+
+Usi progettuali dichiarati: Derivazione della sezione analogica e ricontrollo della relazione sul crossover.
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
 ## SRC-TI-SLOA049D
 
 Active Low-Pass Filter Design, SLOA049D
@@ -6696,6 +6992,10 @@ Verifica: verificata, data 2026-11-20. PDF del produttore letto nei passaggi dic
 Lettura: parziale. Secondo ordine, cascate e appendice A.1.4, pagina stampata19; nessun PCB esecutivo progettato.
 
 Usi progettuali dichiarati: Doc62, dimostrazione3: componenti uguali, Q=1/(3-K), tolleranze RC come modello deterministico.
+
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Dimostrazione 3: l'analogico richiede Q e guadagno corretti», riga 76.
+
+Contesto locale: Per la cella Sallen-Key passa-basso con resistenze e capacità a coppie uguali, si ricavano frequenza e Q dalle equazioni dell'appendice A.1.4. Karki, TI SLOA049D, p. 19.
 
 Uso in [research-vault/crossover-pc-pi-analogico/sources.md](../../research-vault/crossover-pc-pi-analogico/sources.md), sezione «Fonti dello studio», riga 11.
 
@@ -6724,6 +7024,10 @@ Uso in [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-real
 
 Contesto locale: Il carico di prova va fra `+` e `-` di ciascun finale. I finali a ponte richiedono misura differenziale idonea alla tensione di modo comune e ai residui di commutazione. Verificare portata, banda e isolamento dell'ingresso di misura. Il filtro dello strumento deve permettere il confronto nella banda scelta. Tenere i tr
 
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Condensatore e livelli: che cosa ora è calcolato», riga 98.
+
+Contesto locale: Con alimentazione 32 V, il limite teorico di una sinusoide differenziale BTL con picco pari all'alimentazione è $32/\sqrt{2}=22{,}63$ Vrms. La domanda di 44,99 Vrms eccede quel tetto. I 63,56 W della tabella sono il calcolo su 8 ohm resistivi, prima di cadute, limiti di corrente e comportamento del driver. La potenza d
+
 
 ## SRC-TI-TPA3255
 
@@ -6743,7 +7047,7 @@ Lettura: parziale. Condizioni di potenza/carico e topologia; non verifica di ogn
 
 Usi progettuali dichiarati: Doc63, amplificazione, bilancio dei livelli e natura BTL; non analisi del PCB Fosi.
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Finali, livelli e protezioni», riga 81.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Finali, livelli e protezioni», riga 87.
 
 Contesto locale: La base economica proposta è due Fosi V3 stereo con alimentatore 32 V/5 A ciascuno: quattro canali completi, nessuna scheda nuda o alimentazione di rete da costruire. Il manuale del produttore documenta ingresso RCA, carichi e alimentazione; le potenze commerciali mass
 
@@ -6788,7 +7092,7 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 
 Contesto locale: Propongo per il sistema completo la Behringer UMC1820, con otto ingressi e uscite di linea bilanciate 3-10 oltre alle principali. Il prezzo osservato su Thomann Italia è 175 €, disponibile; la [UMC404HD](https://www.thomann.it
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Interfaccia, canali e volume», riga 34.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Interfaccia, canali e volume», riga 36.
 
 Contesto locale: UMC1820 è la candidata di sistema per gli otto ingressi richiesti dall'home recording e per le uscite/digitali; sostituisce nella proposta corrente la precedente candidata a quattro ingressi, senza fingere un acquisto già compiuto. Produttore e manuale documentano connettiv
 
@@ -6829,9 +7133,21 @@ Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sez
 
 Contesto locale: - Le specifiche nominali dell’interfaccia sono nella guida del costruttore, p. 40 a stampa. UMC1820 Quick Start Guide v8.
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Ingressi digitali, clock e significato di bit perfect», riga 24.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Ingressi digitali, clock e significato di bit perfect», riga 26.
 
 Contesto locale: Il manuale UMC1820 ufficiale, sezioni controlli e Digital I/O Routing, impone una distinzione decisiva: con OPT I/O in S/PDIF l'ingresso è ottico e il coassiale è disabilitato; in modalità ADAT il coassiale riceve S/PD
+
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Interfaccia, canali e volume», riga 46.
+
+Contesto locale: Le Line Out 3-10 hanno livello indipendente dalla manopola Main. Guida UMC1820, sezione Controls, Line Out.
+
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Finali, livelli e protezioni», riga 91.
+
+Contesto locale: Il livello massimo pubblicato delle uscite UMC1820 è +16 dBu, pari a circa 4,89 Vrms con riferimento 0,775 Vrms. Il protocollo prevede di partire da guadagno software basso e carico di prova, misurare il guadagno elettrico del finale e fissare la taratura prima di collegare i driver. La relazione $P=V_{rms}^2/R$ vale p
+
+Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md), sezione «Condensatore e livelli: che cosa ora è calcolato», riga 88.
+
+Contesto locale: Le ipotesi partono da +16 dBu di massimo dichiarato per l'interfaccia, preguadagno -12 dB e limite software di sviluppo Main -6 dB. Le richieste teoriche in tabella includono il massimo della LT+HP35 nominale e il margine dello shelving di ascolto, con guadagni di amplificazione ipotizzati di 20/26/32 dB. [Guida UMC182
 
 Uso in [research-vault/sistema-autonomo-20261120/sources.md](../../research-vault/sistema-autonomo-20261120/sources.md), sezione «Fonti dello sviluppo autonomo e dei componenti», riga 7.
 
@@ -6859,6 +7175,10 @@ Verifica: verificata, data 2026-11-20. Versione ufficiale e passi letti; la sche
 Lettura: parziale. Sezione2, forma generale e coefficienti LPF/HPF; non ogni famiglia del cookbook.
 
 Usi progettuali dichiarati: Doc62, coefficienti di tools/verifica-matematica-crossover.py e spiegazione didattica5.
+
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Dimostrazione 2: biquad digitale e frequenza normalizzata», riga 58.
+
+Contesto locale: Con w0=2*pi*fc/fs e alpha=sin(w0)/(2Q), i coefficienti LPF/HPF del cookbook W3C si normalizzano dividendo per a0. Due sezioni identiche per ramo producono il LR4. Bristow-Johnson, Audio EQ Cookbook, §2.
 
 Uso in [research-vault/crossover-pc-pi-analogico/sources.md](../../research-vault/crossover-pc-pi-analogico/sources.md), sezione «Fonti dello studio», riga 10.
 

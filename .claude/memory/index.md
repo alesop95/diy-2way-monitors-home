@@ -1,5 +1,35 @@
 # Snapshot di sincronizzazione
 
+## Relazione, riscontri e lavoro aperto, MS-348
+
+Capitoli 62-64, relazione e protocollo di misura collegano passaggi teorici, ingressi di calcolo e collaudi. La relazione ha 18 pagine e 23 voci citate. La mappa conta 315 fonti e 532 usi. SoundCraft ufficiale 0.21.0 verificato per il bounce offline, con confronto della forma d'onda e ripetizione. Corretto il falso residuo OCR del riepilogo. Rimangono le prove fisiche sospese, il ripristino completo da verificare e l'acquisizione dei PDF pertinenti ancora in elenco.
+
+## Citazioni nel punto d’uso, MS-347
+
+Ogni affermazione sostanziale nelle nuove consegne collega fonte verificata, dati e calcolo oppure misura e ricevuta. Il protocollo richiede di consultare prima lo spoglio privato e verificare il passaggio originale. Applicato alla relazione e al capitolo 64 con riscontro delle pagine Small ed estratti EEASE già elaborati.
+
+## Prova complessa del reflex e letteratura, MS-346
+
+Base 0c15525. Rafforzata la prova B4 con coefficienti esatti di Small e controllo della fase. Il confronto reflex A24 quantifica il ruolo dell’HP35 a pari eccitazione nominale. Passaggi e bibliografia aggiornati nel vault, nel capitolo 64 e nella relazione privata LaTeX.
+
+## Basi EEASE e Small per i diffusori, MS-345
+
+Base 0c15525. Il proprietario esclude i 13 PDF protetti dal lavoro. Le versioni attuali di EEASE II e degli esercizi riusano il testo già convertito. I 52 commenti sono in un registro privato. Quattro parti di Small disponibili offline e due passaggi verificati sulle scansioni. Skill privata e metodo nel vault. Pilota GPU concluso con 56 richieste, 55 risposte JSON da verificare e una interrotta al limite di generazione. Ricevuta nel livello privato e arresto dell’istanza con rimozione della cartella in RAM verificati.
+
+Lotto unico successivo concluso con 3.762 classificazioni e la ripresa del risultato troncato. Esiti e quattro revisioni locali in SQLite privato. Ricevuta di chiusura verificata e PDF anonimizzato aggiornato sul Desktop.
+
+## Lotto OCR storico completo, MS-344
+
+Base 0c15525. Elaborati i 58 PDF residui e tutte le 6.878 pagine. Su 4.292 fonti restano 66 estratti brevi e 13 PDF protetti. Il metodo offline spiega la ripresa per pagina e l’esclusione dei metadati, conservati nello ZIP assieme ai PDF corrispondenti. Report aggiornato e verificato sul Desktop.
+
+## PA-026 e PA-027, estratti storici e letture acustiche, MS-343
+
+Base 0c15525. Stato del censimento storico 4.156 estratti con almeno 50 parole, 123 brevi e 19 mancanti. Il metodo offline e le cinque letture acustiche parziali sono in docs/90-riferimenti/biblioteca-e-vault-fonti.md. La ripresa indica i riferimenti privati per ricostruire il conteggio e aggiornare la copia anonimizzata di appoggio.
+
+## PA-033, lettura offline delle fonti, MS-342
+
+Base 12c0cfa. Primo lotto PA-033 in docs/home-recording/README.md. Il metodo per acquisire, riprendere e leggere i mirror quando J è scollegato è in docs/90-riferimenti/biblioteca-e-vault-fonti.md. Nel BibTeX indicato dall’utente non c’è un delta rispetto alla copia locale. La libreria resta consultabile da E.
+
 ## Gain staging e bibliografia, MS-341
 
 Base 48bcee1. Metodo PA-021 in docs/latex/pdf/gain-staging.pdf e calcolo in tools/gain_staging.py. I livelli reali, il carico di linea, il rumore e la taratura per via richiedono i dati e i riscontri di PA-012. Le schede EEASE già elaborate servono al metodo. Registrati i passaggi consultati di SMPTE, Rane e Behringer. L’indice del vault porta ai contatori generati e agli originali, alle sintesi e alla bibliografia locale della tesi.

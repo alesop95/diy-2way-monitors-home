@@ -11,6 +11,38 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Relazione, fonti e verifica del lavoro aperto, MS-348
+
+Consolidati i capitoli 62 e 63 collegando fonti e ricevute nel punto d'uso. Acquisito il paper Müller e Massarani, letto alle pp. 444 e 452. La tesi a 18 pagine risolve 23 voci e il protocollo di misura collega sweep, finestra e confronto fra posizioni al riferimento originale.
+
+Il primo esercizio offline SoundCraft usa il rilascio ufficiale 0.21.0. Il PCM cambia rispetto alla base nella finestra con le tracce attive. I due bounce a pari impostazioni coincidono anche per SHA-256. Corretto il controllo delle pendenze che segnalava ancora OCR sulla base del solo confronto con gli inventari storici. Restano le prove sugli esemplari, il recupero completo su una seconda installazione e i perimetri privati da conservare a parte.
+
+## Citazioni nel punto d’uso, MS-347
+
+Su richiesta del proprietario, ogni affermazione sostanziale nei documenti tecnici ha un riferimento vicino al passaggio. Per la letteratura si parte dallo spoglio GPU, poi si controlla l’originale e si cita il localizzatore. Per i risultati propri si citano dati e calcolo, oppure misura e ricevuta. La regola è nel protocollo bibliografico e nella guida LaTeX. Prima applicazione alla relazione complessiva e al capitolo 64.
+
+## Verifica su Small e relazione acustica, MS-346
+
+Verificati facsimili di Small a pp. 439, 553 e 636 e integrati nella relazione con il circuito EEASE. La prova B4 confronta 161 risposte complesse e respinge il decimale difforme stampato per il coefficiente quadratico e una fase coniugata. Lo scenario reflex A24 a 40 Hz, porta 30 mm e 90 dB nominali passa da 8,37 mm di corsa di picco senza protezione a 2,47 mm con HP35. La prova riguarda il modello. La validazione si esegue con i parametri del driver e i riscontri sul prototipo.
+
+## Spoglio delle fonti e collegamento con harmony-book
+
+Il registro privato per SHA-256 si ricava dagli inventari di entrambi i progetti con `tools/confronta_fonti_j.py`. I documenti di home recording legano cinque letture effettive alle rispettive impronte. Le corrispondenze con l’originale e con l’esemplare letto hanno evidenza distinta. Il riparto e il benchmark sono nella ripresa privata. Per l’invio di testi alla GPU occorre la verifica attuale dell’istanza isolata descritta nel metodo di harmony-book.
+
+MS-343 aggiunge cinque letture acustiche parziali registrate nel metodo offline. I due ultimi lotti hanno recuperato altri 45 estratti. Il residuo OCR da elaborare è di 58 PDF e 6.878 pagine. Le ricevute restano nel progetto con i derivati e il registro comune.
+
+MS-344 completa quel residuo. L’indice locale copre 4.279 estratti e il registro storico conta 4.292 fonti. L’inventario mantiene l’esclusione degli otto metadati rimossi. I PDF corrispondenti restano nell’archivio originale.
+
+MS-345 esclude dal lavoro i 13 PDF protetti su richiesta del proprietario. La priorità passa agli appunti EEASE della magistrale e a Small. Il metodo offline collega la skill privata e il riscontro matematico. Il primo lotto GPU ha prodotto 55 risposte JSON da verificare sulle fonti e una risposta interrotta al limite di generazione.
+
+Il proprietario ha autorizzato nel terminale SSH il blocco della sospensione limitato al worker. La sonda ha verificato swap e core dump a zero e confinamento delle scritture in RAM. Elaborate le 56 richieste in 296,5 s osservati, con picchi di 72 °C sulla GPU e 74 °C sulla CPU e zero pause. Arresto verificato con chiusura del listener e del tunnel, rimozione della cartella in RAM e rilascio del blocco. Le ricevute restano nel livello privato del progetto.
+
+Il lotto lungo ha completato 3.762 prime classificazioni e la ripresa del pilota in una sola sessione, senza code pendenti. Finestra 6.208,6 s, 1.208 campioni, picchi GPU 71 °C e CPU 77 °C, nessuna pausa termica. Arresto e rimozione della RAM temporanea verificati. Quattro schede sono state rilette dai mirror e confluiscono nella tabella privata `revisioni_locali`. Aggiornato il PDF anonimizzato sul Desktop. L’adozione delle evidenze nella tesi prosegue dalle fonti originali.
+
+## Primo lotto PA-033 utilizzabile offline, MS-342
+
+Base 12c0cfa. Cinque documenti e un campione di preset schedati con usi in docs/home-recording/README.md. Estratti e impronte nel manifesto locale sotto la cache PA-033. Il controllo offline legge soltanto file del progetto. Ogni esito di acquisizione viene salvato in modo atomico, con deduplicazione del testo per impronta. Il campione XPS ha firma XML di preset e la sua estensione da sola non identifica un documento. La copia locale della libreria JabRef coincide con J. Le parti I e II di Small restano priorità di acquisizione.
+
 ## Gain staging e stato delle fonti, MS-341
 
 Base 48bcee1. Il report PA-021 usa pdfLaTeX e Latin Modern. Livelli, carico, margine, rumore e picco del bus provengono da tools/gain_staging.py. Le specifiche nominali UMC1820 e gli esempi hanno colonne distinte. La taratura degli ingressi, il rumore effettivo e la prova del routing si completano con i dati di PA-012.

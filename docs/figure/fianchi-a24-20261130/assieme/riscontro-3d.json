@@ -22,8 +22,8 @@
       "vista_salvata": true,
       "step_reimportato": true,
       "sha256": {
-        "A24-L-fianco.FCStd": "941d123abc8ac23f5a28fd890e16f13ca112b810298bc56828a98c48c947bdf8",
-        "A24-L-fianco.step": "3306c1e02ea78ed8c48e8b12cb52fa15508461e3d0e9ecf12bb6abc3084eb360"
+        "A24-L-fianco.FCStd": "d14878fb62f77e8703978ff9edf2cc22105e36954b7deffddc7da418ff4aeccd",
+        "A24-L-fianco.step": "b0090826842bb77cfa51480dce84859f88eadfdb0c14a78e77c07f9ddf84c358"
       }
     },
     {
@@ -39,8 +39,8 @@
       "vista_salvata": true,
       "step_reimportato": true,
       "sha256": {
-        "A24-R-fianco.FCStd": "4f65f961b091bfda881b34aeeee0367da0517980d6bcdc297bfc2bfebcd9d393",
-        "A24-R-fianco.step": "0f75974bfdcf137d0011b7032912a5f0143629f55f3c14ce85f86e9bf596634c"
+        "A24-R-fianco.FCStd": "7a388754ba59e4a1201b7093973835c21d226f3396c0301051f48e32dcd1d7c5",
+        "A24-R-fianco.step": "077c4b712afc0a89116e84a9fa6713d1116f208567a470af46348d466aaec0e1"
       }
     }
   ],
@@ -49,7 +49,7 @@
     "tools/fianchi_a24_vista.FCMacro": "1fa85173b9595b49c1ff18d62ff30e81c428e3491471070191bdbe8f64b1c0fe",
     "tools/progetto_cabinet.py": "124c2877237390c5b096ab354ab71abd16a14f4add76fc4eda8f214f5d0daf94",
     "tools/studia_ingombri.py": "c043056fb8086cef36ca21fbd438dff80bf3986c7243832fc47804c43f11f173",
-    "config/documenti/personale-tecnico.json": "fa0eb6fa69354a65f78862211857c1fd98914bf87a8f4a54a3d73bce7e6070c2",
+    "config/documenti/personale-tecnico.json": "e73fb76892e6f9ddc6aed4be35bfb512f76157c846f46d9311cc59c4aeecc23a",
     "config/cabinet/fianchi-a24.json": "7b0a1d578ebb74ec62f4b22e5e4b73c649f24dc19b1817592f71cdbdc6c6b8c9",
     "config/cabinet/retro-a24.json": "fc42d39f71861e17501afbb9863330846b53d82fdd0d0bd09c9f9f2f21904380",
     "config/cabinet/progetto-candidato.json": "6fa4e92e3614855465b405482259550ad25814bab5f422cebdb204b47e190b64",

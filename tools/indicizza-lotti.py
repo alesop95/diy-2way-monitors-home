@@ -9,7 +9,7 @@ Legge research-vault/fonti-locali/lotti-manifest*.json, che elencano file per fi
 cosa appartiene a quale lotto, apre ogni file soltanto in lettura, ne calcola l'impronta
 SHA-256 e registra in research-vault/fonti-locali/lotto-NN-origine.json la voce con
 origine, posizione, impronta, dimensione, nome ed esito: indicizzato, doppione (con il
-file che lo rappresenta) o mancante. I doppioni si riconoscono per impronta anche fra
+file che lo rappresenta), escluso-metadati, escluso-protetto o mancante. I doppioni si riconoscono per impronta anche fra
 lotti diversi e fra gli archivi estratti. Non scrive, non sposta e non cancella nulla
 fuori dal repository (vincolo di CLAUDE.md, MS-177).
 
@@ -31,7 +31,7 @@ from pathlib import Path, PureWindowsPath
 
 RADICE = Path(__file__).resolve().parent.parent
 LOCALI = RADICE / "research-vault" / "fonti-locali"
-ESITI_VALIDI = ("indicizzato", "doppione")
+ESITI_VALIDI = ("indicizzato", "doppione", "escluso-metadati", "escluso-protetto")
 
 
 def sha256(p):
@@ -65,7 +65,9 @@ def indicizza(lotto, voci, noto):
         origine = voce["origine"]
         precedente = gia.get(origine)
         if precedente and precedente.get("esito") in ESITI_VALIDI:
-            conta["gia indicizzato"] += 1
+            esito_precedente = precedente["esito"]
+            esito_contato = esito_precedente if esito_precedente.startswith("escluso-") else "gia indicizzato"
+            conta[esito_contato] = conta.get(esito_contato, 0) + 1
             continue
         p = Path(origine)
         if not p.is_file():

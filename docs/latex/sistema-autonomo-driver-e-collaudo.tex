@@ -100,17 +100,15 @@
 \begin{document}
 \maketitle
 
-Revisione 2026-11-26, ADR-051/052/057/058. L'ascolto a PC spento da CD o riproduttori
-esterni è obbligatorio. Questa proposta sviluppa entrambi i percorsi e sceglie una base
-concreta per interfaccia, driver e finali. Le parti già verificate sono indicate con il
-relativo risultato; le prove di hardware assente sono un protocollo da eseguire, non un
-collaudo dichiarato riuscito. La versione di lettura con formule è
-\href{sistema-autonomo-driver-e-collaudo.pdf}{il PDF LaTeX}; il
+Revisione bibliografica del 3 dicembre 2026. La catena segue ADR-051/052/057/058. L'ascolto
+a PC spento da CD o riproduttori esterni è obbligatorio. I due percorsi condividono
+l'interfaccia, i finali e i driver. Le sezioni su profili, protocollo e basso collegano ogni
+prova eseguita alla sua evidenza e riportano i criteri del collaudo fisico. Il
 \href{crossover-pc-pi-analogico.pdf}{dossier sul crossover} fornisce le dimostrazioni
 generali. Il
 \href{../../70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md}{consolidamento
-della catena, distinta e budget corrente} registra la conferma dei V3 e i collegamenti
-nominali; le cifre del 20 novembre conservate sotto sono storiche.
+della catena, distinta e budget} registra la conferma dei V3 e i collegamenti nominali. Le
+cifre del 20 novembre conservate sotto sono storiche.
 
 \section{Architettura scelta per proseguire}\label{architettura-scelta-per-proseguire}
 
@@ -150,6 +148,10 @@ Riproduzione locale/rete autonoma & Lettore sul Pi → dispositivo ALSA loopback
 → USB UMC1820 → finali & Sorgente e DSP sul Pi; loopback/routing da qualificare \\
 \end{longtable}
 }
+
+La tabella definisce i percorsi candidati, con i canali fisici ancora da qualificare.
+\href{../../70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md}{Distinta e
+matrice delle dipendenze}.
 
 La condivisione riguarda due modalità alternative. Se in futuro si volesse registrare sul PC
 mentre un altro contenuto suona autonomamente, servirebbero un'interfaccia aggiuntiva o il
@@ -251,13 +253,18 @@ aggirare il crossover \\
 \end{longtable}
 }
 
-Le Line Out 3-10 non seguono la manopola Main, come dichiara il manuale. Il volume di
-ascolto agisce insieme sulle quattro vie attraverso il fader Main implicito di CamillaDSP;
-due potenziometri dei finali servono alla taratura, non al volume quotidiano. Il comando
-comune è il pannello locale sviluppato per PC/Pi, con mute e livello iniziale riletti. Un
-encoder fisico rimane opzionale. API e pannello restano su localhost; l'accesso remoto
-previsto usa tunnel SSH, senza esposizione automatica del WebSocket sulla rete. I valori dei
-livelli sono collaudati su file; la catena fisica del volume resta da qualificare.
+Le Line Out 3-10 hanno livello indipendente dalla manopola Main.
+\href{https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726c18a4d0/QSG_BE_0805-AAN_UMC1820_WW.pdf}{Guida
+UMC1820, sezione Controls, Line Out}.
+
+Il fader Main di CamillaDSP regola le quattro vie insieme. I potenziometri dei finali
+servono alla taratura. Il pannello locale PC/Pi legge volume iniziale e mute, con API e
+WebSocket limitati a localhost e accesso remoto previsto tramite tunnel SSH. Un encoder
+fisico è facoltativo. La prova su file verifica l'effetto sulle quattro vie. La catena del
+volume resta da qualificare al banco.
+\href{../../60-dsp/61-camilladsp-manuale-tecnico.md}{Manuale CamillaDSP del progetto} ·
+\href{../../../research-vault/sistema-autonomo-20261120/risultati-controllo.json}{Risultati
+del controllo a quattro vie}.
 
 La prima versione autonoma usa Raspberry Pi OS Lite 64 bit e CamillaDSP 4.1.3 ALSA, con
 unità di sistema dedicata e utente audio. L'avvio non dipende dal desktop. Si riusa la
@@ -271,14 +278,19 @@ Raspberry Pi}, conservando un'immagine ripristinabile della configurazione funzi
 \section{Driver e cabinet: una base concreta e
 un'alternativa}\label{driver-e-cabinet-una-base-concreta-e-unalternativa}
 
-Propongo di sviluppare prima SB16PFCR25-8 e SB26STCN-C000-4 nel cabinet A24, MDF 18 mm e
-cassa chiusa, con C24 come confronto di maggiore volume. Il diametro esterno del woofer è
-176 mm e quello del tweeter 72 mm. A24 è 220 × 190 × 430 mm; lascia circa 22 mm per lato al
-telaio del woofer e ammette l'orientamento esplorato a 30°. La cassa chiusa evita in questa
-prima iterazione un condotto lungo in un mobile poco profondo. Il
-\href{reflex-direttivita-cabinet.pdf}{confronto reflex del 25 novembre} è ora sviluppato con
-perdite ipotetiche, velocità e ingombri del condotto; non cambia automaticamente la base
-chiusa o il target.
+La base SB16PFCR25-8 e SB26STCN-C000-4 usa il cabinet chiuso A24 in MDF da 18 mm, con il C24
+di maggior volume come confronto. Il diametro esterno del woofer è 176 mm, quello del
+tweeter 72 mm. A24 misura 220 × 190 × 430 mm, lascia circa 22 mm per lato al telaio del
+woofer e ammette l'orientamento studiato a 30°.
+\href{https://sbacoustics.com/wp-content/uploads/2024/01/6in-SB16PFCR25-8.pdf}{Scheda
+SB16PFCR25-8, disegno quotato} ·
+\href{https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf}{Scheda
+SB26STCN-C000-4, disegno quotato} ·
+\href{../../70-realizzazione/70b-fascicolo-a24.md}{Verifiche geometriche A24}.
+
+La cassa chiusa evita in questa iterazione il vincolo di un condotto lungo in un mobile poco
+profondo. Il confronto include perdite ipotetiche, velocità e ingombri del condotto.
+\href{reflex-direttivita-cabinet.pdf}{Confronto acustico e geometrico con il reflex}.
 
 L'alternativa SB15NRX2C30-8 nel B27 permette un frontale più stretto: diametro esterno 150
 mm, 190 mm di larghezza del cabinet e spazio maggiore per lo schermo. Costa di più e ha
@@ -364,12 +376,16 @@ riposo e possibilità di reso; ronzio o fruscio non vengono dedotti dai dati del
 Due A800 restano un'alternativa finita con ingressi bilanciati, più ingombrante e cara, da
 confrontare se la conversione verso RCA rende la prima soluzione poco conveniente.
 
-Il livello massimo pubblicato delle uscite UMC1820 è +16 dBu, pari a circa 4,89 Vrms: può
-superare il livello necessario a molti finali. Si parte da guadagno software basso e carico
-di prova, si misura il guadagno elettrico del finale e si fissa la taratura prima dei
-driver. La relazione \(P=V_{rms}^2/R\) vale per il carico resistivo di prova; l'impedenza
-del diffusore è complessa e dipendente dalla frequenza. La potenza IEC dichiarata sul
-tweeter non è un'autorizzazione a inviargli un segnale a banda intera.
+Il livello massimo pubblicato delle uscite UMC1820 è +16 dBu, pari a circa 4,89 Vrms con
+riferimento 0,775 Vrms. Il protocollo prevede di partire da guadagno software basso e carico
+di prova, misurare il guadagno elettrico del finale e fissare la taratura prima di collegare
+i driver. La relazione \(P=V_{rms}^2/R\) vale per il carico resistivo di prova. Il limite
+del tweeter va valutato nella banda e nelle condizioni dichiarate dal costruttore.
+\href{https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726c18a4d0/QSG_BE_0805-AAN_UMC1820_WW.pdf\#page=40}{Guida
+UMC1820, p.~40, Line Outputs} ·
+\href{https://sbacoustics.com/wp-content/uploads/2020/02/SB26STCN-C000-4.pdf}{Scheda
+SB26STCN-C000-4} · \href{../../70-realizzazione/68-cablaggio-quattro-vie.md}{Protocollo
+C-01}.
 
 Studiamo un condensatore non polarizzato in serie al tweeter, per esempio 47 µF, come
 protezione parziale da continua e basse frequenze. Nel modello resistivo con Re=3,2 ohm il
@@ -391,12 +407,13 @@ trim deriva solo dalla differenza nominale di sensibilità, non dalla taratura d
 montato. Il profilo mix non è ancora un monitor calibrato, e questi valori non sono un
 crossover acustico esecutivo.
 
-La selezione degli ingressi Pi è stata provata con disturbi negli altri canali simulati.
-CamillaDSP 4.1.3 ha elaborato realmente le dodici configurazioni su Windows: a pari
-frequenza/profilo, i quattro segnali risultano identici fra i tre trasporti logici nel
-tratto confrontato. Il controllo negativo seleziona la sorgente sbagliata e produce un
-segnale differente, rilevato dalla misura. Non dimostra driver Linux, ALSA, Raspberry o
-clock hardware.
+CamillaDSP 4.1.3 ha elaborato le dodici configurazioni su Windows, con disturbi negli altri
+canali simulati. A pari frequenza e profilo, i quattro segnali risultano identici fra i tre
+trasporti logici nel tratto confrontato. Nel controllo negativo lo script seleziona la
+sorgente sbagliata e la misura rileva un segnale differente. La prova riguarda tre trasporti
+simulati attraverso file.
+\href{../../../research-vault/sistema-autonomo-20261120/risultati-profili.json}{Risultati
+dei dodici profili e caso negativo}.
 
 Per il confronto della curva comune si misura la fondamentale sinusoidale, anziché il solo
 RMS globale: nel ramo fortemente attenuato le armoniche della quantizzazione dell'ingresso a
@@ -470,6 +487,11 @@ immagini QA eliminate. \\
 Stato del PC & Servizio principale riletto prima/dopo: Inactive, mute true, -60 dB. \\
 \end{longtable}
 }
+
+Il pannello è stato installato e osservato in Ubuntu il 23 novembre, con avvio al login
+ancora disabilitato.
+\href{../../../research-vault/sistema-autonomo-20261120/risultati-installazione-controllo.json}{Ricevuta
+dell'installazione e lettura dello stato}.
 
 Il
 \href{../../../research-vault/sistema-autonomo-20261120/risultati-controllo.json}{rapporto

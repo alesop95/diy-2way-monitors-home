@@ -14,7 +14,9 @@ La bibliografia ha 119 voci, estratte con `pdftotext` in `basi/tesi-2020-bibliog
 
 ## La libreria JabRef
 
-`ELE_Technical_Library.bib`, trovata in `J:\_____da sistemare ancora`, ha 5676 voci inserite fra il 2013 e il 2016, con due proprietari dichiarati, per 1927 e 116 voci. È un elenco: i PDF che le voci richiamano non esistono su questa macchina, e l'utente ha confermato di non averli. I gruppi più numerosi sono Loudspeakers con 1066 voci, Signal processing con 916, Physics con 500, Acoustics con 267 e Mathematics con 215, mentre circa 2486 voci non hanno alcun gruppo. Il registro ne tiene 4986, cioè tutte tranne quelle con gruppi soltanto estranei al progetto. Diciassette delle 29 proposte dell'agente vi erano già.
+`ELE_Technical_Library.bib`, trovata in `J:\_____da sistemare ancora`, ha 5676 voci inserite fra il 2013 e il 2016, con due proprietari dichiarati, per 1927 e 116 voci. È un elenco senza allegati. I gruppi più numerosi sono Loudspeakers con 1066 voci, Signal processing con 916, Physics con 500, Acoustics con 267 e Mathematics con 215, mentre circa 2486 voci non hanno alcun gruppo. Il registro ne tiene 4986, cioè tutte tranne quelle con gruppi soltanto estranei al progetto. Diciassette delle 29 proposte dell'agente vi erano già.
+
+Verifica del 2 dicembre 2026. La copia locale `basi/ELE_Technical_Library.bib` coincide per SHA-256 con quella su J. L’inventario ha già il PDF di Allen e Berkley sulle sorgenti immagine. Le quattro parti di Small sul bass-reflex risultano assenti nel registro. Valgono come priorità le parti I per funzione di trasferimento e perdite e II per escursione e limiti del condotto, viste le derivazioni già usate per l’A24. Verificati titolo, pagine e abstract presso AES. [Parte I](https://aes.org/publications/elibrary/elibrary-page/?id=1967) · [Parte II](https://aes.org/publications/elibrary/elibrary-page/?id=1959).
 
 ## Il materiale di studio su J:
 

@@ -30,19 +30,58 @@
       ],
       "titolo": "Vented-Box Loudspeaker Systems--Part 1: Small-Signal Analysis",
       "ente": "Richard H. Small, Journal of the Audio Engineering Society 21(5), 363-372, June 1973",
-      "tipo": "articolo_metadati_e_abstract",
-      "versione": "Record AES 1967 consultato 2026-11-25",
-      "spiegazione": "Inquadramento del reflex come sistema del quarto ordine e rilevanza delle perdite; non usato come fulltext letto.",
+      "tipo": "articolo_scientifico",
+      "versione": "Record AES 1967 e facsimile locale del numero 21(5)",
+      "spiegazione": "Circuito del reflex del quarto ordine e contributi distinti delle perdite acustiche.",
       "verifica": {
         "stato": "verificata",
-        "data": "2026-11-25",
-        "nota": "Autore, titolo, anno, volume e pagine verificati sul record dell'editore AES."
+        "data": "2026-12-03",
+        "nota": "Metadati AES e facsimile locale registrato nel manifesto dei paper."
       },
       "lettura": {
         "stato": "parziale",
-        "copertura": "Soli metadati e abstract. PDF integrale non consultato; circuito e casi B4 sono derivati esplicitamente nel progetto."
+        "copertura": "Abstract, p. 365, figura 1 ed equazione (3)."
       },
-      "usi_progettuali": "Contesto bibliografico del confronto reflex in docs/64, senza attribuire una lettura integrale."
+      "usi_progettuali": "Confronto fra il circuito equivalente e il modello reflex nominale a sola perdita resistiva del condotto."
+    },
+    {
+      "id": "SRC-SMALL-VENTED-II-1973",
+      "url": "https://aes.org/publications/elibrary/elibrary-page/?id=1959",
+      "aliases": ["https://aes2.org/publications/elibrary-page/?id=1959"],
+      "titolo": "Vented-Box Loudspeaker Systems-Part 2: Large-Signal Analysis",
+      "ente": "Richard H. Small, Journal of the Audio Engineering Society 21(6), 438-444, agosto 1973",
+      "tipo": "articolo_scientifico",
+      "versione": "Record AES 1959 e facsimile locale",
+      "spiegazione": "Volume spostato e influenza della componente di eccitazione sotto la banda utile.",
+      "verifica": {"stato": "verificata", "data": "2026-12-03", "nota": "Metadati AES e facsimile locale verificati."},
+      "lettura": {"stato": "parziale", "copertura": "Pagine 438-439, equazioni (37)-(41) e figure 17-18."},
+      "usi_progettuali": "Controllo della corsa di picco con e senza HP35 nel confronto A24 reflex."
+    },
+    {
+      "id": "SRC-SMALL-VENTED-III-1973",
+      "url": "https://aes.org/publications/elibrary/elibrary-page/?id=1951",
+      "aliases": ["https://aes2.org/publications/elibrary-page/?id=1951"],
+      "titolo": "Vented-Box Loudspeaker Systems-Part 3: Synthesis",
+      "ente": "Richard H. Small, Journal of the Audio Engineering Society 21(7), 549-554, settembre 1973",
+      "tipo": "articolo_scientifico",
+      "versione": "Record AES 1951 e facsimile locale",
+      "spiegazione": "Sequenza di verifica dei parametri del driver e del sistema assemblato.",
+      "verifica": {"stato": "verificata", "data": "2026-12-03", "nota": "Metadati AES e facsimile locale verificati."},
+      "lettura": {"stato": "parziale", "copertura": "Pagina 553, sezione 13 e figura 23."},
+      "usi_progettuali": "Motivazione dei due riscontri previsti nel collaudo del prototipo."
+    },
+    {
+      "id": "SRC-SMALL-VENTED-IV-1973",
+      "url": "https://aes.org/publications/elibrary/elibrary-page/?id=1941",
+      "aliases": ["https://aes2.org/publications/elibrary-page/?id=1941"],
+      "titolo": "Vented-Box Loudspeaker Systems-Part 4: Appendices",
+      "ente": "Richard H. Small, Journal of the Audio Engineering Society 21(8), 635-639, ottobre 1973",
+      "tipo": "articolo_scientifico",
+      "versione": "Record AES 1941 e facsimile locale",
+      "spiegazione": "Coefficienti esatti del Butterworth B4 e parametri dell’allineamento ideale.",
+      "verifica": {"stato": "verificata", "data": "2026-12-03", "nota": "Metadati AES e facsimile locale verificati. Il decimale stampato di a2 diverge dalla forma esatta."},
+      "lettura": {"stato": "parziale", "copertura": "Pagina 636, coefficienti B4 ed equazioni (69)-(72)."},
+      "usi_progettuali": "Riferimento indipendente per la prova complessa del modello senza perdite."
     },
     {
       "id": "SRC-EKO-XL-XB-USER-PDF",
@@ -207,6 +246,59 @@
         "stato": "parziale",
         "copertura": "Sezione2, forma generale e coefficienti LPF/HPF; non ogni famiglia del cookbook."
       }
+    },
+    {
+      "id": "SRC-ALLEN-BERKLEY-1979",
+      "url": "https://jontallen.ece.illinois.edu/uploads/537.F18/Papers/Public/Allen-PDFs/AllenBerkley79.pdf",
+      "aliases": ["https://doi.org/10.1121/1.382599", "https://jontalle.web.engr.illinois.edu/Public/Allen-pdf/AllenBerkley79.pdf"],
+      "titolo": "Image Method for Efficiently Simulating Small-Room Acoustics",
+      "ente": "Jont B. Allen e David A. Berkley, Journal of the Acoustical Society of America 65(4), 943-950, 1979",
+      "tipo": "articolo_scientifico",
+      "versione": "Copia del lavoro originale presso la pagina accademica dell'autore",
+      "citekey_esistente": "allen1979image",
+      "spiegazione": "Soluzione modale e metodo delle sorgenti immagine per una stanza rettangolare.",
+      "verifica": {"stato": "verificata", "data": "2026-12-03", "nota": "Titolo, autori, pagine e passi consultati sul facsimile."},
+      "lettura": {"stato": "parziale", "copertura": "Sezione I.A, equazioni (1)-(4); appendice A, equazioni (A2)-(A4)."},
+      "usi_progettuali": "Frequenze modali ideali e confronto dei cammini diretto e riflesso nel capitolo sulla stanza."
+    },
+    {
+      "id": "SRC-TI-SLOA024B",
+      "url": "https://www.ti.com/lit/an/sloa024b/sloa024b.pdf",
+      "aliases": [],
+      "titolo": "Analysis of the Sallen-Key Architecture",
+      "ente": "James Karki, Texas Instruments",
+      "tipo": "nota_applicativa_produttore",
+      "versione": "SLOA024B, revisione di settembre 2002",
+      "spiegazione": "Derivazione del trasferimento Sallen-Key a guadagno unitario. I nomi dei due condensatori differiscono dalla notazione del progetto.",
+      "verifica": {"stato": "verificata", "data": "2026-12-03", "nota": "PDF originale TI e notazione del circuito controllati."},
+      "lettura": {"stato": "parziale", "copertura": "Sezione 3, figura 5 ed equazione (9); riferimento del secondo ordine."},
+      "usi_progettuali": "Derivazione della sezione analogica e ricontrollo della relazione sul crossover."
+    },
+    {
+      "id": "SRC-NIST-DLMF-BESSEL-DEFINITION",
+      "url": "https://dlmf.nist.gov/10.2.E2",
+      "aliases": [],
+      "titolo": "NIST Digital Library of Mathematical Functions: Bessel Function of the First Kind",
+      "ente": "National Institute of Standards and Technology",
+      "tipo": "riferimento_matematico",
+      "versione": "Equazione 10.2.2",
+      "spiegazione": "Serie usata per un riferimento indipendente dal calcolo per quadratura.",
+      "verifica": {"stato": "verificata", "data": "2026-12-03", "nota": "Equazione e convenzione consultate sul riferimento NIST."},
+      "lettura": {"stato": "parziale", "copertura": "Equazione 10.2.2 in ordine uno."},
+      "usi_progettuali": "Riferimento per la risposta del pistone a ka sin(theta) = 1."
+    },
+    {
+      "id": "SRC-NIST-DLMF-BESSEL-ZEROS",
+      "url": "https://dlmf.nist.gov/10.21",
+      "aliases": [],
+      "titolo": "NIST Digital Library of Mathematical Functions: Zeros of Bessel Functions",
+      "ente": "National Institute of Standards and Technology",
+      "tipo": "riferimento_matematico",
+      "versione": "Sezione 10.21",
+      "spiegazione": "Notazione e ordinamento degli zeri positivi delle funzioni di Bessel.",
+      "verifica": {"stato": "verificata", "data": "2026-12-03", "nota": "Consultata la definizione degli zeri positivi della prima specie."},
+      "lettura": {"stato": "parziale", "copertura": "Sezione 10.21(i), definizione e proprietà degli zeri."},
+      "usi_progettuali": "Definizione del primo nullo del pistone ideale nel capitolo 64."
     },
     {
       "id": "SRC-TI-SLOA049D",
@@ -2887,6 +2979,51 @@
         "copertura": "non letta. Oggetto: Pagina del software dell’analizzatore Pico."
       },
       "usi_progettuali": "Home recording. Riferimento riportato in docs/PENDING-ACTIONS.md, PA-043."
+    },
+    {
+      "id": "SRC-MUELLER-MASSARANI-SWEEPS",
+      "url": "https://aes.org/publications/elibrary/elibrary-page/?id=10189",
+      "aliases": [
+        "https://aes.org/publications/elibrary-page/?id=10189",
+        "https://publications.rwth-aachen.de/record/192865",
+        "https://www.kanedayyy.jp/asp/thesis/zTransfer-Function_Measurement_with_Sweeps_AES_2001443.PDF"
+      ],
+      "titolo": "Transfer-Function Measurement with Sweeps",
+      "ente": "Swen Müller e Paulo Massarani, Journal of the Audio Engineering Society",
+      "tipo": "articolo_scientifico",
+      "versione": "JAES 49(6), giugno 2001, pp. 443-471",
+      "citekey_esistente": "mueller2001sweeps",
+      "spiegazione": "Metodo di misura per risposte all'impulso e condizioni della separazione della distorsione armonica.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Verificati scheda AES, catalogo RWTH e facsimile di 29 pagine, da p. 443 a p. 471. Copia locale con impronta in papers/manifest.json."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "pp. 444 e 452, risposta all'impulso nella stanza e separazione della distorsione armonica dopo deconvoluzione. Pagine PDF 2 e 10."
+      },
+      "usi_progettuali": "Protocollo di misura della stanza e capitolo 1 della relazione. Conservazione dell'impulso originale e condizioni per la separazione temporale."
+    },
+    {
+      "id": "SRC-SOUNDCRAFT-0210-CLI",
+      "url": "https://github.com/storytold/soundcraft/blob/v0.21.0/README.md",
+      "aliases": [],
+      "titolo": "SoundCraft v0.21.0, README",
+      "ente": "storytold e contributori",
+      "tipo": "documentazione_software",
+      "versione": "Tag v0.21.0",
+      "spiegazione": "Contratto del comando di bounce e dell'ispezione del mixer, esercitato sulla demo ufficiale.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Tag pubblico e binario Windows locale soundcraft-cli 0.21.0."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "For agents and scripts, avvio demo, modifica del mixer, bounce e variabile SOUNDCRAFT_NO_PREFS."
+      },
+      "usi_progettuali": "PA-034, esercizio offline con differenza rispetto alla base e ripetibilità a pari impostazioni."
     }
   ]
 }
