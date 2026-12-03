@@ -1,5 +1,9 @@
 # Snapshot di sincronizzazione
 
+## Campagna direzionale su file, MS-352
+
+Un manifesto per cabinet e profilo collega i raccordi individuali. Il rapporto registra direzioni mancanti, raccordi respinti e deviazioni dal bersaglio. Verificato il passaggio delle cinque curve dalla CLI di raccordo alla caratterizzazione e la conservazione di uno scostamento fuori asse.
+
 ## Raccordo acustico su file, MS-351
 
 Il passaggio dal campo vicino e dalla finestra alla curva unica è ora eseguibile. Guadagno, ritardo e tolleranze sono espliciti. Un ingresso insufficiente o un disaccordo nella zona comune blocca l'export. Le prove coprono il raccordo complesso e la reimportazione FRD, anche con due frequenze distinte quasi coincidenti.

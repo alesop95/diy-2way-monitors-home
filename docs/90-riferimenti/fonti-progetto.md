@@ -7213,7 +7213,7 @@ Uso in [docs/50-progettazione/50-progettazione-monitor.md](../../docs/50-progett
 
 Contesto locale: Gli appunti fissano un bersaglio prima di scegliere i driver. Il criterio storico di planarità riguarda la misura diretta del diffusore montato. La risposta alla seduta si confronta con una curva in ambiente, con geometria e profilo dichiarati. Toole mostra come riflessioni e modi cambino le curve a parità di diffusore
 
-Uso in [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-realizzazione/70-realizzazione-e-verifica.md), sezione «F. Verifica finale e restituzione», riga 62.
+Uso in [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-realizzazione/70-realizzazione-e-verifica.md), sezione «F. Verifica finale e restituzione», riga 64.
 
 Contesto locale: Per la verifica alla scrivania, conservare le misure di sinistra e destra, la posizione nominale della testa e almeno due posizioni vicine dichiarate. Registrare la ripetibilità dei picchi e delle valli nel basso e lo scostamento dal bersaglio in ambiente scelto prima del confronto. Usare il target storico come riferim
 
@@ -7285,7 +7285,7 @@ Uso in [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-real
 
 Contesto locale: Per ogni cabinet con profilo approvato, acquisire la misura diretta in asse e a ±10° nel piano orizzontale e verticale. Fissare prima il riferimento comune e confrontare ciascuna curva con il target storico di ±2 dB da 60 Hz a 20 kHz. Annotare finestra, ripetibilità e banda valida. Se lo scostamento supera il bersaglio
 
-Uso in [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-realizzazione/70-realizzazione-e-verifica.md), sezione «F. Verifica finale e restituzione», riga 62.
+Uso in [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-realizzazione/70-realizzazione-e-verifica.md), sezione «F. Verifica finale e restituzione», riga 64.
 
 Contesto locale: Per la verifica alla scrivania, conservare le misure di sinistra e destra, la posizione nominale della testa e almeno due posizioni vicine dichiarate. Registrare la ripetibilità dei picchi e delle valli nel basso e lo scostamento dal bersaglio in ambiente scelto prima del confronto. Usare il target storico come riferim
 

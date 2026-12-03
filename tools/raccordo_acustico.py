@@ -12,6 +12,7 @@ import caratterizzazione as misure
 
 
 SCHEMA = "speaker-response-splice-1"
+CAMPAIGN_SCHEMA = "speaker-response-splice-campaign-1"
 
 
 def fields(value, expected, label):
@@ -93,12 +94,9 @@ def blend(near, gated, target, transition, alignment, agreement):
     return curve, metrics
 
 
-def build_bundle(manifest_path):
-    path = Path(manifest_path).resolve(strict=True)
-    raw = path.read_bytes()
-    data = fields(json.loads(raw.decode("utf-8-sig")),
-                  {"schema", "data_kind", "level_unit", "direction", "target", "transition_hz",
-                   "near_alignment", "agreement", "near", "gated"}, "Manifesto")
+def build_splice(path, raw, data):
+    fields(data, {"schema", "data_kind", "level_unit", "direction", "target", "transition_hz",
+                  "near_alignment", "agreement", "near", "gated"}, "Manifesto")
     if data["schema"] != SCHEMA or data["data_kind"] not in ("synthetic", "simulated", "measured"):
         raise ValueError("Schema o provenienza non supportati")
     if data["level_unit"] not in ("dB_relative", "dB_SPL"):
@@ -187,12 +185,111 @@ def build_bundle(manifest_path):
                 "derivation": SCHEMA,
             })
 
+    seal_bundle(files, report, "speaker-response-splice-bundle-1")
+    return files
+
+
+def seal_bundle(files, report, schema):
     files["report.json"] = misure.json_bytes(report)
     files["manifest.json"] = misure.json_bytes({
-        "schema": "speaker-response-splice-bundle-1",
+        "schema": schema,
         "files": {name: misure.sha(blob) for name, blob in sorted(files.items())},
     })
+
+
+def build_campaign(path, raw, data):
+    fields(data, {"schema", "data_kind", "level_unit", "target", "reference_basis",
+                  "required_directions", "splices"}, "Campagna")
+    if data["data_kind"] not in ("synthetic", "simulated", "measured"):
+        raise ValueError("Provenienza della campagna obbligatoria")
+    if data["level_unit"] not in ("dB_relative", "dB_SPL"):
+        raise ValueError("Unità di livello della campagna non supportata")
+    basis = data["reference_basis"]
+    if not isinstance(basis, str) or not basis.strip():
+        raise ValueError("Dichiarare il riferimento comune della campagna")
+    if not isinstance(data["required_directions"], list) or not isinstance(data["splices"], list):
+        raise ValueError("Direzioni richieste e raccordi devono essere liste")
+    required = [misure._direction(row) for row in data["required_directions"]]
+    required_set = set(required)
+    if not required or len(required) != len(required_set):
+        raise ValueError("Direzioni richieste mancanti o duplicate")
+    required_rows = [{"plane": plane, "angle_deg": angle} for plane, angle in required]
+    shared = {
+        "data_kind": data["data_kind"],
+        "level_unit": data["level_unit"],
+        "target": misure._target(data["target"]),
+    }
+
+    files = {"inputs/" + path.name: raw}
+    seen = set()
+    directions, rejected, curves = [], [], []
+    for index, name in enumerate(data["splices"], 1):
+        child = misure._inside(path.parent, name)
+        child_raw = child.read_bytes()
+        try:
+            bundle = build_splice(child, child_raw, json.loads(child_raw.decode("utf-8-sig")))
+        except (ValueError, OSError, FloatingPointError, TypeError) as exc:
+            raise ValueError(f"{name}: {exc}") from exc
+        info = json.loads(bundle["report.json"])
+        if any(info[key] != value for key, value in shared.items()):
+            raise ValueError(f"{name}: provenienza, unità o bersaglio difformi dalla campagna")
+        direction = misure._direction(info["direction"])
+        if direction not in required_set or direction in seen:
+            raise ValueError(f"{name}: direzione inattesa o duplicata")
+        seen.add(direction)
+
+        curve_id = f"direction-{index:02d}"
+        prefix = f"directions/{curve_id}"
+        files.update({f"{prefix}/{entry}": blob for entry, blob in bundle.items()})
+        analysis = info["analysis"] or {}
+        directions.append({
+            **info["direction"],
+            "source": name,
+            "status": info["status"],
+            "maximum_deviation_db": analysis.get("maximum_deviation_db"),
+            "worst_frequency_hz": analysis.get("worst_frequency_hz"),
+            "report": f"{prefix}/report.json",
+        })
+        if "dataset.json" not in bundle:
+            rejected.append(info["direction"])
+            continue
+        curve = json.loads(bundle["dataset.json"])["curves"][0]
+        curves.append(dict(curve, id=curve_id, path=f"{prefix}/{curve['path']}"))
+
+    missing = [row for direction, row in zip(required, required_rows) if direction not in seen]
+    report = {
+        "schema": "speaker-response-splice-campaign-report-1",
+        **shared,
+        "reference_basis": basis,
+        "required_directions": required_rows,
+        "missing_directions": missing,
+        "rejected_directions": rejected,
+        "directions": directions,
+        "status": "incomplete",
+        "hardware_qualified": False,
+    }
+    if not missing and not rejected:
+        report["status"] = ("within_bounds" if all(row["status"] == "within_bounds" for row in directions)
+                            else "outside_bounds")
+        files["dataset.json"] = misure.json_bytes({
+            "schema": "speaker-response-dataset-1",
+            **shared,
+            "reference_basis": basis,
+            "required_directions": required_rows,
+            "curves": curves,
+            "derivation": CAMPAIGN_SCHEMA,
+        })
+    seal_bundle(files, report, "speaker-response-splice-campaign-bundle-1")
     return files
+
+
+def build_bundle(manifest_path):
+    path = Path(manifest_path).resolve(strict=True)
+    raw = path.read_bytes()
+    data = json.loads(raw.decode("utf-8-sig"))
+    if isinstance(data, dict) and data.get("schema") == CAMPAIGN_SCHEMA:
+        return build_campaign(path, raw, data)
+    return build_splice(path, raw, data)
 
 
 def main():

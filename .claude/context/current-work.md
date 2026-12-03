@@ -11,6 +11,10 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Campagna direzionale su file, MS-352
+
+Il comando di raccordo raccoglie una campagna per esemplare e profilo, con riferimento comune e riscontro per direzione. La caratterizzazione importa le cinque curve sintetiche mantenendo lo scarto fuori asse. Un raccordo respinto o una direzione assente bloccano il dataset complessivo e rimangono nel rapporto.
+
 ## Raccordo acustico su file, MS-351
 
 `tools/raccordo_acustico.py` compone campo vicino e misura finestrata con modulo e fase, su griglie diverse e riferimenti dichiarati. Verifica banda e accordo prima della fusione complessa. Il dataset ammesso entra in `caratterizzazione.py`. Le prove da terminale controllano recupero del caso noto, difetti numerici e integrità del pacchetto.

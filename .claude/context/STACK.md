@@ -5,10 +5,12 @@ generated-date: 2026-09-04
 covers-paths:
   - tools/**
   - docs/**
-last-verified-commit: dd4302b91d9d54848ec54a51d0ca10e3a786a997
+last-verified-commit: f60d3773037dfdc62a7188c23f21175afa3ffe21
 ---
 
 # Stack del progetto
+
+MS-352 estende il raccordo con una campagna su più direzioni. I manifesti individuali conservano le proprie bande e correzioni. Il manifesto comune impone unità, provenienza e bersaglio uguali e il dataset raccoglie le FRD senza riscriverle. Le prove attraversano entrambi i comandi e osservano livello, completezza e integrità dei file copiati.
 
 MS-351 aggiunge `tools/raccordo_acustico.py` per comporre due misure FRD/OSM con fase e riferimenti dichiarati. Riusa NumPy e il lettore della caratterizzazione. `tools/test_raccordo_acustico.py` verifica il passaggio fra i due comandi, le opposizioni di fase fra campioni e l'integrità dei file. Il manifesto e i comandi sono nel capitolo 65.
 

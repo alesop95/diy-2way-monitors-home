@@ -27,6 +27,8 @@ MS-350 chiude il protocollo sulla banda valida e sul raccordo nel basso. Verific
 
 MS-351 aggiunge il comando che raccorda campo vicino e misura finestrata e produce un dataset per il confronto esistente. La transizione usa copertura dichiarata, soglie di accordo e correzioni di livello e ritardo registrate.
 
+MS-352 usa lo stesso comando per raccogliere le cinque direzioni previste dal collaudo di un A24. Verificati export completo, direzioni mancanti, raccordi respinti e scostamento dal bersaglio con riferimento di livello comune.
+
 ## Stato del percorso
 
 Controllo API/ALSA/PipeWire e pannello sviluppati e collaudati su file; installazione verificata in MS-317, enable al login manuale. Modelli HP35/LT, reflex/direttività e cabinet con frontali/rinforzo consegnati in MS-319. Ricostruzione da sorgenti e risorse esplicite verificata in MS-320, commit19e56b3. Nessuna qualifica fisica dedotta e nessuna ripetizione del setup richiesta.
