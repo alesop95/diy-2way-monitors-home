@@ -4,7 +4,7 @@ generated-from-branch: main
 generated-date: 2026-09-04
 covers-paths:
   - docs/**
-last-verified-commit: 0d95d2efec703c8605e398eca9de6403b941f441
+last-verified-commit: 0c15525a5b6745e0fc4dc100cdba36acd2b27dc0
 ---
 
 # Roadmap
@@ -14,6 +14,14 @@ last-verified-commit: 0d95d2efec703c8605e398eca9de6403b941f441
 Realizzare una postazione per registrazione multitraccia, formazione al mixing, misura e ascolto autonomo a PC spento con due monitor attivi A24. Il target storico al punto di ascolto è 60 Hz-20 kHz entro ±2 dB, da dimostrare sugli esemplari. L’[indice home recording](../../docs/home-recording/README.md) porta agli ingressi e alla produzione. Lo [stato tecnico](../../docs/STATO-PROGETTO.md) collega modelli numerici, macchina e backup.
 
 MS-341 consegna il metodo PA-021 per il gain staging multitraccia. La scelta degli apparecchi e le misure seguono PA-012. Per le letture di produzione vale PA-033. SoundCraft per la formazione e il Pico da banco hanno criteri e decisioni propri, PA-034 e PA-043.
+
+MS-343 porta a 4.156 gli estratti storici con almeno 50 parole e registra cinque letture acustiche parziali. PA-026 e PA-027 proseguono con l’OCR locale, il registro per impronta e lo spoglio delle fonti per capitolo.
+
+MS-344 completa l’OCR storico e porta a 4.213 gli estratti con almeno 50 parole. MS-345 esclude dallo spoglio i 13 PDF protetti. Il fronte biblioteca dà priorità alle verifiche sui modelli dei diffusori con EEASE e Small.
+
+Il lotto GPU si è chiuso con 3.763 esiti ed è disponibile nel database privato. MS-346 e MS-347 portano nella relazione i passaggi riscontrati e le citazioni puntuali. Il lavoro eseguibile prosegue con l’uso delle fonti per capitolo e con il filone registrazione e mixing di PA-033. Le lezioni L-008-L-010 sono entrate nella raccolta del template.
+
+MS-348 consegna i PDF aggiornati sul crossover e sul sistema autonomo, collega il paper di Müller e Massarani al protocollo di misura e verifica il bounce didattico offline con SoundCraft 0.21.0. Il rilascio ufficiale copre l'esercizio. L'eventuale uso sulla macchina Ubuntu e la qualifica con interfaccia restano pendenze distinte. La mappa contiene 315 fonti e 532 usi. La lista di acquisizione contiene 13 PDF.
 
 ## Stato del percorso
 

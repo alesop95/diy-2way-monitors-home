@@ -6221,6 +6221,56 @@ Verifica numerica con formule analitiche e risultati riprodotti nel PDF. Il riep
 
 Il metodo è eseguibile su file. La misura del rumore e della taratura effettivi per canale rimane in PA-021 dopo PA-012. Le consegne di home recording e dei monitor condividono l’impianto LaTeX. Il fascicolo A24 include i PDF pertinenti al suo perimetro.
 
+## MS-342 - 2026-12-02 - Letture di mixing con archivio scollegato
+
+Base 12c0cfa. Per PA-033, il proprietario autorizza un lotto di sei e la verifica della libreria ELE. Cinque documenti e un campione di preset danno 1.097.301 byte di estratti verificati da 51.372.904 byte di originali. Le pagine lette motivano ascolto critico, guadagno prima dei processori e bilanciamento iniziale in Ardour.
+
+Il campione con estensione XPS è un preset XML. Il primo tentativo non lo apriva come documento. La firma ha permesso di classificarlo e il manifesto atomico conserva i progressi per fonte. Il test interrompe l’acquisizione su un formato inatteso, riprende dalla voce successiva, rinomina la radice sorgente e verifica che la corruzione di una copia venga rilevata.
+
+La seconda esecuzione riusa tutti e sei gli estratti. Il BibTeX indicato coincide con la copia locale. Allen e Berkley risulta già acquisito. Il recupero dei testi di Small I e II è prioritario per il confronto con le derivazioni A24. Il metodo usa gli strumenti ereditati per esclusione, conversione di documenti Office e conservazione della cache.
+
+## MS-343 - 2026-12-02 - Recupero degli estratti storici e spoglio acustico
+
+Base 0c15525. PA-026 e PA-027 sostengono la bibliografia e il collaudo dei monitor. Nel censimento di 4.298 fonti, la prima tornata ha recuperato 30 dei 49 estratti mancanti e l’OCR ha portato 18 PDF sopra soglia. Con `--ocr-pagine 72` e `--ocr-pagine 108` sono saliti sopra soglia altri 45 estratti, due nativi e 43 via OCR su 174 pagine. Lo stato è 4.156 estratti con almeno 50 parole, 123 brevi e 19 mancanti. Restano 58 PDF da elaborare per 6.878 pagine, 21 PDF ancora brevi dopo OCR e 44 estratti brevi in altri formati.
+
+Il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#recupero-degli-estratti-storici) registra diagnosi e ripresa. Indice locale e registro comune rigenerati. Verifiche per impronta sui derivati e sul registro, con dieci impronte collegate a passaggi consultati nei documenti dei monitor. Le cinque letture parziali del lotto pilota documentano direttività, crossover e finestra di misura per le prossime prove A24. Le rimanenti 19 fonti senza estratto richiedono un esemplare accessibile o un formato riconoscibile.
+
+La copia di appoggio del benchmark sul Desktop è stata sostituita dopo il controllo di leggibilità e anonimizzazione. La pagina d’avanzamento usa solo i totali. Le prime tre pagine sono state confrontate per testo e pixel con la copia precedente, con esito identico. Il lavoro sui testi delle fonti è locale.
+
+## MS-344 - 2026-12-02 - OCR per pagina e rimozione dei metadati AppleDouble
+
+Base 0c15525. Per PA-026 e PA-027, il lotto residuo comprende 58 PDF e 6.878 pagine. L’estrazione locale usa Tesseract 5.5 e registra in SQLite ogni pagina per impronta dell’originale. Verificato con una prova che, con una pagina già salvata, la ripresa elabora solo le due mancanti e le riordina. Un mirror viene pubblicato a documento completo dopo una nuova verifica SHA-256. I checkpoint del PDF di appoggio riportano i totali e conservano le tre pagine della prova sintetica.
+
+Sei impronte con firma estranea al PDF corrispondevano a otto metadati AppleDouble di 177 byte. Tutti avevano il record Finder e un resource fork vuoto. Lo ZIP conserva le otto copie identiche e gli otto PDF leggibili. Rimossi solo i metadati estratti, dopo autorizzazione sui percorsi e verifica di assenza. Il censimento dei documenti storici passa da 4.298 a 4.292 fonti. I tredici PDF protetti rimangono nel censimento.
+
+La prova del rilancio di `tools/indicizza-lotti.py` ha riprodotto la perdita del motivo di esclusione, che diventava «mancante». Il rilancio conserva ora `escluso-metadati`, e `--verifica` ignora quelle voci. Il metodo e il riferimento del formato sono nella [pagina della biblioteca](90-riferimenti/biblioteca-e-vault-fonti.md#recupero-degli-estratti-storici).
+
+L’OCR termina in 2.482,9 secondi con 58 PDF completi e tutte le 6.878 pagine salvate. Per ogni PDF sono stati verificati intervallo delle pagine, parole ricalcolate, impronta del testo e presenza nell’indice. Cinquantasette estratti raggiungono almeno 50 parole. Un PDF di 16 pagine rimane breve e contiene grafica su ciascuna pagina. Il censimento finale conta 4.213 estratti sopra soglia, 66 brevi e 13 PDF protetti. Indice locale, registro comune e copia anonimizzata di appoggio aggiornati e verificati.
+
+## MS-345 - 2026-12-02 - Appunti EEASE, fonti Small e riuso per impronta
+
+Base 0c15525. Il proprietario esclude i 13 PDF protetti e indica i propri appunti EEASE della magistrale come base per la modellazione ingegneristica dei diffusori. Verificata l’impronta delle copie originali dopo l’esclusione. Il rilancio dell’indice conserva la decisione. Due Word del corso hanno nuove impronte rispetto al censimento. Pandoc restituisce gli stessi testi riga per riga. Il registro privato conserva la derivazione del mirror e 52 commenti collegati ai paragrafi dei Word.
+
+La skill privata `libro-eease-modellazione-diffusori` riusa le schede EEASE. Un sistema lineare indipendente verifica il termine motorio su sei frequenze con uno scarto massimo di 7,11 × 10⁻¹⁵ ohm su dati sintetici. Passate le 12 prove del modello cabinet. Verificati e convertiti in OCR i quattro PDF di Small 1973, 28 pagine. Controllate sulle scansioni la figura 1 e l’equazione (3) della parte I a p. 365 e l’equazione (37) della parte II a p. 438. Aggiornati manifesto, bibliografia di ricerca e schede di lettura. Le verifiche sui diffusori reali restano nella scheda di collaudo.
+
+Il registro per impronta è rigenerato. La coda privata di 56 richieste comprende nove passaggi EEASE, 28 pagine di Small e 19 voci del lotto precedente. La verifica del server GPU rileva dispositivo libero, swap di sistema attivo e richiesta di autenticazione interattiva al blocco della sospensione. L’avvio con il profilo isolato di Harmony-book resta in attesa di questo prerequisito. Il corpus è rimasto sul client. Il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#priorità-eease-per-il-modello-a24) documenta il riuso per impronta.
+
+## MS-346 - 2026-12-03 - Verifica del modello reflex sui riferimenti di Small
+
+Esito: verificati sui facsimili i passaggi delle parti II-IV che collegano escursione, allineamento e collaudo. Il polinomio B4 in forma esatta coincide con la risposta complessa del simulatore a 161 frequenze, con errore assoluto massimo di $7{,}41\times10^{-16}$. Il test respinge il decimale difforme stampato per $a_2$ e la coniugazione della risposta. L’esempio A24 reflex a pari eccitazione nominale dà 8,37 mm di corsa senza filtro contro 2,47 mm con HP35. Aggiornati capitolo 64, bibliografia e relazione LaTeX. La scelta A24 chiusa e le verifiche sperimentali seguono il percorso di progetto già registrato.
+
+## MS-347 - 2026-12-03 - Fonti citate nel punto d’uso
+
+Esito: il protocollo richiede una fonte puntuale per ogni affermazione sostanziale delle consegne. Verificata la corrispondenza fra cinque pagine di Small, quattro estratti EEASE II e le ricevute GPU private. La relazione collega dove usati anche i risultati locali, il disegno dello ST-120, il metodo modale e delle immagini di Allen e Berkley, la guida REW, la nota TI sul Sallen-Key e la formulazione W3C dei biquad. Il capitolo 64 esplicita dati di targa, assunzioni, codice e ricevute dietro calcoli, tabelle e quote. I file e le misure del progetto conservano la propria provenienza.
+
+## MS-348 - 2026-12-03 - Relazione verificata, fonti e prove offline
+
+Esito: verificato il facsimile di Müller e Massarani, JAES 49(6), pp. 443-471, con lettura parziale alle pp. 444 e 452. Il protocollo di misura documenta la separazione armonica nel caso di una deconvoluzione adatta e la verifica dei modi su più posizioni. Le relazioni 62 e 63 collegano formule, componenti, i dodici profili e il banco alle rispettive fonti. La relazione complessiva ha 18 pagine e 23 voci citate. La mappa contiene 315 fonti e 532 punti d'uso.
+
+Su SoundCraft 0.21.0 il rilascio ufficiale ha prodotto due bounce identici a pari impostazioni e una differenza misurata rispetto alla base. La prima finestra non conteneva Kick e Bass. Il confronto nella finestra 10-14 s esercita le tracce interessate. Aggiornati il controllo delle pendenze bibliografiche, la roadmap e il riepilogo di conservazione dei dati privati.
+
+Il controllo delle consegne rilevava il cambio del tema privato nelle impronte delle tavole A24. Rigenerati tavola 2D con CADCraft e assiemi FreeCAD e STEP sul banco Ubuntu. I riscontri geometrici coincidono con quelli precedenti, inclusi i 22 profili 2D, gli otto solidi per cassa e le diagonali di fissaggio specchiate. Le consegne aggiornate verificano 31 file per A24 e 55 per il confronto nominale.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

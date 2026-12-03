@@ -101,8 +101,8 @@ voci:
     livello: 3
     dove: template-claude-developing
     titolo: PA-003, propagare al template le correzioni nate qui
-    stato: Voci aperte, fra cui le quattro del 2026-09-30 su allinea-tutti.ps1, chiudi-sessione.ps1, md-unwrap --only-tracked e check-copie-modelli.
-    passo: Aprire una sessione nel template e portarle là, verificando con un confronto.
+    stato: "Lezioni L-008–L-010 sulla ricerca registrate e rilevate dal raccoglitore del template il 3 dicembre. Le voci precedenti restano nel registro."
+    passo: "Valutazione delle lezioni e ricevuta di recepimento nel template. La raccolta è già verificata."
     fonte: "docs/PENDING-ACTIONS.md"
 
   - id: 15
@@ -129,27 +129,19 @@ voci:
     passo: "Distinta nominale, guadagni ipotetici, condensatore e limite ideale di tensione sviluppati in docs/64. Scelta di spesa ancora aperta; rumore, potenza reale e compatibilità misurata sono sospesi."
     fonte: "docs/PENDING-ACTIONS.md"
 
-  - id: 19
-    livello: 1
-    dove: questo repository
-    titolo: OCR delle scansioni del materiale di studio e prima compilazione della wiki
-    stato: "OCR sul perimetro di ADR-041 finito il 2026-10-07 (MS-231): manifesto di 4288 voci, 208 sotto 50 parole, 6 scansioni del perimetro senza testo utile e 20 file noti in errore; fuori perimetro circa 200 scansioni, da fare solo se servono a un capitolo."
-    passo: "Nessuno sul perimetro; le letture profonde seguono i capitoli della tesi (ADR-043), a partire da Toole per la curva target della fase 4a."
-    fonte: "docs/PENDING-ACTIONS.md"
-    sonda: "assente:docs/OPERATIONS-LOG.md:MS-231 - L.OCR sul perimetro finito"
   - id: 20
     livello: 2
     dove: questo repository
     titolo: Bibliografia della tesi, PDF da scaricare e lettura dei paper
-    stato: "MS-336 ha censito 29 schede con riscontro dei metadati, 10 PDF verificati per impronta e cinque PDF locali da ricondurre alla loro acquisizione. La lettura parziale del W3C Audio EQ Cookbook è già registrata."
-    passo: "Proseguire le acquisizioni e le letture per capitolo. Registrare pagine o sezioni consultate, copertura e uso prima di aggiornare la bibliografia della tesi."
+    stato: "MS-348 consegna la relazione di 18 pagine con 23 voci citate e allinea i capitoli 62–64. La mappa contiene 315 fonti e 532 usi. Acquisito il paper Müller e Massarani del 2001."
+    passo: "Acquisire i 13 PDF ancora in elenco secondo la pertinenza alle revisioni. Riscontrare sugli originali i passaggi aggiunti alle relazioni."
     fonte: "research-vault/00-START.md"
   - id: 22
     livello: 1
     dove: "questo repository e J:"
     titolo: PA-027, completare biblioteca e vault delle fonti
-    stato: "Biblioteca.bib e vault su J: con 7822 fonti e 148 gruppi (MS-201, MS-202); nessuna voce da classificare dopo MS-206, 7755 fonti; passo sul contenuto attivo; rigenerazione del vault da fare con J: collegato."
-    passo: "Rigenerare con tools/biblioteca.py a disco collegato, poi rileggere a campione le assegnazioni dal contenuto e quelle dell'agente."
+    stato: "OCR storico concluso. Il lotto GPU ha completato 3.763 richieste. Quattro passaggi EEASE II e cinque pagine di Small sono stati riscontrati sugli originali e collegati agli usi."
+    passo: "Procedere per tema con gli esiti in SQLite. Collegare l’impronta al mirror, rileggere il passaggio utile e registrare la copertura. I 13 PDF protetti restano esclusi su richiesta."
     fonte: "docs/PENDING-ACTIONS.md"
   - id: 23
     livello: 3
@@ -169,8 +161,8 @@ voci:
     livello: 2
     dove: "questo repository e J:"
     titolo: Digestione nella wiki di tutto il materiale utile di J:/MAIN, a tre livelli
-    stato: "In testo 3958 documenti, 399 scansioni in OCR, 95 file in formati non convertiti; nella wiki solo i tre appunti EEASE (MS-208), costati circa 5 token di agente per parola di fonte."
-    passo: "Due lotti da 50 schede fatti (MS-212, MS-213): circa 9 800 e 8 900 token per scheda, lotto 3 con un pacchetto per agente (MS-214): cache letta cinque volte minore, costo equivalente circa -44%; lotto 4 con 2 agenti da 25 (MS-216): circa 7 600 token equivalenti per scheda, -68% sul primo; giudizi riletti in MS-217, pacchetti da 25 come forma stabile; 450 schede dopo i lotti 8 e 9 (MS-220), i lotti si preparano con --nuovi e procedono al passo dei capitoli in stesura (ADR-043); livello 1 fatto per EEASE, FoA ed esercitazioni di Musical Acoustics. Piano originario di MS-209: lettura profonda per il nucleo della tesi e dei pedali, scheda di fonte con il modello economico per il resto pertinente, solo voce di biblioteca per tutto il resto."
+    stato: "Censimento storico di 4.292 fonti, di cui 4.213 con almeno 50 parole, 66 estratti brevi e 13 PDF protetti. Primo spoglio GPU disponibile per le fonti della coda."
+    passo: "Riusare classificazioni e schede per impronta. Lettura approfondita per i passaggi della tesi e del lavoro di mixing. Per i casi marginali conservare la scheda o la voce d’inventario secondo ADR-043."
     fonte: "docs/OPERATIONS-LOG.md"
   - id: 26
     livello: 4
@@ -261,15 +253,15 @@ voci:
     livello: 2
     dove: biblioteca della produzione musicale e vault del progetto
     titolo: "PA-033, fonti di registrazione, produzione e mixing"
-    stato: "Inventario storico disponibile. Il corpus e le future letture si gestiscono da questo progetto."
-    passo: "Preparare i lotti di documenti ammessi secondo il protocollo del vault. Conservare edizione, pagine lette, copertura e uso. La cartella degli acquisti resta esclusa."
+    stato: "MS-342 verifica il primo lotto e la lettura da cache locale. Cinque documenti di studio e un campione di preset."
+    passo: "Aprire le prossime selezioni autorizzate per tema. Riconciliare letture già fatte, classificare XPS per formato e conservare copertura e uso."
     fonte: "docs/PENDING-ACTIONS.md"
   - id: 42
     livello: 2
     dove: ambiente Ubuntu e formazione al mixing
     titolo: "PA-034, valutare SoundCraft per esercizi e bounce"
-    stato: "Ricerca storica trasferita. Ardour resta il percorso di registrazione previsto. Rilascio ufficiale o fork di SoundCraft ancora da decidere."
-    passo: "Definire un esercizio riproducibile di mixing e il criterio per valutare l'eventuale fork."
+    stato: "Il rilascio ufficiale 0.21.0 ha prodotto un bounce didattico ripetibile su Windows. Ardour resta il percorso di registrazione previsto."
+    passo: "Se serve l'uso su Ubuntu, ripetere il bounce sulla macchina. Valutare un fork soltanto per un requisito didattico non coperto."
     fonte: "docs/PENDING-ACTIONS.md"
   - id: 43
     livello: 2

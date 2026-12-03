@@ -6,11 +6,13 @@
 
 Il fraintendimento da evitare all'inizio è credere che questa fase misuri la qualità di un diffusore. Non lo fa. Ciò che si misura è la risposta della stanza: i tempi di riverberazione, i modi stazionari, le riflessioni precoci e i decadimenti. Il diffusore usato per eccitare l'ambiente è uno strumento di misura provvisorio, non l'oggetto della misura, e per questo la fase si può eseguire prima di avere i monitor progettati, usando qualunque altoparlante con risposta sufficientemente estesa.
 
-Il valore della misura è che diventa il criterio di validazione del modello. Se l'analisi modale in Octave prevede un modo forte a una certa frequenza e la misura in REW mostra un picco alla stessa frequenza, il modello geometrico della stanza è corretto e le sue previsioni si possono usare. Se le due cose non coincidono, il modello va corretto prima di andare avanti, e quella discrepanza vale più di qualunque simulazione fatta senza riscontro.
+Il modello modale fornisce frequenze attese da confrontare con più risposte rilevate a posizioni dichiarate. Un picco coincidente è un riscontro locale. La verifica della geometria usa anche le quote e la coerenza dei modi osservati al variare delle posizioni di sorgente e microfono. In caso di scarti, controllare quote e riferimento della misura prima di modificare il modello. [Simulazione della stanza](30-modellazione-e-simulazione.md) · [Müller e Massarani, JAES 49(6), p. 444](https://aes.org/publications/elibrary/elibrary-page/?id=10189).
 
 ## Lo strumento
 
-REW è gratuito e copre tutto il necessario per questa fase. Misura la risposta all'impulso con uno sweep logaritmico, calcola i parametri di decadimento T20, T30 e Topt, l'early decay time, cioè EDT, e i parametri di chiarezza C50 e C80, e visualizza il decadimento a banda stretta con il waterfall e con lo spettrogramma.
+REW misura la risposta all'impulso con uno sweep logaritmico. Calcola i parametri di decadimento T20, T30 e Topt, l'early decay time (EDT) e i parametri di chiarezza C50 e C80. Mostra il decadimento in waterfall e spettrogramma. [Manuale REW, Making Measurements](https://www.roomeqwizard.com/help/help_en-GB/html/makingmeasurements.html).
+
+La deconvoluzione di uno sweep consente, con durata e finestra adeguate, di separare i contributi armonici dalla risposta lineare. Per confrontare le vie conviene mantenere costanti geometria, durata dello sweep e riferimento temporale, conservando l'impulso originale e la finestra applicata. [Müller e Massarani, p. 452](https://aes.org/publications/elibrary/elibrary-page/?id=10189) · [Manuale REW, Timing Reference](https://www.roomeqwizard.com/help/help_en-GB/html/makingmeasurements.html).
 
 Il waterfall è la vista che conta di più in questo contesto, perché mostra quanto a lungo una banda stretta continua a suonare dopo che il segnale è cessato, ed è il modo diretto per vedere un modo stazionario invece di dedurlo da un picco nella risposta in frequenza.
 

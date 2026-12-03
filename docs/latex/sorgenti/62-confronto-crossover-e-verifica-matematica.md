@@ -25,7 +25,7 @@ Qui l'alternativa analogica è attiva, a livello di linea e prima dei finali. Il
 | Costo iniziale | Riusa il PC; restano interfaccia, finali e protezioni | Aggiunge componenti rispetto al PC già disponibile | Può riusare una sorgente stereo; aggiunge l'elettronica analogica |
 | Consumo e rumore | Da misurare nel reale uso DAW/ascolto | Da misurare a parità di funzione; il Pi acceso in più non implica risparmio | Dipendono da elettronica e sorgente effettiva |
 
-La documentazione ufficiale CamillaDSP elenca binari x86 e ARM; quella Raspberry Pi documenta le modalità audio, ma non qualifica il nostro futuro DAC. Nessun prezzo di acquisto, consumo o numero di xrun dei tre sistemi è stato misurato in questo studio. Le cifre commerciali storiche in pagina 54 conservano la loro data e non sono un preventivo aggiornato.
+CamillaDSP documenta i binari x86 e ARM. La documentazione Raspberry Pi descrive le uscite audio disponibili. La mappa dei canali per l'interfaccia candidata resta da verificare. [CamillaDSP 4.1.3, Downloads](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md#downloads) · [Raspberry Pi, Change audio output](https://www.raspberrypi.com/documentation/computers/configuration.html#change-audio-output).
 
 Con un Pi separato va risolto anche il passaggio DAW → Pi. Un'interfaccia USB collegata come periferica a un host non si condivide semplicemente collegandola contemporaneamente a un secondo host con un cavo sdoppiato. Servirebbero un percorso audio compatibile e il relativo collaudo, per esempio una trasmissione o un ingresso dedicato; non sono funzioni già implementate nel progetto. È un requisito di integrazione, non un impedimento matematico all'uso del Pi.
 
@@ -43,7 +43,7 @@ Per s=j*omega il numeratore è il coniugato del denominatore: modulo unitario, f
 
 $$\tau_g(\omega_c)=\frac{2\sqrt{2}}{\omega_c}=0{,}225079\ \mathrm{ms}\quad\text{per }f_c=2000\ \mathrm{Hz}.$$
 
-Questa proprietà è indipendente dal contenitore elettronico che realizza il filtro. Linkwitz Lab e la review AES sono i riferimenti di contesto; fattorizzazione e valutazione numerica sono riprodotte dal codice del progetto. Per un diffusore reale occorre ancora la risposta degli altoparlanti montati.
+La topologia e le condizioni acustiche per l'incrocio sono discusse da Linkwitz e da Cecchi et al. La fattorizzazione e il riscontro numerico valgono per i rami ideali. Occorre la risposta degli altoparlanti montati per applicare il modello al diffusore. [Linkwitz, §2](https://www.linkwitzlab.com/filters.htm#2) · [Cecchi et al., §3.2](https://doi.org/10.17743/jaes.2022.0100) · [Calcolo LR4](../../../research-vault/crossover-pc-pi-analogico/risultati-modello.json).
 
 ![LR4 ideale: modulo e fase](../../figure/crossover-20261120/lr4-modulo-fase.svg)
 
@@ -55,7 +55,9 @@ Un biquad normalizzato, sezione IIR[^1] del secondo ordine, si scrive:
 
 $$y[n]=b_0x[n]+b_1x[n-1]+b_2x[n-2]-a_1y[n-1]-a_2y[n-2].$$
 
-Con w0=2*pi*fc/fs e alpha=sin(w0)/(2Q), i coefficienti LPF/HPF del cookbook W3C si normalizzano dividendo per a0. Due sezioni identiche per ramo producono il LR4. A 2 kHz e 48 kHz il calcolo dà:
+Con w0=2*pi*fc/fs e alpha=sin(w0)/(2Q), i coefficienti LPF/HPF del cookbook W3C si normalizzano dividendo per a0. Due sezioni identiche per ramo producono il LR4. [Bristow-Johnson, Audio EQ Cookbook, §2](https://www.w3.org/TR/2021/NOTE-audio-eq-cookbook-20210608/).
+
+La tabella riporta i coefficienti ottenuti a 2 kHz e 48 kHz. [Calcolo digitale](../../../research-vault/crossover-pc-pi-analogico/risultati-modello.json).
 
 | Coefficienti di una sezione | Valori normalizzati |
 |---|---|
@@ -71,13 +73,13 @@ Confrontare direttamente le curve analogica e digitale alla stessa frequenza fin
 
 ## Dimostrazione 3: l'analogico richiede Q e guadagno corretti
 
-Nel Sallen-Key a componenti uguali della nota TI, la frequenza naturale e il Q sono:
+Per la cella Sallen-Key passa-basso con resistenze e capacità a coppie uguali, si ricavano frequenza e Q dalle equazioni dell'appendice A.1.4. [Karki, TI SLOA049D, p. 19](https://www.ti.com/lit/an/sloa049d/sloa049d.pdf#page=19).
 
 $$f_0=\frac{1}{2\pi RC},\qquad Q=\frac{1}{3-K}.$$
 
 Con K=1 si ottiene Q=0,5, non Butterworth. Per Q=1/sqrt(2) occorre K=3-sqrt(2)=1,5857864. Due sezioni hanno guadagno K^2=2,5147186, circa +8,00979 dB prima della normalizzazione; il progetto analogico deve quindi includere il corretto bilancio dei livelli. È un esempio della topologia descritta, non una distinta per saldare il nostro crossover.
 
-Con fc=2 kHz e C=10 nF risulta R=7957,747 ohm. Nel solo modello di scala RC, con R ±1% e C ±5%, gli estremi sono:
+Con fc=2 kHz e C=10 nF risulta R=7957,747 ohm. Gli estremi qui sotto scalano R di ±1% e C di ±5% nella formula di frequenza. [Calcolo RC](../../../research-vault/crossover-pc-pi-analogico/risultati-modello.json).
 
 $$f_{\min}=\frac{2000}{1{,}01\cdot1{,}05}=1885{,}903\ \mathrm{Hz},\qquad f_{\max}=\frac{2000}{0{,}99\cdot0{,}95}=2126{,}528\ \mathrm{Hz}.$$
 
@@ -85,7 +87,7 @@ Sono estremi deterministici di tolleranza, non un intervallo di confidenza. Non 
 
 ## Dimostrazione 4: il filtro elettrico non garantisce la somma acustica
 
-Per un lato stereo, in regime lineare, raccogliamo driver montato, guadagni, direttività, cammino e ambiente nelle funzioni complesse Gw e Gt:
+Per un lato stereo, in regime lineare, raccogliamo driver montato, guadagni, direttività, cammino e ambiente nelle funzioni complesse Gw e Gt. [Linkwitz, §2, confronto tra risposta elettrica e acustica](https://www.linkwitzlab.com/filters.htm#2).
 
 $$P(f,\theta)=X(f)\left[L(f)G_w(f,\theta)+H(f)G_t(f,\theta)\right].$$
 
@@ -93,7 +95,7 @@ L'uguaglianza del solo filtro è utile ma non impone Gw=Gt. Per mostrare il prob
 
 $$\Delta t=\frac{\Delta d}{c},\qquad\Delta\phi=2\pi f\frac{\Delta d}{c},\qquad\left|P(f_c)/X(f_c)\right|=\left|\cos(\Delta\phi/2)\right|.$$
 
-Con c=343 m/s ipotizzata e delta_d=20 mm si hanno 58,309 microsecondi, 2,798834 campioni a 48 kHz e 41,9825 gradi a 2 kHz: la somma all'incrocio è -0,596456 dB. Con delta_d=85,75 mm l'errore è mezzo periodo a 2 kHz e la somma ideale si annulla. Anche invertire la polarità di un ramo del LR4 ideale produce zero all'incrocio.
+Con c=343 m/s ipotizzata e delta_d=20 mm si hanno 58,309 microsecondi, 2,798834 campioni a 48 kHz e 41,9825 gradi a 2 kHz. La somma all'incrocio è -0,596456 dB. Con delta_d=85,75 mm l'errore è mezzo periodo a 2 kHz e la somma ideale si annulla. Anche invertire la polarità di un ramo del LR4 ideale annulla la somma all'incrocio. [Casi analitici e confronto complesso](../../../research-vault/crossover-pc-pi-analogico/risultati-modello.json).
 
 Questi sono controesempi calcolati modificando realmente le funzioni complesse. Il caso a livelli uguali isola il ritardo: non simula da solo la variazione 1/r, la direttività, le riflessioni o un driver reale. Il DSP può correggere un disallineamento misurato su un asse; non rende coincidenti due sorgenti in ogni direzione. Non si deduce la risposta della stanza dai nostri valori elettrici.
 
@@ -109,17 +111,17 @@ $$P_p=E_p(LG_w+HG_t)X,\qquad\frac{E_pLG_w}{E_pHG_t}=\frac{LG_w}{HG_t}\quad(E_p\n
 
 Il rapporto complesso fra i due contributi è preservato. Si può quindi costruire un profilo mix e uno ascolto sullo stesso crossover di base, senza cambiare arbitrariamente la relazione tra le vie. Il nostro esempio comune è uno shelving causale dolce; l'errore relativo calcolato nel rapporto è circa 6,07e-16. La proprietà assume sistema LTI[^2], stessi rami e assenza di clipping o interventi dinamici differenti.
 
-Questo dimostra una possibilità architetturale, non che il diffusore rispetti già target, estensione o SPL desiderati. Un'EQ analogica comune può svolgere una funzione analoga: il doppio uso non è esclusivo del DSP. Il vantaggio pratico digitale è poter conservare e richiamare parametri, ritardi e livelli senza rifare reti e tarature meccaniche. I profili effettivi non sono ancora implementati.
+Un'EQ comune analogica può svolgere la stessa funzione. Nel progetto il DSP permette di salvare e richiamare i parametri. I profili Mix e Ascolto sono implementati a 44,1 e 48 kHz e collaudati su file. La taratura di entrambi dipende dai riscontri sul prototipo e nella stanza. [Implementazione e risultato dei dodici profili](63-sistema-autonomo-driver-e-collaudo.md).
 
 ## Headroom, escursione, rumore e latenza
 
 Un aumento di +6 dB moltiplica l'ampiezza per 10^(6/20)=1,99526. Una sinusoide di picco 0,8 diventa 1,59621 senza attenuazione preventiva: supera il fondo scala nominale. Questo esempio non è un limite generale dei picchi di un filtro; per un sistema LTI stabile vale anche la maggiorazione temporale con la norma L1 dell'impulso, ||y||infinito <= ||h||1 ||x||infinito. Massimo guadagno in frequenza e massimo picco temporale non sono la stessa cosa.
 
-In un carico resistivo ideale, raddoppiare la tensione quadruplica la potenza. Nel modello di sorgente piccola a pari pressione, distanza e superficie, l'escursione richiesta varia come 1/f^2: da 60 a 40 Hz aumenta di 2,25 volte. Cabinet, accordo e driver reali cambiano il limite operativo; l'EQ non crea gratuitamente escursione, dissipazione o volume di cassa.
+In un carico resistivo ideale, raddoppiare la tensione quadruplica la potenza. Nel modello di sorgente piccola a pari pressione, distanza e superficie, l'escursione richiesta varia come 1/f^2. Da 60 a 40 Hz aumenta di 2,25 volte. Un incremento di pressione richiesto tramite EQ va verificato rispetto a escursione e dissipazione disponibili. [Modello dei limiti del basso](63-sistema-autonomo-driver-e-collaudo.md).
 
 Per confrontare il rumore di due convertitori si devono usare stesso riferimento e banda/pesatura. Solo in quel caso una dinamica DR espressa come rapporto RMS consente Vn=Vref*10^(-DR/20). Il guadagno del finale amplifica il rumore d'ingresso e si aggiunge il rumore proprio. Nessun valore di fruscio al tweeter si ricava dal nome dell'interfaccia: ADR-046 richiede la prova reale.
 
-Un intervallo di 1024 campioni a 48 kHz dura 21,333 ms; non è la latenza end-to-end già misurata. Un FIR[^3] causale a fase lineare con N=1025 coefficienti ha ritardo di gruppo (N-1)/(2fs)=10,667 ms, cui si aggiunge il resto del percorso. Un IIR ha fase e ritardo dipendenti dalla frequenza. Anche l'analogico ha ritardo di gruppo, pur senza buffer digitali. Per registrazione in cuffia si deve progettare il monitoraggio del musicista separatamente dal percorso dei diffusori.
+Un intervallo di 1024 campioni a 48 kHz dura 21,333 ms. Un FIR[^3] causale a fase lineare con N=1025 coefficienti ha ritardo di gruppo (N-1)/(2fs)=10,667 ms, cui si aggiunge il resto del percorso. Un IIR può avere fase e ritardo dipendenti dalla frequenza. Anche l'analogico ha ritardo di gruppo. Il progetto riserva un percorso full range in cuffia al musicista. [Cecchi et al., confronto FIR/IIR e ritardo, pp. 11-12 del PDF](https://www.aes.org/publications/elibrary-page/22230.pdf#page=11) · [Schema di sistema](63-sistema-autonomo-driver-e-collaudo.md).
 
 ## Riproducibilità e stato delle prove
 

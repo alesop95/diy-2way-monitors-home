@@ -1,10 +1,18 @@
 ---
 tipo: protocollo
-aggiornato: 2026-10-02
+aggiornato: 2026-12-03
 ---
 # Protocollo bibliografico
 
 **Tipo di studio.** Revisione narrativa mirata al progetto, non sistematica: ogni fonte entra perché fonda una derivazione o una scelta della tesi. Non la si chiama sistematica finché non esistono ricerca documentata per filone, screening con i conteggi e un criterio di arresto dichiarato.
+
+## Fonte per ogni affermazione sostanziale
+
+Nella relazione e in ogni nuovo documento tecnico, ogni risultato, formula adottata, specifica, scelta progettuale e affermazione da cui dipende una decisione porta la propria fonte alla fine del paragrafo, della didascalia o del gruppo di righe che sostiene. Una figura o tabella derivata indica modellazione, dati di ingresso e risultato da cui è estratta. Un riferimento in bibliografia vale per i passaggi in cui è citato.
+
+- Per una nozione scientifica cerca prima nello spoglio GPU e nel registro comune per SHA-256. Apri il facsimile o il testo originale, controlla il passaggio e cita autore, pagina, sezione, equazione o figura. Salva nel registro la copertura effettiva. Se il passaggio resta ambiguo o manca, consulta e registra una fonte primaria sul web.
+- Per un numero del progetto indica il file dati e il calcolo, oppure la misura e la ricevuta. I limiti dei modelli, gli scenari e i valori scelti si collegano alla configurazione o all’ADR che li fissa. Una scheda tecnica del produttore sostiene la specifica nominale della revisione consultata.
+- Esportando il PDF, controlla che formule, didascalie, riferimenti e collegamenti restino leggibili. Prima della consegna rileggi i passaggi citati, in particolare valori copiati da OCR, ipotesi e cambi di unità. Le risposte GPU servono a trovare i passaggi. La citazione rinvia alla fonte verificata.
 
 ## Le cinque provenienze
 

@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T09:09:04+01:00",
+  "generated_at": "2026-12-03T12:03:28+01:00",
   "directory": "build/consegna-completamento-20261125",
   "zip": "build/consegna-completamento-20261125.zip",
-  "zip_sha256": "f0e3e786d893075da92d56d26de03aa90451e1d4d9d12c5497232c44109afb1e",
+  "zip_sha256": "2aea12c0e937592268aabe1e382f794eaeb42f41c0ee3871567e07ea05eb617d",
   "verified_files": 55,
   "hardware_qualified": false,
   "manufacturing_release": false,
@@ -23,7 +23,7 @@
     "tools/studia_ingombri.py": "c043056fb8086cef36ca21fbd438dff80bf3986c7243832fc47804c43f11f173",
     "tools/studio_sistema_audio.py": "b63330880406ace311ce7b156347f85f8363e52e68f744159c5b0694ad70d04d",
     "tools/fattibilita_basso.py": "a7b1d920a9ec0a47652ab5e51fd4d6677fed4a34e2389bf032b0bfeeebdfe453",
-    "tools/test_acustica_cabinet.py": "1af147e59a42b3219ad6f58d69c2114429df5c79500916c264e937e52719aaf0",
+    "tools/test_acustica_cabinet.py": "30e12092b5a098366e32c8a477507d55fccbf44b38ff3e1b8650bf5999b79c0e",
     "tools/test_progetto_cabinet.py": "9b6e949921961b3e9331589f614984ca9b98a23b14ac2fb5292ec00235b56da3",
     "tools/test_studio_completamento.py": "b6518b819e487f115767ea6af95fb8c2deb0706ac851fd7d8a0b6274fe86b9e7",
     "tools/test_consegna_cabinet.py": "673e43bf7b228202b9acd54b23dd57c6ca71634001c362c7f585534c200460b4",
@@ -33,6 +33,6 @@
     "data/driver-geometria.json": "f1146daff032afc44c018ea3c7cb876e5a3d2f0af72be54c4781aad9c71821d6",
     "config/cabinet/studio-st120.json": "f1b2af052d5c80692eb569e7f88ba97978045f0c4593722ebe85c66eb6c64b5a",
     "config/cabinet/progetto-candidato.json": "6fa4e92e3614855465b405482259550ad25814bab5f422cebdb204b47e190b64",
-    "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md": "bd750868b95cc83b5212a6e9062318e0e44d9334f261104498eab2ad2b8315d7"
+    "docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md": "fdf65d7f3f53ae973e60169b94a81bdde42102ed7f07c160b990bddb662fcdf2"
   }
 }

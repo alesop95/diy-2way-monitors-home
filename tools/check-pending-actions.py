@@ -553,17 +553,20 @@ def controlla_voci_recenti() -> None:
                           in (".pdf", ".docx", ".doc", ".pptx", ".ppt", ".xlsx", ".html", ".htm", ".epub")}
     fatti = len(da_convertire & set(conv))
     vuoti = sum(1 for k in da_convertire & set(conv) if conv[k].get("parole", 0) < 50)
-    riga("ok" if fatti == len(da_convertire) else "? ", f"documenti convertiti {fatti} su {len(da_convertire)}, di cui {vuoti} con meno di 50 parole (scansioni da OCR)")
+    riga("ok" if fatti == len(da_convertire) and da_convertire else "? ",
+         f"impronte degli inventari storici presenti nella cache: {fatti} su {len(da_convertire)}, "
+         f"di cui {vuoti} estratti sotto 50 parole")
     if indicizzati:
-        print("  INDICIZZAZIONE COMPIUTA; resta la conversione con tools/converti-fonti.py." if fatti < len(da_convertire)
-              else "  INDICIZZAZIONE E CONVERSIONE COMPIUTE; restano i documenti con poche parole, da OCR.")
+        print("  INDICIZZAZIONE COMPIUTA. Il confronto con gli inventari storici non misura la coda OCR.")
+        print("  Esiti del recupero, formati brevi ed esclusioni in PA-026 e nella guida alla biblioteca offline.")
     else:
         print("  " + ("ESEGUIBILE adesso con python tools/indicizza-lotti.py." if j and voci else "In attesa del disco J: o dei manifesti."))
 
     print("\nPA-027  Censimento completo di J:, biblioteca alla maniera di JabRef, vault su J:")
     riga("ok" if j else "--", "disco J: collegato" if j else "disco J: non collegato")
     riga("ok", "cartelle, vault e biblioteca scelti dall'utente in ADR-038, generati in MS-201")
-    print("  APERTA: restano residui da classificare e OCR.")
+    print("  OCR storico e primo spoglio GPU conclusi sul perimetro documentato.")
+    print("  APERTA per la lettura delle fonti impiegate e la manutenzione del vault. Dettagli in PA-027.")
 
     print("\nPA-028  Titoli di documenti personali nel registro pubblico delle fonti")
     try:
@@ -594,11 +597,12 @@ def controlla_voci_recenti() -> None:
     print("  APERTA: in attesa dell'utente.")
 
     print("\nPA-033  Fonti di registrazione, produzione e mixing")
-    riga("? ", "inventario storico MS-228; lotti di documenti secondo il protocollo del vault")
-    print("  APERTA: disponibilita' del corpus e autorizzazione del lotto, con [ACQUISTI] esclusa.")
+    riga("ok", "primo lotto offline con cinque letture di studio in docs/home-recording/README.md")
+    print("  APERTA per le ulteriori letture legate agli esercizi. La cartella [ACQUISTI] resta esclusa.")
 
     print("\nPA-034  SoundCraft per la formazione al mixing")
-    riga("? ", "definire l'esercizio da usare nel confronto fra rilascio ufficiale e fork")
+    riga("ok", "rilascio ufficiale 0.21.0 verificato per il bounce didattico su file da Windows")
+    riga("? ", "eventuale prova di adozione su Ubuntu Studio; criteri e ricevuta nell'indice home recording")
 
     print("\nPA-043  Analizzatore con Raspberry Pi Pico")
     riga("? ", "valutazione importata; l'eventuale avvio richiede la scelta del perimetro")

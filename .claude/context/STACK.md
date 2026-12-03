@@ -5,10 +5,16 @@ generated-date: 2026-09-04
 covers-paths:
   - tools/**
   - docs/**
-last-verified-commit: 48bcee1ea6f5000028c8bba84014aa3f76220c25
+last-verified-commit: 12c0cfaa4d3701a253e0021ed64919b0b52fe2e0
 ---
 
 # Stack del progetto
+
+MS-342 usa `tools/fonti_offline.py` per acquisire selezioni autorizzate. Riusa doc-ingest, PdfCraft e cache-storage. Il manifesto viene pubblicato atomicamente dopo ogni estratto. `tools/test_fonti_offline.py` esercita interruzione, riuso, lettura senza sorgenti e corruzione del mirror.
+
+MS-343 usa `tools/confronta_fonti_j.py` per rigenerare il registro privato per impronta da inventari, estratti e letture dei due progetti. `--check` ricalcola il rapporto e confronta i byte. Il recupero storico usa la cache locale e affida a Tesseract i PDF con testo nativo sotto soglia.
+
+MS-344 completa il lotto storico con SQLite privato per i checkpoint per pagina, PyMuPDF per il raster e Tesseract 5.5 per il testo. `tools/indicizza-lotti.py` conserva `escluso-metadati` nei rilanci dell’indice. Verifiche e parametri sono in `docs/90-riferimenti/biblioteca-e-vault-fonti.md`.
 
 MS-341 aggiunge il report di gain staging in `docs/latex` con pdfLaTeX e Latin Modern. `tools/gain_staging.py` calcola le tabelle e verifica carico, conversione di picco, sovraccarico e somma. Il manifesto registra i cinque PDF e gli input. Il fascicolo A24 include i suoi quattro PDF e il corrispondente estratto del manifesto. La mappa della ricerca calcola gli stati di lettura e l’ultima data di verifica registrata.
 

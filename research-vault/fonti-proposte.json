@@ -485,12 +485,14 @@
   ],
   "filone": "5 misura",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
-  "stato_verifica": "da_verificare",
+  "riscontro": "MS-348",
+  "stato_verifica": "verificata",
   "titolo": "Transfer-Function Measurement with Sweeps",
   "elib": 10189,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
-  "copia_libera": []
+  "riscontro_link": "Titolo, autori, anno e pagine verificati il 2026-12-03 su AES E-Library, RWTH Publications 192865 e sul facsimile pubblicato. Letti la pagina 444 e il passaggio sulla deconvoluzione a p. 452.",
+  "copia_libera": [
+   "https://www.kanedayyy.jp/asp/thesis/zTransfer-Function_Measurement_with_Sweeps_AES_2001443.PDF"
+  ]
  },
  {
   "citekey": "struck1994freefield",

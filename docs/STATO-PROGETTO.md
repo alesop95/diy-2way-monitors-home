@@ -65,6 +65,8 @@ Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il de
 | Full esterno su J: | Coppia del 19 novembre riletta oggi per intero. Archivio da 20 995 842 048 byte e descrittore da 35 790 byte, con SHA-256 corrispondenti alla ricevuta. | Recupero dei file inclusi anche in caso di guasto dell’SSD interno. Il punto locale è stato montato il 19 novembre e verificato con otto file del setup e 82 voci CAD. Il montaggio diretto della copia esterna resta da provare. |
 | Sorgenti Git | Codice, configurazioni, CAD e kit di controllo rigenerato da una copia pulita. | Reinstallazione del pannello del 23 novembre e rigenerazione A24. |
 
+Il fascicolo privato su Windows richiede una copia distinta. I sorgenti della tesi in `docs/latex/relazione/`, le copie locali dei paper, il database dello spoglio e gli estratti sotto `_notes/` sono fuori dal versionamento e dal Full di Ubuntu. I registri tracciati conservano metadati e impronte. L'originale su J, la tesi e le ricevute private vanno inclusi nel perimetro di conservazione della postazione e verificati riaprendo la copia. [Guida LaTeX](latex/README.md#relazione-complessiva) · [Biblioteca offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato).
+
 ### Come procedere
 
 - **Per usare la macchina oggi.** Lavora su CAD, preparazione delle sessioni e banco DSP con i programmi già disponibili. Il pannello si consulta su Ubuntu all’indirizzo http://127.0.0.1:12342. Se lo vuoi a ogni login, abilita manualmente diy-listening-control.service come indicato nel manuale e controlla che il pannello apra ancora silenziato al successivo accesso.

@@ -52394,15 +52394,18 @@
   ],
   "filone": "5 misura",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
-  "stato_verifica": "da_verificare",
+  "riscontro": "MS-348",
+  "stato_verifica": "verificata",
   "titolo": "Transfer-Function Measurement with Sweeps",
   "elib": 10189,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
-  "copia_libera": [],
+  "riscontro_link": "Titolo, autori, anno e pagine verificati il 2026-12-03 su AES E-Library, RWTH Publications 192865 e sul facsimile pubblicato. Letti la pagina 444 e il passaggio sulla deconvoluzione a p. 452.",
+  "copia_libera": [
+   "https://www.kanedayyy.jp/asp/thesis/zTransfer-Function_Measurement_with_Sweeps_AES_2001443.PDF"
+  ],
   "provenienze": [
    "libreria",
-   "proposta"
+   "proposta",
+   "scaricata"
   ],
   "autori": "S. M\\\"uller and P. Massarani",
   "sede": "J. Audio Eng. Soc.",
@@ -52413,7 +52416,8 @@
   "chiavi_alternative": [
    "mueller2001transfer"
   ],
-  "stato_pdf": "assente"
+  "pdf": "mueller2001sweeps.pdf",
+  "stato_pdf": "scaricato"
  },
  {
   "citekey": "mueller2011signal",
@@ -68079,6 +68083,15 @@
   "stato_pdf": "assente"
  },
  {
+  "citekey": "small1971system",
+  "titolo": "small1971system",
+  "pdf": "small1971system.pdf",
+  "provenienze": [
+   "scaricata"
+  ],
+  "stato_pdf": "scaricato"
+ },
+ {
   "citekey": "small1972closed",
   "titolo": "Closed-Box Loudspeaker Systems - Part 1: Analysis",
   "autori": "R. H. Small",
@@ -68129,7 +68142,8 @@
   "copia_libera": [],
   "provenienze": [
    "libreria",
-   "proposta"
+   "proposta",
+   "scaricata"
   ],
   "autori": "R. H. Small",
   "sede": "J. Audio Eng. Soc.",
@@ -68141,7 +68155,8 @@
   "chiavi_alternative": [
    "small1973vented"
   ],
-  "stato_pdf": "assente"
+  "pdf": "small1973vented1.pdf",
+  "stato_pdf": "scaricato"
  },
  {
   "citekey": "small1973vented2",
@@ -68162,7 +68177,8 @@
   "copia_libera": [],
   "provenienze": [
    "libreria",
-   "proposta"
+   "proposta",
+   "scaricata"
   ],
   "autori": "R. H. Small",
   "sede": "J. Audio Eng. Soc.",
@@ -68174,7 +68190,8 @@
   "chiavi_alternative": [
    "small1973venteda"
   ],
-  "stato_pdf": "assente"
+  "pdf": "small1973vented2.pdf",
+  "stato_pdf": "scaricato"
  },
  {
   "citekey": "small1973vented3",
@@ -68195,7 +68212,8 @@
   "copia_libera": [],
   "provenienze": [
    "libreria",
-   "proposta"
+   "proposta",
+   "scaricata"
   ],
   "autori": "R. H. Small",
   "sede": "J. Audio Eng. Soc.",
@@ -68206,7 +68224,8 @@
   "chiavi_alternative": [
    "small1973ventedb"
   ],
-  "stato_pdf": "assente"
+  "pdf": "small1973vented3.pdf",
+  "stato_pdf": "scaricato"
  },
  {
   "citekey": "small1973vented4",
@@ -68227,7 +68246,8 @@
   "copia_libera": [],
   "provenienze": [
    "libreria",
-   "proposta"
+   "proposta",
+   "scaricata"
   ],
   "autori": "R. H. Small",
   "sede": "J. Audio Eng. Soc.",
@@ -68238,7 +68258,8 @@
   "chiavi_alternative": [
    "small1973ventedc"
   ],
-  "stato_pdf": "assente"
+  "pdf": "small1973vented4.pdf",
+  "stato_pdf": "scaricato"
  },
  {
   "citekey": "small1977suitability",

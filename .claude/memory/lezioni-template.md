@@ -33,3 +33,15 @@ Trecentoquaranta file di run e preview precedenti sono stati archiviati con perc
 ## L-007 - 2026-11-20 - Un confronto fra metodi non autorizza il trasferimento dei dati
 
 Il proprietario ha autorizzato il confronto di regole documentali imponendo un confine assoluto fra ambiente aziendale e progetto privato. Si applicano soltanto principi generici e prove nate nel progetto audio. Non si importano nomi, percorsi, dati, esempi o casi aziendali, neppure negli ignorati. La procedura descrive il perimetro senza allegare i documenti esterni. Il controllo di privacy del repository resta distinto dalla legittimità della lettura autorizzata.
+
+## L-008 - 2026-12-03 - Il riscontro accompagna la conclusione fino al documento consegnato
+
+Una relazione compilava con le chiavi bibliografiche risolte, mentre alcune tabelle numeriche rimandavano soltanto al capitolo generale. Al punto d'uso registra il localizzatore della fonte per una nozione, dati e calcolo per una derivazione, strumento e ricevuta per una misura, configurazione o decisione per una scelta. Per figure e tabelle con origine comune il riferimento va nella didascalia o nel testo che le introduce. Il controllo finale comprende riferimenti risolti e resa nel documento consegnato. Evidenza: audit della relazione e dei PDF in MS-347.
+
+## L-009 - 2026-12-03 - Una scheda di spoglio si riprende per impronta di origine ed estratto
+
+In un lotto automatico tutte le risposte erano decodificabili, mentre quattro avevano campi di classificazione incompleti. La ricevuta porta impronta dell'esemplare, posizione del passaggio e impronta dell'estratto. La ripresa riusa una scheda per lo stesso input e lascia da verificare un estratto cambiato. Controllo dello schema e possibile troncamento precedono la promozione. Una revisione locale riferita allo stesso passaggio preserva la risposta originale e si registra a parte. Il risultato resta uno spoglio fino al riscontro sull'originale. Evidenza: prova di ripresa e ricevute private del lotto.
+
+## L-010 - 2026-12-03 - Un decimale divergente dalla formula richiede una verifica indipendente
+
+Il facsimile di un articolo riportava insieme una formula esatta e un decimale incompatibile. L'OCR riproduceva fedelmente il valore stampato. Il riscontro indipendente usa un'identità o un risultato fisico noto e misura l'effetto delle due interpretazioni. La scheda conserva pagina, forma stampata, correzione motivata e copertura. Una prova inietta il valore divergente e verifica che il confronto lo respinga. Evidenza: riscontro al modello e mutazione del coefficiente in MS-346.

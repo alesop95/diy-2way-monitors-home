@@ -12,11 +12,16 @@ class CabinetPhysics(unittest.TestCase):
         self.a = importlib.import_module('acustica_cabinet')
 
     def test_lossless_butterworth_fourth_order_reference(self):
-        # Allineamento B4: h=1, alpha=sqrt(2), Qts=sin(pi/8).
-        h = self.a.vented_box(np.array([20., 40., 80.]), 40, 0.3826834323650898,
-                              14.14213562373095, 10, 40, math.inf)
-        np.testing.assert_allclose(abs(h['total']),
-                                   [0.06237828615518053, 0.7071067811865476, 0.9980525784828885], rtol=1e-12)
+        # Small, Part IV, p. 636: coefficienti B4 in forma esatta.
+        frequency = np.geomspace(4, 400, 161)
+        z = 1j * frequency / 40
+        a1 = math.sqrt(4 + 2 * math.sqrt(2))
+        a2 = 2 + math.sqrt(2)
+        reference = z**4 / np.polyval([1, a1, a2, a1, 1], z)
+        response = self.a.vented_box(frequency, 40, math.sin(math.pi / 8),
+                                     10 * math.sqrt(2), 10, 40, math.inf)
+        np.testing.assert_allclose(response['total'], reference, rtol=1e-12, atol=1e-14)
+        self.assertAlmostEqual(abs(response['total'][80]), 1 / math.sqrt(2), places=12)
 
     def test_port_and_cone_sum_keeps_phase(self):
         h = self.a.vented_box(np.array([15., 40., 60., 200.]), 40, .4, 20, 10, 40, 10)

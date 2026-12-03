@@ -30,13 +30,13 @@ Il [fascicolo A24](70-realizzazione/70b-fascicolo-a24.md) chiude lo sviluppo nom
 | Backup e ripristino | Quattro Full Veeam sullo stesso SSD e copia esterna del 19 novembre riletta per SHA-256 il 30 novembre. | Kit del pannello ricostruito e verificato da sorgenti. Restano un Full che includa l’installazione del 23 novembre e la prova di ripartenza su macchina di prova. [Stato Ubuntu e backup](STATO-PROGETTO.md#macchina-e-backup-verifica-del-30-novembre-2026). |
 | Basso e driver | HP35/LT e banco file, più 108 casi reflex con fase/condotto, 27 scenari angolari ideali e 18 elettrici in docs/64; prove su casi analitici indipendenti. | Scelta esecutiva e qualifica dei modelli sui driver montati e nella stanza sospese. |
 | DSP e autonomia, PA-041 | API WebSocket reale, observer ALSA/clock, grafo PC attestato, pannello e watchdog; 46 test e banco reale. Pannello installato manualmente e verificato in esercizio il 23 novembre. | Abilitazione manuale dell'avvio al login, ancora disabled alla prova; qualifica fisica di identità, jack, clock e volume PC/Pi sospesa. Procedura unificata nel [capitolo70](70-realizzazione/70-realizzazione-e-verifica.md). |
-| Home recording e mixing | [Catena di ingresso e fonti](home-recording/20-catena-di-ingresso.md) importate. [Metodo gain staging](latex/pdf/gain-staging.pdf) e [indice operativo](home-recording/README.md) disponibili. | PA-021 qualifica del gain staging, PA-033 ricerca di produzione, PA-034 valutazione SoundCraft e PA-043 proposta Pico. L’acquisto e la qualifica dell’interfaccia restano in PA-012. |
+| Home recording e mixing | [Catena di ingresso e fonti](home-recording/20-catena-di-ingresso.md), [metodo gain staging](latex/pdf/gain-staging.pdf) e [bounce didattico ripetuto](home-recording/README.md#bounce-didattico-ripetibile). | PA-021 qualifica del gain staging, PA-033 letture per esercizi e PA-043 proposta Pico. L'eventuale adozione SoundCraft su Ubuntu richiede una prova sulla macchina. Acquisto e qualifica dell’interfaccia seguono PA-012. |
 | Caratterizzazione, PA-014 | Ricerca primaria istruita, importatore FRD/OSM e confronto su file con26 prove; somma complessa dopo filtri con22 prove, riferimenti dichiarati e tre casi analitici, docs/65 e66. | Qualifica della catena di acquisizione e file individuale EMM-6 differiti. Authoring GLL e autorizzazione Focus seguono PA-014. |
 | CAD e costruzione, PA-037 | Tre assiemi nominali con tagli, incassi e rinforzo. Il [capitolo 69a](70-realizzazione/69a-discesa-cavi-st120.md) consegna tavola, DXF e assiemi FreeCAD/STEP dei fianchi A24. Il proprietario ha confermato circa 11 cm disponibili da ciascun lato. | Prova a secco con spina e cavo, verifica del fissaggio, tenuta e tolleranze. Tagli e appoggi reali sospesi. La [scheda di collaudo](70-realizzazione/70a-scheda-collaudo-a24.md) collega riscontri, montaggio e verifiche. |
 | Spesa, PA-012/024 | Catena e distinta consolidate nel capitolo67; V3 confermati per priorità al costo, ADR-058. Revisione commerciale del26 novembre con IVA/stock e stime separati. | C-01: schema diretto e isolato nel [capitolo68](70-realizzazione/68-cablaggio-quattro-vie.md), qualifica differita. Restano preventivo e disponibilità della variante esatta. |
 | Combo, PA-038/039 | Manuali acquisiti, schede e protocolli, EKO 30 W identificato documentalmente come XB30. | Schemi delle revisioni; diagnosi, speaker montato e misure sospesi. |
-| Fonti, PA-025/027 | [Mappa delle letture](90-riferimenti/fonti-progetto.md) con contatori generati. La guida Dayton EMM-6 è verificata. Il [vault](../research-vault/00-START.md) indica dove sono bibliografia e archivio. | Riconciliare i riferimenti storici a partire dalle prove di lettura già conservate. Proseguire le letture utili a ciascun filone. |
-| Versionamento, PA-003/042 | Documenti correnti anonimizzati e sette lezioni locali disponibili. | Valutazione manuale della storia Git e ricezione delle lezioni/consegne nel template; nessuna riscrittura automatica. |
+| Fonti, PA-025/027 | OCR storico e primo spoglio GPU conclusi. La [mappa delle letture](90-riferimenti/fonti-progetto.md) contiene 315 fonti e 532 usi. La relazione e i capitoli 62-64 collegano forme di calcolo, risultati e passaggi verificati. | Tredici PDF restano nella lista di acquisizione. Le prossime letture seguono i passaggi richiesti dalle eventuali revisioni. Il [vault](../research-vault/00-START.md) collega archivio e prove. |
+| Versionamento, PA-003/042 | Documenti correnti anonimizzati. Il raccoglitore del template ha rilevato le nuove lezioni L-008-L-010. | Recepimento delle lezioni nel template. La valutazione della storia Git resta manuale. |
 
 ## Come si legge una voce
 
@@ -659,6 +659,8 @@ Condizione di sblocco. Nessuna: dipende dall'utente.
 
 Criterio di completamento. Nessuna voce in `04-Paper-da-scaricare.md`, e ogni fonte selezionata verificata o scartata con il motivo.
 
+Il 3 dicembre è stata acquisita e riscontrata l'edizione pubblicata di Müller e Massarani. Le pp. 444 e 452 entrano nel protocollo di misura e nella relazione. Il [manifesto dei paper](../research-vault/papers/manifest.json) conserva l'impronta. La lista generata ha ancora tredici PDF e riporta il residuo dell'acquisizione, distinto dai riferimenti già citati nella relazione.
+
 ## PA-026 - Indicizzare e convertire i lotti dal 02 al 09 del materiale di studio
 
 Data di apertura: 2026-10-02, da MS-188; riformulata lo stesso giorno da ADR-036. Stato: indicizzazione compiuta il 2026-10-02 (MS-189, MS-190), conversione in corso. Al 2026-10-05 sera sono indicizzati e convertiti undici lotti, con 4357 documenti nel manifesto, di cui 431 sotto le 50 parole; l'OCR prioritario ha reso leggibili 12 documenti, cioè Dickason, le due copie scansionate di Colloms, i due Griffiths, Proakis, le due parti di Small sulla cassa chiusa e Kinsler, mentre Izadian falliva perché il suo percorso supera i 260 caratteri, e dal 2026-10-05 sera, con MS-206, lo strumento legge i percorsi lunghi da una copia a percorso corto. L'OCR delle 424 scansioni restanti gira in locale e senza token, e attende il disco `J:` collegato. Il 2026-10-05, con MS-196, è stato aggiunto il lotto 10: tutte le sottocartelle di `J:\MAIN\LOUDSPEAKERS & ELECTROACOUSTIC`, con 499 documenti nuovi per impronta e 21 archivi da aprire, per i quali serve il permesso di scrittura su `J:`.
@@ -668,6 +670,12 @@ Che cosa va fatto. Il materiale resta su `J:` e il progetto ne tiene l'indice. I
 Condizione di sblocco. Il disco `J:` collegato. Su `J:` nessun file si cancella o si sovrascrive.
 
 Criterio di completamento. Ogni voce dei manifesti registrata, ogni documento convertito, e quelli sotto le 50 parole riconvertiti o dichiarati illeggibili con il motivo.
+
+Al 2026-12-02, MS-343 registra 4.156 estratti con almeno 50 parole, 123 brevi e 19 mancanti nel censimento di 4.298 fonti. I 58 PDF ancora da elaborare, i formati brevi già esaminati e le cause dei mancanti sono documentati nel [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#recupero-degli-estratti-storici).
+
+MS-344 completa l’OCR dei 58 PDF residui e toglie dal censimento sei impronte di metadati, conservate nello ZIP di origine. Nel perimetro di 4.292 fonti restano 66 estratti brevi e 13 PDF protetti. I primi comprendono 22 PDF già passati in OCR e 44 documenti di altri formati. In MS-345 il proprietario esclude i 13 PDF protetti dal lavoro e indica gli appunti EEASE della magistrale come materiale prioritario per il modello dei diffusori.
+
+Esito corrente. La conversione e il recupero OCR del perimetro storico sono conclusi con le eccezioni registrate. Il conteggio per impronta di una cache su tutti gli inventari comprende anche voci superate ed esclusioni. La chiusura del lotto si riscontra nelle [ricevute del recupero](90-riferimenti/biblioteca-e-vault-fonti.md#recupero-degli-estratti-storici).
 
 ## PA-027 - Censimento completo di `J:`, biblioteca delle fonti alla maniera di JabRef, vault su `J:`
 
@@ -681,6 +689,8 @@ Che cosa va fatto. Le richieste dell'utente sono tre.
 Condizione di sblocco. Il disco `J:` collegato, la conferma dell'utente su quali cartelle siano pertinenti, e il suo permesso per scrivere il vault su `J:`. Su `J:` nessun file esistente si cancella o si sovrascrive.
 
 Criterio di completamento. Ogni cartella pertinente indicizzata e convertita. La biblioteca generata da uno strumento, con ogni fonte in almeno un gruppo. Il vault su `J:` aperto in Obsidian, con le note delle fonti e i collegamenti ai capitoli della tesi.
+
+Al 3 dicembre il perimetro storico è indicizzato e il primo spoglio GPU è concluso. Il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato) collega i materiali locali alla lettura nel progetto. Restano la verifica dei passaggi richiesti dalle nuove sezioni e la manutenzione del vault su disco.
 
 ## PA-029 - Portare nei progetti di acustica il rimando al vault delle fonti
 
@@ -726,7 +736,7 @@ Criterio di completamento. I tre numeri scritti nella pagina della fase 4a, il p
 
 ## PA-033 - Le fonti di produzione musicale per il progetto
 
-Data di apertura: 2026-10-07, da MS-228. Stato: aperta in questo progetto dopo MS-339. Il trattamento dei documenti segue il protocollo di ricerca già adottato e gli schemi privati di esclusione. La cartella degli acquisti rimane esclusa.
+Data di apertura: 2026-10-07, da MS-228. MS-342 consegna il primo lotto e il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato). I prossimi lotti seguono il protocollo di ricerca e gli schemi privati di esclusione. La cartella degli acquisti rimane esclusa.
 
 Che cosa va fatto. L'utente ha indicato come fonti locali del progetto gemello `home-recording-training-mixing-setup` la cartella `PRODUCTION AND TECHNOLOGIES` sotto `MUSIC` in `J:\MAIN`. Un censimento a soli nomi e dimensioni, fatto il 2026-10-07 senza aprire alcun file, conta 3074 file per 15,90 GB. Sono in gran parte audio: 2174 `.mp3`, 209 `.wav`, 74 `.peak` e 21 sessioni `.ptx`. I documenti sono 133 `.pdf`, 232 `.xps`, 19 `.docx` e 19 `.txt`. Le sottocartelle principali sono MIXING con 2212 file, i tutorial pratici di produzione con 625, il corso Music Production technologies di Milano del 2019 con 146, poi DAWs, un corso Berklee sul music business, i libri utili, una masterclass e una cartella `[ACQUISTI]`. Gli schemi di ADR-042 non riconoscono documenti personali, ma la cartella degli acquisti potrebbe contenere ricevute, e prima di indicizzarla va chiesto all'utente. Il lavoro è indicizzare e convertire i soli documenti con gli strumenti dei lotti, cioè non l'audio, portare le fonti nella biblioteca e nel vault comuni di ADR-039, e poi schedarle con il metodo di ADR-041 al passo dei capitoli del gemello.
 
@@ -749,6 +759,8 @@ Valore atteso per questo progetto: basso. Misura, crossover e DSP restano a REW,
 Condizione di sblocco. Il riallineamento con l'utente su che cosa debba ottenere da SoundCraft l'home recording.
 
 Criterio di completamento. Una decisione documentata fra rilascio ufficiale e fork. Nel caso del fork servono anche il nome, la sede del repository e la prima milestone, con la verifica sulla macchina secondo `docs/10-ambiente/catena-audio-pipewire.md`.
+
+Esito del 3 dicembre 2026. Per l'esercizio offline verificato si usa il rilascio ufficiale 0.21.0. Il programma modifica la sessione demo ed esporta due bounce identici a pari impostazioni. Il confronto con la base rileva l'intervento sui campioni. La prova hardware su Ubuntu riguarda l'eventuale adozione locale e resta aperta. Un fork si rivaluta solo in presenza di un requisito concreto del percorso didattico. [Procedura e risultati](home-recording/README.md#bounce-didattico-ripetibile).
 
 ## PA-035 - Riallineare `tools/doc-ingest.py` alla versione del pacchetto
 
