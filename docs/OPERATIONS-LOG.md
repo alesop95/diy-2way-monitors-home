@@ -6271,6 +6271,20 @@ Su SoundCraft 0.21.0 il rilascio ufficiale ha prodotto due bounce identici a par
 
 Il controllo delle consegne rilevava il cambio del tema privato nelle impronte delle tavole A24. Rigenerati tavola 2D con CADCraft e assiemi FreeCAD e STEP sul banco Ubuntu. I riscontri geometrici coincidono con quelli precedenti, inclusi i 22 profili 2D, gli otto solidi per cassa e le diagonali di fissaggio specchiate. Le consegne aggiornate verificano 31 file per A24 e 55 per il confronto nominale.
 
+## MS-349 - 2026-12-03 - Bersaglio del diffusore e verifica alla seduta
+
+Esito: verificati i facsimili dei due articoli di Toole del 2006 e del 2015. Le schede registrano pagine e figure consultate. Il criterio storico di planarità si applica al diffusore montato, in asse e a ±10° nei due piani. Il protocollo alla seduta registra posizione, profilo, curva bersaglio e ripetibilità per canale. La relazione quantifica il limite della finestra con l'esempio di 4 ms e 250 Hz. Aggiornati la tesi, la procedura e la scheda di collaudo, il recap e il fascicolo A24.
+
+## MS-350 - 2026-12-03 - Fonti selezionate e ricostruzione della relazione
+
+Esito: verificate quattro delle dodici edizioni mancanti, oltre all'Olson del 1951 e al libro di Toole del 2008. Struck e Temme completano le istruzioni per la sovrapposizione in frequenza e il raccordo nel basso. Le schede conservano la provenienza e le pagine lette. Il catalogo degli otto PDF ancora mancanti registra anche i casi di fonte sostituita da un'edizione parallela.
+
+La tesi privata è stata ricompilata da quattordici sorgenti estratti da un archivio temporaneo, in una cartella vuota. Le 18 pagine coincidono nel testo con la consegna e la bibliografia risolve 26 voci. Il fascicolo A24 da 31 file include il nuovo protocollo. Le prove sulla macchina e sugli esemplari conservano i criteri di sblocco già documentati.
+
+## MS-351 - 2026-12-03 - Raccordo acustico riproducibile su file
+
+Il comando `raccordo_acustico.py` compone la misura in campo vicino e quella finestrata a partire da FRD o OSM con fase. Il manifesto dichiara le bande valide, il guadagno, la correzione temporale e le tolleranze. Il comando archivia gli ingressi con le impronte e, se il tratto comune passa le verifiche, esporta un dataset per la caratterizzazione. Nove prove sintetiche verificano il raccordo su griglie diverse, la reimportazione da terminale e il blocco dell’export con dati incompatibili. Il caso con scarto ai campioni di 0° e 10° viene respinto per un’opposizione di fase a circa 255,14 Hz.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

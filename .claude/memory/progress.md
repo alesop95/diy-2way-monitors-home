@@ -1747,3 +1747,27 @@ Acquisito il facsimile Müller e Massarani e lette le due pagine citate. Aggiorn
 File toccati: capitoli LaTeX e PDF, protocollo di misura, vault e mappa delle fonti, stato, pendenze, home recording, `tools/check-pending-actions.py`, roadmap, registro operativo, timeline, contesto e memoria.
 
 La suite ha rilevato le impronte delle consegne A24 rimaste al tema precedente. Le tavole e gli assiemi sono stati rifatti e confrontati con le quote e i riscontri originari. Le consegne aggiornate hanno 31 e 55 file verificati. Aggiornati i relativi CAD, i due manifesti di riscontro, la ricevuta della consegna nominale e il catalogo.
+
+## 2026-12-03 - Bersaglio del diffusore e verifica alla seduta, MS-349
+
+**Template:** usati la lettura delle fonti con identità e copertura registrate, il manifesto dei paper e la compilazione LaTeX esistente.
+
+Verificati i facsimili Toole 2006 e 2015 e usati i passaggi in cui discutono la posizione in ambiente e il limite delle misure finestrate. L'esemplare del libro del 2008 era presente nell'indice GPU e nella cache. Il PDF originale non era raggiungibile dal percorso registrato e il libro resta un candidato. La relazione ha 18 pagine e 25 voci citate. La scheda A24 ora registra le prove dirette e alla seduta su righe distinte.
+
+File toccati: capitolo di progetto, procedura e scheda A24, stato e recap, tesi LaTeX privata, schede Toole, mappa e registro dei paper, pendenze, roadmap, registro operativo, timeline, contesto e memoria.
+
+## 2026-12-03 - Fonti selezionate e ricostruzione della relazione, MS-350
+
+**Template:** usati i registri delle fonti, la procedura di verifica e PdfCraft per i facsimili. Le edizioni consultate sono indicate nei riferimenti.
+
+Riconciliate le dodici voci mancanti. Quattro edizioni esatte acquisite. Consultati anche l'Olson originale del 1951 e il Toole 2008 presente su J. Individuati otto residui di acquisizione. Il capitolo di collaudo e la tesi usano Struck e Temme per le condizioni di raccordo nel basso. Riletti 14 file da un archivio temporaneo, compilazione riuscita in una cartella vuota con testo identico su 18 pagine e 26 voci.
+
+File toccati: capitolo 50, procedura e scheda A24, fascicolo, stato e recap, registri e schede bibliografiche, tesi privata, pendenze e roadmap, registro operativo e timeline, contesto e memoria.
+
+## 2026-12-03 - Raccordo acustico riproducibile, MS-351
+
+**Template:** usati i controlli locali dichiarati dal progetto e la procedura di verifica con caso positivo e controlli negativi.
+
+Il comando conserva copie esatte dei due input, controlla la qualità delle bande usate e compara le risposte nella transizione dopo la correzione dichiarata. La prova analitica recupera una risposta di ritardo noto da griglie indipendenti e attraversa entrambi i comandi. Le prove con disaccordo, griglia insufficiente e scarsa coerenza verificano il blocco del dataset. Un controesempio espone l'opposizione di fase fra campioni concordi entro 10°. L'export FRD conserva frequenze distinte anche a distanza di un ULP.
+
+File toccati: `tools/raccordo_acustico.py`, relativo test, controlli di progetto, capitolo 65, procedura e fascicolo A24, pendenze, roadmap, registro operativo, timeline, contesto e memoria.

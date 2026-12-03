@@ -16,4 +16,6 @@ stato: da_verificare
 
 **Che cosa è stato letto.** Nulla: metadati riscontrati in MS-186, PDF non ancora letto.
 
+MS-350 ha recuperato e letto in parte l'[edizione originale del 1951](olson1951enclosures.md). La scheda AES della ristampa 1969 è riscontrata, con il facsimile della ristampa ancora da acquisire.
+
 Torna a [[00-START]] · [[06-Registro-fonti]]

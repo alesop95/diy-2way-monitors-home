@@ -77,7 +77,7 @@ voci:
     livello: 2
     dove: questo repository
     titolo: PA-014, dati di caratterizzazione aperti e via GLL
-    stato: "Ricerca primaria e confronto su file sviluppati, MS-321; somma complessa dei due driver con filtri e fase espliciti, MS-322. ARTA/export, authoring SpeakerLab e autorizzazione Focus sono passaggi distinti; nessun GLL libero garantito."
+    stato: "Confronto FRD/OSM in MS-321, somma complessa dei driver in MS-322 e raccordo fra due misure in MS-351. I pacchetti producono un rapporto e dichiarano se i dati sono utilizzabili a valle."
     passo: "Dati aperti già elaborabili e verificabili; scegliere e qualificare l’acquisizione sul prototipo soltanto alla riapertura delle verifiche. Nessun acquisto o installazione adesso."
     fonte: "docs/PENDING-ACTIONS.md"
 
@@ -133,8 +133,8 @@ voci:
     livello: 2
     dove: questo repository
     titolo: Bibliografia della tesi, PDF da scaricare e lettura dei paper
-    stato: "MS-348 consegna la relazione di 18 pagine con 23 voci citate e allinea i capitoli 62–64. La mappa contiene 315 fonti e 532 usi. Acquisito il paper Müller e Massarani del 2001."
-    passo: "Acquisire i 13 PDF ancora in elenco secondo la pertinenza alle revisioni. Riscontrare sugli originali i passaggi aggiunti alle relazioni."
+    stato: "MS-350 consegna la relazione di 18 pagine con 26 voci citate. La mappa contiene 323 fonti e 542 usi. Quattro edizioni esatte recuperate, oltre all'Olson del 1951."
+    passo: "Acquisire gli otto PDF ancora in elenco se richiesti dalle revisioni. Il collaudo nominale usa fonti e prove già collegate."
     fonte: "research-vault/00-START.md"
   - id: 22
     livello: 1

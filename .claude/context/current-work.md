@@ -11,6 +11,18 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Raccordo acustico su file, MS-351
+
+`tools/raccordo_acustico.py` compone campo vicino e misura finestrata con modulo e fase, su griglie diverse e riferimenti dichiarati. Verifica banda e accordo prima della fusione complessa. Il dataset ammesso entra in `caratterizzazione.py`. Le prove da terminale controllano recupero del caso noto, difetti numerici e integrità del pacchetto.
+
+## Raccordo nel basso e verifica di ricostruzione, MS-350
+
+Il fascicolo A24 indica i dati da conservare per estendere la misura finestrata: banda comune, frequenza di raccordo, livello, ritardo e curve originali. La bibliografia riscontra il metodo su Struck e Temme. La prova d'archivio ha riletto e ricompilato i 14 sorgenti locali della tesi in una cartella vuota con testo identico. Il ripristino di Ubuntu resta una verifica distinta.
+
+## Bersaglio e protocollo di misura, MS-349
+
+Verificati due articoli di Toole, del 2006 e del 2015. La relazione, il recap e la scheda A24 specificano il bersaglio del diffusore montato, i cinque orientamenti minimi e la verifica alla scrivania per canale. La banda scoperta da una misura finestrata va dichiarata fino a una prova di estensione al basso.
+
 ## Relazione, fonti e verifica del lavoro aperto, MS-348
 
 Consolidati i capitoli 62 e 63 collegando fonti e ricevute nel punto d'uso. Acquisito il paper Müller e Massarani, letto alle pp. 444 e 452. La tesi a 18 pagine risolve 23 voci e il protocollo di misura collega sweep, finestra e confronto fra posizioni al riferimento originale.

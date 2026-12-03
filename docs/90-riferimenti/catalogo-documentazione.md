@@ -4,7 +4,7 @@
 
 Radice di questa postazione: `E:\diy-2way-monitors-home`. Ogni percorso relativo delle tabelle va aggiunto a questa radice. Il [CSV completo](../../data/catalogo-documentazione.csv) include anche il percorso assoluto Windows. L’elenco censisce i file pubblicabili presenti, compresi quelli ancora da aggiungere manualmente a git; esclude template, binari, appunti privati e fonti della biblioteca esterna.
 
-212 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
+214 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
 
 Per le prove binarie correnti, i manuali privati, i modelli CAD e gli archivi dei tentativi precedenti consultare la [mappa degli artefatti](artefatti-e-prove.md). Per fonti e punti d’uso consultare la [mappa del pedigree](fonti-progetto.md).
 
@@ -203,6 +203,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [research-vault/paper/norcross2004inverse.md](../../research-vault/paper/norcross2004inverse.md) |
 | [research-vault/paper/olive2004preference1.md](../../research-vault/paper/olive2004preference1.md) |
 | [research-vault/paper/olive2004preference2.md](../../research-vault/paper/olive2004preference2.md) |
+| [research-vault/paper/olson1951enclosures.md](../../research-vault/paper/olson1951enclosures.md) |
 | [research-vault/paper/olson1969enclosures.md](../../research-vault/paper/olson1969enclosures.md) |
 | [research-vault/paper/putzeys2005classd.md](../../research-vault/paper/putzeys2005classd.md) |
 | [research-vault/paper/radlovic2000robustness.md](../../research-vault/paper/radlovic2000robustness.md) |
@@ -217,6 +218,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [research-vault/paper/thiele1971vented1.md](../../research-vault/paper/thiele1971vented1.md) |
 | [research-vault/paper/thiele1971vented2.md](../../research-vault/paper/thiele1971vented2.md) |
 | [research-vault/paper/toole2006review.md](../../research-vault/paper/toole2006review.md) |
+| [research-vault/paper/toole2015measurement.md](../../research-vault/paper/toole2015measurement.md) |
 | [research-vault/paper/vanderkooy1984phase.md](../../research-vault/paper/vanderkooy1984phase.md) |
 | [research-vault/paper/vanderkooy1991diffraction.md](../../research-vault/paper/vanderkooy1991diffraction.md) |
 | [research-vault/paper/w3c2021eqcookbook.md](../../research-vault/paper/w3c2021eqcookbook.md) |
