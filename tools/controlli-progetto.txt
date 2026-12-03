@@ -52,6 +52,7 @@ test_font_Org-A.py
 test_ricostruzione_sorgenti.py
 
 test_caratterizzazione.py
+test_raccordo_acustico.py
 caratterizzazione.py --manifest data/caratterizzazione-demo/manifest.json --out build/caratterizzazione-20261126 --check
 
 test_somma_acustica.py

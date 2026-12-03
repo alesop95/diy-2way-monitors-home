@@ -81,3 +81,49 @@ La mutazione che normalizzava ogni curva alla propria media ha fatto fallire la 
 ## Dal singolo file alla somma dei driver
 
 Il [capitolo66](66-somma-acustica-e-crossover-su-file.md) applica coefficienti elettrici espliciti alle due risposte con fase e le somma senza normalizzarle. Richiede griglie identiche e dichiarazioni di riferimento comune; distingue fase indefinita nei nulli e qualità degli input. Il dataset risultante passa a questo confronto soltanto se gli input hanno copertura e qualità numerica sufficienti; rimane simulated e hardware_qualified falso.
+
+## Raccordo tra campo vicino e misura finestrata
+
+[raccordo_acustico.py](../../tools/raccordo_acustico.py) compone due esportazioni FRD o OSM con fase per una direzione dichiarata. L'esecutore indica la banda valida di ciascun file, la transizione, il guadagno e il ritardo da applicare alla misura ravvicinata. La motivazione dell'allineamento può richiamare la calibrazione e la geometria. Il metodo usa la sovrapposizione descritta da [Struck e Temme, §6, pp. 474-476](../../research-vault/paper/struck1994freefield.md).
+
+Il comando verifica banda, griglia originale e coerenza disponibile nei tratti usati. Nel tratto comune misura lo scarto residuo di modulo e fase dopo aver applicato l'allineamento dichiarato. La verifica della fase include le opposizioni a 180° che cadono fra i campioni interpolati. Con tolleranze rispettate, usa il campo vicino sotto la transizione, la misura finestrata sopra e una media complessa nell'intervallo. Il peso della misura finestrata è $w=(1-\cos(\pi\log(f/f_1)/\log(f_2/f_1)))/2$. Il modulo in dB è interpolato sul logaritmo della frequenza e la fase svolta è interpolata in frequenza. Gli originali devono avere un riferimento temporale noto e una griglia che consenta lo svolgimento della fase. Il ritardo positivo aggiunge $-2\pi f\tau$ alla fase, un valore negativo anticipa. Queste sono le scelte numeriche del [generatore](../../tools/raccordo_acustico.py).
+
+Esempio di manifesto da salvare come `raccordo.json` accanto agli export. I numeri illustrano il formato e vanno sostituiti con quelli della coppia misurata.
+
+```json
+{
+  "schema": "speaker-response-splice-1",
+  "data_kind": "measured",
+  "level_unit": "dB_relative",
+  "direction": {"plane": "axial", "angle_deg": 0},
+  "target": {
+    "minimum_hz": 60,
+    "maximum_hz": 20000,
+    "reference_db": 0,
+    "tolerance_db": 2,
+    "max_gap_octaves": 0.08333333333333333,
+    "minimum_coherence": 0.9
+  },
+  "transition_hz": [250, 400],
+  "near_alignment": {
+    "gain_db": 6,
+    "delay_ms": -2.3,
+    "basis": "Esempio: conversione al riferimento di livello e tempo della misura finestrata"
+  },
+  "agreement": {
+    "maximum_level_difference_db": 0.3,
+    "maximum_phase_difference_deg": 10
+  },
+  "near": {"path": "near.frd", "format": "frd", "valid_range_hz": [60, 480]},
+  "gated": {"path": "gated.frd", "format": "frd", "valid_range_hz": [200, 20000]}
+}
+```
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/raccordo_acustico.py --manifest "misure/raccordo.json" --out "build/raccordo-asse"
+python -B tools/raccordo_acustico.py --manifest "misure/raccordo.json" --out "build/raccordo-asse" --check
+python -B tools/caratterizzazione.py --manifest "build/raccordo-asse/dataset.json" --out "build/raccordo-asse-analisi"
+```
+
+Il pacchetto contiene originali, impronte, rapporto e, se il raccordo è ammissibile, FRD e dataset. `input_quality_insufficient` indica banda, griglia o coerenza insufficienti. `overlap_mismatch` indica che la coppia supera le tolleranze nel tratto comune. In entrambi i casi il rapporto conserva il motivo. `outside_bounds` può accompagnare un raccordo riuscito e indica che la curva composta eccede il bersaglio. `--check` verifica il contenuto del pacchetto. Gli esiti acustici si leggono in `data_status`. Avviare la caratterizzazione a valle quando `dataset_available` è vero. I [test](../../tools/test_raccordo_acustico.py) eseguono il comando su dati sintetici con correzione nota, difetti introdotti e reimportazione nel confronto a valle.

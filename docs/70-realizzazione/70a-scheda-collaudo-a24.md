@@ -63,7 +63,8 @@ Per ogni direzione o posizione riportare due curve acquisite con riferimenti com
 |---|---|---|---|---|
 | Woofer e tweeter a pari posizione | | | | |
 | Misura diretta combinata | | | | |
-| Punto di ascolto | | | | |
+| Estensione nel basso, se necessaria | Banda comune e frequenza di raccordo | Livello e ritardo applicati | Banda coperta dopo il raccordo | Sorgenti e curva composta |
+| Punto di ascolto, canale e posizione del microfono | | | | |
 
 | Voce finale | Dato o prova |
 |---|---|
@@ -71,6 +72,7 @@ Per ogni direzione o posizione riportare due curve acquisite con riferimenti com
 | Profilo approvato, hash, frequenza, latenza e margine per via | |
 | Destinazione dei due preset, limiti e protezione HF | |
 | Autonomia con PC spento e stati di arresto/ripartenza | |
-| Bersaglio, riferimento comune, direzioni, scostamento e banda coperta | |
+| Risposta diretta: bersaglio, riferimento comune, asse e ±10° nei due piani, scostamento e banda coperta | |
+| Risposta in ambiente: bersaglio dichiarato, posizione centrale e posizioni vicine, ripetibilità e scostamento per canale | |
 | Esiti fuori specifica, interventi e prova da ripetere | |
 | Cartella della consegna con disegni, distinta, misure, profili e rapporti | |

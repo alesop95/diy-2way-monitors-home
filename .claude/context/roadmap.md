@@ -11,7 +11,7 @@ last-verified-commit: 0c15525a5b6745e0fc4dc100cdba36acd2b27dc0
 
 ## Direzione corrente
 
-Realizzare una postazione per registrazione multitraccia, formazione al mixing, misura e ascolto autonomo a PC spento con due monitor attivi A24. Il target storico al punto di ascolto è 60 Hz-20 kHz entro ±2 dB, da dimostrare sugli esemplari. L’[indice home recording](../../docs/home-recording/README.md) porta agli ingressi e alla produzione. Lo [stato tecnico](../../docs/STATO-PROGETTO.md) collega modelli numerici, macchina e backup.
+Realizzare una postazione per registrazione multitraccia, formazione al mixing, misura e ascolto autonomo a PC spento con due monitor attivi A24. Il target storico del diffusore è 60 Hz-20 kHz entro ±2 dB. Il [collaudo](../../docs/70-realizzazione/70-realizzazione-e-verifica.md) prevede una verifica diretta e una verifica in ambiente con bersaglio dichiarato. L’[indice home recording](../../docs/home-recording/README.md) porta agli ingressi e alla produzione. Lo [stato tecnico](../../docs/STATO-PROGETTO.md) collega modelli numerici, macchina e backup.
 
 MS-341 consegna il metodo PA-021 per il gain staging multitraccia. La scelta degli apparecchi e le misure seguono PA-012. Per le letture di produzione vale PA-033. SoundCraft per la formazione e il Pico da banco hanno criteri e decisioni propri, PA-034 e PA-043.
 
@@ -22,6 +22,10 @@ MS-344 completa l’OCR storico e porta a 4.213 gli estratti con almeno 50 parol
 Il lotto GPU si è chiuso con 3.763 esiti ed è disponibile nel database privato. MS-346 e MS-347 portano nella relazione i passaggi riscontrati e le citazioni puntuali. Il lavoro eseguibile prosegue con l’uso delle fonti per capitolo e con il filone registrazione e mixing di PA-033. Le lezioni L-008-L-010 sono entrate nella raccolta del template.
 
 MS-348 consegna i PDF aggiornati sul crossover e sul sistema autonomo, collega il paper di Müller e Massarani al protocollo di misura e verifica il bounce didattico offline con SoundCraft 0.21.0. Il rilascio ufficiale copre l'esercizio. L'eventuale uso sulla macchina Ubuntu e la qualifica con interfaccia restano pendenze distinte. La mappa contiene 315 fonti e 532 usi. La lista di acquisizione contiene 13 PDF.
+
+MS-350 chiude il protocollo sulla banda valida e sul raccordo nel basso. Verifica una ricompilazione da archivio temporaneo dei sorgenti della tesi. I passi del prototipo seguono la scheda A24. Le edizioni ancora da acquisire sono elencate nella biblioteca.
+
+MS-351 aggiunge il comando che raccorda campo vicino e misura finestrata e produce un dataset per il confronto esistente. La transizione usa copertura dichiarata, soglie di accordo e correzioni di livello e ritardo registrate.
 
 ## Stato del percorso
 

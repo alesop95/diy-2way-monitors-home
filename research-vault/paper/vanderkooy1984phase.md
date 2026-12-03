@@ -10,6 +10,7 @@ stato: da_verificare
 **Riferimento.** J. Vanderkooy e S. P. Lipshitz, Is Phase Linearization of Loudspeaker Crossover Networks Possible by Time Offset and Equalization?, JAES 32, dicembre 1984; preprint alla 70th Convention, 1981, paper 1857
 
 **Collegamenti.**
+- [Articolo di rivista del 1984, AES 4468](https://aes.org/publications/elibrary/elibrary-page/?id=4468)
 - https://aes2.org/publications/elibrary-page/?id=11899,
 
 **Perché serve alla tesi.** Da scrivere alla lettura.

@@ -138,11 +138,11 @@
   ],
   "filone": "1 modello",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
+  "riscontro": "MS-350",
   "stato_verifica": "da_verificare",
   "titolo": "A Simple Theory of Cabinet Edge Diffraction",
   "elib": 5952,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
+  "riscontro_link": "Riscontro MS-350: metadati e abstract AES confermati. Testo integrale non recuperato dalla scheda AES o dall'indice dell'antologia.",
   "copia_libera": []
  },
  {
@@ -156,11 +156,11 @@
   ],
   "filone": "1 modello",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
+  "riscontro": "MS-350",
   "stato_verifica": "da_verificare",
   "titolo": "Direct Radiator Loudspeaker Enclosures",
   "elib": 1609,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
+  "riscontro_link": "Riscontro MS-350: la scheda AES identifica la ristampa del 1969. Disponibile e letto il facsimile dell'articolo Audio Engineering del 1951. La ristampa resta da acquisire se serve confrontare le edizioni.",
   "copia_libera": []
  },
  {
@@ -174,12 +174,14 @@
   ],
   "filone": "2 crossover",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
-  "stato_verifica": "da_verificare",
+  "riscontro": "MS-350",
+  "stato_verifica": "verificata",
   "titolo": "A Geometric Approach to Eliminating Lobing Error in Multiway Loudspeakers",
   "elib": 11762,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
-  "copia_libera": []
+  "riscontro_link": "Riscontro MS-350: facsimile del preprint 2000, lettura parziale alle pp. PDF 3-5. Lo studio esamina un array a tre driver con simmetria assiale.",
+  "copia_libera": [
+   "https://dastereo.ru/uploads/short-url/h29TKPLVvAr63InvHLLrdeqzK02.pdf"
+  ]
  },
  {
   "citekey": "vanderkooy1984phase",
@@ -188,15 +190,15 @@
   "dove": "AES",
   "doi": "",
   "url": [
-   "https://aes.org/publications/elibrary-page/?id=11899"
+   "https://aes.org/publications/elibrary/elibrary-page/?id=4468"
   ],
   "filone": "2 crossover",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
+  "riscontro": "MS-350",
   "stato_verifica": "da_verificare",
   "titolo": "Is Phase Linearization of Loudspeaker Crossover Networks Possible by Time Offset and Equalization?",
-  "elib": 11899,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
+  "elib": 4468,
+  "riscontro_link": "Riscontro MS-350: il n. 4468 identifica l'articolo JAES 32(12), pp. 946-955. Il n. 11899 identifica il preprint 1981. Metadati e abstract verificati, testo dell'articolo non recuperato.",
   "copia_libera": [],
   "nota_link": "elib 11899 è il preprint della 70th Convention 1981, paper 1857; il numero della versione JAES 32(12) 1984 non è confermato"
  },
@@ -267,11 +269,11 @@
   ],
   "filone": "3 correzione",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
+  "riscontro": "MS-350",
   "stato_verifica": "da_verificare",
   "titolo": "Digital Filter Design for Inversion Problems in Sound Reproduction",
   "elib": 12098,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
+  "riscontro_link": "Riscontro MS-350: metadati dal catalogo AES e da Southampton e abstract dell'autore. PDF non acquisito. L'inversione con regolarizzazione resta una lettura per l'eventuale correzione in ambiente.",
   "copia_libera": []
  },
  {
@@ -285,11 +287,11 @@
   ],
   "filone": "3 correzione",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
+  "riscontro": "MS-350",
   "stato_verifica": "da_verificare",
   "titolo": "Subjective Investigations of Inverse Filtering",
   "elib": 13022,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
+  "riscontro_link": "Riscontro MS-350: metadati e abstract AES confermati, PDF non acquisito. Il lavoro sperimentale riguarda la valutazione soggettiva di filtri inversi.",
   "copia_libera": []
  },
  {
@@ -321,11 +323,11 @@
   ],
   "filone": "3 correzione",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
+  "riscontro": "MS-350",
   "stato_verifica": "da_verificare",
   "titolo": "Generalized Fractional-Octave Smoothing of Audio and Acoustic Responses",
   "elib": 12070,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
+  "riscontro_link": "Riscontro MS-350: metadati e abstract AES confermati. Testo integrale non disponibile nei riscontri consultati. La tesi non assume che lo smoothing sostituisca la copertura della misura.",
   "copia_libera": []
  },
  {
@@ -377,12 +379,14 @@
   ],
   "filone": "4 percezione",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
-  "stato_verifica": "da_verificare",
+  "riscontro": "MS-349",
+  "stato_verifica": "verificata",
   "titolo": "Loudspeakers and Rooms for Sound Reproduction: A Scientific Review",
   "elib": 13686,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
-  "copia_libera": []
+  "riscontro_link": "Titolo, autore, pagine e data verificati il 2026-12-03 su AES e sul facsimile pubblicato. Letti l'abstract e il confronto tra posizioni in §7, figura 17.",
+  "copia_libera": [
+   "https://www.wghwoodworking.com/audio/loudspeakers_and_rooms_for_sound_reproduction.pdf"
+  ]
  },
  {
   "citekey": "olive2004preference1",
@@ -413,11 +417,11 @@
   ],
   "filone": "4 percezione",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
-  "stato_verifica": "da_verificare",
+  "riscontro": "MS-350",
+  "stato_verifica": "verificata",
   "titolo": "A Multiple Regression Model for Predicting Loudspeaker Preference Using Objective Measurements: Part II, Development of the Model",
   "elib": 12847,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
+  "riscontro_link": "Riscontro MS-350: identificato il paper 6190 alle pagine 2-22 di una copia locale con copertina aggiunta. Derivato di 21 pagine salvato separatamente. Lettura parziale, sezione 2 su scelta delle variabili e validazione.",
   "copia_libera": []
  },
  {
@@ -449,11 +453,11 @@
   ],
   "filone": "4 percezione",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
+  "riscontro": "MS-350",
   "stato_verifica": "da_verificare",
   "titolo": "On the Audibility of Midrange Phase Distortion in Audio Systems",
   "elib": 3824,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
+  "riscontro_link": "Riscontro MS-350: metadati AES e indice del fascicolo concordanti. Testo integrale non acquisito. Nessuna soglia di udibilità desunta dalla scheda.",
   "copia_libera": []
  },
  {
@@ -467,11 +471,11 @@
   ],
   "filone": "5 misura",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
+  "riscontro": "MS-350",
   "stato_verifica": "da_verificare",
   "titolo": "Transfer-Function Measurement with Maximum-Length Sequences",
   "elib": 6086,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
+  "riscontro_link": "Riscontro MS-350: il n. 4900 in AES è il preprint del 1987, paper 2502, e non equivale al fascicolo JAES del 1989. PDF dell'edizione citata non recuperato.",
   "copia_libera": []
  },
  {
@@ -496,7 +500,7 @@
  },
  {
   "citekey": "struck1994freefield",
-  "riferimento": "C. J. Struck e S. F. Temme, Simulated Free Field Measurements, JAES, giugno 1994 (volume e pagine non riscontrati)",
+  "riferimento": "C. J. Struck e S. F. Temme, Simulated Free Field Measurements, JAES 42(6), pp. 467-482, giugno 1994",
   "anno": 1994,
   "dove": "AES",
   "doi": "",
@@ -505,11 +509,11 @@
   ],
   "filone": "5 misura",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
-  "stato_verifica": "da_verificare",
+  "riscontro": "MS-350",
+  "stato_verifica": "verificata",
   "titolo": "Simulated Free Field Measurements",
   "elib": 6937,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
+  "riscontro_link": "Riscontro MS-350: facsimile del 1994 trovato su J per impronta. Letto §6, pp. 474-476. Il preprint del 1992 è documentato separatamente e non è il PDF scelto.",
   "copia_libera": []
  },
  {
@@ -523,11 +527,11 @@
   ],
   "filone": "6 amplificazione",
   "proposta": "MS-185",
-  "riscontro": "MS-186",
-  "stato_verifica": "da_verificare",
+  "riscontro": "MS-350",
+  "stato_verifica": "verificata",
   "titolo": "Simple Self-Oscillating Class D Amplifier with Full Output Filter Control",
   "elib": 13169,
-  "riscontro_link": "nessun DOI su Crossref; numero della E-Library confermato da risultati di ricerca con titolo e numero insieme, pagine AES non apribili dagli strumenti (MS-193)",
+  "riscontro_link": "Riscontro MS-350: facsimile del paper 6453 pubblicato da Hypex. Lettura parziale a pp. 2 e 5, filtro di uscita nella retroazione e dipendenza dal carico.",
   "copia_libera": [
    "https://www.hypex.nl/media/5c/19/2e/1682341812/Simple%20self-oscillating%20class%20D%20amplifier.pdf"
   ]

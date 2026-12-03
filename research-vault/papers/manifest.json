@@ -24,6 +24,12 @@
   "byte": 5845685
  },
  {
+  "file": "dappolito1983lobing.pdf",
+  "citekey": "dappolito1983lobing",
+  "sha256": "c1ed22fc56f54d0d784f35802aa1404260875dcf28306ae3ccc13f6eae25bfd1",
+  "byte": 518113
+ },
+ {
   "file": "leach2002inductance.pdf",
   "citekey": "leach2002inductance",
   "sha256": "5b22ecca7b7d5ce669cb5afaffe1ca80ff569e51cc34b75b4edded9a41ff8e3c",
@@ -34,6 +40,24 @@
   "citekey": "mueller2001sweeps",
   "sha256": "4519cb904296ae272e5bde4b4c48af339ecf7ab4809390c868ca06873b0af8ae",
   "byte": 7178976
+ },
+ {
+  "file": "olive2004preference2.pdf",
+  "citekey": "olive2004preference2",
+  "sha256": "1fbdd9957064bb425cde2c57aa7a78f5139f2730f7deade5f47fa8d08fd86ca3",
+  "byte": 189658
+ },
+ {
+  "file": "olson1951enclosures.pdf",
+  "citekey": "olson1951enclosures",
+  "sha256": "54fe3f97ed43aec6819d8b5e0529d4f80fca2b512641f3ffed9d5fe6cd80a8be",
+  "byte": 2642656
+ },
+ {
+  "file": "putzeys2005classd.pdf",
+  "citekey": "putzeys2005classd",
+  "sha256": "bae2b1c4c4728d8c3a6fdc00c00f9bc956ca9af464e53cddd645c762a08336f8",
+  "byte": 458233
  },
  {
   "file": "radlovic2000robustness.pdf",
@@ -78,6 +102,12 @@
   "byte": 231865
  },
  {
+  "file": "struck1994freefield.pdf",
+  "citekey": "struck1994freefield",
+  "sha256": "9659d13f962b64d2d6c59569f3e7dd49f95035e6d1188210601e78556f5fb825",
+  "byte": 1679050
+ },
+ {
   "file": "thiele1971vented1.pdf",
   "citekey": "thiele1971vented1",
   "sha256": "8b0fca1677686ef65c7603b73f1b7ab302166cd0c914593380055dba08a5ed8c",
@@ -88,6 +118,18 @@
   "citekey": "thiele1971vented2",
   "sha256": "08f4d80fe20b7f134703d5e797f0ece5fe31508f5d4facf1a31e20f6c2434507",
   "byte": 1136782
+ },
+ {
+  "file": "toole2006review.pdf",
+  "citekey": "toole2006review",
+  "sha256": "3380aa77596bf6922efb5906b9b9babb2eea5f9e9ef40a137772865943fd4354",
+  "byte": 569193
+ },
+ {
+  "file": "toole2015measurement.pdf",
+  "citekey": "toole2015measurement",
+  "sha256": "0f7408126641a2e2b9de595bf46d2a389832e04c31b703ae75e5e6e803aa763f",
+  "byte": 1760528
  },
  {
   "file": "w3c2021eqcookbook.pdf",

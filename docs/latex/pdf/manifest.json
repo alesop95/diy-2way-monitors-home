@@ -4,11 +4,11 @@
   "documenti": [
     {
       "pdf": "docs/latex/pdf/recap-progetto.pdf",
-      "sha256": "461d360c3ac5122a1ecc5a843277ef7c946243661fda3d121d6022d30b0f01e5",
-      "bytes": 176922,
+      "sha256": "0652de904826570c2e608f644668aa31c6c47c947faefd3de02c3c410d5ac85a",
+      "bytes": 178274,
       "pagine": 10,
       "sorgenti": {
-        "docs/STATO-PROGETTO.md": "13fca337817dc1ab72839aa4827eda9dea269029ee5331fa7447b86adce66515",
+        "docs/STATO-PROGETTO.md": "9ed163d007be85812ae9fee4bb6647ef152f1e5ec86cb040061f510a1a1c9b22",
         "config/documenti/personale-tecnico.json": "e73fb76892e6f9ddc6aed4be35bfb512f76157c846f46d9311cc59c4aeecc23a",
         "tools/consegna_documenti.py": "f37b1f0d66ffd5a5e2e9f3343e2f4bd4ccb56db6e005c9348ecaf059c18213c3"
       },
@@ -29,7 +29,7 @@
         "png_conservate": false,
         "data": "2026-12-03"
       },
-      "collegamenti_pdf": 3,
+      "collegamenti_pdf": 5,
       "limiti": "Il recap è copia di lettura senza link; la navigazione completa resta nel Markdown.",
       "rigenerazione": "2026-12-03"
     },

@@ -923,7 +923,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 855,
+          "riga": 859,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -6289,6 +6289,30 @@
       }
     },
     {
+      "id": "SRC-DAPPOLITO-1983-LOBING",
+      "url": "https://aes.org/publications/elibrary-page/?id=11762",
+      "aliases": [
+        "https://dastereo.ru/uploads/short-url/h29TKPLVvAr63InvHLLrdeqzK02.pdf"
+      ],
+      "titolo": "A Geometric Approach to Eliminating Lobing Error in Multiway Loudspeakers",
+      "ente": "Joseph A. D'Appolito",
+      "tipo": "paper_congresso",
+      "versione": "74th AES Convention, paper 2000, ottobre 1983",
+      "citekey_esistente": "dappolito1983lobing",
+      "spiegazione": "Contesto per i limiti dell'estensione dei risultati di crossover e direttività al frontale A24.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Identità e passi riscontrati sul facsimile o esemplare originale in MS-350."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "PDF pp. 3-5. Caso con tre trasduttori e simmetria assiale."
+      },
+      "usi_progettuali": "Contesto per i limiti dell'estensione dei risultati di crossover e direttività al frontale A24.",
+      "usi": []
+    },
+    {
       "id": "SRC-DAYTON-CALIBRATION-TOOL",
       "url": "https://support.daytonaudio.com/MicrophoneCalibrationTool",
       "aliases": [],
@@ -6908,7 +6932,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 855,
+          "riga": 859,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -8093,6 +8117,54 @@
       ]
     },
     {
+      "id": "SRC-OLIVE-2004-PREFERENCE2",
+      "url": "https://aes.org/publications/elibrary/elibrary-page/?id=12847",
+      "aliases": [
+        "https://aes.org/publications/elibrary-page/?id=12847"
+      ],
+      "titolo": "A Multiple Regression Model for Predicting Loudspeaker Preference Using Objective Measurements: Part II - Development of the Model",
+      "ente": "Sean E. Olive",
+      "tipo": "paper_congresso",
+      "versione": "117th AES Convention, paper 6190, ottobre 2004",
+      "citekey_esistente": "olive2004preference2",
+      "spiegazione": "Limiti di generalizzazione degli indici di preferenza. Nessun punteggio calcolato per A24.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Identità e passi riscontrati sul facsimile o esemplare originale in MS-350."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "§2, pp. 2-3. Scelta delle variabili e validazione del modello. Copia di lavoro ricavata da pp. PDF 2-22 del contenitore locale."
+      },
+      "usi_progettuali": "Limiti di generalizzazione degli indici di preferenza. Nessun punteggio calcolato per A24.",
+      "usi": []
+    },
+    {
+      "id": "SRC-OLSON-1951-ENCLOSURES",
+      "url": "https://www.aes.org/aeshc/pdf/how.the.aes.began/olson_direct-radiator-loudspeaker-enclosures.pdf",
+      "aliases": [
+        "https://aes.org/publications/elibrary-page/?id=17816"
+      ],
+      "titolo": "Direct Radiator Loudspeaker Enclosures",
+      "ente": "Harry F. Olson, Audio Engineering",
+      "tipo": "articolo_scientifico",
+      "versione": "Audio Engineering, novembre 1951",
+      "citekey_esistente": "olson1951enclosures",
+      "spiegazione": "Contesto della geometria di un diffusore. Ristampa JAES 1969 registrata come edizione distinta.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Identità e passi riscontrati sul facsimile o esemplare originale in MS-350."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "pp. PDF 1 e 4-5 dell'estratto. Forme del cabinet e diffrazione al bordo."
+      },
+      "usi_progettuali": "Contesto della geometria di un diffusore. Ristampa JAES 1969 registrata come edizione distinta.",
+      "usi": []
+    },
+    {
       "id": "SRC-OSM-152-EXPORT",
       "url": "https://github.com/psmokotnin/osm/blob/1e08de2322f5e8849e1ba39e1d3993187a7cc75c/src/source/stored.cpp",
       "aliases": [],
@@ -8558,6 +8630,30 @@
           "contesto": "| [UMC1820 Thomann](https://www.thomann.it/behringer_umc1820.htm) | Prezzo 175 € IVA inclusa e disponibilità della pagina italiana. |"
         }
       ]
+    },
+    {
+      "id": "SRC-PUTZEYS-2005-OUTPUT-FILTER",
+      "url": "https://www.hypex.nl/media/5c/19/2e/1682341812/Simple%20self-oscillating%20class%20D%20amplifier.pdf",
+      "aliases": [
+        "https://aes.org/publications/elibrary-page/?id=13169"
+      ],
+      "titolo": "Simple Self-Oscillating Class D Amplifier with Full Output Filter Control",
+      "ente": "Bruno Putzeys",
+      "tipo": "paper_congresso",
+      "versione": "118th AES Convention, Barcellona, maggio 2005",
+      "citekey_esistente": "putzeys2005classd",
+      "spiegazione": "Contesto della scelta di misurare la risposta dei finali reali anche con carico.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Identità e passi riscontrati sul facsimile o esemplare originale in MS-350."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "pp. 2 e 5. Filtro di uscita incluso nell'anello e risposta sotto carico del circuito presentato."
+      },
+      "usi_progettuali": "Contesto della scelta di misurare la risposta dei finali reali anche con carico.",
+      "usi": []
     },
     {
       "id": "SRC-RANE-NOTE135",
@@ -9182,6 +9278,28 @@
       ]
     },
     {
+      "id": "SRC-STRUCK-TEMME-1994-FREE-FIELD",
+      "url": "https://aes.org/publications/elibrary-page/?id=6937",
+      "aliases": [],
+      "titolo": "Simulated Free Field Measurements",
+      "ente": "Christopher J. Struck e Steve F. Temme, Journal of the Audio Engineering Society",
+      "tipo": "articolo_scientifico",
+      "versione": "JAES 42(6), giugno 1994, pp. 467-482",
+      "citekey_esistente": "struck1994freefield",
+      "spiegazione": "Raccordo nel basso nel protocollo A24 e nella tesi.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Identità e passi riscontrati sul facsimile o esemplare originale in MS-350."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "§6, pp. 474-476. Banda comune e allineamenti di livello e ritardo fra campo vicino e misura finestrata."
+      },
+      "usi_progettuali": "Raccordo nel basso nel protocollo A24 e nella tesi.",
+      "usi": []
+    },
+    {
       "id": "SRC-TI-SLOA024B",
       "url": "https://www.ti.com/lit/an/sloa024b/sloa024b.pdf",
       "aliases": [],
@@ -9301,6 +9419,143 @@
           "riga": 12,
           "sezione": "Fonti dello sviluppo autonomo e dei componenti",
           "contesto": "| [TI TPA3255](https://www.ti.com/lit/ds/symlink/tpa3255.pdf) | Condizioni di potenza/carico e topologia per distinguere chip e oggetto finito; nessuna analisi completa del PCB Fosi. |"
+        }
+      ]
+    },
+    {
+      "id": "SRC-TOOLE-2006-REVIEW",
+      "url": "https://aes.org/publications/elibrary/elibrary-page/?id=13686",
+      "aliases": [
+        "https://aes.org/publications/elibrary-page/?id=13686",
+        "https://www.aes.org/e-lib/browse.cfm?elib=13686",
+        "https://www.wghwoodworking.com/audio/loudspeakers_and_rooms_for_sound_reproduction.pdf"
+      ],
+      "titolo": "Loudspeakers and Rooms for Sound Reproduction: A Scientific Review",
+      "ente": "Floyd E. Toole, Journal of the Audio Engineering Society",
+      "tipo": "articolo_scientifico",
+      "versione": "JAES 54(6), giugno 2006, pp. 451-476",
+      "citekey_esistente": "toole2006review",
+      "spiegazione": "Rassegna su diffusori, stanze e posizioni di ascolto.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Scheda AES e facsimile pubblicato di 26 pagine corrispondenti. SHA-256 nel manifesto dei paper."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "p. 451 e §7, pp. 466-467, figura 17(a). Transizione e variazioni con la posizione."
+      },
+      "usi_progettuali": "Misure dirette A24 e riscontro alla scrivania.",
+      "usi": [
+        {
+          "file": "docs/50-progettazione/50-progettazione-monitor.md",
+          "riga": 37,
+          "sezione": "Le decisioni di progetto già prese",
+          "contesto": "Gli appunti fissano un bersaglio prima di scegliere i driver. Il criterio storico di planarità riguarda la misura diretta del diffusore montato. La risposta alla seduta si confronta con una curva in ambiente, con geometria e profilo dichiarati. Toole mostra come riflessioni e modi cambino le curve a parità di diffusore"
+        },
+        {
+          "file": "docs/70-realizzazione/70-realizzazione-e-verifica.md",
+          "riga": 62,
+          "sezione": "F. Verifica finale e restituzione",
+          "contesto": "Per la verifica alla scrivania, conservare le misure di sinistra e destra, la posizione nominale della testa e almeno due posizioni vicine dichiarate. Registrare la ripetibilità dei picchi e delle valli nel basso e lo scostamento dal bersaglio in ambiente scelto prima del confronto. Usare il target storico come riferim"
+        }
+      ]
+    },
+    {
+      "id": "SRC-TOOLE-2008-SOUND-REPRODUCTION",
+      "url": "https://shop.elsevier.com/books/sound-reproduction/toole/978-0-240-52009-4",
+      "aliases": [],
+      "titolo": "Sound Reproduction: The Acoustics and Psychoacoustics of Loudspeakers and Rooms",
+      "ente": "Floyd E. Toole, Focal Press",
+      "tipo": "monografia",
+      "versione": "1ª edizione, 2008, ISBN 978-0-240-52009-4",
+      "citekey_esistente": "toole2008sound",
+      "spiegazione": "Contesto della media direzionale e dei limiti del campionamento A24.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Identità e passi riscontrati sul facsimile o esemplare originale in MS-350."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "§18.2.2, pp. 376-378, collazione col PDF originale di J e con la ricevuta dello spoglio."
+      },
+      "usi_progettuali": "Contesto della media direzionale e dei limiti del campionamento A24.",
+      "usi": [
+        {
+          "file": "docs/50-progettazione/50-progettazione-monitor.md",
+          "riga": 57,
+          "sezione": "Il criterio di uscita",
+          "contesto": "Il traguardo quantitativo dichiarato per il diffusore è 60 Hz-20 kHz entro ±2 dB, con livello di riferimento comune. La verifica minima campiona asse e ±10° nei due piani. Le cinque direzioni hanno esiti individuali. Per descrivere l'andamento fra angoli si usano ulteriori acquisizioni. Questo campionamento è il criter"
+        }
+      ]
+    },
+    {
+      "id": "SRC-TOOLE-2015-CALIBRAZIONE",
+      "url": "https://doi.org/10.17743/jaes.2015.0064",
+      "aliases": [
+        "https://aes.org/publications/elibrary/elibrary-page/?id=17839",
+        "https://aes.org/publications/elibrary-page/?id=17839",
+        "https://www.linkwitzlab.com/Toole-Room%20calibration.pdf"
+      ],
+      "titolo": "The Measurement and Calibration of Sound Reproducing Systems",
+      "ente": "Floyd E. Toole, Journal of the Audio Engineering Society",
+      "tipo": "articolo_scientifico",
+      "versione": "JAES 63(7/8), luglio-agosto 2015, pp. 512-541",
+      "citekey_esistente": "toole2015measurement",
+      "spiegazione": "Limiti della correzione basata su una curva in ambiente e misure anecoiche o finestrate del diffusore.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-03",
+        "nota": "Scheda AES, DOI e facsimile pubblicato di 30 pagine corrispondenti. SHA-256 nel manifesto dei paper."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "p. 518, pp. 526-527 e figura 13, §6.1 a p. 533 e figura 20."
+      },
+      "usi_progettuali": "Protocollo per il bersaglio in ambiente e per la banda valida della misura diretta.",
+      "usi": [
+        {
+          "file": "docs/50-progettazione/50-progettazione-monitor.md",
+          "riga": 37,
+          "sezione": "Le decisioni di progetto già prese",
+          "contesto": "Gli appunti fissano un bersaglio prima di scegliere i driver. Il criterio storico di planarità riguarda la misura diretta del diffusore montato. La risposta alla seduta si confronta con una curva in ambiente, con geometria e profilo dichiarati. Toole mostra come riflessioni e modi cambino le curve a parità di diffusore"
+        },
+        {
+          "file": "docs/50-progettazione/50-progettazione-monitor.md",
+          "riga": 47,
+          "sezione": "Il piano operativo della 4a, e fin dove si arriva senza acquisti",
+          "contesto": "Il secondo passo è stabilire riferimento, banda e condizioni delle due misure. Il profilo Mix parte dal bersaglio diretto. Il profilo Ascolto potrà usare un diverso bilanciamento solo dopo il confronto in ambiente, a livello comparabile. [Criterio di collaudo](../70-realizzazione/70-realizzazione-e-verifica.md) · [Tool"
+        },
+        {
+          "file": "docs/50-progettazione/50-progettazione-monitor.md",
+          "riga": 57,
+          "sezione": "Il criterio di uscita",
+          "contesto": "Il traguardo quantitativo dichiarato per il diffusore è 60 Hz-20 kHz entro ±2 dB, con livello di riferimento comune. La verifica minima campiona asse e ±10° nei due piani. Le cinque direzioni hanno esiti individuali. Per descrivere l'andamento fra angoli si usano ulteriori acquisizioni. Questo campionamento è il criter"
+        },
+        {
+          "file": "docs/50-progettazione/50-progettazione-monitor.md",
+          "riga": 59,
+          "sezione": "Il criterio di uscita",
+          "contesto": "La risoluzione nominale di una finestra di durata $T$ è $1/T$. Una finestra utile di 4 ms dà una spaziatura di 250 Hz. Un periodo a 60 Hz dura circa 16,7 ms. La durata del periodo è un riferimento per giudicare la risoluzione, mentre la banda valida dipende anche dalla finestra e dalla qualità dei dati. Per estendere i"
+        },
+        {
+          "file": "docs/70-realizzazione/70-realizzazione-e-verifica.md",
+          "riga": 58,
+          "sezione": "F. Verifica finale e restituzione",
+          "contesto": "Per ogni cabinet con profilo approvato, acquisire la misura diretta in asse e a ±10° nel piano orizzontale e verticale. Fissare prima il riferimento comune e confrontare ciascuna curva con il target storico di ±2 dB da 60 Hz a 20 kHz. Annotare finestra, ripetibilità e banda valida. Se lo scostamento supera il bersaglio"
+        },
+        {
+          "file": "docs/70-realizzazione/70-realizzazione-e-verifica.md",
+          "riga": 62,
+          "sezione": "F. Verifica finale e restituzione",
+          "contesto": "Per la verifica alla scrivania, conservare le misure di sinistra e destra, la posizione nominale della testa e almeno due posizioni vicine dichiarate. Registrare la ripetibilità dei picchi e delle valli nel basso e lo scostamento dal bersaglio in ambiente scelto prima del confronto. Usare il target storico come riferim"
+        },
+        {
+          "file": "docs/STATO-PROGETTO.md",
+          "riga": 137,
+          "sezione": "Componenti, mobile e schermo: che cosa è una proposta",
+          "contesto": "L'obiettivo storico del diffusore montato è 60 Hz-20 kHz entro ±2 dB, con verifica in asse e a ±10° nei due piani. Il confronto alla scrivania usa misure per canale e un bersaglio in ambiente dichiarato. I risultati restano da misurare sul prototipo. [Criterio di collaudo](70-realizzazione/70-realizzazione-e-verifica.m"
         }
       ]
     },

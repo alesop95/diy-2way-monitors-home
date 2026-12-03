@@ -5,10 +5,12 @@ generated-date: 2026-09-04
 covers-paths:
   - tools/**
   - docs/**
-last-verified-commit: 12c0cfaa4d3701a253e0021ed64919b0b52fe2e0
+last-verified-commit: dd4302b91d9d54848ec54a51d0ca10e3a786a997
 ---
 
 # Stack del progetto
+
+MS-351 aggiunge `tools/raccordo_acustico.py` per comporre due misure FRD/OSM con fase e riferimenti dichiarati. Riusa NumPy e il lettore della caratterizzazione. `tools/test_raccordo_acustico.py` verifica il passaggio fra i due comandi, le opposizioni di fase fra campioni e l'integrità dei file. Il manifesto e i comandi sono nel capitolo 65.
 
 MS-342 usa `tools/fonti_offline.py` per acquisire selezioni autorizzate. Riusa doc-ingest, PdfCraft e cache-storage. Il manifesto viene pubblicato atomicamente dopo ogni estratto. `tools/test_fonti_offline.py` esercita interruzione, riuso, lettura senza sorgenti e corruzione del mirror.
 

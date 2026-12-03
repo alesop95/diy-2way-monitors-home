@@ -1,5 +1,17 @@
 # Snapshot di sincronizzazione
 
+## Raccordo acustico su file, MS-351
+
+Il passaggio dal campo vicino e dalla finestra alla curva unica è ora eseguibile. Guadagno, ritardo e tolleranze sono espliciti. Un ingresso insufficiente o un disaccordo nella zona comune blocca l'export. Le prove coprono il raccordo complesso e la reimportazione FRD, anche con due frequenze distinte quasi coincidenti.
+
+## Raccordo nel basso e verifica di ricostruzione, MS-350
+
+Quattro PDF dell'elenco acquisiti e schedati. Ritrovati su J il facsimile di Struck e Temme, il paper di Olive e il libro di Toole del 2008. Il collaudo indica quando raccordare misura finestrata e campo vicino. La tesi a 18 pagine con 26 citazioni bibliografiche risolte si ricompila dai 14 sorgenti conservati. La verifica di ripristino Ubuntu e le prove del prototipo restano aperte.
+
+## Risposta del diffusore e della stanza, MS-349
+
+La relazione e il collaudo distinguono la misura diretta e il riscontro alla scrivania. Il criterio storico di ±2 dB si verifica con un riferimento comune a cinque orientamenti. Le misure in ambiente hanno bersaglio, profilo, posizioni e ripetibilità propri. Due articoli di Toole verificati e citati. La mappa contiene 317 fonti e 541 usi.
+
 ## Relazione, riscontri e lavoro aperto, MS-348
 
 Capitoli 62-64, relazione e protocollo di misura collegano passaggi teorici, ingressi di calcolo e collaudi. La relazione ha 18 pagine e 23 voci citate. La mappa conta 315 fonti e 532 usi. SoundCraft ufficiale 0.21.0 verificato per il bounce offline, con confronto della forma d'onda e ripetizione. Corretto il falso residuo OCR del riepilogo. Rimangono le prove fisiche sospese, il ripristino completo da verificare e l'acquisizione dei PDF pertinenti ancora in elenco.
