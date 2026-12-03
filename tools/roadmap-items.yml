@@ -77,7 +77,7 @@ voci:
     livello: 2
     dove: questo repository
     titolo: PA-014, dati di caratterizzazione aperti e via GLL
-    stato: "Confronto FRD/OSM in MS-321, somma complessa dei driver in MS-322 e raccordo fra due misure in MS-351. I pacchetti producono un rapporto e dichiarano se i dati sono utilizzabili a valle."
+    stato: "Confronto FRD/OSM in MS-321, somma complessa in MS-322, raccordo in MS-351 e campagna a cinque direzioni con riferimento comune in MS-352. Il rapporto indica completezza e scarto dal bersaglio."
     passo: "Dati aperti già elaborabili e verificabili; scegliere e qualificare l’acquisizione sul prototipo soltanto alla riapertura delle verifiche. Nessun acquisto o installazione adesso."
     fonte: "docs/PENDING-ACTIONS.md"
 

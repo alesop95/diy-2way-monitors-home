@@ -179,6 +179,98 @@ class RaccordoTests(unittest.TestCase):
         self.assertIn("fase", result.stderr)
         self.assertFalse(self.output.exists())
 
+    def campaign(self):
+        directions = [
+            {"plane": plane, "angle_deg": angle}
+            for plane, angle in (("axial", 0), ("horizontal", -10), ("horizontal", 10),
+                                 ("vertical", -10), ("vertical", 10))
+        ]
+        single = self.configuration
+        campaign = {
+            "schema": "speaker-response-splice-campaign-1",
+            "data_kind": single["data_kind"],
+            "level_unit": single["level_unit"],
+            "target": single["target"],
+            "reference_basis": "Fixture di un esemplare con riferimento di livello e tempo comune",
+            "required_directions": directions,
+            "splices": [],
+        }
+        for i, direction in enumerate(directions):
+            name = f"misura-{i}.json"
+            source = dict(single, direction=direction)
+            (self.root / name).write_text(json.dumps(source), encoding="utf-8")
+            campaign["splices"].append(name)
+        self.configuration = campaign
+
+    def change_splice(self, index, **changes):
+        path = self.root / self.configuration["splices"][index]
+        data = json.loads(path.read_bytes())
+        data.update(changes)
+        path.write_text(json.dumps(data), encoding="utf-8")
+
+    def test_campaign_preserves_off_axis_level_and_reaches_characterization(self):
+        self.campaign()
+        self.save_curve("vertical-near", self.near, -9.2, 0.0024)
+        self.save_curve("vertical-far", self.far, -3.2, 0.0001)
+        self.change_splice(4,
+                           near={"path": "vertical-near.frd", "format": "frd", "valid_range_hz": [60, 480]},
+                           gated={"path": "vertical-far.frd", "format": "frd", "valid_range_hz": [200, 20000]})
+        report = self.build()
+        self.assertEqual(report["status"], "outside_bounds")
+        self.assertEqual(report["missing_directions"], [])
+        self.assertEqual(report["rejected_directions"], [])
+        self.assertFalse(report["hardware_qualified"])
+        self.assertAlmostEqual(report["directions"][-1]["maximum_deviation_db"], 3.2)
+        self.assertEqual(self.run_cli("--check").returncode, 0)
+        result = self.run_tool(
+            ROOT / "tools/caratterizzazione.py", "--manifest", str(self.output / "dataset.json"),
+            "--out", str(self.root / "analisi"),
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        report = json.loads((self.root / "analisi/report.json").read_bytes())
+        self.assertEqual(report["status"], "outside_bounds")
+        self.assertEqual(report["missing_directions"], [])
+        self.assertEqual(len(report["curves"]), 5)
+        vertical_plus = [r for r in report["curves"] if r["plane"] == "vertical" and r["angle_deg"] == 10]
+        self.assertEqual(len(vertical_plus), 1)
+        self.assertAlmostEqual(vertical_plus[0]["maximum_deviation_db"], 3.2)
+        source = self.output / "directions/direction-05/inputs/vertical-far.frd"
+        self.assertEqual(source.read_bytes(), (self.root / "vertical-far.frd").read_bytes())
+        source.write_bytes(b"misura sostituita")
+        self.assertEqual(self.run_cli("--check").returncode, 1)
+
+    def test_campaign_reports_missing_and_rejected_directions_without_dataset(self):
+        self.campaign()
+        missing = self.configuration["required_directions"][-1]
+        rejected = self.configuration["required_directions"][0]
+        self.configuration["splices"].pop()
+        self.change_splice(0, near_alignment={"gain_db": 0, "delay_ms": 0, "basis": "Errore introdotto"})
+        report = self.build()
+        self.assertEqual(report["status"], "incomplete")
+        self.assertEqual(report["missing_directions"], [missing])
+        self.assertEqual(report["rejected_directions"], [rejected])
+        self.assertEqual(report["directions"][0]["status"], "overlap_mismatch")
+        self.assertIsNone(report["directions"][0]["maximum_deviation_db"])
+        self.assertFalse((self.output / "dataset.json").exists())
+
+    def test_campaign_rejects_duplicate_directions_and_incompatible_references(self):
+        cases = (
+            {"direction": {"plane": "axial", "angle_deg": 0}},
+            {"level_unit": "dB_SPL"},
+            {"data_kind": "measured"},
+            {"target": dict(self.configuration["target"], reference_db=-3.2)},
+        )
+        for changes in cases:
+            with self.subTest(changes=changes):
+                single = self.configuration
+                self.campaign()
+                self.change_splice(4, **changes)
+                result = self.run_cli()
+                self.assertEqual(result.returncode, 2, result.stderr)
+                self.assertIn(self.configuration["splices"][4], result.stderr)
+                self.assertFalse(self.output.exists())
+                self.configuration = single
+
     def test_check_detects_tampering_and_generation_preserves_existing_files(self):
         self.build()
         self.assertEqual(self.run_cli("--check").returncode, 0)

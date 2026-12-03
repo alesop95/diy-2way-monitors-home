@@ -127,3 +127,41 @@ python -B tools/caratterizzazione.py --manifest "build/raccordo-asse/dataset.jso
 ```
 
 Il pacchetto contiene originali, impronte, rapporto e, se il raccordo è ammissibile, FRD e dataset. `input_quality_insufficient` indica banda, griglia o coerenza insufficienti. `overlap_mismatch` indica che la coppia supera le tolleranze nel tratto comune. In entrambi i casi il rapporto conserva il motivo. `outside_bounds` può accompagnare un raccordo riuscito e indica che la curva composta eccede il bersaglio. `--check` verifica il contenuto del pacchetto. Gli esiti acustici si leggono in `data_status`. Avviare la caratterizzazione a valle quando `dataset_available` è vero. I [test](../../tools/test_raccordo_acustico.py) eseguono il comando su dati sintetici con correzione nota, difetti introdotti e reimportazione nel confronto a valle.
+
+## Campagna di un diffusore montato
+
+Per un esemplare e un profilo, indicare in `splices` i manifesti di raccordo delle singole direzioni, con percorsi relativi alla campagna. Il bersaglio, l'unità e la provenienza devono coincidere in tutti i manifesti. In `reference_basis` registrare esemplare, profilo, eccitazione e riferimenti comuni di livello e tempo. Guadagno, ritardo e banda di transizione appartengono alla singola coppia. Il confronto conserva lo scarto fuori asse rispetto al riferimento comune. Le cinque direzioni riprendono il [criterio di collaudo del diffusore](../70-realizzazione/70-realizzazione-e-verifica.md#f-verifica-finale-e-restituzione).
+
+```json
+{
+  "schema": "speaker-response-splice-campaign-1",
+  "data_kind": "measured",
+  "level_unit": "dB_relative",
+  "target": {
+    "minimum_hz": 60,
+    "maximum_hz": 20000,
+    "reference_db": 0,
+    "tolerance_db": 2,
+    "max_gap_octaves": 0.08333333333333333,
+    "minimum_coherence": 0.9
+  },
+  "reference_basis": "A24 L, profilo e riferimenti registrati nella ricevuta di misura",
+  "required_directions": [
+    {"plane": "axial", "angle_deg": 0},
+    {"plane": "horizontal", "angle_deg": -10},
+    {"plane": "horizontal", "angle_deg": 10},
+    {"plane": "vertical", "angle_deg": -10},
+    {"plane": "vertical", "angle_deg": 10}
+  ],
+  "splices": ["asse.json", "h-meno-10.json", "h-piu-10.json", "v-meno-10.json", "v-piu-10.json"]
+}
+```
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/raccordo_acustico.py --manifest "misure/a24-l/campagna.json" --out "build/a24-l-direzioni"
+python -B tools/raccordo_acustico.py --manifest "misure/a24-l/campagna.json" --out "build/a24-l-direzioni" --check
+python -B tools/caratterizzazione.py --manifest "build/a24-l-direzioni/dataset.json" --out "build/a24-l-direzioni-analisi"
+```
+
+Il rapporto elenca direzioni mancanti, raccordi respinti e scostamenti dal bersaglio. Con una direzione mancante o respinta, la campagna ha esito `incomplete` e conserva le prove disponibili. Con tutti i raccordi utilizzabili, il dataset è disponibile anche quando l'esito è `outside_bounds`. Il programma verifica la compatibilità dei campi dichiarati. L'effettiva equivalenza dei riferimenti si riscontra sulla ricevuta di misura. La prova sintetica nel [test del comando](../../tools/test_raccordo_acustico.py) consegna cinque curve e conserva uno scostamento di 3,2 dB nella direzione verticale a +10°.

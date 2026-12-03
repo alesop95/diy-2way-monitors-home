@@ -1771,3 +1771,11 @@ File toccati: capitolo 50, procedura e scheda A24, fascicolo, stato e recap, reg
 Il comando conserva copie esatte dei due input, controlla la qualità delle bande usate e compara le risposte nella transizione dopo la correzione dichiarata. La prova analitica recupera una risposta di ritardo noto da griglie indipendenti e attraversa entrambi i comandi. Le prove con disaccordo, griglia insufficiente e scarsa coerenza verificano il blocco del dataset. Un controesempio espone l'opposizione di fase fra campioni concordi entro 10°. L'export FRD conserva frequenze distinte anche a distanza di un ULP.
 
 File toccati: `tools/raccordo_acustico.py`, relativo test, controlli di progetto, capitolo 65, procedura e fascicolo A24, pendenze, roadmap, registro operativo, timeline, contesto e memoria.
+
+## 2026-12-03 - Campagna direzionale su file, MS-352
+
+**Template:** usati i controlli locali di progetto e le prove del comando con ingressi positivi e negativi.
+
+Il manifesto di campagna riusa i raccordi individuali e genera un dataset con riferimento comune. Le tre prove aggiunte verificano lo scostamento di 3,2 dB a +10° verticale dopo la reimportazione, la campagna incompleta, i riferimenti discordanti e le direzioni duplicate. Il controllo rileva anche la sostituzione di un originale copiato nel pacchetto.
+
+File toccati: raccordo e relativo test, capitoli 65 e 70, fascicolo, pendenze, roadmap, registro operativo, timeline, indici delle fonti, contesto e memoria.

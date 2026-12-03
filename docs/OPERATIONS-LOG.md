@@ -6285,6 +6285,10 @@ La tesi privata è stata ricompilata da quattordici sorgenti estratti da un arch
 
 Il comando `raccordo_acustico.py` compone la misura in campo vicino e quella finestrata a partire da FRD o OSM con fase. Il manifesto dichiara le bande valide, il guadagno, la correzione temporale e le tolleranze. Il comando archivia gli ingressi con le impronte e, se il tratto comune passa le verifiche, esporta un dataset per la caratterizzazione. Nove prove sintetiche verificano il raccordo su griglie diverse, la reimportazione da terminale e il blocco dell’export con dati incompatibili. Il caso con scarto ai campioni di 0° e 10° viene respinto per un’opposizione di fase a circa 255,14 Hz.
 
+## MS-352 - 2026-12-03 - Campagna direzionale con riferimento comune
+
+Il comando di raccordo acquisisce un manifesto per esemplare e profilo e raccoglie le curve con bersaglio, unità e provenienza comuni. Il rapporto riporta gli scostamenti per direzione e identifica i raccordi respinti. Dodici prove sintetiche passate. Il caso con cinque direzioni produce un dataset che, anche dopo la reimportazione, rileva lo scostamento di 3,2 dB nella direzione verticale a +10°. Una direzione mancante e un raccordo respinto bloccano insieme l'export della campagna.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.
