@@ -43,3 +43,20 @@ Nuova copia nella cartella datata 2026-11-19 del deposito esterno del progetto. 
 Dopo la verifica è stata chiesta autorizzazione sui due nomi esatti del 18 novembre, per recuperare 19909348066 byte, circa 18,54 GiB. L'utente risponde sì ma deve scollegare subito il supporto: la pulizia è rinviata, nessuna cancellazione eseguita e nessun'altra lettura o scrittura sul supporto avviata. Al prossimo collegamento rileggere le prove e verificare lo stato dei file prima della sostituzione prevista; conservare la ricevuta precedente.
 
 Al termine del 19 novembre nessun file della copia esterna precedente era stato cancellato e restavano temporaneamente due pieni esterni. Al ricollegamento del 20 novembre la verifica SHA-256 della nuova copia è riuscita prima della cancellazione dei due nomi autorizzati; controllo successivo: vecchi archivio e descrittore assenti, ricevuta precedente presente, archivio corrente da 20995842048 byte e descrittore da 35790 byte. Spazio libero dopo la pulizia 84938194944 byte. La politica concordata torna a un pieno esterno verificato; i quattro punti locali hanno conservazione distinta. La fine dei processi dell'agente non dimostra che altri programmi Windows non tengano file aperti: usare l'espulsione sicura del sistema operativo e attendere la conferma prima di scollegare fisicamente il disco. L'agente non ha eseguito né verificato l'espulsione.
+
+## Prova di recupero in una cartella separata
+
+La [procedura Veeam](veeam-agent-linux.md#fase-6-rileggere-larchivio-che-è-la-parte-che-rende-il-backup-tale) individua e monta il punto. Il comando del progetto riceve la radice montata e un campione a ruoli espliciti. Copia i file in una cartella temporanea vuota, la rilegge per SHA-256 e dimensione e poi la rimuove. Su Linux verifica anche i permessi ordinari, inclusa l'eseguibilità dei launcher. Accetta anche una radice di file già estratti. Rifiuta la radice del sistema, destinazioni dentro il punto e collegamenti del campione che escono dalla sorgente.
+
+```bash
+python3 -B tools/prova_recupero_ubuntu.py --tree /mnt/backup --work-dir /tmp \
+  --item fstab=etc/fstab \
+  --item grub-ubuntu-studio=etc/default/grub.d/ubuntustudio.cfg \
+  --item dsp-launcher="home/$USER/.local/bin/diy-monitor-dsp"
+```
+
+Il risultato JSON riporta dimensione, impronta e permessi per ruolo. Conservare il risultato accanto alla ricevuta del punto. Il campione dimostra la copia di quei file e il comando non li esegue. La ricostruzione dell'intero sistema su un disco vuoto richiede l'installazione di Ubuntu, il recupero dei file e una prova di avvio in un ambiente separato. [Ripristino di file Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_file.html)
+
+Il 4 dicembre 2026 la postazione ha riletto archivio e descrittore su J, per 20.995.877.838 byte complessivi, in 66,78 s. Sul deposito Ubuntu le due impronte coincidevano con la ricevuta della copia esterna. Veeam ha montato il punto locale Full del 19 novembre in una cartella dedicata. Sono stati recuperati 8.224.032 byte in otto file: fstab, parametri GRUB, drop-in FluidSynth, unità e comando DSP, binario CamillaDSP, launcher FreeCAD e comando Ardour.
+
+Il passaggio dal montaggio allo smontaggio ha impiegato circa 5,13 s, escluso il calcolo delle impronte dell'intero Full. Veeam ha chiuso la sessione di montaggio, le cartelle temporanee sono state eliminate e l'elenco dei quattro punti è rimasto identico. Il percorso prova a campione il Full **locale** con gli stessi byte della copia esterna. Il montaggio diretto del supporto esterno e l'avvio di un sistema ricostruito sono prove distinte. La ricevuta del campione è nel livello privato del progetto.

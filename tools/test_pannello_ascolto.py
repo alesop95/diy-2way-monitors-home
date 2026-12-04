@@ -88,6 +88,75 @@ class ListeningSession(unittest.TestCase):
         before=len(self.peer.calls); self.session.close()
         self.assertFalse(any(isinstance(x,dict) for x in self.peer.calls[before:]))
 
+    def test_new_panel_silences_a_playing_owned_profile_without_adopting_it(self):
+        self.session.action('prepare',{'profile':'mix'})
+        self.session.action('enable',{'volume':-24})
+        active=self.peer.config
+
+        restarted=Session(self.peer,profiles())
+        state=restarted.poll()
+
+        self.assertEqual((state['mute'],state['volume']),(True,-60))
+        self.assertFalse(state['ready'])
+        self.assertIsNone(state['profile'])
+        self.assertEqual(self.peer.config,active)
+        with self.assertRaisesRegex(RuntimeError,'Prepara prima'):
+            restarted.action('enable',{'volume':-24})
+        restarted.action('prepare',{'profile':'mix'})
+        self.assertTrue(restarted.poll()['mute'])
+        self.assertFalse(restarted.action('enable',{'volume':-24})['mute'])
+
+    def test_new_panel_leaves_unattested_profiles_and_empty_engine_alone(self):
+        invalid=profiles()['mix']
+        invalid['devices']['playback']['filename']='esterno.pcm'
+        for config in (None,{'title':'ESTRANEO'},invalid):
+            with self.subTest(config=config):
+                self.peer.config=config
+                before=len(self.peer.calls)
+                state=Session(self.peer,profiles()).poll()
+                self.assertFalse(state['ready'])
+                self.assertFalse(any(isinstance(call,dict) for call in self.peer.calls[before:]))
+
+    def test_new_panel_retries_until_silence_is_confirmed(self):
+        class ReconnectPeer(FakePeer):
+            online=True
+            reject_mute=False
+
+            def call(self,command):
+                if not self.online: raise OSError('Motore offline')
+                if self.reject_mute and command=={'SetMute':True}: raise OSError('Mute rifiutato')
+                return super().call(command)
+
+        peer=ReconnectPeer(loaded_state='Running')
+        previous=Session(peer,profiles())
+        previous.action('prepare',{'profile':'mix'})
+        previous.action('enable',{'volume':-24})
+        restarted=Session(peer,profiles())
+        peer.online=False
+        self.assertIsNone(restarted.poll()['mute'])
+        peer.online=True
+        peer.reject_mute=True
+        self.assertIsNone(restarted.poll()['mute'])
+        self.assertFalse(peer.muted)
+        peer.reject_mute=False
+        state=restarted.poll()
+        self.assertEqual((state['mute'],state['volume']),(True,-60))
+        self.assertFalse(state['ready'])
+
+    def test_new_panel_checks_version_before_recovery_writes(self):
+        class IncompatiblePeer(FakePeer):
+            def call(self,command):
+                result=super().call(command)
+                return '4.0.0' if command=='GetVersion' else result
+
+        peer=IncompatiblePeer(loaded_state='Running')
+        peer.config=profiles()['mix']
+        state=Session(peer,profiles()).poll()
+
+        self.assertIn('Versione diversa',state['error'])
+        self.assertFalse(state['ready'])
+        self.assertFalse(any(isinstance(call,dict) for call in peer.calls))
+
     def test_reconnected_transport_retries_unconfirmed_mute_without_restoring_audio(self):
         class DroppingPeer(FakePeer):
             online=True

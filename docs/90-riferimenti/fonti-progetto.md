@@ -2,9 +2,9 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-03. La mappa contiene 323 identità e 542 punti d’uso nei 160 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-04. La mappa contiene 332 identità e 558 punti d’uso nei 161 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
-Letture documentate: 133 (1 a copertura integrale, 132 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
+Letture documentate: 142 (1 a copertura integrale, 141 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -188,13 +188,16 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-ACCA8D5FD302DF98](#src-acca8d5fd302df98) | cdn-data.motu.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-AD2D5898AF4727CC](#src-ad2d5898af4727cc) | crystalmark.info | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-ADF730F89F23D89F](#src-adf730f89f23d89f) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
-| [SRC-ADFF2EBF07AC0863](#src-adff2ebf07ac0863) | File-Level Restore | manuale_produttore | verificata | 1 |
+| [SRC-ADFF2EBF07AC0863](#src-adff2ebf07ac0863) | File-Level Restore | manuale_produttore | verificata | 2 |
 | [SRC-AES-CROSSOVER-REVIEW-2023](#src-aes-crossover-review-2023) | Crossover Networks: A Review | articolo_review | verificata | 3 |
 | [SRC-AF56F6BDD3EC7479](#src-af56f6bdd3ec7479) | voci per interi produttori, Roland compresa | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-AFMG-FOCUS-GLL-AUTH](#src-afmg-focus-gll-auth) | Installer EASE Focus e autorizzazione dei propri GLL | documentazione_tecnica_primaria | verificata | 2 |
 | [SRC-AFMG-SPEAKERLAB-20261126](#src-afmg-speakerlab-20261126) | EASE SpeakerLab | documentazione_tecnica_primaria | verificata | 2 |
 | [SRC-ALLEN-BERKLEY-1979](#src-allen-berkley-1979) | Image Method for Efficiently Simulating Small-Room Acoustics | articolo_scientifico | verificata | 0 |
 | [SRC-ALSAUTILS-AMIXER-1-2-14](#src-alsautils-amixer-1-2-14) | amixer manual | documentazione_software_primaria | verificata | 2 |
+| [SRC-ARDOUR-MANUALE-LUA](#src-ardour-manuale-lua) | The Ardour Manual, Lua Scripting | documentazione_software | verificata | 1 |
+| [SRC-ARDOUR90-NATIVE-TRACK](#src-ardour90-native-track) | Ardour 9.0, Session::new_audio_track | documentazione_software | verificata | 3 |
+| [SRC-ARDOUR90-SAVE-STATE](#src-ardour90-save-state) | Ardour 9.0, Session::save_state | documentazione_software | verificata | 3 |
 | [SRC-ART-DTI-MANUAL](#src-art-dti-manual) | DTI Dual Transformer/Isolator | manuale_produttore | verificata | 1 |
 | [SRC-ARTA-MANUAL-198](#src-arta-manual-198) | ARTA User Manual | documentazione_tecnica_primaria | verificata | 1 |
 | [SRC-B1FDA5FE1237A13C](#src-b1fda5fe1237a13c) | eprel.ec.europa.eu | riferimento_storico_da_classificare | da_verificare | 2 |
@@ -218,7 +221,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-CAMERATIM-UMC1820](#src-cameratim-umc1820) | Review of Behringer U-PHORIA UMC1820 | osservazione_originale | verificata | 2 |
 | [SRC-CAMILLADSP-ALSA-4-1-3](#src-camilladsp-alsa-4-1-3) | CamillaDSP ALSA backend | documentazione_software_primaria | verificata | 2 |
 | [SRC-CAMILLADSP-PIPEWIRE-4-1-3](#src-camilladsp-pipewire-4-1-3) | CamillaDSP PipeWire backend | documentazione_software | verificata | 5 |
-| [SRC-CAMILLADSP-README-4-1-3](#src-camilladsp-readme-4-1-3) | CamillaDSP README | documentazione_software | verificata | 9 |
+| [SRC-CAMILLADSP-README-4-1-3](#src-camilladsp-readme-4-1-3) | CamillaDSP README | documentazione_software | verificata | 10 |
 | [SRC-CAMILLADSP-SOCKETSERVER-4-1-3](#src-camilladsp-socketserver-4-1-3) | CamillaDSP socketserver.rs | documentazione_software_primaria | verificata | 2 |
 | [SRC-CAMILLADSP-WEBSOCKET-4-1-3](#src-camilladsp-websocket-4-1-3) | CamillaDSP WebSocket protocol | documentazione_software | verificata | 5 |
 | [SRC-CB54AF485AE5625A](#src-cb54af485ae5625a) | www.analog.com | riferimento_storico_da_classificare | da_verificare | 1 |
@@ -294,6 +297,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-NEUTRIK-NL4MPXX](#src-neutrik-nl4mpxx) | NL4MPXX | pagina_produttore | verificata | 1 |
 | [SRC-NIST-DLMF-BESSEL-DEFINITION](#src-nist-dlmf-bessel-definition) | NIST Digital Library of Mathematical Functions: Bessel Function of the First Kind | riferimento_matematico | verificata | 1 |
 | [SRC-NIST-DLMF-BESSEL-ZEROS](#src-nist-dlmf-bessel-zeros) | NIST Digital Library of Mathematical Functions: Zeros of Bessel Functions | riferimento_matematico | verificata | 1 |
+| [SRC-NUMPY-22-CORRELATE](#src-numpy-22-correlate) | NumPy 2.2, numpy.correlate | documentazione_software | verificata | 1 |
 | [SRC-OLIVE-2004-PREFERENCE2](#src-olive-2004-preference2) | A Multiple Regression Model for Predicting Loudspeaker Preference Using Objective Measurements: Part II - Development of the Model | paper_congresso | verificata | 0 |
 | [SRC-OLSON-1951-ENCLOSURES](#src-olson-1951-enclosures) | Direct Radiator Loudspeaker Enclosures | articolo_scientifico | verificata | 0 |
 | [SRC-OSM-152-EXPORT](#src-osm-152-export) | Stored export functions | documentazione_tecnica_primaria | verificata | 1 |
@@ -321,7 +325,11 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-SMALL-VENTED-III-1973](#src-small-vented-iii-1973) | Vented-Box Loudspeaker Systems-Part 3: Synthesis | articolo_scientifico | verificata | 1 |
 | [SRC-SMALL-VENTED-IV-1973](#src-small-vented-iv-1973) | Vented-Box Loudspeaker Systems-Part 4: Appendices | articolo_scientifico | verificata | 2 |
 | [SRC-SMPTE-ST2095-1-2023](#src-smpte-st2095-1-2023) | Calibration Reference Wideband Digital Pink Noise Signal | standard_primario | verificata | 1 |
+| [SRC-SOUNDCRAFT-0210-ASSET](#src-soundcraft-0210-asset) | SoundCraft v0.21.0, elenco degli asset | documentazione_software | verificata | 1 |
 | [SRC-SOUNDCRAFT-0210-CLI](#src-soundcraft-0210-cli) | SoundCraft v0.21.0, README | documentazione_software | verificata | 1 |
+| [SRC-SOUNDCRAFT-0210-GUIDA-COMANDI](#src-soundcraft-0210-guida-comandi) | SoundCraft v0.21.0, guida della CLI | documentazione_software | verificata | 1 |
+| [SRC-SQLITE-QUICK-CHECK](#src-sqlite-quick-check) | SQLite, PRAGMA quick_check | documentazione_software | verificata | 1 |
+| [SRC-SQLITE-WAL](#src-sqlite-wal) | SQLite, Write-Ahead Logging | documentazione_software | verificata | 1 |
 | [SRC-ST120-DIMENSION-IMAGE](#src-st120-dimension-image) | Stagecaptain ST-120, immagine quotata ufficiale | disegno_quotato_produttore | verificata | 3 |
 | [SRC-ST120-MANUAL-2025](#src-st120-manual-2025) | Stagecaptain ST-120 manuale inglese | manuale_produttore | verificata | 3 |
 | [SRC-STRUCK-TEMME-1994-FREE-FIELD](#src-struck-temme-1994-free-field) | Simulated Free Field Measurements | articolo_scientifico | verificata | 0 |
@@ -332,6 +340,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-TOOLE-2006-REVIEW](#src-toole-2006-review) | Loudspeakers and Rooms for Sound Reproduction: A Scientific Review | articolo_scientifico | verificata | 2 |
 | [SRC-TOOLE-2008-SOUND-REPRODUCTION](#src-toole-2008-sound-reproduction) | Sound Reproduction: The Acoustics and Psychoacoustics of Loudspeakers and Rooms | monografia | verificata | 1 |
 | [SRC-TOOLE-2015-CALIBRAZIONE](#src-toole-2015-calibrazione) | The Measurement and Calibration of Sound Reproducing Systems | articolo_scientifico | verificata | 7 |
+| [SRC-UBUNTU-DEBUGINFOD](#src-ubuntu-debuginfod) | Ubuntu Server, About Debuginfod | documentazione_software | verificata | 2 |
 | [SRC-UMC1820-PRODUCT](#src-umc1820-product) | UMC1820, pagina e specifiche del produttore | scheda_prodotto | verificata | 6 |
 | [SRC-UMC1820-QSG](#src-umc1820-qsg) | UMC1820 Quick Start Guide multilingue | manuale_produttore | verificata | 8 |
 | [SRC-W3C-EQ-2021](#src-w3c-eq-2021) | Audio EQ Cookbook | nota_tecnica | verificata | 2 |
@@ -370,7 +379,7 @@ Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../
 
 Contesto locale: Per un lato stereo, in regime lineare, raccogliamo driver montato, guadagni, direttività, cammino e ambiente nelle funzioni complesse Gw e Gt. Linkwitz, §2, confronto tra risposta elettrica e acustica.
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Basso protetto, trasformazione e sensibilità: risultati verificati», riga 162.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Basso protetto, trasformazione e sensibilità: risultati verificati», riga 165.
 
 Contesto locale: La trasformazione di Linkwitz viene sviluppata come confronto nominale. Linkwitz Lab, sezione 9 descrive la sostituzione delle coppie di poli del sistema chiuso. Il README CamillaDSP 4.1.3, IIR documenta Lin
 
@@ -409,7 +418,7 @@ Lettura: parziale. Teoria iniziale, omografia 3x3, punti coplanari e rettifica; 
 
 Usi progettuali dichiarati: Rilievo geometrico, modello della postazione e collocazione; doc63 e protocollo della futura foto.
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Fotografia e quote: cosa possiamo stimare», riga 152.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Fotografia e quote: cosa possiamo stimare», riga 155.
 
 Contesto locale: Una foto con il tavolo intero può fornire una prima stima di ingombri e collocazione. Sul piano del ripiano, quattro punti riconoscibili e le dimensioni 1180 × 300 mm consentono una rettifica prospettica. La documentazione OpenCV sull'omografia, teoria e
 
@@ -449,11 +458,11 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-193 - Un collegamento univoco per ogni paper: sei DOI, ventuno numeri della E-Library, e un formato AES sbagliato ritirato», riga 4260.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-193 - Un collegamento univoco per ogni paper: sei DOI, ventuno numeri della E-Library, e un formato AES sbagliato ritirato», riga 4262.
 
 Contesto locale: *Un formato ritirato.* Una richiesta diretta con `curl` ha mostrato due fatti. `www.aes.org`, in entrambi i formati `e-lib/browse.cfm?elib=N` e `publications/elibrary-page/?id=N`, risponde con un controllo anti-bot, cioè la pagina esiste. Il formato `aes2.org/publications/elibrary-page/?id=N` risponde invece 404. MS-18
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4315.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4317.
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
@@ -499,7 +508,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4317.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4319.
 
 Contesto locale: *Leach.* La copia dell'autore è ora un PDF, `https://leachlegacy.ece.gatech.edu/papers/vcinduc.pdf`, e non la pagina HTML registrata in MS-193. L'utente l'ha scaricata. La prima pagina porta l'intestazione JAES vol. 50, n. 6, giugno 2002, a partire da pagina 442, con titolo e autore coincidenti. Sono 8 pagine. Il file
 
@@ -769,7 +778,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4315.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4317.
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
@@ -977,7 +986,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 859.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 864.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -1097,7 +1106,7 @@ Usi progettuali dichiarati: Riutilizzo dump_graph per guardia del grafo effettiv
 
 Uso in [tools/ascolto_pipewire.py](../../tools/ascolto_pipewire.py), sezione «def resolve», riga 78.
 
-Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 164.
+Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 167.
 
 Contesto locale: - SRC-2AFD8DC105BFCA8A e SRC-PIPEWIRE-PW-LINK: dump JSON e creazione dei link per ID. La documentazione online letta riporta 1.6.11; il sistema osservato usa 1.6.2. Il codice riusa i comandi già collaudati sul sist
 
@@ -1265,7 +1274,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4299.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4301.
 
 Contesto locale: *Un formato ritirato per la seconda volta.* L'utente riporta che `https://www.aes.org/e-lib/browse.cfm?elib=2173`, il formato prescritto da MS-193, nel suo browser risponde con la pagina "404 Error Sorry we couldn't seem to connect you to where you wanted to go", e lo stesso per 2163, 1967 e 1959. MS-193 aveva ritirato
 
@@ -1613,7 +1622,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4299.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4301.
 
 Contesto locale: *Un formato ritirato per la seconda volta.* L'utente riporta che `https://www.aes.org/e-lib/browse.cfm?elib=2173`, il formato prescritto da MS-193, nel suo browser risponde con la pagina "404 Error Sorry we couldn't seem to connect you to where you wanted to go", e lo stesso per 2163, 1967 e 1959. MS-193 aveva ritirato
 
@@ -1935,7 +1944,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4321.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4323.
 
 Contesto locale: *Thiele, dalle copie di diyAudioProjects.* Subito dopo l'utente ha scaricato le due parti di Thiele da `https://diyaudioprojects.com/Technical/Papers/Loudspeakers-in-Vented-Boxes-Part-I.pdf` e `...-Part-II.pdf`. I metadati portano titolo e autore A. N. Thiele. Le pagine sono 11 e 13, e coincidono con gli intervalli di
 
@@ -1998,7 +2007,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Annuncio del rilascio di Ubuntu Studio 26.04 LTS, letto il 2026-09-30 ed è la fonte del periodo di supporto del flavor, cioè tre anni fino ad aprile 2029, più breve dei cinque della base Ubuntu: `https://ubuntustudio.org/2026/04/ubuntu-studio-26-04-lts-released/`. È la sola voce di questa sezione recuperata e letta, a
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-168 - Il supporto di Ubuntu Studio 26.04 LTS finisce ad aprile 2029, non nel 2031», riga 3592.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-168 - Il supporto di Ubuntu Studio 26.04 LTS finisce ad aprile 2029, non nel 2031», riga 3594.
 
 Contesto locale: Verificato con: ricerca web sul periodo di supporto, e lettura della pagina `https://ubuntustudio.org/2026/04/ubuntu-studio-26-04-lts-released/`, da cui viene la frase citata; `Test-Allineamento.py` dopo la modifica, con la scadenza contata e nessuna voce rotta.
 
@@ -2776,15 +2785,15 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4299.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4301.
 
 Contesto locale: *Un formato ritirato per la seconda volta.* L'utente riporta che `https://www.aes.org/e-lib/browse.cfm?elib=2173`, il formato prescritto da MS-193, nel suo browser risponde con la pagina "404 Error Sorry we couldn't seem to connect you to where you wanted to go", e lo stesso per 2163, 1967 e 1959. MS-193 aveva ritirato
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4315.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4317.
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 654.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 657.
 
 Contesto locale: Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato
 
@@ -3211,7 +3220,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4299.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4301.
 
 Contesto locale: *Un formato ritirato per la seconda volta.* L'utente riporta che `https://www.aes.org/e-lib/browse.cfm?elib=2173`, il formato prescritto da MS-193, nel suo browser risponde con la pagina "404 Error Sorry we couldn't seem to connect you to where you wanted to go", e lo stesso per 2163, 1967 e 1959. MS-193 aveva ritirato
 
@@ -3652,7 +3661,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/90-riferimenti/biblioteca-e-vault-fonti.md](../../docs/90-riferimenti/biblioteca-e-vault-fonti.md), sezione «Recupero degli estratti storici», riga 140.
+Uso in [docs/90-riferimenti/biblioteca-e-vault-fonti.md](../../docs/90-riferimenti/biblioteca-e-vault-fonti.md), sezione «Recupero degli estratti storici», riga 160.
 
 Contesto locale: **Estensione PDF con firma AppleDouble.** Otto file `._`, per sei impronte distinte, avevano intestazione AppleDouble, record Finder e resource fork vuoto. Il contenuto stava in otto PDF distinti, verificati nello ZIP insieme alle copie identiche dei metadati. I file ausiliari estratti sono stati rimossi e l’inventario
 
@@ -3884,7 +3893,11 @@ Lettura: parziale. Montaggio del punto e recupero di file in una destinazione se
 
 Usi progettuali dichiarati: MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Come procedere», riga 73.
+Uso in [docs/10-ambiente/backup-finale-setup-2026-11.md](../../docs/10-ambiente/backup-finale-setup-2026-11.md), sezione «Prova di recupero in una cartella separata», riga 58.
+
+Contesto locale: Il risultato JSON riporta dimensione, impronta e permessi per ruolo. Conservare il risultato accanto alla ricevuta del punto. Il campione dimostra la copia di quei file e il comando non li esegue. La ricostruzione dell'intero sistema su un disco vuoto richiede l'installazione di Ubuntu, il recupero dei file e una prova
+
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Come procedere», riga 75.
 
 Contesto locale: - **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la procedura già provata. Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restor
 
@@ -4042,9 +4055,94 @@ Usi progettuali dichiarati: Controlli del clock letti con numid qualificati, nes
 
 Uso in [tools/ascolto_alsa.py](../../tools/ascolto_alsa.py), sezione «def read_control», riga 167.
 
-Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 163.
+Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 166.
 
 Contesto locale: - SRC-ALSAUTILS-AMIXER-1-2-14: amixer.1, cget e selezione della card, senza scritture ai controlli.
+
+
+## SRC-ARDOUR-MANUALE-LUA
+
+The Ardour Manual, Lua Scripting
+
+Distinzione fra Editor e modalità Lua dalla riga di comando.
+
+Fonte canonica: [https://manual.ardour.org/lua-scripting/](https://manual.ardour.org/lua-scripting/).
+
+Responsabile: Ardour e contributori.
+
+Versione: Manuale online.
+
+Verifica: verificata, data 2026-12-04. Consultata la documentazione primaria.
+
+Lettura: parziale. Distinzione fra Editor e modalità Lua dalla riga di comando.
+
+Usi progettuali dichiarati: MS-360: perimetro del caricamento headless e competenze dell’Editor.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Sessione Ardour A24», riga 43.
+
+Contesto locale: La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua
+
+
+## SRC-ARDOUR90-NATIVE-TRACK
+
+Ardour 9.0, Session::new_audio_track
+
+Firma nativa per la creazione di tracce audio.
+
+Fonte canonica: [https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session.cc#L2920](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session.cc#L2920).
+
+Responsabile: Ardour e contributori.
+
+Versione: 9.0.
+
+Verifica: verificata, data 2026-12-04. Sorgente del rilascio, confrontato con la prova della sessione su Ubuntu.
+
+Lettura: parziale. Implementazione della creazione, inclusi input_auto_connect e trigger_visibility.
+
+Usi progettuali dichiarati: MS-365/366: firma con argomenti espliciti del generatore Ardour.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Sessione Ardour A24», riga 43.
+
+Contesto locale: La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua
+
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-365 - 2026-12-04 - Firma Lua completa e primo salvataggio della traccia», riga 6375.
+
+Contesto locale: 2. Nel sorgente Ardour 9.0 `new_audio_track` prende due booleani, per connessione automatica in ingresso e visibilità dei trigger. Lo [stesso rilascio](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L71
+
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1945.
+
+Contesto locale: <div class="meta">motivo: 1. Il marcatore dopo `load_session` è comparso anche nelle esecuzioni terminate con segnale 11. Il backtrace ha localizzato l'arresto in `libardour.so.3`. La prova di avvio grafico su Xvfb non ha prodotto una sessione operativa entro il tempo del banco. 2. Nel [sorgente Ardour 9.0](https://raw
+
+
+## SRC-ARDOUR90-SAVE-STATE
+
+Ardour 9.0, Session::save_state
+
+Firma e condizioni per salvare lo stato completo di una sessione.
+
+Fonte canonica: [https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L710](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L710).
+
+Responsabile: Ardour e contributori.
+
+Versione: 9.0.
+
+Verifica: verificata, data 2026-12-04. Sorgente del rilascio, confrontato con due salvataggi su Ubuntu.
+
+Lettura: parziale. Firma, vincoli e valori di ritorno di save_state.
+
+Usi progettuali dichiarati: MS-365/366: salvataggio della sessione a cinque ingressi e verifica di riapertura.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Sessione Ardour A24», riga 43.
+
+Contesto locale: La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua
+
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-365 - 2026-12-04 - Firma Lua completa e primo salvataggio della traccia», riga 6375.
+
+Contesto locale: 2. Nel sorgente Ardour 9.0 `new_audio_track` prende due booleani, per connessione automatica in ingresso e visibilità dei trigger. Lo [stesso rilascio](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L71
+
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1945.
+
+Contesto locale: <div class="meta">motivo: 1. Il marcatore dopo `load_session` è comparso anche nelle esecuzioni terminate con segnale 11. Il backtrace ha localizzato l'arresto in `libardour.so.3`. La prova di avvio grafico su Xvfb non ha prodotto una sessione operativa entro il tempo del banco. 2. Nel [sorgente Ardour 9.0](https://raw
 
 
 ## SRC-ART-DTI-MANUAL
@@ -4488,7 +4586,7 @@ Usi progettuali dichiarati: Policy e osservatore distinguono card ID, PCM e para
 
 Uso in [tools/ascolto_alsa.py](../../tools/ascolto_alsa.py), sezione «def linux_snapshot», riga 144.
 
-Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 161.
+Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 164.
 
 Contesto locale: - SRC-CAMILLADSP-ALSA-4-1-3: backend ALSA, distinzione card/device/subdevice, nomi e formati.
 
@@ -4519,7 +4617,7 @@ Uso in [docs/60-dsp/57-dsp-persistente.md](../../docs/60-dsp/57-dsp-persistente.
 
 Contesto locale: Il piano è in piano del 19 novembre. Il protocollo applicativo viene dalla documentazione WebSocket CamillaDSP 4.1.3, i nodi dal [backend PipeWire della stessa versione](https://github.com/HEnquist/camilladsp/bl
 
-Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 155.
+Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 158.
 
 Contesto locale: Fonti software: README 4.1.3, backend PipeWire, protocollo e sorgenti del progetto. I risultati numerici del banco derivano dai rapporti locali, non da un esempio prestazionale pubbl
 
@@ -4560,11 +4658,15 @@ Uso in [docs/10-ambiente/camilladsp-uso-quotidiano.md](../../docs/10-ambiente/ca
 
 Contesto locale: CamillaDSP è il processore digitale che prepara il segnale per i monitor attivi. Il progetto ufficiale, versione 4.1.3, documenta crossover attivi, equalizzazione e altri filtri. Qui useremo il motore sulla macchina Ubuntu Studio; è una scelta software con
 
+Uso in [docs/50-progettazione/66-somma-acustica-e-crossover-su-file.md](../../docs/50-progettazione/66-somma-acustica-e-crossover-su-file.md), sezione «Confronto con CamillaDSP su file», riga 71.
+
+Contesto locale: MS-359 traduce il manifesto in un profilo CamillaDSP con ingresso stereo S16 e uscita a quattro vie float32. Ogni SOS viene normalizzata rispetto ad a0 e scritta come biquad Free. Il mixer applica guadagno e polarità. Il profilo di laboratorio accetta ritardi interi in campioni e rifiuta quelli frazionari, per conserva
+
 Uso in [docs/60-dsp/56-collaudo-dsp-offline.md](../../docs/60-dsp/56-collaudo-dsp-offline.md), sezione «Esito del 2026-11-18», riga 41.
 
 Contesto locale: Fonte tecnica: documentazione della versione CamillaDSP 4.1.3, sezioni File, BiquadCombo, Mixer e opzioni della riga di comando. I rapporti e gli archivi verificati restano nel livello privato del progetto.
 
-Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 155.
+Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 158.
 
 Contesto locale: Fonti software: README 4.1.3, backend PipeWire, protocollo e sorgenti del progetto. I risultati numerici del banco derivano dai rapporti locali, non da un esempio prestazionale pubbl
 
@@ -4579,10 +4681,6 @@ Contesto locale: Il protocollo WebSocket CamillaDSP 4.1.3, il backend PipeWire d
 Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Tre scelte diverse da non sovrapporre», riga 28.
 
 Contesto locale: CamillaDSP documenta i binari x86 e ARM. La documentazione Raspberry Pi descrive le uscite audio disponibili. La mappa dei canali per l'interfaccia candidata resta da verificare. CamillaDSP 4.1.3, Downloads · [Raspberry Pi, Change audio output](h
-
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Basso protetto, trasformazione e sensibilità: risultati verificati», riga 162.
-
-Contesto locale: La trasformazione di Linkwitz viene sviluppata come confronto nominale. Linkwitz Lab, sezione 9 descrive la sostituzione delle coppie di poli del sistema chiuso. Il README CamillaDSP 4.1.3, IIR documenta Lin
 
 Altri punti d’uso sono nel JSON completo indicato in apertura.
 
@@ -4609,7 +4707,7 @@ Usi progettuali dichiarati: Canonicalizzazione del profilo e attesa di GetConfig
 
 Uso in [tools/controllo_ascolto.py](../../tools/controllo_ascolto.py), sezione «canonical», riga 83.
 
-Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 160.
+Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 163.
 
 Contesto locale: - SRC-CAMILLADSP-SOCKETSERVER-4-1-3: socketserver.rs, lettura mirata delle branche ReadConfigJson, ValidateConfigJson e SetConfigJson. La prima normalizza senza aprire hardware; la validazione può interrogarne le capacità, quindi i candidati veng
 
@@ -4642,7 +4740,7 @@ Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camil
 
 Contesto locale: Il protocollo 4.1.3 usato dal codice comprende GetVersion, GetState, GetMute, GetVolume, GetConfigJson, SetConfigJson, SetMute, SetVolume e Stop. Il programma controlla ACK e stato risultante; il protocollo generico non sostituisce le precondizioni del banco. Il [manuale WebSocket fissato alla versione](https://github.
 
-Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 159.
+Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 162.
 
 Contesto locale: - SRC-CAMILLADSP-WEBSOCKET-4-1-3: protocollo del tag, richieste di lettura/validazione e controllo del Main.
 
@@ -5305,7 +5403,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 859.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 864.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -5819,7 +5917,7 @@ Usi progettuali dichiarati: Lettura dei parametri effettivi da procfs senza apri
 
 Uso in [tools/ascolto_alsa.py](../../tools/ascolto_alsa.py), sezione «def parse_hw_params», riga 19.
 
-Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 162.
+Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 165.
 
 Contesto locale: - SRC-KERNEL-ALSA-PROC: procfs ALSA, significato di id e hw_params; sostiene il confronto dei parametri effettivi.
 
@@ -5846,7 +5944,7 @@ Usi progettuali dichiarati: Ricerca preliminare scartata come supporto ai tre at
 
 Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «SRC-KERNEL-USB-ABI-7», riga 163.
 
-Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 165.
+Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 168.
 
 Contesto locale: - SRC-KERNEL-USB-SYSFS-7: sorgente sysfs USB, attributi VID/PID/seriale e assenza del seriale se non fornito. La pagina ABI stabile, SRC-KERNEL-USB-ABI-7, è stata
 
@@ -5873,7 +5971,7 @@ Usi progettuali dichiarati: Identità USB in sola lettura e limite dei dispositi
 
 Uso in [tools/ascolto_alsa.py](../../tools/ascolto_alsa.py), sezione «def linux_snapshot», riga 144.
 
-Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 165.
+Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 168.
 
 Contesto locale: - SRC-KERNEL-USB-SYSFS-7: sorgente sysfs USB, attributi VID/PID/seriale e assenza del seriale se non fornito. La pagina ABI stabile, SRC-KERNEL-USB-ABI-7, è stata
 
@@ -6168,6 +6266,29 @@ Uso in [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../d
 Contesto locale: Per continuità il valore sull'asse è uno. La somma complessa conserva anche il segno oltre il primo nullo. Il programma integra l'apertura con quadratura deterministica. La prova usa $2J_1(1)=0{,}88010117149$ e il primo zero positivo a 3,83170597021. [NIST DLMF, § 10.2.2, serie di $J_\nu$](https://dlmf.nist.gov/10.2.E2
 
 
+## SRC-NUMPY-22-CORRELATE
+
+NumPy 2.2, numpy.correlate
+
+Definizione di correlazione discreta e modalità valid.
+
+Fonte canonica: [https://numpy.org/doc/2.2/reference/generated/numpy.correlate.html](https://numpy.org/doc/2.2/reference/generated/numpy.correlate.html).
+
+Responsabile: NumPy Developers.
+
+Versione: Manuale NumPy 2.2.
+
+Verifica: verificata, data 2026-12-04. Consultata la documentazione primaria.
+
+Lettura: parziale. Definizione di correlazione discreta e modalità valid.
+
+Usi progettuali dichiarati: MS-361: stimatore della posizione e polarità dei marcatori.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Prova dei cinque ingressi su WAV», riga 23.
+
+Contesto locale: Il programma cerca ogni marcatore in un intervallo di ±35 ms. Per ogni posizione calcola il prodotto scalare discreto fra i campioni ricevuti e il riferimento. Il massimo in valore assoluto fornisce la posizione e il segno. Dividendo il prodotto scalare per l'energia del riferimento si stima il guadagno relativo. La co
+
+
 ## SRC-OLIVE-2004-PREFERENCE2
 
 A Multiple Regression Model for Predicting Loudspeaker Preference Using Objective Measurements: Part II - Development of the Model
@@ -6369,7 +6490,7 @@ Usi progettuali dichiarati: Binder PC aggiunge solo collegamenti attesi tramite 
 
 Uso in [tools/ascolto_pipewire.py](../../tools/ascolto_pipewire.py), sezione «def link_ports», riga 68.
 
-Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 164.
+Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 167.
 
 Contesto locale: - SRC-2AFD8DC105BFCA8A e SRC-PIPEWIRE-PW-LINK: dump JSON e creazione dei link per ID. La documentazione online letta riporta 1.6.11; il sistema osservato usa 1.6.2. Il codice riusa i comandi già collaudati sul sist
 
@@ -6423,7 +6544,7 @@ Uso in [docs/70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md
 
 Contesto locale: / V3-32V, Audiophonics /2 /99,00€ TTC;82,50€ HT /198,00€ / Ultimi pezzi indicati; quantità 2 da confermare /
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 199.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 202.
 
 Contesto locale: / Due Fosi V3 con alimentatori / 2 / 99 € ciascuno IVA francese inclusa, Audiophonics, riferimento 198 €, disponibilità da confermare /
 
@@ -6483,7 +6604,7 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 
 Contesto locale: / SB16PFCR25-8 / 2 / 62,90 € osservati / 31,45 € ciascuno, disponibile; da simulare /
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 197.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 200.
 
 Contesto locale: / SB16PFCR25-8 / 2 / 31,45 € ciascuno, SoundImports, 62,90 € visualizzati /
 
@@ -6522,7 +6643,7 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 
 Contesto locale: / SB26STCN-C000-4 / 2 / 72,90 € osservati / 36,45 € ciascuno, esaurito; reperire o confrontare alternativa /
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 198.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 201.
 
 Contesto locale: / SB26STCN-C000-4 / 2 / 36,45 € ciascuno, SoundImports, 72,90 €, esaurito/backorder /
 
@@ -6565,7 +6686,7 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 
 Contesto locale: Propongo per il sistema completo la Behringer UMC1820, con otto ingressi e uscite di linea bilanciate 3-10 oltre alle principali. Il prezzo osservato su Thomann Italia è 175 €, disponibile; la [UMC404HD](https://www.thomann.it
 
-Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 196.
+Uso in [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), sezione «Spesa del 20 novembre, conservata come riferimento storico», riga 199.
 
 Contesto locale: / UMC1820 / 1 / 175 € IVA inclusa, Thomann Italia, disponibile nella pagina letta /
 
@@ -6975,6 +7096,29 @@ Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sez
 Contesto locale: - Le convenzioni di picco e RMS sono documentate nelle sezioni da 4.2 a 4.8 dello standard. SMPTE ST 2095-1:2023.
 
 
+## SRC-SOUNDCRAFT-0210-ASSET
+
+SoundCraft v0.21.0, elenco degli asset
+
+Identità del tarball Linux x86-64 usato per il banco offline su Ubuntu Studio.
+
+Fonte canonica: [https://github.com/storytold/soundcraft/releases/expanded_assets/v0.21.0](https://github.com/storytold/soundcraft/releases/expanded_assets/v0.21.0).
+
+Responsabile: storytold e contributori.
+
+Versione: Tag v0.21.0.
+
+Verifica: verificata, data 2026-12-04. Lo SHA-256 del tarball scaricato coincide con quello della pagina degli asset.
+
+Lettura: parziale. Voce del tarball Linux x86-64, con nome, architettura e impronta.
+
+Usi progettuali dichiarati: MS-358, provenienza del binario Linux per il confronto dei bounce con Windows.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Verifica incrociata con Ubuntu Studio», riga 104.
+
+Contesto locale: Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://gi
+
+
 ## SRC-SOUNDCRAFT-0210-CLI
 
 SoundCraft v0.21.0, README
@@ -6993,9 +7137,74 @@ Lettura: parziale. For agents and scripts, avvio demo, modifica del mixer, bounc
 
 Usi progettuali dichiarati: PA-034, esercizio offline con differenza rispetto alla base e ripetibilità a pari impostazioni.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 36.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 75.
 
 Contesto locale: Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. SoundCraft 0.21.0, For agents and scripts.
+
+
+## SRC-SOUNDCRAFT-0210-GUIDA-COMANDI
+
+SoundCraft v0.21.0, guida della CLI
+
+Comandi di sessione, formato delle risposte di run e ispezione senza finestra.
+
+Fonte canonica: [https://github.com/storytold/soundcraft/blob/v0.21.0/docs/cli.md](https://github.com/storytold/soundcraft/blob/v0.21.0/docs/cli.md).
+
+Responsabile: storytold e contributori.
+
+Versione: Tag v0.21.0.
+
+Verifica: verificata, data 2026-12-04. Guida del tag e aiuto del binario Windows locale soundcraft-cli 0.21.0.
+
+Lettura: parziale. Command-line tool, sottocomandi, Output and exit codes. Parametri degli insert letti da describe ed engine.plugins sul binario.
+
+Usi progettuali dichiarati: PA-034, banco ripetibile che separa fader ed EQ, controlla il mixer e misura il PCM di ciascun bounce.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Esercizio su fader ed EQ», riga 83.
+
+Contesto locale: Il banco su file usa SoundCraft CLI 0.21.0 e la stessa finestra di quattro secondi. Prepara base, solo fader, solo EQ e interventi combinati. In tutti i casi inserisce l'EQ nello stesso slot libero del Bass e fissa centro a 110 Hz e Q a 1. Nella variante EQ cambia il guadagno della ba
+
+
+## SRC-SQLITE-QUICK-CHECK
+
+SQLite, PRAGMA quick_check
+
+Riapertura e controllo rapido di coerenza di una copia SQLite.
+
+Fonte canonica: [https://sqlite.org/pragma.html](https://sqlite.org/pragma.html).
+
+Responsabile: SQLite.
+
+Verifica: verificata, data 2026-12-04. Documentazione ufficiale. Controllo eseguito sulle copie SQLite dei registri del progetto.
+
+Lettura: parziale. Paragrafo quick_check, finalità e differenze rispetto a integrity_check.
+
+Usi progettuali dichiarati: Controllo dei database isolati nell'archivio e nella cartella recuperata.
+
+Uso in [docs/90-riferimenti/biblioteca-e-vault-fonti.md](../../docs/90-riferimenti/biblioteca-e-vault-fonti.md), sezione «Copia e recupero dei dati della ricerca», riga 112.
+
+Contesto locale: Il comando di copia verifica l'archivio e riapre i database copiati prima di pubblicare lo ZIP con il nome scelto. `verifica` rilegge lo ZIP senza accedere ai sorgenti. `ripristina` verifica prima lo ZIP e poi rilegge i file nella nuova cartella. In entrambi i punti la riapertura di SQLite usa `quick_check` sulla copia
+
+
+## SRC-SQLITE-WAL
+
+SQLite, Write-Ahead Logging
+
+Il WAL partecipa allo stato persistente della base dati.
+
+Fonte canonica: [https://sqlite.org/wal.html](https://sqlite.org/wal.html).
+
+Responsabile: SQLite.
+
+Verifica: verificata, data 2026-12-04. Documento ufficiale e riscontro con commit mantenuto nel WAL del caso di prova.
+
+Lettura: parziale. Sezioni 2 e 2.2, lettura delle pagine da WAL e database. Passaggio sulla conservazione del WAL con il database.
+
+Usi progettuali dichiarati: La copia dei dati di ricerca è eseguita a scritture ferme e rifiuta WAL o journal non vuoti.
+
+Uso in [docs/90-riferimenti/biblioteca-e-vault-fonti.md](../../docs/90-riferimenti/biblioteca-e-vault-fonti.md), sezione «Copia e recupero dei dati della ricerca», riga 100.
+
+Contesto locale: Per creare la copia, chiudere gli strumenti che stanno scrivendo gli indici o i database. Durante la lettura il comando controlla identità, dimensione e data di modifica. Interrompe l'operazione se compare un WAL o un journal SQLite non vuoto. Quel file può contenere dati necessari a recuperare lo stato del database. [
 
 
 ## SRC-ST120-DIMENSION-IMAGE
@@ -7289,9 +7498,36 @@ Uso in [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-real
 
 Contesto locale: Per la verifica alla scrivania, conservare le misure di sinistra e destra, la posizione nominale della testa e almeno due posizioni vicine dichiarate. Registrare la ripetibilità dei picchi e delle valli nel basso e lo scostamento dal bersaglio in ambiente scelto prima del confronto. Usare il target storico come riferim
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Componenti, mobile e schermo: che cosa è una proposta», riga 137.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Componenti, mobile e schermo: che cosa è una proposta», riga 139.
 
 Contesto locale: L'obiettivo storico del diffusore montato è 60 Hz-20 kHz entro ±2 dB, con verifica in asse e a ±10° nei due piani. Il confronto alla scrivania usa misure per canale e un bersaglio in ambiente dichiarato. I risultati restano da misurare sul prototipo. [Criterio di collaudo](70-realizzazione/70-realizzazione-e-verifica.m
+
+
+## SRC-UBUNTU-DEBUGINFOD
+
+Ubuntu Server, About Debuginfod
+
+Servizio Ubuntu che associa informazioni di debug al build ID.
+
+Fonte canonica: [https://ubuntu.com/server/docs/reference/debugging/about-debuginfod/](https://ubuntu.com/server/docs/reference/debugging/about-debuginfod/).
+
+Responsabile: Canonical.
+
+Versione: Documentazione online.
+
+Verifica: verificata, data 2026-12-04. Consultata la documentazione ufficiale.
+
+Lettura: parziale. Scopo del servizio e corrispondenza dei binari tramite build ID.
+
+Usi progettuali dichiarati: MS-363: recupero tentato dei simboli di libardour, trasferimento interrotto.
+
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-363 - 2026-12-04 - Riapertura della sessione Ardour sotto GDB», riga 6365.
+
+Contesto locale: Il binario installato è Ardour 9.0.0 della distribuzione. Letti gli help delle utility e rilevato il build ID di `libardour.so.3`. Il download dei simboli Ubuntu si è interrotto dopo 327.792 byte. Il caricamento Lua minimale sotto GDB ha comunque aperto la sessione vuota a 48 kHz con backend Dummy e cartella di lavoro
+
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1931.
+
+Contesto locale: <div class="meta">motivo: Perimetro: ricognizione in sola lettura e processo temporaneo su Ubuntu Studio. Serve la preparazione automatica della sessione di registrazione. &middot; file: ricognizione in sola lettura e processo temporaneo su Ubuntu Studio. Serve la preparazione automatica della sessione di registrazione
 
 
 ## SRC-UMC1820-PRODUCT

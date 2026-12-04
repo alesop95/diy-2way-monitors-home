@@ -4,7 +4,7 @@
 
 Radice di questa postazione: `E:\diy-2way-monitors-home`. Ogni percorso relativo delle tabelle va aggiunto a questa radice. Il [CSV completo](../../data/catalogo-documentazione.csv) include anche il percorso assoluto Windows. L’elenco censisce i file pubblicabili presenti, compresi quelli ancora da aggiungere manualmente a git; esclude template, binari, appunti privati e fonti della biblioteca esterna.
 
-214 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
+216 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
 
 Per le prove binarie correnti, i manuali privati, i modelli CAD e gli archivi dei tentativi precedenti consultare la [mappa degli artefatti](artefatti-e-prove.md). Per fonti e punti d’uso consultare la [mappa del pedigree](fonti-progetto.md).
 
@@ -181,6 +181,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [research-vault/catena-riferimento-20261126/c04-montaggio-collaudo.md](../../research-vault/catena-riferimento-20261126/c04-montaggio-collaudo.md) |
 | [research-vault/catena-riferimento-20261126/scope.md](../../research-vault/catena-riferimento-20261126/scope.md) |
 | [research-vault/catena-riferimento-20261126/sources.md](../../research-vault/catena-riferimento-20261126/sources.md) |
+| [research-vault/collaudo-ingressi-daw-20261204.json](../../research-vault/collaudo-ingressi-daw-20261204.json) |
 | [research-vault/completamento-20261125/consegna.json](../../research-vault/completamento-20261125/consegna.json) |
 | [research-vault/completamento-20261125/risultati.json](../../research-vault/completamento-20261125/risultati.json) |
 | [research-vault/crossover-pc-pi-analogico/brief.md](../../research-vault/crossover-pc-pi-analogico/brief.md) |
@@ -188,6 +189,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [research-vault/crossover-pc-pi-analogico/risultati-modello.json](../../research-vault/crossover-pc-pi-analogico/risultati-modello.json) |
 | [research-vault/crossover-pc-pi-analogico/scope.md](../../research-vault/crossover-pc-pi-analogico/scope.md) |
 | [research-vault/crossover-pc-pi-analogico/sources.md](../../research-vault/crossover-pc-pi-analogico/sources.md) |
+| [research-vault/esercizio-mixing-20261204.json](../../research-vault/esercizio-mixing-20261204.json) |
 | [research-vault/fonti-proposte.json](../../research-vault/fonti-proposte.json) |
 | [research-vault/fonti.json](../../research-vault/fonti.json) |
 | [research-vault/paper/allen1979image.md](../../research-vault/paper/allen1979image.md) |

@@ -1,19 +1,19 @@
 {
   "schema": "documenti-consegna-1",
-  "data": "2026-12-03",
+  "data": "2026-12-04",
   "documenti": [
     {
       "pdf": "docs/latex/pdf/recap-progetto.pdf",
-      "sha256": "0652de904826570c2e608f644668aa31c6c47c947faefd3de02c3c410d5ac85a",
-      "bytes": 178274,
+      "sha256": "03daa5cb8e90bdd4aea827289ac1c2f409f432787c19e9c91cfc30b2c76bc927",
+      "bytes": 182197,
       "pagine": 10,
       "sorgenti": {
-        "docs/STATO-PROGETTO.md": "9ed163d007be85812ae9fee4bb6647ef152f1e5ec86cb040061f510a1a1c9b22",
+        "docs/STATO-PROGETTO.md": "7560eade00d9a22089a68bf14d8e4130303181c663a47afd23fe007ebde265ca",
         "config/documenti/personale-tecnico.json": "e73fb76892e6f9ddc6aed4be35bfb512f76157c846f46d9311cc59c4aeecc23a",
         "tools/consegna_documenti.py": "f37b1f0d66ffd5a5e2e9f3343e2f4bd4ccb56db6e005c9348ecaf059c18213c3"
       },
       "controllo_testo": {
-        "strumento": "PdfCraft 0.23.0",
+        "strumento": "PdfCraft 0.23.2",
         "termini_ritrovati": [
           "PENDING-ACTIONS.md",
           "sospese",
@@ -23,15 +23,15 @@
       },
       "ispezione_visiva": {
         "pagine_correnti": [
-          4
+          9
         ],
         "esito": "Testo, formule e tabelle leggibili nelle pagine ispezionate; nessun taglio rilevato.",
         "png_conservate": false,
-        "data": "2026-12-03"
+        "data": "2026-12-04"
       },
       "collegamenti_pdf": 5,
       "limiti": "Il recap è copia di lettura senza link; la navigazione completa resta nel Markdown.",
-      "rigenerazione": "2026-12-03"
+      "rigenerazione": "2026-12-04"
     },
     {
       "pdf": "docs/latex/pdf/crossover-pc-pi-analogico.pdf",
@@ -73,12 +73,12 @@
     },
     {
       "pdf": "docs/latex/pdf/sistema-autonomo-driver-e-collaudo.pdf",
-      "sha256": "cb0668e82d1e6120dbd9ddb319b02c2f22ce7f96b7d1e08bd73c76984beadb2b",
-      "bytes": 142242,
+      "sha256": "2fc6cbccb0a0e8ef56bfc89b7a7fc220c56d934229d665a62362c6e040e3d5a8",
+      "bytes": 142943,
       "pagine": 9,
       "sorgenti": {
-        "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md": "570f3713fd95748a63320ec514858e842e5b14821e712a1ff7fe4de4cc949253",
-        "docs/latex/sistema-autonomo-driver-e-collaudo.tex": "8784637b73f3d0c09e515709239b7e031351cff733d95f1188be5a2f4463a2ae",
+        "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md": "e76e3ef5d05ee2f6abca6de562717e6aba48c2508f3366e494702c803f0bc28a",
+        "docs/latex/sistema-autonomo-driver-e-collaudo.tex": "53ee2bf0d1f661be19cd9051ef87947e4dbf7450a06c0bca6d1232f80e29ea00",
         "docs/latex/converti.py": "a5344f44b80dc636251b8a312cbc23cc8463b30aa461ce2a04c2f33deab1bff5",
         "docs/latex/Org-A-header.tex": "ce6d6482081359ae7d0ba9f930a0efc4ad5c1d3e03a66c046934171ecdf8ad4e",
         "research-vault/sistema-autonomo-20261120/fattibilita-basso.json": "c5cc32b75d683b0c412c2adb66ec767d2cb672a5820823236e172fe12c05f8ec",
@@ -90,10 +90,10 @@
         "data/driver-candidati.json": "9eb2d3b543e05afb79ee7c83d69df4bf8bf07e2d1468616b454b7f0ffad61588",
         "config/cabinet/studio-st120.json": "f1b2af052d5c80692eb569e7f88ba97978045f0c4593722ebe85c66eb6c64b5a",
         "tools/consegna_documenti.py": "f37b1f0d66ffd5a5e2e9f3343e2f4bd4ccb56db6e005c9348ecaf059c18213c3",
-        "research-vault/sistema-autonomo-20261120/risultati-controllo.json": "aec45da55d1d184b5cad7c52f5019afe206a0d6e12dd9535a780df23afe50e3e"
+        "research-vault/sistema-autonomo-20261120/risultati-controllo.json": "6a1b75b48aea9d1817eed24b816f283409d49397ec6132411ec6e3e608d56ee0"
       },
       "controllo_testo": {
-        "strumento": "PdfCraft 0.23.0",
+        "strumento": "PdfCraft 0.23.2",
         "termini_ritrovati": [
           "43,371",
           "486",
@@ -105,15 +105,16 @@
       },
       "ispezione_visiva": {
         "pagine_correnti": [
-          6
+          6,
+          7
         ],
         "esito": "Testo, formule e tabelle leggibili nelle pagine ispezionate; nessun taglio rilevato.",
         "png_conservate": false,
-        "data": "2026-12-03"
+        "data": "2026-12-04"
       },
       "collegamenti_pdf": 48,
       "limiti": "Non certifica diffusori o hardware.",
-      "rigenerazione": "2026-12-03"
+      "rigenerazione": "2026-12-04"
     },
     {
       "pdf": "docs/latex/pdf/reflex-direttivita-cabinet.pdf",

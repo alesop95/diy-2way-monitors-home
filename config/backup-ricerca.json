@@ -1,0 +1,41 @@
+{
+  "schema": "backup-ricerca-piano-1",
+  "gruppi": [
+    {
+      "id": "tesi",
+      "radice": "docs/latex/relazione",
+      "estensioni": [".tex", ".bib", ".pdf", ".py"],
+      "richiesti": ["main.tex", "preambolo.tex", "bibliografia.bib", "main.pdf"]
+    },
+    {
+      "id": "facsimili",
+      "radice": "research-vault/papers",
+      "estensioni": [".pdf", ".json"],
+      "richiesti": ["manifest.json"]
+    },
+    {
+      "id": "indici-originali",
+      "radice": "research-vault/fonti-locali",
+      "estensioni": [".json", ".md"],
+      "richiesti": ["lotto-01-origine.json"]
+    },
+    {
+      "id": "mirror",
+      "radice": "_notes/.tmp-doc-cache/fonti",
+      "estensioni": [".md", ".gz", ".json"],
+      "richiesti": ["manifest.json", "pa-033/lotto-01.json"]
+    },
+    {
+      "id": "biblioteca",
+      "radice": "_notes/biblioteca",
+      "estensioni": [".json", ".jsonl", ".yml", ".sqlite", ".sqlite3"],
+      "richiesti": ["fonti-j-monitor-e-armonia.json", "fonti-j-spoglio-gpu.sqlite3", "ocr-residui.sqlite"]
+    },
+    {
+      "id": "wiki",
+      "radice": "knowledge/wiki",
+      "estensioni": [".md"],
+      "richiesti": ["sources/eease-1.md"]
+    }
+  ]
+}

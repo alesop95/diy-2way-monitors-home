@@ -6,6 +6,8 @@
 
 Ogni microstep ha un identificativo progressivo nella forma `MS-NNN`, una data, un titolo, il perimetro dei file toccati, il comando o l'osservazione con cui è stato verificato, e l'esito. Gli stati possibili sono `fatto` quando la verifica è passata, `bloccato` quando la verifica non è eseguibile per una dipendenza esterna, e `aperto` quando il lavoro è iniziato e non concluso. Un microstep bloccato dichiara sempre da che cosa dipende.
 
+Dal 4 dicembre si registrano anche le prove intermedie che cambiano la conclusione. Per ciascuna si indicano l'ingresso, il comando o il metodo, l'esito atteso, l'esito osservato e il percorso della prova. Correzioni, tentativi falliti e limiti restano associati al microstep che li ha prodotti.
+
 Le voci si aggiungono in ordine cronologico crescente, così che il registro si legga come una storia. Non si riscrive una voce passata: se un intervento successivo la corregge, si aggiunge una voce nuova che dichiara di superarla.
 
 ## La data come campo, obbligatoria dal 2026-09-30
@@ -6288,6 +6290,107 @@ Il comando `raccordo_acustico.py` compone la misura in campo vicino e quella fin
 ## MS-352 - 2026-12-03 - Campagna direzionale con riferimento comune
 
 Il comando di raccordo acquisisce un manifesto per esemplare e profilo e raccoglie le curve con bersaglio, unità e provenienza comuni. Il rapporto riporta gli scostamenti per direzione e identifica i raccordi respinti. Dodici prove sintetiche passate. Il caso con cinque direzioni produce un dataset che, anche dopo la reimportazione, rileva lo scostamento di 3,2 dB nella direzione verticale a +10°. Una direzione mancante e un raccordo respinto bloccano insieme l'export della campagna.
+
+## MS-353 - 2026-12-03 - Collaudo acustico della coppia e archivio ricalcolabile
+
+Il collaudo legge il dataset di ogni diffusore e confronta gli sweep alla scrivania con il bersaglio dichiarato. Il caso sintetico con 7 dB di variazione fra posizioni conserva 0,2 dB di differenza fra ripetizioni al centro. Un picco di 0,8 dB a 117 Hz introdotto in un solo sweep supera la soglia di ripetibilità. Undici prove coprono il percorso dal raccordo all'archivio, direzioni e sweep mancanti, copertura, coerenza, scostamenti, alterazioni e ricalcolo dal solo ZIP. La prova in copia isolata ripete il percorso senza il build della postazione.
+
+Il recap in stile personale e i capitoli di realizzazione collegano il nuovo collaudo. Il fascicolo nominale conserva la procedura e la scheda. L'esempio sintetico in build conserva 52 file con impronte e si ricalcola senza la cartella delle misure.
+
+## MS-354 - 2026-12-04 - Esercizio di mixing con fader ed EQ isolati
+
+SoundCraft CLI 0.21.0 esporta la demo a 48 kHz PCM24 fra 10 e 14 s. Il banco lascia invariati gli insert esistenti, aggiunge l'EQ nello slot libero e confronta separatamente fader del Kick e guadagno della banda del Bass. Sul Kick isolato il cambio RMS è -15,00 dB. Sul Bass isolato si misurano -9,06 dB fra 75 e 165 Hz e -0,92 dB fra 350 e 700 Hz. La base attenuata sul master di 2,625 dB si pareggia con la variante EQ entro 0,001 dB RMS. Due esecuzioni complete producono lo stesso ZIP. Cinque test e la ricevuta versionata conservano il riscontro.
+
+## MS-355 - 2026-12-04 - Copia e recupero dei dati della ricerca
+
+Il piano seleziona 4.979 file di ricerca per 724.555.199 byte. Due prove locali hanno copiato, verificato e recuperato i dati con J indisponibile. La seconda ha riaperto entrambi gli SQLite prima della pubblicazione e dopo il recupero. Ha impiegato circa 54 secondi per copia, verifica e recupero. Lo ZIP temporaneo misura 213.784.815 byte.
+
+Coincidono le impronte dei 23 facsimili. Sono presenti 4.279 mirror con voce attiva e coincidono le 152 impronte di testo già registrate. Il database dello spoglio conserva 3.763 esiti e quattro revisioni. La tesi si ricompila in 18 pagine con testo identico. Sei prove automatiche verificano anche il rifiuto di alterazioni a parità di lunghezza, file richiesti mancanti, WAL attivo e SQLite illeggibile. Eliminati i temporanei della prova. La ricevuta aggregata resta nel livello privato del progetto.
+
+## MS-356 - 2026-12-04 - Ripartenza del pannello di ascolto
+
+Due prove locali hanno riprodotto il motore ancora a -24 dB al riavvio del pannello e il mancato ritentativo del mute. La riapertura controlla il profilo attivo e CamillaDSP 4.1.3, impone mute e -60 dB quando necessario e richiede nuova preparazione. I profili estranei e le versioni incompatibili sono protetti da scritture durante il recupero.
+
+Il banco temporaneo su Ubuntu ripete SIGKILL del pannello a 44,1 e 48 kHz. L'RMS minimo sulle quattro vie mentre il pannello è spento supera 0,000143. Dopo la riapertura l'RMS massimo è 1,03 × 10⁻²¹. L'API conferma il mute e rifiuta l'ascolto senza nuova preparazione. Lo stato del servizio principale prima e dopo è Inactive, mute true e -60 dB. Il kit rigenerato contiene il cambiamento per aggiornamento manuale. Rapporto con impronte nel vault, manuale e capitolo LaTeX aggiornati.
+
+## MS-357 - 2026-12-04 - Recupero campionato da Veeam
+
+SHA-256 di archivio e descrittore verificati su J e sul deposito Ubuntu per il Full del 19 novembre. Il banco ha montato il punto locale bit per bit uguale, copiato otto file per 8.224.032 byte in una cartella vuota e riletto impronte e permessi ordinari. Il passaggio ha richiesto 5,13 s fra montaggio e smontaggio dopo il calcolo delle impronte del Full. La cartella è stata rimossa e i quattro punti del deposito sono rimasti identici.
+
+La prova usa fstab, parametri GRUB, drop-in FluidSynth, unità e comando DSP, binario CamillaDSP, launcher FreeCAD e comando Ardour. Il comando è riutilizzabile su una radice montata o già estratta. Il montaggio diretto del supporto esterno e l'avvio di un sistema ricostruito restano misure distinte.
+
+## MS-358 - 2026-12-04 - SoundCraft su Ubuntu e confronto dei cinque bounce
+
+Il banco scarica e verifica il tarball ufficiale SoundCraft 0.21.0 x86-64 e usa il solo eseguibile CLI in una cartella temporanea. In Ubuntu Studio produce i cinque bounce a 48 kHz in 5,48 s. L'archivio temporaneo è stato riportato sulla postazione e riletto. Rispetto ai WAV Windows il residuo massimo è 1,54 × 10⁻⁵ di picco e 2,04 × 10⁻⁶ RMS. Le misure isolate differiscono al massimo di 9,64 × 10⁻⁶ dB. La ricevuta del vault conserva le impronte delle due versioni.
+
+## MS-359 - 2026-12-04 - Crossover SOS confrontato con CamillaDSP su file
+
+Il nuovo banco genera un profilo solo PCM dagli stessi coefficienti e parametri della somma acustica. Misura l'impulso del motore alle frequenze esatte degli ingressi, ricostruisce la somma con le curve dei driver e controlla che il lato escluso resti silenzioso. CamillaDSP 4.1.3 ha eseguito i tre casi a 48 kHz sui due lati e sulle 242 frequenze. L'errore elettrico massimo è 5,04 × 10⁻⁸ e quello normalizzato della somma 5,31 × 10⁻⁸. L'inversione e il ritardo restano fuori bersaglio anche quando il motore è coerente con il modello.
+
+## MS-360 - 2026-12-04 - Diagnosi delle utility Ardour su Ubuntu Studio
+
+Perimetro: ricognizione SSH e prova locale al banco temporaneo Ubuntu. Serve la preparazione della sessione multitraccia home recording prima della qualifica dei dispositivi.
+
+1. `dpkg-query -W ardour` ha rilevato la versione 1:9.0.0+ds-1ubuntu2 e il pacchetto contiene `ardour9-new_session`, `ardour9-export` e `ardour9-lua`. Letti gli help delle tre utility.
+2. `ardour9-new_session -s 48000` ha creato la sessione vuota e ha scritto il file `.ardour`. La successiva apertura con `ardour9-lua` si è interrotta prima della creazione della traccia di prova.
+3. La selezione esplicita di Dummy ha restituito `backend Dummy`. L'interruzione è rimasta riproducibile anche isolando la ricerca LV2 e la configurazione XDG.
+4. GDB ha fermato la copia di prova di `luasession` su SIGSEGV dentro `libardour.so.3`. La libreria installata esponeva il frame senza simboli di debug. Il risultato localizza l'arresto e la causa interna resta da determinare.
+
+Esito: diagnosi riprodotta, generazione automatica della sessione a cinque tracce bloccata dal caricamento Lua della versione installata. I tentativi hanno usato cartelle temporanee, rimosse a fine processo. La [ricevuta](../research-vault/collaudo-ingressi-daw-20261204.json) conserva versione, backend ed esito del debugger.
+
+## MS-361 - 2026-12-04 - Riferimenti e criterio di verifica dei cinque ingressi
+
+Perimetro: `tools/collaudo_ingressi_daw.py`, relativo test, capitolo home recording. Serve la verifica su file della mappa minima batteria stereo, chitarra, basso e voce.
+
+1. Definiti cinque marcatori separati nel tempo con sweep finestrato e picco -18 dBFS. Il generatore produce i WAV PCM24 e il manifesto con posizioni e impronte.
+2. Implementato il confronto su WAV mono da un secondo, con ricerca ±35 ms. La proiezione sul marcatore misura segno, guadagno relativo e posizione. Il rapporto conserva l'identità rilevata, lo scarto fra tracce e i campioni a fondo scala.
+3. Eseguito `python -B tools/test_collaudo_ingressi_daw.py`. Cinque test positivi e negativi sui due campionamenti esercitano ritardo comune, scarto fra tracce, scambio, polarità, contaminazione, silenzio, guadagno e saturazione.
+
+Esito: verifiche riuscite per i segnali sintetici e le mutazioni. Soglie e comandi sono nel [protocollo documentato](home-recording/README.md#prova-dei-cinque-ingressi-su-wav).
+
+## MS-362 - 2026-12-04 - Verifica del kit WAV e microstep collegati ai risultati
+
+Perimetro: archivio in build, ricevuta nel vault, indici, report, timeline e registro. Serve la ripetibilità del banco fuori dalla cartella in cui si generano i segnali.
+
+1. Generato `build/collaudo-ingressi-daw.zip` a 48 kHz. La prima verifica confrontava due rapporti JSON con soglie temporali diverse (zero e un campione). Ripetuto il confronto con la stessa soglia. Il kit ha superato la rilettura con scarto zero.
+2. Convertiti con FFmpeg i cinque WAV di ciascun campionamento da PCM24 a PCM16 e riletti dalla cartella d'uscita a 44,1 e 48 kHz. Correlazione minima 0,999999947 e differenza temporale zero campioni. Rimossi i file temporanei.
+3. Conservate le misure e gli hash nella [ricevuta](../research-vault/collaudo-ingressi-daw-20261204.json). Aggiunti i rimandi individuali da MS-353 a MS-359 alla [mappa di tracciabilità](90-riferimenti/tracciabilita-microstep.md#evidenze-dal-ms-353-al-ms-359).
+
+Esito: kit e confronto WAV verificati. La registrazione con l'interfaccia reale rimane nella qualifica del sistema.
+
+## MS-363 - 2026-12-04 - Riapertura della sessione Ardour sotto GDB
+
+Perimetro: ricognizione in sola lettura e processo temporaneo su Ubuntu Studio. Serve la preparazione automatica della sessione di registrazione.
+
+Il binario installato è Ardour 9.0.0 della distribuzione. Letti gli help delle utility e rilevato il build ID di `libardour.so.3`. Il download dei simboli Ubuntu si è interrotto dopo 327.792 byte. Il caricamento Lua minimale sotto GDB ha comunque aperto la sessione vuota a 48 kHz con backend Dummy e cartella di lavoro isolata. Il precedente arresto in MS-360 riguardava uno script diverso. [Servizio Debuginfod di Ubuntu](https://ubuntu.com/server/docs/reference/debugging/about-debuginfod/).
+
+## MS-364 - 2026-12-04 - Prova controllata del caricamento e della creazione traccia
+
+1. Su quattro copie indipendenti della sessione vuota sono stati ripetuti i test con backend Dummy e gli stessi parametri di isolamento. Le due riaperture dirette e quella dentro `xpcall` hanno raggiunto il marcatore di apertura e sono uscite con codice 0. La gestione Lua delle eccezioni da sola non riproduce il difetto.
+2. Lo script che aggiungeva una traccia mono e tentava di salvarla è uscito con segnale 11. Il file conteneva ancora soltanto il master e i riferimenti JACK della sessione vuota. La prova successiva verifica il punto esatto di arresto con svuotamento dell'uscita e backtrace.
+
+## MS-365 - 2026-12-04 - Firma Lua completa e primo salvataggio della traccia
+
+1. Il marcatore dopo `load_session` è comparso anche nelle esecuzioni terminate con segnale 11. Il backtrace ha localizzato l'arresto in `libardour.so.3`. La prova di avvio grafico su Xvfb non ha prodotto una sessione operativa entro il tempo del banco.
+2. Nel [sorgente Ardour 9.0](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session.cc#L2920) `new_audio_track` prende due booleani, per connessione automatica in ingresso e visibilità dei trigger. Lo [stesso rilascio](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L710) espone sei argomenti per `save_state`. Lo script di sessione record installato passava un solo booleano a `new_audio_track`.
+3. Con entrambe le firme complete e senza interrogare la lista restituita con `front()`, la traccia mono e il suo collegamento al master sono stati salvati con codice 0, sia dopo `load_session` sia dopo `create_session`. Il percorso diretto evita anche l'arresto intermittente in uscita di `ardour9-new_session`. Il file conserva collegamenti predefiniti alle uscite Dummy, da filtrare e verificare nella consegna.
+
+## MS-366 - 2026-12-04 - Sessione Ardour a cinque tracce e nuova apertura
+
+Perimetro: preparazione della registrazione per PA-021. Il banco ha usato due processi Ardour con directory temporanee XDG distinte, backend Dummy e percorsi LV2 e LADSPA isolati.
+
+1. Il primo processo crea la sessione a 48 kHz e salva cinque tracce con playlist mono distinte. Ogni traccia invia due canali al master stereo. La batteria è panoramizzata alle estremità, chitarra, basso e voce al centro.
+2. Lo strumento rimuove i collegamenti esterni e i riferimenti al backend dal file destinato all'archivio. In un tentativo di riapertura, il salvataggio ha mostrato che Ardour ricollega da solo le due uscite del master a `system:playback_1` e `system:playback_2` del backend Dummy. La prova finale ammette questi due collegamenti solo nel salvataggio temporaneo che dichiara Dummy. Verifica anche le playlist, il panorama e i dieci collegamenti interni in entrambe le rappresentazioni del file.
+3. Eseguita la riapertura e il secondo salvataggio sulla macchina Studio. La verifica del pacchetto sulla postazione Windows conferma zero collegamenti esterni memorizzati. Sette prove locali coprono anche canali scambiati, ingresso estraneo, un bus al posto di una traccia, panorama, ordine e backend fisico mascherato.
+4. Consegna ricostruibile in `build/sessione-ardour-a24.zip`. I comandi sono nella [guida home recording](home-recording/README.md#sessione-ardour-a24). Impronte e risultati del ciclo di riapertura nella [ricevuta DAW](../research-vault/collaudo-ingressi-daw-20261204.json). La taratura degli ingressi e il routing sui dispositivi reali appartengono alla qualifica PA-012 e PA-021.
+
+## MS-367 - 2026-12-04 - Verifica del recap e pulizia del banco Ardour
+
+Perimetro: integrità della consegna software PA-021 e pulizia degli artefatti creati durante il collaudo.
+
+1. Rigenerato il recap personale. PdfCraft ha confrontato il testo delle dieci pagine e isolato la pagina 9 come unica variazione. La vista a 96 dpi mostra tabella e testo leggibili. La ricevuta del PDF conserva la pagina controllata.
+2. Controllato il deposito temporaneo su Ubuntu. Le sei cartelle delle prove grafiche Xvfb risultavano ancora presenti. Accertati proprietà, perimetro e assenza di processi che le usassero, sono state rimosse e la seconda lettura ne ha contate zero.
+3. La prima chiusura di controllo ha segnalato il nome del nuovo test assente nello Stack e il PNG di ispezione ancora in build. Registrato il test nello Stack e rimossa quella sola anteprima. Le due verifiche mirate ora passano.
 
 ## Che cosa resta da fare, e da che cosa dipende
 

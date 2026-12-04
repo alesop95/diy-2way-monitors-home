@@ -5,10 +5,26 @@ generated-date: 2026-09-04
 covers-paths:
   - tools/**
   - docs/**
-last-verified-commit: f60d3773037dfdc62a7188c23f21175afa3ffe21
+last-verified-commit: 8090a26c876c602f74b900ede1ff78f1d50ce765
 ---
 
 # Stack del progetto
+
+MS-366 aggiunge `tools/sessione_ardour.py` e `tools/test_sessione_ardour.py`. Il generatore usa `ardour9-lua` su Linux con backend Dummy. La verifica della struttura XML e della ricevuta SHA-256 si esegue anche su Windows. La prova reale riapre e salva la sessione in una seconda directory XDG. I test locali esercitano il rifiuto di tracce e routing incompatibili.
+
+MS-361 aggiunge `tools/collaudo_ingressi_daw.py` e `tools/test_collaudo_ingressi_daw.py`. Il banco NumPy usa WAV PCM mono e misura la correlazione di cinque marcatori. MS-362 verifica la conversione PCM24→PCM16 con FFmpeg. MS-360 registra separatamente il guasto riprodotto nell'utility Lua Ardour 9.0 su Ubuntu.
+
+MS-358 confronta due archivi SoundCraft tramite `tools/esercizio_mixing.py --compare` con metrica PCM24. MS-359 aggiunge `tools/collauda_somma_camilladsp.py` e `tools/test_collauda_somma_camilladsp.py`. Il banco traduce i coefficienti SOS in biquad Free, esegue il motore CamillaDSP con dispositivi file e misura la risposta con NumPy.
+
+MS-357 aggiunge `tools/prova_recupero_ubuntu.py` e `tools/test_prova_recupero_ubuntu.py`. Usa la libreria standard per copiare e rileggere i campioni da una radice di recupero isolata. La prova reale riusa Veeam Agent installato e la ricevuta dell'archivio esterno.
+
+MS-356 riusa `WebSocketPeer` e `Controller.hold` in `tools/pannello_ascolto.py` per silenziare il profilo attivo riconosciuto quando si riapre il pannello. Il banco `tools/collauda-controllo-ascolto.py` interrompe il processo HTTP in Linux, lascia in esecuzione CamillaDSP e verifica le quattro tracce PCM dopo la riapertura.
+
+MS-355 aggiunge `tools/backup_ricerca.py` e il piano `config/backup-ricerca.json`. Il programma usa la libreria standard per inventario, ZIP, impronte e riapertura di SQLite. `tools/test_backup_ricerca.py` verifica recupero isolato, sorgenti mancanti, WAL, alterazioni, database illeggibile e destinazioni già presenti.
+
+MS-354 aggiunge `tools/esercizio_mixing.py` per pilotare il SoundCraft CLI 0.21.0 già installato, misurare il PCM24 stereo e produrre l'esercizio A/B. `tools/test_esercizio_mixing.py` verifica conversione, livelli, selettività dell'EQ e integrità del PCM nel pacchetto. Il banco reale gira su file e conserva parametri e misure nel vault.
+
+MS-353 aggiunge `tools/collaudo_a24.py`. Usa il lettore FRD/OSM e i dataset direzionali, NumPy per il confronto alla scrivania e la libreria standard per lo ZIP di evidenze. `tools/test_collaudo_a24.py` verifica il flusso con dati sintetici e il ricalcolo senza gli originali. Una prova lo ripete anche dalla copia isolata di sorgenti.
 
 MS-352 estende il raccordo con una campagna su più direzioni. I manifesti individuali conservano le proprie bande e correzioni. Il manifesto comune impone unità, provenienza e bersaglio uguali e il dataset raccoglie le FRD senza riscriverle. Le prove attraversano entrambi i comandi e osservano livello, completezza e integrità dei file copiati.
 

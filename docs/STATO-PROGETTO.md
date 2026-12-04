@@ -1,6 +1,6 @@
 # Progetto audio domestico: stato e documenti
 
-Aggiornamento del 2026-12-01. Il dossier riunisce lo stato, i report e le simulazioni. Controllo DSP, confronto reflex e direttività, cabinet nominali e tavola delle uscite laterali A24 sono sviluppati e verificati nel modello o su file. La costruzione, la taratura acustica e la qualifica dei dispositivi si completano sul prototipo secondo le prove già definite.
+Aggiornamento del 2026-12-03. Il dossier riunisce stato, report e simulazioni. Controllo DSP, confronto reflex e direttività, cabinet nominali e tavola delle uscite laterali A24 sono verificati nel modello o su file. Il collaudo acustico produce un archivio ricalcolabile per la coppia di diffusori e la scrivania. Costruzione, taratura e qualifica dei dispositivi si completano sul prototipo.
 
 ## Fonti di verità: una per funzione
 
@@ -64,6 +64,8 @@ Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il de
 | Deposito Veeam su Ubuntu | Quattro Full del 17 e 21 settembre e del 18 e 19 novembre. Ognuno risulta completato e con Is corrupt false nell’elenco attuale. Limite quattro, avvio automatico e health check disabilitati. | Recupero locale di un file o di una configurazione precedente se il disco è leggibile. |
 | Full esterno su J: | Coppia del 19 novembre riletta oggi per intero. Archivio da 20 995 842 048 byte e descrittore da 35 790 byte, con SHA-256 corrispondenti alla ricevuta. | Recupero dei file inclusi anche in caso di guasto dell’SSD interno. Il punto locale è stato montato il 19 novembre e verificato con otto file del setup e 82 voci CAD. Il montaggio diretto della copia esterna resta da provare. |
 | Sorgenti Git | Codice, configurazioni, CAD e kit di controllo rigenerato da una copia pulita. | Reinstallazione del pannello del 23 novembre e rigenerazione A24. |
+
+Il 4 dicembre è stata ripetuta la verifica SHA-256 dei due file su J. Il Full locale corrispondente è stato montato da Veeam e otto file di avvio, configurazione e software sono stati copiati e verificati in una cartella isolata. La prova copre 8.224.032 byte, inclusi CamillaDSP e i launcher CAD e DAW. Il tempo osservato per montare, recuperare, rileggere e smontare è 5,13 s, ai quali si aggiunge la lettura delle impronte dell'archivio. I quattro punti del deposito sono rimasti invariati. [Prova di recupero Ubuntu](10-ambiente/backup-finale-setup-2026-11.md#prova-di-recupero-in-una-cartella-separata)
 
 Il fascicolo privato su Windows richiede una copia distinta. I sorgenti della tesi in `docs/latex/relazione/`, le copie locali dei paper, il database dello spoglio e gli estratti sotto `_notes/` sono fuori dal versionamento e dal Full di Ubuntu. I registri tracciati conservano metadati e impronte. Il 3 dicembre la prova MS-350 ha riletto 14 sorgenti della tesi da un archivio temporaneo e li ha compilati in una cartella vuota con pdfLaTeX e Biber. Le 18 pagine coincidono nel testo con la consegna. Per la conservazione nel tempo occorre una copia del perimetro privato su un supporto distinto. [Guida LaTeX](latex/README.md#relazione-complessiva) · [Biblioteca offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato).
 
@@ -144,11 +146,15 @@ Il [capitolo65](50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md
 
 La [somma dei driver dopo il crossover](50-progettazione/66-somma-acustica-e-crossover-su-file.md) collega le curve importate a filtri, guadagno, polarità e ritardo espliciti. Ventidue prove e tre casi analitici verificano somma coerente, cancellazione e ritardo; input inaffidabili bloccano il dataset risultante. Il calcolo non modifica il servizio audio e non qualifica il diffusore.
 
+Il [collaudo acustico A24](70-realizzazione/70-realizzazione-e-verifica.md#rapporto-acustico-e-archivio-di-un-profilo) confronta cinque direzioni per diffusore e le misure di ciascun canale al centro e nelle posizioni vicine. Verifica la ripetibilità nello stesso punto e misura la variazione fra posizioni. Il rapporto conserva lo scostamento dal bersaglio, l'esito e le evidenze con SHA-256. La prova sintetica ripete il calcolo dal solo ZIP dopo aver spostato gli originali.
+
 ## Quali prove ingegneristiche esistono
 
 Il confronto LR4 è riproducibile su 8194 frequenze e distingue filtro analogico/digitale, somma complessa, polarità e ritardo. Le formule e i risultati sono nel capitolo 62 e nel PDF LaTeX. I risultati verificano il modello ideale; non sostituiscono la misura dei driver montati sul frontale.
 
 Sono inoltre disponibili dodici configurazioni dimostrative a 44,1 e 48 kHz, con percorsi PC e due selezioni d'ingresso autonomo simulate su file. Sono state elaborate dal motore CamillaDSP reale, con controllo della sorgente sbagliata e guardie che rifiutano periferiche hardware nel laboratorio su file. Il taglio elettrico dimostrativo a 2600 Hz non è un crossover acustico definitivo.
+
+Il [confronto col motore](50-progettazione/66-somma-acustica-e-crossover-su-file.md#confronto-con-camilladsp-su-file) parte dagli stessi coefficienti SOS della somma su file. A 48 kHz CamillaDSP ha riprodotto allineamento, inversione e ritardo di sei campioni sui due lati. L'errore complesso normalizzato massimo della somma è 5,31 × 10⁻⁸. Per il [mixing offline](home-recording/README.md#verifica-incrociata-con-ubuntu-studio) sono stati confrontati i cinque bounce SoundCraft a 48 kHz su Windows e Ubuntu. Lo scarto RMS massimo fra i WAV è 2,04 × 10⁻⁶ del fondo scala.
 
 I modelli CAD sono stati ricomputati e riaperti; STEP e DXF controllati, compresi casi volutamente alterati. Il kit conserva anche immagini e rapporti. La verifica geometrica non certifica la portata del tavolo, la stabilità degli appoggi o la risposta sonora. Gli script, le configurazioni e i dati permettono di ripetere questi studi dalla postazione.
 
@@ -195,7 +201,7 @@ Il capitolo 55 conserva la prima proposta. Per distinta e budget correnti si apr
 
 ## Dove sono file, dati e copie
 
-La documentazione e il codice canonici sono nel repository Windows. Ubuntu contiene il setup collaudato e il kit CAD trasferito e riletto il 19 novembre; non si afferma che ogni successivo PDF o file nuovo del repository sia già stato copiato su Ubuntu. Il progetto di home recording è un repository gemello: condivide l'ambiente, la cui copia canonica è qui e viene propagata, ma conserva il proprio contenuto su registrazione e mixing.
+La documentazione e il codice canonici sono nel repository Windows. Ubuntu contiene il setup collaudato e il kit CAD trasferito e riletto il 19 novembre. Da MS-339 registrazione e mixing vivono in [docs/home-recording](home-recording/README.md), con catena di ingresso e ambiente condivisi con ascolto e misura. Il [banco dei cinque ingressi](home-recording/README.md#prova-dei-cinque-ingressi-su-wav) verifica identità, polarità e tempi delle tracce su file a 44,1 e 48 kHz. MS-366 genera, riapre e salva la [sessione Ardour a 48 kHz](home-recording/README.md#sessione-ardour-a24) con cinque tracce mono e master stereo. La qualifica sulla catena audio reale rimane in PA-012 e PA-021.
 
 `docs/`, `data/`, `config/` e `tools/` conservano documenti, parametri, configurazioni e generatori. `research-vault/` conserva bibliografia, schede, protocollo e risultati di ricerca; `.claude/context/` e `.claude/memory/` conservano stato, decisioni e didattica. `build/` contiene gli output locali, mentre `_notes/` contiene scansioni, acquisizioni e prove private. Gli ignorati non arrivano con un semplice clone Git: vanno conservati con i loro archivi o rigenerati con gli strumenti indicati.
 
@@ -211,6 +217,6 @@ Il basso protetto e la trasformazione nominale sono calcolati e verificati nel m
 
 Il [fascicolo nominale A24](70-realizzazione/70b-fascicolo-a24.md) riunisce gli assiemi con il foro sul fianco esterno, la distinta dei pannelli, le quattro vie e i report. La scheda si compila con i componenti effettivi, dalla prova a secco al collaudo acustico.
 
-Le attività residue hanno una sola lista operativa: [PENDING-ACTIONS.md, pendenze correnti](PENDING-ACTIONS.md#pendenze-correnti-dopo-lo-sviluppo-autonomo). Il blocco teorico e software autorizzato è sviluppato: controllo DSP, reflex/direttività, livelli e cabinet nominali. Restano scelta esecutiva, spesa, fonti e versionamento, con lavorazione e qualifica fisica sospese. La roadmap generata legge gli stessi fronti dai dati di pianificazione, senza diventare un secondo registro di pendenze.
+Il [registro delle attività](PENDING-ACTIONS.md#pendenze-correnti-dopo-lo-sviluppo-autonomo) collega i risultati di controllo DSP, reflex, livelli, cabinet e collaudo su file alle verifiche del prototipo. La roadmap generata legge gli stessi fronti dai dati di pianificazione.
 
 I PDF finali sono in `docs/latex/pdf/`, con provenienza e impronte in `docs/latex/pdf/manifest.json`. Le anteprime PNG sono soltanto controlli visivi temporanei: si elimina ogni immagine dopo l'ispezione. `build/` conserva intermedi di compilazione e risultati simulativi rigenerabili, non una seconda consegna dei PDF. Le viste del CAD sono figure di progetto e conservano una funzione distinta dalle anteprime delle pagine.

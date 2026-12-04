@@ -1,5 +1,33 @@
 # Snapshot di sincronizzazione
 
+## Cinque ingressi DAW e sessione Ardour, da MS-360 a MS-366
+
+Disponibile il confronto delle cinque tracce mono con riferimenti noti a 44,1 e 48 kHz. La prova PCM24 e quella convertita in PCM16 rilevano scarto intercanale nullo. La sessione Ardour a 48 kHz è stata generata e salvata dopo la riapertura su Ubuntu Studio. Il pacchetto in build conserva cinque playlist, master stereo e solo routing interno. Esiti e impronte nella ricevuta DAW, diagnosi e microstep nel registro operativo.
+
+## Confronti sul motore, MS-358 e MS-359
+
+SoundCraft 0.21.0 su Ubuntu Studio produce cinque WAV entro le soglie del confronto con Windows. CamillaDSP 4.1.3 riproduce la risposta complessa analogamente al calcolo sui tre casi SOS a 48 kHz. Le misure e le impronte sono nei due rapporti esistenti del vault.
+
+## Recupero campionato da Veeam, MS-357
+
+La copia su J e il Full locale del 19 novembre coincidono per SHA-256. Da un punto Veeam montato sono stati recuperati 8.224.032 byte in otto file, fra cui il binario CamillaDSP e il launcher FreeCAD. La copia e la rilettura hanno verificato impronte e permessi ordinari.
+
+## Ripartenza del pannello di ascolto, MS-356
+
+Al ritorno del pannello il profilo attivo riconosciuto viene riportato a mute e -60 dB, con nuova preparazione obbligatoria. CamillaDSP reale su FIFO e file ha ripetuto la prova dopo SIGKILL a 44,1 e 48 kHz. Guida, kit, rapporto JSON e capitolo LaTeX sono aggiornati.
+
+## Recupero dei dati della ricerca, MS-355
+
+Il piano seleziona sei gruppi di ricerca privata. La prova con J scollegato recupera 4.979 file e riapre due database. Sono verificati facsimili, mirror indicizzati e ricompilazione della tesi. Il comando verifica le impronte e la leggibilità delle copie SQLite prima della pubblicazione.
+
+## Banco di mixing su file, MS-354
+
+Il banco controlla SoundCraft 0.21.0 e distingue -15 dB RMS del fader sul Kick da -9,06 dB nella banda bassa del Bass isolato con EQ. La base pareggiata in RMS è disponibile insieme a quattro bounce e alla guida A/B. Due esecuzioni complete hanno prodotto lo stesso ZIP.
+
+## Collaudo acustico e recupero delle evidenze, MS-353
+
+Il nuovo comando analizza i due dataset direzionali, il bersaglio in ambiente e gli sweep alla scrivania. Controlla copertura, ripetizioni e scostamenti. Costruisce lo ZIP del profilo e permette di verificare le impronte e rieseguire l'analisi senza gli originali fuori dall'archivio. Procedura, scheda, fascicolo e recap collegano lo stesso flusso.
+
 ## Campagna direzionale su file, MS-352
 
 Un manifesto per cabinet e profilo collega i raccordi individuali. Il rapporto registra direzioni mancanti, raccordi respinti e deviazioni dal bersaglio. Verificato il passaggio delle cinque curve dalla CLI di raccordo alla caratterizzazione e la conservazione di uno scostamento fuori asse.

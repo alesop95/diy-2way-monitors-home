@@ -45,13 +45,19 @@ class Session:
     def status(self):
         with self.lock: return copy.deepcopy(self.snapshot)
 
+    def active_profile(self):
+        profile=decoded(self.peer.call('GetConfigJson'))
+        if profile is not None:
+            title=profile.get('title','') if isinstance(profile,dict) else ''
+            if not isinstance(title,str) or not title.startswith(self.controller.owner_prefix):
+                raise RuntimeError('Istanza occupata da una configurazione estranea')
+            self.controller.validator(profile)
+        return profile
+
     def poll(self):
         with self.lock:
             try:
                 state=self.peer.call('GetState')
-                if self.controller.needs_silence_retry:
-                    self.controller.hold()
-                    self.error='Collegamento ripristinato e mute confermato; prepara nuovamente il profilo.'
                 if self.controller.ready:
                     starting=state=='Starting' and time.monotonic()<self.startup_until
                     if not starting and not self.controller.observe(self.observer(self.controller.profile)):
@@ -59,6 +65,13 @@ class Session:
                 mute=self.peer.call('GetMute'); volume=self.peer.call('GetVolume')
                 if type(mute) is not bool or type(volume) not in (int,float) or not math.isfinite(volume):
                     raise RuntimeError('Stato mute/volume non valido')
+                if not self.controller.ready and (self.controller.needs_silence_retry or not mute or volume!=-60):
+                    if self.active_profile() is not None:
+                        if self.peer.call('GetVersion')!='4.1.3':
+                            raise RuntimeError('Versione diversa dalla qualificata')
+                        self.controller.hold()
+                        mute,volume=True,-60
+                        self.error='Mute confermato. Prepara nuovamente il profilo per ascoltare.'
                 self.snapshot.update(state=state,ready=self.controller.ready,mute=mute,volume=volume,
                                      error=self.error,profile=self.selected)
             except Exception as error:
@@ -98,11 +111,7 @@ class Session:
                     if profile is None: raise RuntimeError('Prepara prima un profilo')
                     self.controller.enable(self.observer(profile),volume)
                 else:
-                    previous=decoded(self.peer.call('GetConfigJson'))
-                    if previous is not None:
-                        if not previous.get('title','').startswith(self.controller.owner_prefix):
-                            raise RuntimeError('Istanza occupata da una configurazione estranea')
-                        self.controller.validator(previous)
+                    self.active_profile()
                     self.controller.manual_mute()
                 self.error=None
             except Exception as error:
@@ -219,7 +228,9 @@ def main():
     def terminate(*_): raise KeyboardInterrupt
     signal.signal(signal.SIGTERM,terminate)
     stop=threading.Event(); thread=threading.Thread(target=session.supervise,args=(stop,),daemon=True)
-    server=make_server(session,port=args.port,fonts=args.fonts); thread.start()
+    server=make_server(session,port=args.port,fonts=args.fonts)
+    session.poll()
+    thread.start()
     print(f'Pannello: http://127.0.0.1:{server.server_address[1]}',flush=True)
     try: server.serve_forever()
     except KeyboardInterrupt: pass

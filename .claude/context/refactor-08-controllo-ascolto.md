@@ -50,3 +50,9 @@ Il controllo prima cercava un archivio già ruotato. Ora la ricevuta indica i du
 ## La consegna parte dai sorgenti, MS-335
 
 Il kit leggeva due font da un altro artefatto in build. La prova in una copia pulita ha rilevato la dipendenza. Adesso si usa la cartella dei font risolta dall’account o indicata esplicitamente. La verifica controlla anche che il manifesto elenchi i componenti essenziali. Il banco su file può essere ricostruito con codice e configurazioni, e la prova reale è stata ripetuta su Ubuntu nelle due frequenze.
+
+## Il pannello e il motore ripartono indipendentemente, MS-356
+
+La precedente prova con SIGTERM esercitava la chiusura del pannello. Con SIGKILL quel codice non gira e il motore conserva il livello precedente. La nuova sessione applica il recupero del mute prima di servire l'interfaccia, dopo aver verificato versione e profilo. La sorveglianza riprova quando il motore torna raggiungibile. La preparazione precedente si perde insieme al processo del pannello.
+
+Il banco misura un livello utile mentre il pannello è spento e un livello sotto soglia dopo la riapertura. La misura in assenza del pannello serve a escludere che abbia silenziato tutto la terminazione del processo sbagliato o che si sia fermata la sorgente.

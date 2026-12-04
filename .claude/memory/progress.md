@@ -1606,6 +1606,8 @@ File toccati: guida e indice, relazioni LaTeX e PDF, timeline e controllo, piano
 
 ## 2026-12-01 - Ricevuta della parità client e ripresa della chiusura, MS-334
 
+**Template:** ricevuta della passata da f443644 e riscontro del controllo di parità nei due script di chiusura.
+
 Commit: 49b41bf. La passata dal template f443644 ha aggiornato i due script di chiusura. Entrambi eseguono ora codex-parita.py --check per il progetto, con le prove aggiuntive riservate al bundle del template. Il tentativo di chiusura ha superato la parità e si è fermato perché il commit era più recente dell’ultima voce datata di memoria.
 
 Il confronto fra b860d48 e 49b41bf non ha percorsi in comune con i 46 file della milestone. Perimetro riallineato al nuovo HEAD dopo il confronto. Lo stage è vuoto e il marcatore conserva le due skill GRC e CLAUDE.md per la consegna precedente.
@@ -1779,3 +1781,67 @@ File toccati: `tools/raccordo_acustico.py`, relativo test, controlli di progetto
 Il manifesto di campagna riusa i raccordi individuali e genera un dataset con riferimento comune. Le tre prove aggiunte verificano lo scostamento di 3,2 dB a +10° verticale dopo la reimportazione, la campagna incompleta, i riferimenti discordanti e le direzioni duplicate. Il controllo rileva anche la sostituzione di un originale copiato nel pacchetto.
 
 File toccati: raccordo e relativo test, capitoli 65 e 70, fascicolo, pendenze, roadmap, registro operativo, timeline, indici delle fonti, contesto e memoria.
+
+## 2026-12-03 - Collaudo acustico e recupero delle evidenze, MS-353
+
+**Template:** usati i controlli locali di progetto e la rigenerazione del recap con WordCraft e PdfCraft.
+
+Il software confronta i dataset dei due A24 e gli sweep in ambiente con bersagli dichiarati. Le prove distinguono ripetibilità e variazione spaziale, riconoscono scarti nel campo diretto e alla scrivania e bloccano un falso esito con copertura insufficiente. Lo ZIP conserva le sorgenti e ripete il calcolo senza la cartella iniziale. Il banco sintetico passa anche dalla campagna di raccordo e dalla ricostruzione isolata.
+
+File toccati: collaudo A24 e relativo test, test di ricostruzione, controlli, procedura e scheda A24, fascicolo e recap, registri operativi, pendenze, roadmap, indici delle fonti, contesto e memoria.
+
+## 2026-12-04 - Esercizio di mixing con fader ed EQ isolati, MS-354
+
+**Template:** usato Craft Apps per il motore audio installato e riusati repertorio delle fonti e controlli locali.
+
+Il banco legge il mixer e verifica l'effetto sul PCM di confronti controllati. Lo ZIP contiene cinque WAV, guida A/B e ricevuta. Due corse complete ripetono lo stesso archivio. Verifiche analitiche su codifica PCM, livelli e selettività smentiscono un confronto che confonde EQ e attenuazione uniforme.
+
+File toccati: esercizio di mixing e relativo test, controlli, guida home recording, ricevuta e mappa delle fonti, pendenze e roadmap, registro operativo, timeline, contesto e memoria.
+
+## 2026-12-04 - Copia e recupero dei dati della ricerca, MS-355
+
+**Template:** confrontato il catalogo con il perimetro di ricerca e riusato il criterio di verifica per impronta.
+
+Il comando raccoglie sei gruppi locali, blocca una base SQLite con modifiche nel WAL e rilegge i dati prima di pubblicare lo ZIP. Sei prove coprono i casi negativi e il recupero a sorgenti scollegate. Due prove reali con J indisponibile recuperano 4.979 file, verificano due SQLite, 23 facsimili e tutti i 4.279 mirror con voce attiva. Le 18 pagine della tesi si ricompilano con testo identico. Le copie di prova sono state eliminate e la ricevuta resta privata.
+
+File toccati: comando e test del backup di ricerca, piano, controlli, guida della biblioteca e mappa delle prove, pendenze, roadmap, registro, timeline, indici delle fonti, contesto e memoria.
+
+## 2026-12-04 - Ripartenza del pannello di ascolto, MS-356
+
+**Template:** usate le procedure per prove mirate, banco remoto e consegna LaTeX.
+
+Il test iniziale ha riprodotto il motore ancora attivo a -24 dB dopo la perdita del pannello. Il recupero sorveglia il profilo valido anche senza una sessione preparata e legge mute e livello prima di confermare. Il collaudo con CamillaDSP reale ha terminato il pannello con SIGKILL e ha verificato l'uscita a quattro vie prima e dopo la riapertura, a 44,1 e 48 kHz. La prima lettura HTTP conferma mute e -60 dB, e l'avvio senza nuova preparazione viene respinto. Diciassette test del pannello includono ritentativo e rifiuto delle scritture verso profili estranei o versione diversa.
+
+File toccati: tools/pannello_ascolto.py, tools/collauda-controllo-ascolto.py, test del pannello e del rapporto, README del kit, rapporto del banco, manuale CamillaDSP, capitolo LaTeX e PDF, mappe e registro delle prove, roadmap, timeline, contesto e memoria.
+
+## 2026-12-04 - Recupero campionato da Veeam, MS-357
+
+**Template:** confrontato il pacchetto veeam-linux e riusate la procedura di montaggio e la ricevuta per impronta. Usati WordCraft e PdfCraft per il recap esistente.
+
+Riletti 20.995.877.838 byte su J. Archivio e descrittore del punto locale corrispondono alle due impronte. Da quel punto Veeam sono stati estratti otto file per 8.224.032 byte. Il comando rilegge la copia e verifica gli SHA-256 e i permessi ordinari. Montaggio, recupero, verifica e smontaggio si sono conclusi in 5,13 s dopo il riscontro del Full. Il catalogo dei quattro punti resta identico. Cinque test coprono anche alterazione a pari lunghezza, assenza e percorsi oltre la sorgente.
+
+File toccati: tools/prova_recupero_ubuntu.py, tools/test_prova_recupero_ubuntu.py, controlli, guida backup Ubuntu, recap e PDF, registro operativo, timeline, mappa delle prove, roadmap, contesto e memoria.
+
+## 2026-12-04 - SoundCraft su Ubuntu e confronto del crossover con CamillaDSP, MS-358 e MS-359
+
+**Template:** usate Craft Apps, procedura per il banco remoto e prove con mutazioni dei segnali.
+
+Sul banco Ubuntu, SoundCraft 0.21.0 x86-64 con archivio verificato ha ripetuto i cinque bounce. Il residuo massimo RMS rispetto a Windows è 2,04 × 10⁻⁶ del fondo scala. Il confronto resiste a un cambio minimo del PCM e respinge un ritardo e una misura isolata alterata. Il crossover SOS diventa un profilo CamillaDSP solo su file. Su tre casi a 48 kHz e due lati l'errore elettrico massimo è 5,04 × 10⁻⁸. La somma ricostruita dai file ha errore normalizzato massimo 5,31 × 10⁻⁸. I casi invertito e ritardato restano fuori bersaglio nel modello.
+
+File toccati: esercizio di mixing e test, collaudo CamillaDSP della somma e test, controlli, rapporti nel vault, guida di mixing, capitolo 66, recap e PDF, registro operativo, timeline, mappe delle fonti, pendenze, roadmap, contesto e memoria.
+
+## 2026-12-04 - Prova Ardour separata e verifica dei cinque ingressi, da MS-360 a MS-362
+
+**Template:** usato il banco remoto isolato e applicata la procedura delle mutazioni significative.
+
+La sessione vuota Ardour si crea, mentre Lua si arresta in libardour con Dummy anche dopo aver isolato i plugin LV2. Il banco WAV separato dispone cinque sweep da -18 dBFS su posizioni distinte. Misura lo scarto fra tracce e rileva inversione, contaminazione, segnale assente e saturazione. Cinque test mirati coprono questi casi e il ritardo comune. La verifica indipendente dopo conversione FFmpeg da PCM24 a PCM16 riesce a 44,1 e 48 kHz con zero campioni di scarto. Correlazione minima 0,999999947.
+
+File toccati: tools/collaudo_ingressi_daw.py, tools/test_collaudo_ingressi_daw.py, controlli, ricevuta del banco, guide e microstep, recap e PDF, catalogo, fonti, pendenze, timeline, contesto e memoria.
+
+## 2026-12-04 - Risoluzione del blocco Ardour e sessione A24, da MS-363 a MS-366
+
+**Template:** usato il perimetro del banco remoto, applicati i test con mutazioni significative e ricompilato il recap con Craft.
+
+La riapertura minima raggiunge il marcatore anche dentro `xpcall`. Il percorso di creazione usa le firme Ardour 9.0 con argomenti espliciti e cerca la traccia per nome. La prova salva cinque ingressi mono a 48 kHz e li rilegge nel secondo processo con il master stereo. Nel pacchetto non si salvano porte esterne o metadati del backend. Nel secondo processo Ardour collega automaticamente le sole uscite virtuali del master. Sette test locali esercitano la verifica del grafo.
+
+File toccati: tools/sessione_ardour.py, tools/test_sessione_ardour.py, controlli, guida home recording, ricevuta DAW, recap e PDF, mappa delle prove, registro operativo, timeline, fonti, pendenze, roadmap, contesto e memoria.

@@ -64,7 +64,23 @@ Ventidue test superati. I tre check restituiscono integrità verde; i due casi n
 
 È stata applicata la mutazione che sostituisce low+high con abs(low)+abs(high). La prova delle fasi opposte è diventata rossa; sorgente ripristinato con SHA identico. La copia e la ricevuta restano nel livello privato. I test coprono anche input mancanti, riferimenti non dichiarati, filtri instabili, percorso esterno, qualità insufficiente, nulli, alterazioni dei pacchetti e conservazione di file umani preesistenti.
 
-Questo sviluppo non interpreta tutte le configurazioni CamillaDSP, non confronta il nuovo calcolo con una nuova esecuzione del motore e non modifica il servizio. La verifica LR4 confronta la risposta dei coefficienti con il modello analogico alla frequenza trasformata bilinearmente; gli altri collaudi del motore già registrati mantengono il loro perimetro. Fase reale, calibrazione, direttività e livelli dei driver montati restano da qualificare quando le verifiche fisiche saranno riaperte.
+La verifica analitica LR4 confronta la risposta dei coefficienti con il modello analogico alla frequenza trasformata bilinearmente. Fase reale, calibrazione, direttività e livelli dei driver montati richiedono la qualifica fisica.
+
+## Confronto con CamillaDSP su file
+
+MS-359 traduce il manifesto in un profilo CamillaDSP con ingresso stereo S16 e uscita a quattro vie float32. Ogni SOS viene normalizzata rispetto ad a0 e scritta come biquad Free. Il mixer applica guadagno e polarità. Il profilo di laboratorio accetta ritardi interi in campioni e rifiuta quelli frazionari, per conservare la relazione di fase del modello. [CamillaDSP v4.1.3, configurazione dei filtri](https://github.com/HEnquist/camilladsp/blob/v4.1.3/README.md#filters).
+
+Il banco scrive un impulso su un ingresso alla volta. Dall'uscita calcola la trasformata discreta alle frequenze esatte del manifesto, senza interpolare la fase. Confronta la risposta complessa elettrica di ciascun ramo con il modello. Moltiplica le risposte misurate per le curve complesse dei driver e ricostruisce la somma. L'errore della somma è normalizzato alla somma dei moduli dei rami, così rimane interpretabile vicino a una cancellazione.
+
+CamillaDSP 4.1.3 ha ripetuto i tre casi analitici a 48 kHz sulle 242 frequenze per lato. L'errore elettrico massimo è 5,04 × 10⁻⁸, quello normalizzato della somma 5,31 × 10⁻⁸. La soglia è 10⁻⁵ per entrambi. Nel file il lato escluso ha mantenuto picco zero. Le configurazioni invertita e ritardata riproducono gli scostamenti dal bersaglio del modello. [Rapporto con impronte di ingressi, binario e profili](../../research-vault/somma-acustica-20261126/risultati.json).
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+$motore = Read-Host "Percorso completo del binario CamillaDSP 4.1.3"
+python -B tools/collauda_somma_camilladsp.py --bin "$motore" --manifest "data/somma-acustica-demo/manifest.json"
+```
+
+`--config-out` conserva la configurazione verificata in un nuovo file quando il manifesto è uno solo. Il profilo opera su file PCM. La prova copre l'equivalenza con il calcolo e il routing dei campioni nel banco, mentre il collaudo dei driver montati richiede misure acustiche.
 
 ## Difetto dello snapshot riprodotto e corretto
 

@@ -65,6 +65,34 @@ Per la verifica alla scrivania, conservare le misure di sinistra e destra, la po
 
 Registrare prova a basso livello, ronzio e rumore, comportamento a spegnimento e perdita della sorgente, modalità Mix/Ascolto e autonomia Pi con PC spento. Separare taratura dei driver e interventi sul punto di ascolto. Una variante di EQ per ascolto va verificata con i suoi livelli e il proprio margine. Consegnare foto soltanto se autorizzate, tavole, distinta, `.mdat`, export, profili identificati, rapporto e condizioni di arresto. La scheda distingue dati misurati, dati simulati e punti rimasti aperti.
 
+#### Rapporto acustico e archivio di un profilo
+
+[collaudo_a24.py](../../tools/collaudo_a24.py) analizza i dataset diretti di sinistra e destra, anche se provengono dal [raccordo](../50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md#campagna-di-un-diffusore-montato), e gli sweep alla scrivania. Per ciascun diffusore cerca asse e ±10° nei due piani da 60 a 20.000 Hz entro ±2 dB sul riferimento dichiarato nel dataset. Le cinque direzioni sono il criterio operativo di questo progetto. [Toole 2015, §6.1](../../research-vault/paper/toole2015measurement.md).
+
+Per la scrivania preparare una curva bersaglio FRD con frequenza e livello. Annotare in `reference_basis` il riferimento per tutti gli sweep e nel manifesto indicare banda, limite superiore del basso, tolleranza e soglia di ripetibilità scelte prima della misura. Registrare tre coordinate in metri rispetto alla posizione `center` e almeno due sweep distinti per posizione e canale. Usare FRD o OSM con banda valida dichiarata. Intervalli nativi troppo larghi e coerenza OSM insufficiente rendono la prova incompleta. La fase è conservata negli originali, mentre l'analisi alla scrivania confronta livelli.
+
+Lo scostamento dal bersaglio è il massimo di `|L_misura(f) - L_bersaglio(f)|` fra le ripetizioni. Il risultato conserva frequenza, segno e sweep responsabile. La tolleranza sul bersaglio si applica al centro. La ripetibilità usa il massimo di `max(L_i(f)) - min(L_i(f))`, con `i` sulle ripetizioni nello stesso punto, nella banda bassa. La variazione spaziale è lo stesso intervallo calcolato fra le medie in dB delle posizioni e ha carattere diagnostico. Il calcolo usa tutti i nodi delle curve e gli estremi di banda in una griglia comune con interpolazione lineare in log-frequenza. I massimi sono quelli del modello interpolato. Il confronto fra posizioni riprende la motivazione sperimentale di [Toole 2015, pp. 526-527 e figura 13](../../research-vault/paper/toole2015measurement.md). Le metriche e le soglie del programma sono quelle dichiarate per questa procedura.
+
+Il manifesto `a24-acoustic-check-1` contiene `data_kind` con valore `measured`, `simulated` o `synthetic`, `profile` con `id` e `path`, `direct` con i due manifesti `left` e `right`, e `evidence` con eventuali sessioni REW, calibrazione, ricevute o originali del raccordo. Tutti i percorsi sono relativi alla cartella di `collaudo.json`. La sezione `room` contiene:
+
+| Campi | Contenuto |
+|---|---|
+| `target_curve`, `level_unit`, `reference_basis` | FRD del bersaglio, `dB_SPL` o `dB_relative` e riferimento di livello documentato. |
+| `minimum_hz`, `maximum_hz`, `bass_maximum_hz` | Estremi della banda di confronto e limite superiore per la ripetibilità. |
+| `tolerance_db`, `repeatability_db`, `max_gap_octaves`, `minimum_coherence` | Soglie dichiarate per bersaglio al centro, ripetizioni, griglia e coerenza disponibile. |
+| `positions_m` | Oggetto posizione-coordinate in metri. Per esempio `{"center":[0,0,0],"vicino-sx":[-0.1,0,0],"vicino-dx":[0.1,0,0]}`. |
+| `sweeps` | Oggetto con canali `left` e `right`. Per ogni posizione una lista di record `{"path":"misure/L-centro-1.frd","format":"frd","valid_range_hz":[60,500]}` con gli export distinti. |
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/collaudo_a24.py --manifest "misure/collaudo.json" --out "build/collaudo-a24.zip"
+python -B tools/collaudo_a24.py --manifest "misure/collaudo.json" --out "build/collaudo-a24.zip" --check
+python -B tools/collaudo_a24.py --verify "build/collaudo-a24.zip"
+python -B tools/collaudo_a24.py --replay "build/collaudo-a24.zip"
+```
+
+Lo ZIP conserva rapporti Markdown e JSON, originali con percorsi relativi, profilo, allegati e impronte. `--verify` legge soltanto lo ZIP e verifica le impronte. `--replay` recupera gli input in una cartella temporanea, riesegue l'analisi e confronta le impronte dei risultati con la stessa versione del codice e di NumPy. Un archivio integro può documentare `incomplete` oppure `outside_bounds`. Il programma indica lo stato in `data_status`; il superamento del collaudo sui file si legge in `within_bounds`. Per le prove sulla catena attiva compilare la [scheda A24](70a-scheda-collaudo-a24.md).
+
 ### Riscontro su file del criterio di avanzamento
 
 Sulla postazione Windows con i pacchetti MS-322 già generati, i controlli seguenti ricalcolano allineato, polarità invertita e passaggio a caratterizzazione. I dati sono sintetici. L'allineato rientra nel bersaglio, l'invertito è fuori specifica a integrità verde. Entrambi mantengono la qualifica hardware falsa.

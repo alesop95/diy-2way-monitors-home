@@ -27,4 +27,6 @@ python tools/consegna_a24.py --verify build/fascicolo-a24.zip
 
 ## Passaggio agli esemplari
 
+Per ogni profilo provato, conservare lo [ZIP di collaudo acustico](70-realizzazione-e-verifica.md#rapporto-acustico-e-archivio-di-un-profilo) accanto al fascicolo nominale. L'archivio delle misure si verifica e si ricalcola con gli input che contiene.
+
 Le casse vanno posizionate simmetricamente rispetto ai bordi laterali del ripiano ST-120. Lo schermo si centra dopo la sostituzione. Alla riapertura delle prove, verificare su entrambi i lati appoggio e spazio per innestare, sganciare e curvare il cavo reale. Usare la scheda per annotare l'esito prima di autorizzare i tagli. Seguono il banco elettrico e la misura acustica con i riferimenti richiesti nella procedura.
