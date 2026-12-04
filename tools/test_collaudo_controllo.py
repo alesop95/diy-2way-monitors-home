@@ -18,7 +18,7 @@ class RecordedEvidence(unittest.TestCase):
         original=json.loads((ROOT/'research-vault/sistema-autonomo-20261120/risultati-controllo.json').read_text(encoding='utf-8'))
         hashes=original['source_sha256']
         self.assertTrue(module.valid_report(original,hashes))
-        for change in ('mute','gain','shutdown','rate','source','signal'):
+        for change in ('mute','gain','shutdown','rate','source','signal','restart','no_panel','prepare'):
             with self.subTest(change=change):
                 r=copy.deepcopy(original)
                 if change=='mute': r['cases'][0]['rms_manual_mute_max']=.01
@@ -26,7 +26,10 @@ class RecordedEvidence(unittest.TestCase):
                 elif change=='shutdown': r['cases'][0]['cli_sigterm_mute_verified']=False
                 elif change=='rate': r['cases'][1]['rate_hz']=44100
                 elif change=='source': r['source_sha256']={}
-                else: r['cases'][0]['rms_minus24_per_channel'][0]=0
+                elif change=='signal': r['cases'][0]['rms_minus24_per_channel'][0]=0
+                elif change=='restart': r['cases'][0]['rms_after_cli_restart_max']=.01
+                elif change=='no_panel': r['cases'][0]['rms_without_panel_min']=0
+                else: r['cases'][0]['cli_restart_requires_prepare']=False
                 self.assertFalse(module.valid_report(r,hashes))
 
 

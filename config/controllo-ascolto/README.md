@@ -4,9 +4,11 @@ Software del progetto, con motore CamillaDSP 4.1.3 già disponibile. Il collaudo
 
 Aggiornamento del 23 novembre, MS-317: il proprietario ha installato e avviato il pannello. Verifica SSH successiva: 24 file integri, servizio active/running senza riavvii, pagina/API/font raggiungibili e DSP in attesa silenziata. Il rapporto di installazione nel vault identifica il manifesto effettivamente trasferito. I comandi sotto restano la procedura per una nuova installazione: sulla macchina già installata non si ripetono estrazione e copia. Rimane da abilitare l'avvio automatico al login. Le successive correzioni documentali del kit non richiedono di reinstallare il runtime già verificato.
 
+Il kit del 4 dicembre include il recupero del mute dopo un arresto forzato del pannello. Se il motore conserva un profilo riconosciuto dalla modalità corrente, il pannello lo silenzia alla riapertura e chiede una nuova preparazione. La prova usa due processi distinti e misura il segnale prima e dopo la riapertura. Per ottenere il comportamento sul pannello già installato serve un aggiornamento manuale del kit.
+
 ## Dipendenze e modi
 
-Python 3, websockets 15.0.1, CamillaDSP 4.1.3. Per PC anche PipeWire, pw-dump e pw-link; per la qualifica ALSA anche amixer, procfs e sysfs. Il Pi richiede la propria compilazione ARM e la qualifica locale: il binario Ubuntu x86 non viene trasferito sul Pi. Edge e Node sono strumenti di QA Windows, non dipendenze del pannello. Nessuna nuova libreria è stata installata durante questo lavoro.
+Python 3, websockets 15.0.1, CamillaDSP 4.1.3. Per PC anche PipeWire, pw-dump e pw-link; per la qualifica ALSA anche amixer, procfs e sysfs. Il Pi richiede la propria compilazione ARM e la qualifica locale: il binario Ubuntu x86 non viene trasferito sul Pi. Il collaudo grafico su Windows usa Chromium headless e Node. Nessuna nuova libreria è stata installata durante questo lavoro.
 
 | Configurazione | Funzione e condizione |
 |---|---|

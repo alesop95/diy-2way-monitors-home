@@ -77,7 +77,7 @@ voci:
     livello: 2
     dove: questo repository
     titolo: PA-014, dati di caratterizzazione aperti e via GLL
-    stato: "Confronto FRD/OSM in MS-321, somma complessa in MS-322, raccordo in MS-351 e campagna a cinque direzioni con riferimento comune in MS-352. Il rapporto indica completezza e scarto dal bersaglio."
+    stato: "Caratterizzazione, somma, raccordo e campagna FRD/OSM sviluppati. MS-353 integra il collaudo coppia e scrivania. MS-359 confronta la somma prevista con i quattro canali PCM CamillaDSP su tre casi."
     passo: "Dati aperti già elaborabili e verificabili; scegliere e qualificare l’acquisizione sul prototipo soltanto alla riapertura delle verifiche. Nessun acquisto o installazione adesso."
     fonte: "docs/PENDING-ACTIONS.md"
 
@@ -117,8 +117,8 @@ voci:
     livello: 1
     dove: docs/home-recording e docs/latex
     titolo: PA-021, studio della catena di ingresso e report sul gain staging
-    stato: "MS-341 consegna il metodo LaTeX, i calcoli ripetibili e lo stato delle fonti. La qualifica sui valori reali resta aperta."
-    passo: "Dopo PA-012 registrare sorgenti e modalità, taratura ADC, livelli e rumore per via. Verificare insieme bus Ardour e routing DSP."
+    stato: "Metodo LaTeX e calcoli ripetibili in MS-341. Banco WAV a cinque ingressi in MS-361/362. Sessione Ardour nativa a 48 kHz generata e riaperta in MS-366."
+    passo: "Dopo PA-012 verificare sorgente e routing per ogni traccia, poi registrare taratura ADC, livelli e rumore per via."
     fonte: "docs/PENDING-ACTIONS.md"
 
   - id: 18
@@ -177,7 +177,7 @@ voci:
     dove: "macchina Ubuntu e catena audio"
     titolo: "03. Avvio al login e collaudo hardware di CamillaDSP"
     stato: "Ascolto autonomo obbligatorio ADR-051: sviluppati percorsi PC/Pi con interfaccia condivisa fra host, manuale e relazione LaTeX. Dodici profili su file verificati a 44,1/48 kHz, non calibrazione acustica o prova ARM/ALSA. Base driver SB16/SB26 in A24, finali due V3 proposti e alternativa SB15/B27 simulata; hardware e carico DAW da qualificare."
-    passo: "Pannello PC installato e verificato in MS-317, avvio al login da abilitare. Kit con motore e pannello di sistema del Pi verificato in MS-337. Carico DAW e qualifica del routing fisico sospesi."
+    passo: "Pannello PC verificato con kit MS-317. MS-356 prova su file il recupero del mute dopo arresto forzato e consegna il kit aggiornato. Installazione e abilitazione al login sono manuali. Carico DAW e routing fisico sospesi."
     fonte: "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md"
   - id: 30
     livello: 4
@@ -212,7 +212,7 @@ voci:
     dove: "macchina Ubuntu e rete di casa"
     titolo: "Traguardo intermedio: macchina pronta da portare a casa"
     stato: "SOSPESA su richiesta dell’utente il 2026-11-20. CPU, CAD e DSP collaudati dopo riavvio, MIDI corretto. Backup finale riletto e copia J del 19 novembre verificata; pulizia dei due file esterni del 18 conclusa il 20 novembre, MS-277. Quattro punti locali conservati. CamillaDSP interrogabile, in attesa silenziata; hardware e carico reale non qualificati."
-    passo: "Il 30 novembre Ubuntu risponde e i due SHA-256 della copia esterna del 19 novembre coincidono. Per una copia che includa il pannello del 23 novembre serve un nuovo Full da pianificare rispettando i quattro punti. Rete e trasferimento fisico restano sospesi."
+    passo: "MS-357 verifica i due SHA-256 della copia esterna del 19 novembre e recupera otto file dal Full locale corrispondente. Montaggio diretto del supporto esterno e avvio del sistema ricostruito restano da provare. Un Full con il pannello del 23 novembre va pianificato rispettando i quattro punti."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35
     livello: 4
@@ -260,8 +260,8 @@ voci:
     livello: 2
     dove: ambiente Ubuntu e formazione al mixing
     titolo: "PA-034, valutare SoundCraft per esercizi e bounce"
-    stato: "Il rilascio ufficiale 0.21.0 ha prodotto un bounce didattico ripetibile su Windows. Ardour resta il percorso di registrazione previsto."
-    passo: "Se serve l'uso su Ubuntu, ripetere il bounce sulla macchina. Valutare un fork soltanto per un requisito didattico non coperto."
+    stato: "MS-354 verifica fader ed EQ e consegna cinque bounce con guida A/B. MS-358 verifica il rilascio ufficiale su Ubuntu Studio e confronta i cinque WAV con Windows."
+    passo: "Il bounce offline è verificato su entrambe le piattaforme e la sessione Ardour è pronta su file. Registrazione e prestazioni dal vivo seguono PA-012 e PA-021."
     fonte: "docs/PENDING-ACTIONS.md"
   - id: 43
     livello: 2
@@ -270,3 +270,10 @@ voci:
     stato: "Valutazione PA-004 del repository precedente trasferita. Articolo Futuranet letto, pagina Elektor del software da leggere."
     passo: "Confermare l'uso didattico o da banco. Se si procede, verificare licenza, formato dati e limiti del prototipo."
     fonte: "docs/PENDING-ACTIONS.md"
+  - id: 44
+    livello: 3
+    dove: postazione e supporto di conservazione
+    titolo: Copia permanente dei dati privati della ricerca
+    stato: "MS-355 verifica copia locale, lettura delle impronte, recupero di 4.979 file, riapertura di SQLite e ricompilazione della tesi con J scollegato."
+    passo: "Usare la procedura verificata sul supporto separato scelto per la conservazione."
+    fonte: "docs/90-riferimenti/biblioteca-e-vault-fonti.md"

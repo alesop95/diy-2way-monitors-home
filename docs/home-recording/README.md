@@ -16,6 +16,45 @@ Il [report PA-021 in PDF](../latex/pdf/gain-staging.pdf) calcola il carico d’i
 - Le specifiche nominali dell’interfaccia sono nella guida del costruttore, p. 40 a stampa. [UMC1820 Quick Start Guide v8](https://cdn-media.empowertribe.com/2b9a46d7e1104b78b8881f726c18a4d0/QSG_BE_0805-AAN_UMC1820_WW.pdf).
 - Le convenzioni di picco e RMS sono documentate nelle sezioni da 4.2 a 4.8 dello standard. [SMPTE ST 2095-1:2023](https://pub.smpte.org/pub/st2095-1/st2095-1-2023.pdf).
 
+## Prova dei cinque ingressi su WAV
+
+Il banco genera un secondo per ciascuna traccia mono e assegna un marcatore alla batteria sinistra, batteria destra, chitarra DI, basso DI e voce. È uno sweep di 36 ms con finestra di Hann e picco a -18 dBFS. Le partenze sono 125, 270, 415, 560 e 705 ms. I nomi nello ZIP identificano le tracce attese.
+
+Il programma cerca ogni marcatore in un intervallo di ±35 ms. Per ogni posizione calcola il prodotto scalare discreto fra i campioni ricevuti e il riferimento. Il massimo in valore assoluto fornisce la posizione e il segno. Dividendo il prodotto scalare per l'energia del riferimento si stima il guadagno relativo. La correlazione normalizzata misura quanto il segnale ricevuto somiglia al marcatore. [Definizione di correlazione in NumPy](https://numpy.org/doc/2.2/reference/generated/numpy.correlate.html).
+
+Per il banco digitale si richiedono identità e polarità corrette, correlazione di almeno 0,98, contributo degli altri marcatori al massimo pari all'1% e zero campioni ai limiti del PCM. Il comando ammette un ritardo comune e controlla la differenza di ritardo fra gli ingressi. La soglia predefinita è un campione. Queste soglie descrivono il test su file. Il valore temporale è relativo alla finestra esportata. La misura di latenza della catena fisica è nel protocollo PA-041.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/collaudo_ingressi_daw.py --reference "build/collaudo-ingressi-daw.zip" --rate 48000
+python -B tools/collaudo_ingressi_daw.py --check "build/collaudo-ingressi-daw.zip" --max-skew-samples 0
+```
+
+Il comando accetta anche una cartella con le cinque esportazioni, denominate come i WAV di riferimento. Le tracce devono avere lo stesso punto di partenza, durare un secondo ed essere WAV PCM mono a 44,1 o 48 kHz. Il rapporto JSON conserva scarti, livelli, identità, polarità e saturazione. Esito 0 entro soglia, 1 per una prova fuori soglia, 2 per input illeggibili o incompatibili.
+
+Il banco ha verificato il kit PCM24 e le cinque conversioni FFmpeg a PCM16 per ciascuno dei due campionamenti. Scarto temporale fra le tracce zero campioni. Correlazione minima 0,999999947. I test negativi scambiano tracce, invertono la polarità, contaminano un marcatore, spostano una sola traccia e saturano un campione. [Ricevuta delle prove](../../research-vault/collaudo-ingressi-daw-20261204.json).
+
+## Sessione Ardour A24
+
+Il pacchetto `build/sessione-ardour-a24.zip` contiene `Sessione-A24/Sessione-A24.ardour` e la ricevuta SHA-256. Si estrae la cartella intera e si apre il file in Ardour. La sessione parte a 48 kHz con cinque tracce mono e un master stereo. Batteria L e Batteria R occupano le estremità del panorama. Chitarra DI, Basso DI e Voce partono al centro. Ogni traccia ha una playlist vuota.
+
+In fase di generazione vengono tolti i collegamenti esterni e i riferimenti al backend del banco. Su Ubuntu sono stati verificati apertura e nuovo salvataggio in un secondo processo. Il grafo interno resta lo stesso. Alla riapertura, Ardour ha collegato il master alle due uscite virtuali del backend Dummy. Nell'uso con la catena reale si controllano ingresso di ciascuna traccia e destinazione del master prima di avviare ascolto o registrazione. [Ricevuta DAW](../../research-vault/collaudo-ingressi-daw-20261204.json).
+
+La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manual.ardour.org/lua-scripting/) · [Firma di creazione](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session.cc#L2920) · [Firma di salvataggio](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L710).
+
+Dalla radice del repository su Ubuntu, con `ardour9-lua` installato e un percorso ZIP nuovo.
+
+```bash
+python3 -B tools/sessione_ardour.py --build "build/sessione-ardour-a24.zip"
+```
+
+Verifica dell'archivio dalla postazione Windows.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/sessione_ardour.py --verify "build/sessione-ardour-a24.zip"
+```
+
 ## Prime letture del lotto PA-033
 
 Il primo lotto comprende cinque documenti di studio e un campione di formato. Le pagine indicate sono quelle del file PDF. I riferimenti bibliografici completi si riscontrano sul frontespizio prima di citarli in LaTeX.
@@ -29,7 +68,7 @@ Il primo lotto comprende cinque documenti di studio e un campione di formato. Le
 | Appunti Music Production Technologies, 27 settembre 2019 | Apertura «DAW and Recording Chain» | Disegnare il percorso ingresso, traccia, processori, bus e ascolto prima di intervenire sul mix. <!-- fonte-j: 4ee4fdd630abe6857564ac2af03340e042c41baa49bc7b44d654f20eec86008d parziale --> |
 | Campione XPS del tutorial | Firma XML riconosciuta come preset audio | Censire tra gli esempi pratici. Il campione non fornisce pagine da schedare. |
 
-Per il primo esercizio in Ardour si prepara una sessione con le cinque tracce previste. Si controllano i picchi all’ingresso, poi si costruisce un bilanciamento iniziale senza processori. Si salva una seconda versione con gli interventi motivati. Al confronto si pareggia il livello di ascolto e si annotano i passaggi in cui cambia il giudizio su voce, basso o panorama. La sessione reale resta da preparare con materiale audio autorizzato.
+Per il primo esercizio si parte dalla [sessione Ardour a cinque tracce](#sessione-ardour-a24) e si importa materiale audio autorizzato. Si controllano i picchi, poi si costruisce un bilanciamento iniziale senza processori. Si salva una seconda versione con gli interventi motivati. Al confronto si pareggia il livello di ascolto e si annotano i passaggi in cui cambia il giudizio su voce, basso o panorama.
 
 ## Bounce didattico ripetibile
 
@@ -37,7 +76,43 @@ Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il
 
 La prova del 3 dicembre usa la demo sintetica del binario Windows x86-64. Il comando `run --demo` esporta con `--start 10 --end 14`, dove Kick e Bass hanno clip attive. Nella variante `mix.volume` porta Kick da -3 a -18 dB e `mix.insert` aggiunge `eq_7band` su Bass ai parametri iniziali. Si esportano la base e due ripetizioni della variante. L'esercizio ricalca la separazione fra bilanciamento e inserimento dei processori descritta nelle letture PA-033, in particolare Izhaki pp. 157-159 e Senior pp. 140-142 del PDF.
 
-Il bounce ha 192.000 frame stereo a 48 kHz. Rispetto alla base cambiano 199.768 campioni di canale, con differenza assoluta massima 0,29985 in unità di fondo scala. Le due ripetizioni della variante hanno PCM identico e SHA-256 `2f275b1731f92d9108e181080329b70634c16cd7ff62643dd7e8d19113fe9937`. Nella finestra 0-4 s il confronto era identico perché le clip interessate iniziano a 9,230 s. L'inserimento dell'EQ è verificato dalla risposta del motore. Per misurare il suo effetto serve un secondo contrasto con un parametro di banda modificato. La prova non apre il dispositivo audio e i tre WAV temporanei sono stati rimossi.
+Il bounce del 3 dicembre aveva 192.000 frame stereo a 48 kHz. Rispetto alla base cambiavano 199.768 campioni di canale, con differenza assoluta massima 0,29985 in unità di fondo scala. Le due ripetizioni della variante avevano PCM identico e SHA-256 `2f275b1731f92d9108e181080329b70634c16cd7ff62643dd7e8d19113fe9937`. Nella finestra 0-4 s il confronto era identico perché le clip interessate iniziano a 9,230 s. Questa prima prova muoveva due variabili nella stessa esecuzione.
+
+### Esercizio su fader ed EQ
+
+Il [banco su file](../../tools/esercizio_mixing.py) usa SoundCraft CLI 0.21.0 e la stessa finestra di quattro secondi. Prepara base, solo fader, solo EQ e interventi combinati. In tutti i casi inserisce l'EQ nello stesso slot libero del Bass e fissa centro a 110 Hz e Q a 1. Nella variante EQ cambia il guadagno della banda da 0 a -12 dB. Il programma legge lo stato di fader e insert, controlla la risposta a `mix.insert_params` e misura il segnale dai WAV PCM24. [Manuale SoundCraft CLI v0.21.0](https://github.com/storytold/soundcraft/blob/v0.21.0/docs/cli.md).
+
+| Confronto isolato | Risultato osservato |
+|---|---|
+| Kick con fader da -3 a -18 dB | -15,00 dB RMS |
+| Bass con EQ, banda 75-165 Hz | -9,06 dB |
+| Bass con EQ, banda di confronto 350-700 Hz | -0,92 dB |
+| Base e variante EQ all'ascolto A/B | Master della base abbassato di 2,625 dB, scarto RMS finale inferiore a 0,001 dB |
+
+Il confronto spettrale usa una finestra di Hann. Somma la potenza dei bin di entrambi i canali in ciascuna banda e calcola il rapporto in decibel. Picco e margine si riferiscono ai campioni PCM. Il pareggio RMS serve a ridurre l'influenza del livello nell'esercizio. Per l'ascolto critico importare le tracce allo stesso istante e alternare il solo. Izhaki, Senior e Moylan motivano i passaggi nel lotto di letture sopra. Parametri, impronte, confronto su tracce isolate e due bounce combinati identici sono nella [ricevuta](../../research-vault/esercizio-mixing-20261204.json).
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/esercizio_mixing.py --out "build/esercizio-mixing.zip"
+python -B tools/esercizio_mixing.py --verify "build/esercizio-mixing.zip"
+```
+
+Lo ZIP contiene cinque WAV, una guida breve e il rapporto. Una nuova esecuzione richiede un nome di destinazione disponibile. Le due esecuzioni complete sul binario Windows x86-64 hanno prodotto lo stesso ZIP. I cinque test usano segnali analitici e un archivio alterato per verificare lettura PCM24, livelli, selettività e coerenza delle impronte.
+
+### Verifica incrociata con Ubuntu Studio
+
+Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://github.com/storytold/soundcraft/releases/expanded_assets/v0.21.0).
+
+`--compare` rilegge i cinque WAV di ciascun archivio dopo il controllo delle impronte. Confronta i canali allineati per indice di campione, con soglie di 0,0001 per il picco del residuo e 0,00001 per l'RMS, espressi in unità di fondo scala. Confronta inoltre le tre misure isolate entro 0,01 dB. Queste soglie appartengono al collaudo numerico del progetto.
+
+I cinque confronti passano. Il picco massimo del residuo è 1,54 × 10⁻⁵ e l'RMS massimo è 2,04 × 10⁻⁶. Lo scarto più alto tra le misure isolate è 9,64 × 10⁻⁶ dB. Le due ripetizioni del mix combinato all'interno del banco Ubuntu hanno PCM identico. Il confronto riguarda il bounce offline. [Risultati e impronte](../../research-vault/esercizio-mixing-20261204.json).
+
+Per ripetere il confronto, eseguire il banco su Ubuntu indicando il binario della release con `--soundcraft` e usare i due ZIP dalla postazione:
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/esercizio_mixing.py --compare "build/esercizio-mixing.zip" "build/esercizio-mixing-ubuntu.zip"
+```
 
 ## Lavoro aperto
 
@@ -45,7 +120,7 @@ Il bounce ha 192.000 frame stereo a 48 kHz. Rispetto alla base cambiano 199.768 
 |---|---|
 | [PA-021 · Qualifica del gain staging](../PENDING-ACTIONS.md#pa-021---studio-della-catena-di-ingresso-e-report-sul-gain-staging-in-latex) | Applicare il metodo del report alle sorgenti scelte e registrare taratura, margine e rumore con la catena reale, dopo PA-012. |
 | [PA-033 · Fonti di produzione musicale](../PENDING-ACTIONS.md#pa-033---le-fonti-di-produzione-musicale-per-il-progetto) | Estendere i lotti verificati sulla base del [metodo offline](../90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato). Conservare sezione o pagine lette, copertura e uso. |
-| [PA-034 · SoundCraft su Ubuntu](../PENDING-ACTIONS.md#pa-034---soundcraft-sulla-macchina-ubuntu-studio-valutare-poi-decidere-se-serve-un-fork) | Il rilascio ufficiale è sufficiente per l'esercizio offline verificato. L'eventuale adozione su Ubuntu richiede una prova sulla macchina. |
+| [PA-034 · SoundCraft su Ubuntu](../PENDING-ACTIONS.md#pa-034---soundcraft-sulla-macchina-ubuntu-studio-valutare-poi-decidere-se-serve-un-fork) | Il rilascio ufficiale è verificato per il bounce offline su Ubuntu e Windows. L'eventuale adozione per la registrazione dal vivo riguarda dispositivi e percorso audio della DAW. |
 | [PA-043 · Analizzatore con Raspberry Pi Pico](../PENDING-ACTIONS.md#pa-043---analizzatore-di-spettro-con-raspberry-pi-pico) | Decidere se aprire il filone didattico o da banco. Se si apre, verificare prima la licenza e il formato del software. |
 
 [Proposta per il sistema condiviso del 17 novembre](55-proposta-sistema-home-recording.md) · [Fonti della catena di ingresso](20-catena-di-ingresso.md#fonti).

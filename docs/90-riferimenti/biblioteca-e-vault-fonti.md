@@ -93,6 +93,26 @@ python -B tools/fonti_offline.py $lotto --origine "J:/MAIN/MUSIC/PRODUCTION AND 
 python -B tools/fonti_offline.py $lotto --check
 ```
 
+### Copia e recupero dei dati della ricerca
+
+Il [piano di copia](../../config/backup-ricerca.json) include sorgenti e PDF della tesi, facsimili locali, indici degli originali, mirror di testo, registri e database della biblioteca e wiki privata. I gruppi hanno file richiesti ed estensioni esplicite. Il [comando di backup](../../tools/backup_ricerca.py) mostra conteggi e dimensioni, conserva i percorsi relativi e calcola le impronte SHA-256 leggendo i file. Il piano riguarda la ricerca disponibile sulla postazione. Gli originali che vivono soltanto su J, i progetti audio personali e il Full Veeam seguono le proprie copie.
+
+Per creare la copia, chiudere gli strumenti che stanno scrivendo gli indici o i database. Durante la lettura il comando controlla identità, dimensione e data di modifica. Interrompe l'operazione se compare un WAL o un journal SQLite non vuoto. Quel file può contenere dati necessari a recuperare lo stato del database. [SQLite, Write-Ahead Logging](https://sqlite.org/wal.html).
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/backup_ricerca.py inventario
+$archivio = Read-Host "Percorso completo di un nuovo ZIP sul supporto scelto"
+python -B tools/backup_ricerca.py crea "$archivio"
+python -B tools/backup_ricerca.py verifica "$archivio"
+$recupero = Read-Host "Percorso di una nuova cartella di ripristino"
+python -B tools/backup_ricerca.py ripristina "$archivio" "$recupero"
+```
+
+Il comando di copia verifica l'archivio e riapre i database copiati prima di pubblicare lo ZIP con il nome scelto. `verifica` rilegge lo ZIP senza accedere ai sorgenti. `ripristina` verifica prima lo ZIP e poi rilegge i file nella nuova cartella. In entrambi i punti la riapertura di SQLite usa `quick_check` sulla copia. Il marcatore `_ripristino-in-corso` viene rimosso al termine dei controlli. Conservarlo se l'operazione si interrompe e usare una cartella nuova al tentativo successivo. Lo ZIP contiene il materiale privato e si conserva su un supporto con accesso appropriato. [SQLite, PRAGMA quick_check](https://sqlite.org/pragma.html#pragma_quick_check).
+
+La prova del 4 dicembre ha recuperato 4.979 file, pari a 724.555.199 byte prima della compressione, con J scollegato. Nella cartella recuperata coincidono le impronte dei 23 facsimili. Sono presenti tutti i 4.279 mirror con voce attiva e coincidono le 152 impronte di testo già registrate. Il database dello spoglio conserva 3.763 esiti e quattro revisioni. La tesi si ricompila in 18 pagine con pdfLaTeX e Biber e il suo testo coincide con quello della copia recuperata. La prova è stata locale e i temporanei sono stati rimossi. La ricevuta aggregata si trova in `_notes/backup-ricerca/prova-ms355.json`.
+
 ### Fonti in comune con harmony-book
 
 Il registro privato `_notes/biblioteca/fonti-j-monitor-e-armonia.json` si rigenera da entrambi i progetti. Per ogni SHA-256 indica l’inventario, gli estratti, le letture e gli usi registrati da ciascun progetto. Conserva la corrispondenza con l’originale e quella con l’esemplare effettivamente letto. Un hash in comune indica identità di byte. L’uso editoriale in ciascun progetto richiede la relativa evidenza.

@@ -72,3 +72,29 @@ Il nuovo blocco serve il secondo esito del progetto, cioè poter ricostruire e i
 ## Controllo quotidiano e accesso ai report, MS-308 e successivi
 
 Serve le fasi DSP/integrazione PC e autonomia, con qualifica fisica sospesa. MS-308 definisce il piano e riusa le dipendenze disponibili; MS-309/311 documentano normalizzazione, FIFO, pannello, prove e figura del basso; MS-312 chiude la guardia del grafo e la perdita di identità. I passi successivi registrano la correzione delle finestre PCM, la consegna documentale e il gate. Il manuale 61 contiene procedure e limiti, il deep dive 8 le motivazioni e STATO-PROGETTO i collegamenti a tutti i report tematici e alle simulazioni. Non esiste un nuovo registro concorrente di pendenze.
+
+## Evidenze dal MS-353 al MS-359
+
+Questi rimandi completano le voci del [registro operativo](../OPERATIONS-LOG.md). Per ogni passaggio indicano gli ingressi, la sonda che distingue il caso riuscito e l'artefatto da rileggere. Gli archivi temporanei eliminati dopo la verifica si ricostruiscono con i comandi dei rispettivi capitoli.
+
+| Microstep | Ingressi, verifica ed esito | Collegamento al progetto |
+|---|---|---|
+| MS-353 | Due dataset direzionali, sweep sintetici ripetuti e bersaglio dichiarato. Il comando produce 52 voci con impronte e ricalcola dal solo ZIP. Una deviazione in un singolo sweep fa scattare il controllo della ripetibilità. Undici prove. | Consegna indipendente dalla cartella originale e futuro confronto acustico della coppia. [Procedura A24](../70-realizzazione/70-realizzazione-e-verifica.md#rapporto-acustico-e-archivio-di-un-profilo) |
+| MS-354 | Demo SoundCraft 0.21.0, finestra da 10 a 14 s. Varianti di fader ed EQ isolate, confronto spettrale e pareggio RMS. Due generazioni producono lo stesso ZIP. Cinque prove. | Esercizio di mixing su file. [Misure e comandi](../home-recording/README.md#esercizio-su-fader-ed-eq) |
+| MS-355 | Piano a sei gruppi, due SQLite e sorgenti LaTeX. Due recuperi con J indisponibile, 4.979 file, 23 facsimili e 4.279 mirror attivi. La tesi si ricompila in 18 pagine con testo identico. Il test intercetta WAL attivo e dati alterati a parità di lunghezza. | Conservazione privata di letteratura, letture e tesi. [Procedura di recupero](biblioteca-e-vault-fonti.md#copia-e-recupero-dei-dati-della-ricerca) |
+| MS-356 | SIGKILL del pannello con CamillaDSP ancora in funzione. La prova misura segnale durante l'interruzione e la prima risposta HTTP al riavvio. A 44,1 e 48 kHz si confermano mute, -60 dB e rifiuto dell'avvio prima di preparare. | Ripartenza software della catena d'ascolto. [Banco e manuale](../60-dsp/61-camilladsp-manuale-tecnico.md#prova-reale-e-risultati-conservati) |
+| MS-357 | Due impronte su J confrontate con il Full Veeam locale. Da quel punto montato si recuperano otto file per 8.224.032 byte, con verifica di contenuto e permessi ordinari. Si controlla che il mount sia chiuso e il catalogo invariato. | Recupero campionato di Ubuntu. [Procedura e copertura](../10-ambiente/backup-finale-setup-2026-11.md#prova-di-recupero-in-una-cartella-separata) |
+| MS-358 | Tarball Linux del rilascio ufficiale verificato. Il banco Ubuntu e quello Windows esportano la stessa finestra. Il residuo massimo RMS dei cinque WAV è 2,04 × 10⁻⁶ del fondo scala. | Portabilità del laboratorio offline di mixing. [Confronto fra piattaforme](../home-recording/README.md#verifica-incrociata-con-ubuntu-studio) |
+| MS-359 | Dai tre manifesti SOS a tre profili PCM. Impulso distinto per lato e trasformata su 242 frequenze. Errore normalizzato massimo della somma 5,31 × 10⁻⁸, con inversione e ritardo ancora fuori bersaglio. | Verifica del passaggio dal modello al motore DSP. [Metodo e risultati](../50-progettazione/66-somma-acustica-e-crossover-su-file.md#confronto-con-camilladsp-su-file) |
+
+## Evidenze dal MS-360 al MS-367
+
+| Microstep | Ingressi, verifica ed esito | Collegamento al progetto |
+|---|---|---|
+| MS-360 | Sessione vuota Ardour e arresto dell'interprete Lua riprodotto su Ubuntu. | Il [registro operativo](../OPERATIONS-LOG.md) conserva il primo esito, approfondito nei passi successivi. |
+| MS-361 e MS-362 | Cinque WAV a 44,1 e 48 kHz, conversione PCM24→PCM16 e scarto fra canali pari a zero campioni. | [Banco ingressi](../home-recording/README.md#prova-dei-cinque-ingressi-su-wav) per la futura lettura delle esportazioni. |
+| MS-363 | Sessione vuota, GDB, backend Dummy e marcatore di apertura raggiunto. | La riapertura minima fa proseguire la diagnosi del generatore Ardour. |
+| MS-364 | Quattro esecuzioni isolate, tre riaperture riuscite e arresto durante la prova che crea una traccia. | Il guasto viene circoscritto alla fase di costruzione della sessione. |
+| MS-365 | Firme dell'API verificate sul sorgente Ardour 9.0. Creazione e salvataggio della prima traccia con collegamento al master. | Base per il generatore ripetibile. |
+| MS-366 | Creazione, pubblicazione su ZIP e riapertura in un secondo processo. Verificati 48 kHz, cinque playlist, panorama, dieci collegamenti interni e assenza di destinazioni esterne memorizzate nello ZIP. | [Sessione riusabile](../home-recording/README.md#sessione-ardour-a24) prima della qualifica su dispositivi reali. |
+| MS-367 | PDF personale rigenerato, pagina cambiata ispezionata e sei cartelle Xvfb rimosse. Controlli mirati dello Stack e della consegna PDF ripetuti. | [Recap corrente](../latex/pdf/recap-progetto.pdf) e diario operativo. |

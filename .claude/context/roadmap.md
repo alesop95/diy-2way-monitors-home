@@ -29,6 +29,20 @@ MS-351 aggiunge il comando che raccorda campo vicino e misura finestrata e produ
 
 MS-352 usa lo stesso comando per raccogliere le cinque direzioni previste dal collaudo di un A24. Verificati export completo, direzioni mancanti, raccordi respinti e scostamento dal bersaglio con riferimento di livello comune.
 
+MS-353 completa il percorso su file dal dataset direzionale al collaudo della coppia e della scrivania. ZIP con originali e profilo, rapporti di scostamento e ripetibilità, ripresa verificata senza la cartella iniziale. Il banco sintetico e il collaudo fisico hanno riscontri distinti.
+
+MS-354 rende ripetibile l'esercizio PA-034 con confronti separati di fader ed EQ, segnale isolato per le misure e coppia di ascolto a RMS pareggiato. Guida e rapporti sono collegati nell'indice di home recording.
+
+MS-355 verifica copia e recupero di tesi, facsimili, mirror e registri della ricerca senza J. Ricompilata la relazione dal recupero e riaperti entrambi gli SQLite. La procedura è disponibile per la copia permanente su un supporto separato.
+
+MS-356 completa la ripartenza del pannello dopo arresto forzato. CamillaDSP resta distinto dal pannello. Le misure su file verificano il mute al ritorno e il rifiuto dell'ascolto prima di una nuova preparazione. Il kit è pronto per l'aggiornamento manuale.
+
+MS-357 verifica le due impronte della copia del Full su J e recupera un campione dal punto locale identico. Il comando è utilizzabile anche da una radice già estratta. L'avvio di un sistema ricostruito richiede ancora un ambiente isolato e una prova distinta.
+
+MS-358 completa la verifica di SoundCraft per il bounce offline su Windows e Ubuntu. MS-359 chiude il confronto fra la somma calcolata sui file e il motore CamillaDSP per filtri SOS, guadagno, polarità e ritardi interi. La configurazione generata usa file PCM. I prossimi riscontri acustici e della DAW richiedono dati del prototipo.
+
+MS-361/362 consegnano il collaudo dei cinque ingressi su WAV. MS-363/366 completano diagnosi e generazione della sessione Ardour nativa. Il futuro percorso PA-021 può usare il progetto a cinque tracce e i riferimenti per verificare ordine, polarità e scarti di tempo nelle esportazioni. Routing e livelli reali seguono PA-012.
+
 ## Stato del percorso
 
 Controllo API/ALSA/PipeWire e pannello sviluppati e collaudati su file; installazione verificata in MS-317, enable al login manuale. Modelli HP35/LT, reflex/direttività e cabinet con frontali/rinforzo consegnati in MS-319. Ricostruzione da sorgenti e risorse esplicite verificata in MS-320, commit19e56b3. Nessuna qualifica fisica dedotta e nessuna ripetizione del setup richiesta.

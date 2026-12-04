@@ -59,6 +59,8 @@ Compilare una copia della tabella per ogni combinazione di host, ingresso e freq
 
 Per ogni direzione o posizione riportare due curve acquisite con riferimenti comuni. Duplicare la riga per gli esemplari e le direzioni effettive. Allegare `.mdat`, calibrazione, curve e impostazioni REW. Indicare quali elementi e filtri fossero già inseriti nella catena. Una curva simulata va riconoscibile dal relativo rapporto.
 
+Collegare lo [ZIP di collaudo del profilo](70-realizzazione-e-verifica.md#rapporto-acustico-e-archivio-di-un-profilo) con il rapporto dei diffusori e gli sweep alla scrivania. Annotare l'esito di `--verify` e, alla consegna definitiva, di `--replay`.
+
 | Esemplare e direzione | Distanza e finestra | Eccitazione e riferimento di tempo | Banda e qualità valide | File e impronte |
 |---|---|---|---|---|
 | Woofer e tweeter a pari posizione | | | | |

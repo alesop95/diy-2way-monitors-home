@@ -11,6 +11,34 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Sessione Ardour e banco WAV, da MS-360 a MS-366
+
+L'arresto emerso in MS-360 è stato riprodotto nella costruzione della traccia. Con le firme Lua complete e la ricerca per nome, Ardour 9.0 genera e riapre la sessione A24 con cinque piste mono a 48 kHz. Il file consegnato omette destinazioni esterne e configurazione del backend. Il salvataggio del secondo processo conferma il grafo e registra soltanto le due uscite virtuali del master. Restano nel rapporto anche le prove PCM24 e PCM16 del banco a 44,1 e 48 kHz.
+
+## SoundCraft su Ubuntu e confronto crossover, MS-358 e MS-359
+
+Cinque WAV di SoundCraft 0.21.0 su Ubuntu Studio rispettano le soglie del confronto con Windows. Il test produce il rapporto PCM per canale. Sul crossover, CamillaDSP 4.1.3 riproduce le configurazioni allineata, invertita e con ritardo intero. I rapporti nel vault collegano ingressi, binari e metriche. I profili generati sono di laboratorio su file.
+
+## Recupero campionato da Veeam, MS-357
+
+Il Full del 19 novembre e il suo descrittore su J coincidono per SHA-256 con la ricevuta e con il deposito Ubuntu. Montato il punto locale corrispondente e recuperati otto file in una cartella separata. Il campione comprende CamillaDSP e integra la verifica dei file di configurazione. Il catalogo Veeam è invariato. Montaggio e cartella temporanea chiusi.
+
+## Ripartenza del pannello di ascolto, MS-356
+
+Su Ubuntu un processo CamillaDSP 4.1.3 è rimasto a -24 dB dopo SIGKILL del pannello. Il nuovo pannello ha confermato mute e -60 dB nella prima risposta HTTP. Il banco su file ha ripetuto il risultato a 44,1 e 48 kHz e ha respinto l'ascolto senza nuova preparazione. Il kit aggiornato è in build. Il rapporto del banco è nel vault e il controllo del servizio principale ha dato lo stesso esito prima e dopo.
+
+## Recupero dei dati della ricerca, MS-355
+
+Provata la copia di 4.979 file con J scollegato. Sono stati riaperti 23 facsimili, tutti i mirror indicizzati come attivi e due database SQLite. La tesi si ricompila in 18 pagine con testo uguale. Il comando usa un piano esplicito, controlla il perimetro e recupera in una cartella nuova. La prova è locale e la ricevuta privata conserva conteggi, tempo e impronte.
+
+## Banco di mixing su file, MS-354
+
+SoundCraft 0.21.0 produce i quattro mix e la base pareggiata in RMS. Le misure su Kick e Bass isolati attribuiscono separatamente i cambi di fader ed EQ. Due esecuzioni complete producono lo stesso ZIP. Il progetto conserva la ricevuta e la guida all'ascolto.
+
+## Collaudo acustico e recupero delle evidenze, MS-353
+
+Un manifesto per profilo raccoglie i dataset diretti di entrambi gli A24 e gli sweep alla scrivania. Il rapporto distingue scostamenti dal bersaglio, ripetizioni nello stesso punto e variazione fra posizioni. Il file ZIP conserva input, rapporti, profilo e allegati. Le prove sintetiche verificano il passaggio dal raccordo al collaudo e ripetono il calcolo dal solo archivio quando gli originali sono stati spostati.
+
 ## Campagna direzionale su file, MS-352
 
 Il comando di raccordo raccoglie una campagna per esemplare e profilo, con riferimento comune e riscontro per direzione. La caratterizzazione importa le cinque curve sintetiche mantenendo lo scarto fuori asse. Un raccordo respinto o una direzione assente bloccano il dataset complessivo e rimangono nel rapporto.

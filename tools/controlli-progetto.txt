@@ -6,6 +6,8 @@ check-copie-modelli.py
 Test-Allineamento.py
 check-privato.py
 test_backup_ubuntu.py
+test_prova_recupero_ubuntu.py
+test_backup_ricerca.py
 aggiorna-timeline.py --self-test
 aggiorna-timeline.py --check
 lint-md-tables.py .
@@ -34,6 +36,9 @@ visualizza_simulazioni.py --check
 consegna_controllo.py --check
 consegna_documenti.py --check
 gain_staging.py --self-test
+test_esercizio_mixing.py
+test_collaudo_ingressi_daw.py
+test_sessione_ardour.py
 test_fonti_offline.py
 
 test_acustica_cabinet.py
@@ -53,9 +58,11 @@ test_ricostruzione_sorgenti.py
 
 test_caratterizzazione.py
 test_raccordo_acustico.py
+test_collaudo_a24.py
 caratterizzazione.py --manifest data/caratterizzazione-demo/manifest.json --out build/caratterizzazione-20261126 --check
 
 test_somma_acustica.py
+test_collauda_somma_camilladsp.py
 somma_acustica.py --manifest data/somma-acustica-demo/manifest.json --out build/somma-acustica-20261126/allineato --check
 somma_acustica.py --manifest data/somma-acustica-demo/invertito.json --out build/somma-acustica-20261126/invertito --check
 somma_acustica.py --manifest data/somma-acustica-demo/ritardo-6-campioni.json --out build/somma-acustica-20261126/ritardo-6-campioni --check

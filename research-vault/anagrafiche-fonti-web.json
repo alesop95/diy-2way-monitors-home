@@ -3084,6 +3084,84 @@
       "usi_progettuali": "PA-034, esercizio offline con differenza rispetto alla base e ripetibilità a pari impostazioni."
     },
     {
+      "id": "SRC-SOUNDCRAFT-0210-ASSET",
+      "url": "https://github.com/storytold/soundcraft/releases/expanded_assets/v0.21.0",
+      "aliases": [],
+      "titolo": "SoundCraft v0.21.0, elenco degli asset",
+      "ente": "storytold e contributori",
+      "tipo": "documentazione_software",
+      "versione": "Tag v0.21.0",
+      "spiegazione": "Identità del tarball Linux x86-64 usato per il banco offline su Ubuntu Studio.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-04",
+        "nota": "Lo SHA-256 del tarball scaricato coincide con quello della pagina degli asset."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Voce del tarball Linux x86-64, con nome, architettura e impronta."
+      },
+      "usi_progettuali": "MS-358, provenienza del binario Linux per il confronto dei bounce con Windows."
+    },
+    {
+      "id": "SRC-SOUNDCRAFT-0210-GUIDA-COMANDI",
+      "url": "https://github.com/storytold/soundcraft/blob/v0.21.0/docs/cli.md",
+      "aliases": [],
+      "titolo": "SoundCraft v0.21.0, guida della CLI",
+      "ente": "storytold e contributori",
+      "tipo": "documentazione_software",
+      "versione": "Tag v0.21.0",
+      "spiegazione": "Comandi di sessione, formato delle risposte di run e ispezione senza finestra.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-04",
+        "nota": "Guida del tag e aiuto del binario Windows locale soundcraft-cli 0.21.0."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Command-line tool, sottocomandi, Output and exit codes. Parametri degli insert letti da describe ed engine.plugins sul binario."
+      },
+      "usi_progettuali": "PA-034, banco ripetibile che separa fader ed EQ, controlla il mixer e misura il PCM di ciascun bounce."
+    },
+    {
+      "id": "SRC-SQLITE-WAL",
+      "url": "https://sqlite.org/wal.html",
+      "aliases": [],
+      "titolo": "SQLite, Write-Ahead Logging",
+      "ente": "SQLite",
+      "tipo": "documentazione_software",
+      "spiegazione": "Il WAL partecipa allo stato persistente della base dati.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-04",
+        "nota": "Documento ufficiale e riscontro con commit mantenuto nel WAL del caso di prova."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Sezioni 2 e 2.2, lettura delle pagine da WAL e database. Passaggio sulla conservazione del WAL con il database."
+      },
+      "usi_progettuali": "La copia dei dati di ricerca è eseguita a scritture ferme e rifiuta WAL o journal non vuoti."
+    },
+    {
+      "id": "SRC-SQLITE-QUICK-CHECK",
+      "url": "https://sqlite.org/pragma.html",
+      "aliases": [],
+      "titolo": "SQLite, PRAGMA quick_check",
+      "ente": "SQLite",
+      "tipo": "documentazione_software",
+      "spiegazione": "Riapertura e controllo rapido di coerenza di una copia SQLite.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-04",
+        "nota": "Documentazione ufficiale. Controllo eseguito sulle copie SQLite dei registri del progetto."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Paragrafo quick_check, finalità e differenze rispetto a integrity_check."
+      },
+      "usi_progettuali": "Controllo dei database isolati nell'archivio e nella cartella recuperata."
+    },
+    {
       "id": "SRC-TOOLE-2006-REVIEW",
       "url": "https://aes.org/publications/elibrary/elibrary-page/?id=13686",
       "aliases": [
@@ -3266,6 +3344,106 @@
         "copertura": "§18.2.2, pp. 376-378, collazione col PDF originale di J e con la ricevuta dello spoglio."
       },
       "usi_progettuali": "Contesto della media direzionale e dei limiti del campionamento A24."
+    },
+    {
+      "id": "SRC-NUMPY-22-CORRELATE",
+      "url": "https://numpy.org/doc/2.2/reference/generated/numpy.correlate.html",
+      "aliases": [],
+      "titolo": "NumPy 2.2, numpy.correlate",
+      "ente": "NumPy Developers",
+      "tipo": "documentazione_software",
+      "versione": "Manuale NumPy 2.2",
+      "spiegazione": "Definizione di correlazione discreta e modalità valid.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-04",
+        "nota": "Consultata la documentazione primaria."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Definizione di correlazione discreta e modalità valid."
+      },
+      "usi_progettuali": "MS-361: stimatore della posizione e polarità dei marcatori."
+    },
+    {
+      "id": "SRC-ARDOUR-MANUALE-LUA",
+      "url": "https://manual.ardour.org/lua-scripting/",
+      "aliases": [],
+      "titolo": "The Ardour Manual, Lua Scripting",
+      "ente": "Ardour e contributori",
+      "tipo": "documentazione_software",
+      "versione": "Manuale online",
+      "spiegazione": "Distinzione fra Editor e modalità Lua dalla riga di comando.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-04",
+        "nota": "Consultata la documentazione primaria."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Distinzione fra Editor e modalità Lua dalla riga di comando."
+      },
+      "usi_progettuali": "MS-360: perimetro del caricamento headless e competenze dell’Editor."
+    },
+    {
+      "id": "SRC-ARDOUR90-NATIVE-TRACK",
+      "url": "https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session.cc#L2920",
+      "aliases": [],
+      "titolo": "Ardour 9.0, Session::new_audio_track",
+      "ente": "Ardour e contributori",
+      "tipo": "documentazione_software",
+      "versione": "9.0",
+      "spiegazione": "Firma nativa per la creazione di tracce audio.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-04",
+        "nota": "Sorgente del rilascio, confrontato con la prova della sessione su Ubuntu."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Implementazione della creazione, inclusi input_auto_connect e trigger_visibility."
+      },
+      "usi_progettuali": "MS-365/366: firma con argomenti espliciti del generatore Ardour."
+    },
+    {
+      "id": "SRC-ARDOUR90-SAVE-STATE",
+      "url": "https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L710",
+      "aliases": [],
+      "titolo": "Ardour 9.0, Session::save_state",
+      "ente": "Ardour e contributori",
+      "tipo": "documentazione_software",
+      "versione": "9.0",
+      "spiegazione": "Firma e condizioni per salvare lo stato completo di una sessione.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-04",
+        "nota": "Sorgente del rilascio, confrontato con due salvataggi su Ubuntu."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Firma, vincoli e valori di ritorno di save_state."
+      },
+      "usi_progettuali": "MS-365/366: salvataggio della sessione a cinque ingressi e verifica di riapertura."
+    },
+    {
+      "id": "SRC-UBUNTU-DEBUGINFOD",
+      "url": "https://ubuntu.com/server/docs/reference/debugging/about-debuginfod/",
+      "aliases": [],
+      "titolo": "Ubuntu Server, About Debuginfod",
+      "ente": "Canonical",
+      "tipo": "documentazione_software",
+      "versione": "Documentazione online",
+      "spiegazione": "Servizio Ubuntu che associa informazioni di debug al build ID.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-04",
+        "nota": "Consultata la documentazione ufficiale."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Scopo del servizio e corrispondenza dei binari tramite build ID."
+      },
+      "usi_progettuali": "MS-363: recupero tentato dei simboli di libardour, trasferimento interrotto."
     }
   ]
 }

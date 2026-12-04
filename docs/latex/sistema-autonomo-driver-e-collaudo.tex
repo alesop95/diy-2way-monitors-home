@@ -480,10 +480,13 @@ Volume & Passo richiesto 6 dB; tutte le vie devono risultare entro 0,1 dB e aver
 utile. \\
 Mute e perdita condizioni & RMS inferiore a 0,00000001 dopo mute, guasto software e SIGTERM;
 nessun ripristino automatico. \\
+Ripartenza del pannello & Dopo SIGKILL il motore continua a scrivere su tutte le vie. Alla
+riapertura, mute e -60 dB prima delle azioni HTTP, RMS massimo \(1{,}03 \times 10^{-21}\) e
+nuova preparazione obbligatoria. \\
 Canonicalizzazione hardware & Candidati ALSA e PC letti dal parser reale senza caricarli,
 nessun jack aperto dalla prova. \\
-Interfaccia grafica & Pagina reale in Edge desktop/mobile, profili e controlli verificati,
-immagini QA eliminate. \\
+Interfaccia grafica & Pagina reale in Chromium desktop/mobile, profili e controlli
+verificati, immagini QA eliminate. \\
 Stato del PC & Servizio principale riletto prima/dopo: Inactive, mute true, -60 dB. \\
 \end{longtable}
 }
@@ -492,6 +495,10 @@ Il pannello è stato installato e osservato in Ubuntu il 23 novembre, con avvio 
 ancora disabilitato.
 \href{../../../research-vault/sistema-autonomo-20261120/risultati-installazione-controllo.json}{Ricevuta
 dell'installazione e lettura dello stato}.
+
+La correzione della ripartenza è stata collaudata il 4 dicembre su un'istanza temporanea. La
+copia installata il 23 novembre ha una ricevuta propria. Il nuovo kit è pronto per
+l'aggiornamento manuale.
 
 Il
 \href{../../../research-vault/sistema-autonomo-20261120/risultati-controllo.json}{rapporto

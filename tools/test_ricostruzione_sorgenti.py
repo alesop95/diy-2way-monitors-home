@@ -72,5 +72,11 @@ class CleanSourceReconstruction(unittest.TestCase):
         self.assertIn('Altro-Grotesk-Book.ttf',result.stderr)
         self.assertFalse((self.clean/'build/must-not-exist').exists())
 
+    def test_acoustic_evidence_replays_without_the_original_project_build(self):
+        self.assertFalse((self.clean/'build/collaudo-a24-demo.zip').exists())
+        result=self.run_command('tools/test_collaudo_a24.py','-k','consumes_the_real_splice_campaign_dataset')
+        self.assertEqual(result.returncode,0,result.stderr)
+        self.assertIn('Ran 1 test',result.stderr)
+
 
 if __name__=='__main__':unittest.main()

@@ -124,11 +124,14 @@ Il software mancante è implementato: pannello Mix/Ascolto, volume comune e mute
 | Motore reale Ubuntu | Due rate 44,1/48 kHz, quattro canali, HTTP e WebSocket reali su istanza FIFO/file separata. |
 | Volume | Passo richiesto 6 dB; tutte le vie devono risultare entro 0,1 dB e avere segnale utile. |
 | Mute e perdita condizioni | RMS inferiore a 0,00000001 dopo mute, guasto software e SIGTERM; nessun ripristino automatico. |
+| Ripartenza del pannello | Dopo SIGKILL il motore continua a scrivere su tutte le vie. Alla riapertura, mute e -60 dB prima delle azioni HTTP, RMS massimo $1{,}03 \times 10^{-21}$ e nuova preparazione obbligatoria. |
 | Canonicalizzazione hardware | Candidati ALSA e PC letti dal parser reale senza caricarli, nessun jack aperto dalla prova. |
-| Interfaccia grafica | Pagina reale in Edge desktop/mobile, profili e controlli verificati, immagini QA eliminate. |
+| Interfaccia grafica | Pagina reale in Chromium desktop/mobile, profili e controlli verificati, immagini QA eliminate. |
 | Stato del PC | Servizio principale riletto prima/dopo: Inactive, mute true, -60 dB. |
 
 Il pannello è stato installato e osservato in Ubuntu il 23 novembre, con avvio al login ancora disabilitato. [Ricevuta dell'installazione e lettura dello stato](../../../research-vault/sistema-autonomo-20261120/risultati-installazione-controllo.json).
+
+La correzione della ripartenza è stata collaudata il 4 dicembre su un’istanza temporanea. La copia installata il 23 novembre ha una ricevuta propria. Il nuovo kit è pronto per l’aggiornamento manuale.
 
 Il [rapporto corrente](../../../research-vault/sistema-autonomo-20261120/risultati-controllo.json) lega valori e ambiente alle impronte delle sorgenti. Clock mancante e grafi hardware errati sono esercitati con condizioni software e fixture; non sono prove elettriche. Il watchdog non garantisce un tempo massimo di silenziamento e non sostituisce le protezioni dei driver. Le cuffie restano su un percorso full range separato: il binder del PC non modifica i link delle altre applicazioni.
 

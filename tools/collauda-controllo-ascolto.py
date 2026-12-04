@@ -12,6 +12,7 @@ import math
 import os
 import platform
 from pathlib import Path
+import signal
 import socket
 import select
 import struct
@@ -37,10 +38,12 @@ def valid_report(report,hashes):
         for case in report['cases']:
             for key in ('http_actions_verified','alsa_candidate_canonical_checked_without_loading',
                         'pipewire_candidate_canonical_checked_without_loading',
-                        'cli_sigterm_mute_verified','automatic_restore_rejected'):
+                        'cli_sigterm_mute_verified','cli_restart_requires_prepare','automatic_restore_rejected'):
                 if case[key] is not True: return False
-            for key in ('rms_initial_mute_max','rms_after_injected_clock_loss_max','rms_manual_mute_max','rms_after_cli_shutdown_max'):
+            for key in ('rms_initial_mute_max','rms_after_injected_clock_loss_max','rms_manual_mute_max',
+                        'rms_after_cli_shutdown_max','rms_after_cli_restart_max'):
                 if not math.isfinite(case[key]) or not 0<=case[key]<1e-8: return False
+            if not math.isfinite(case['rms_without_panel_min']) or not 1e-6<case['rms_without_panel_min']<1: return False
             if len(case['volume_step_measured_db'])!=4 or any(not math.isfinite(v) or abs(v-6)>=.1 for v in case['volume_step_measured_db']): return False
             if len(case['rms_minus24_per_channel'])!=4 or any(not math.isfinite(v) or v<=1e-6 for v in case['rms_minus24_per_channel']): return False
             if not .2<case['listening_profile_change_100hz_db']<2.1: return False
@@ -204,17 +207,37 @@ def worker(binary):
                         (folder/(name+'.json')).write_text(json.dumps(data))
                     panel={'mode':'file','dsp_port':port,'profiles':{'mix':'mix.json','ascolto':'ascolto.json'}}
                     (folder/'panel.json').write_text(json.dumps(panel))
-                    cli=subprocess.Popen([sys.executable,str(ROOT/'tools/pannello_ascolto.py'),'--config',str(folder/'panel.json'),'--port','0'],
-                                         cwd=folder,stdout=subprocess.PIPE,stderr=log,text=True)
-                    if not select.select([cli.stdout],[],[],4)[0]: raise TimeoutError('CLI del pannello non pronta')
-                    address=cli.stdout.readline().strip().split('Pannello: ',1)[-1]
-                    with urllib.request.urlopen(address,timeout=2) as response:
-                        import re
-                        cli_token=re.search(r'name="session-token" content="([^"]+)"',response.read().decode()).group(1)
+                    def start_cli():
+                        nonlocal cli
+                        cli=subprocess.Popen([sys.executable,str(ROOT/'tools/pannello_ascolto.py'),
+                                              '--config',str(folder/'panel.json'),'--port','0'],
+                                             cwd=folder,stdout=subprocess.PIPE,stderr=log,text=True)
+                        if not select.select([cli.stdout],[],[],4)[0]: raise TimeoutError('CLI del pannello non pronta')
+                        address=cli.stdout.readline().strip().split('Pannello: ',1)[-1]
+                        with urllib.request.urlopen(address,timeout=2) as response:
+                            import re
+                            token=re.search(r'name="session-token" content="([^"]+)"',response.read().decode()).group(1)
+                        return address,token
+
                     def cli_action(name,body):
                         req=urllib.request.Request(address+'/api/'+name,data=json.dumps(body).encode(),
                             headers={'Content-Type':'application/json','X-Session-Token':cli_token},method='POST')
                         with urllib.request.urlopen(req,timeout=4) as response: return json.load(response)
+                    address,cli_token=start_cli()
+                    cli_action('prepare',{'profile':'mix'}); cli_action('enable',{'volume':-24})
+                    cli.kill(); assert cli.wait(timeout=8)==-signal.SIGKILL
+                    cli.stdout.close()
+                    assert peer.call('GetMute') is False and peer.call('GetVolume')==-24
+                    window('without_panel')
+                    address,cli_token=start_cli()
+                    with urllib.request.urlopen(address+'/api/status',timeout=2) as response:
+                        restarted=json.load(response)
+                    assert restarted['mute'] is True and restarted['volume']==-60
+                    assert restarted['ready'] is False and restarted['profile'] is None
+                    try: cli_action('enable',{'volume':-24})
+                    except urllib.error.HTTPError as error: assert error.code==409
+                    else: raise AssertionError('Ascolto ripreso senza nuova preparazione')
+                    window('cli_restart')
                     cli_action('prepare',{'profile':'mix'}); cli_action('enable',{'volume':-24})
                     time.sleep(.6); cli.terminate(); assert cli.wait(timeout=8)==0
                     assert peer.call('GetMute') is True and peer.call('GetVolume')==-60
@@ -230,7 +253,9 @@ def worker(binary):
                     stop.set()
                     watcher_stop.set()
                     if watcher is not None: watcher.join(timeout=3)
-                    if cli is not None and cli.poll() is None: cli.terminate(); cli.wait(timeout=8)
+                    if cli is not None:
+                        if cli.poll() is None: cli.terminate(); cli.wait(timeout=8)
+                        cli.stdout.close()
                     if http is not None: http.shutdown(); http.server_close()
                     if http_thread is not None: http_thread.join(timeout=2)
                     if connection is not None: connection.close()
@@ -250,11 +275,14 @@ def worker(binary):
             lost=max(rms('lost_clock',c) for c in range(4))
             manual=max(rms('manual_mute',c) for c in range(4))
             shutdown=max(rms('cli_shutdown',c) for c in range(4))
+            without_panel=min(rms('without_panel',c) for c in range(4))
+            restart=max(rms('cli_restart',c) for c in range(4))
             levels=[rms('minus24',c) for c in range(4)]
             assert min(levels)>1e-6,('Stimolo insufficiente in una banda',levels)
             differences=[20*math.log10(rms('minus18',c)/levels[c]) for c in range(4)]
             shelf_change=20*math.log10(rms('listening_profile',0)/rms('minus24',0))
             assert initial<1e-8 and lost<1e-8 and manual<1e-8 and shutdown<1e-8,(initial,lost,manual,shutdown)
+            assert without_panel>1e-6 and restart<1e-8,(without_panel,restart)
             assert all(abs(x-6)<.1 for x in differences),(differences,levels)
             assert .2<shelf_change<2.1,shelf_change
             cases.append({'rate_hz':rate,'rms_initial_mute_max':initial,'rms_after_injected_clock_loss_max':lost,
@@ -264,6 +292,8 @@ def worker(binary):
                           'alsa_candidate_canonical_checked_without_loading':True,
                           'pipewire_candidate_canonical_checked_without_loading':True,
                           'cli_sigterm_mute_verified':True,'rms_after_cli_shutdown_max':shutdown,
+                          'cli_restart_requires_prepare':True,'rms_without_panel_min':without_panel,
+                          'rms_after_cli_restart_max':restart,
                           'volume_step_measured_db':differences,'expected_step_db':6,
                           'measurement_windows':'Output PCM frame positions; 600-850 ms after action',
                           'normalized_config_has_defaults':normalized!=cfg,'pcm_frames':len(values)//4,'output_peak':peak,
