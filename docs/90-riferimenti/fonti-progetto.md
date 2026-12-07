@@ -2,9 +2,9 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-07. La mappa contiene 335 identità e 566 punti d’uso nei 161 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-07. La mappa contiene 337 identità e 568 punti d’uso nei 162 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
-Letture documentate: 145 (1 a copertura integrale, 144 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
+Letture documentate: 147 (1 a copertura integrale, 146 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -160,6 +160,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-91E42ACB8FDC820C](#src-91e42acb8fdc820c) | www.randteam.de | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-9208DEDF2B64FEBC](#src-9208dedf2b64febc) | motu.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-93F465BC1BB76728](#src-93f465bc1bb76728) | cdn.hypex.nl | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-94FE488B45F33969](#src-94fe488b45f33969) | systemd.timer | documentazione_ufficiale | verificata | 1 |
 | [SRC-952FCEDADA52AA79](#src-952fcedada52aa79) | repository.veeam.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-953A7C16BC34555A](#src-953a7c16bc34555a) | specifiche ProFX10v3+ | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-972D80111CA59782](#src-972d80111ca59782) | www.arturia.com | riferimento_storico_da_classificare | da_verificare | 2 |
@@ -239,6 +240,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-DAPPOLITO-1983-LOBING](#src-dappolito-1983-lobing) | A Geometric Approach to Eliminating Lobing Error in Multiway Loudspeakers | paper_congresso | verificata | 0 |
 | [SRC-DAYTON-CALIBRATION-TOOL](#src-dayton-calibration-tool) | Microphone Calibration Tool | portale_produttore | verificata | 2 |
 | [SRC-DB3C40A023DFE27F](#src-db3c40a023dfe27f) | www.thomann.it | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-DC94FB561BCE78E4](#src-dc94fb561bce78e4) | License Agreement | manuale_produttore | verificata | 1 |
 | [SRC-DCCC645C4726DFF7](#src-dccc645c4726dff7) | downloads.focusrite.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-DD57F2727CECF568](#src-dd57f2727cecf568) | www.dell.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-DE170BAC11367AC0](#src-de170bac11367ac0) | www.thomann.it | riferimento_storico_da_classificare | da_verificare | 1 |
@@ -2727,7 +2729,7 @@ Lettura: parziale. Prerequisito del backup a livello di volume per recuperare un
 
 Usi progettuali dichiarati: MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 60.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 61.
 
 Contesto locale: Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux
 
@@ -3344,6 +3346,29 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://cdn.hypex.nl/media/df/df/c2/1678368740/Fusion%20Manual%20R4.pdf` (manuale FusionAmp, letto il 2026-10-06)
 
 
+## SRC-94FE488B45F33969
+
+systemd.timer
+
+Scadenze monotone relative al gestore utente e alla precedente attivazione.
+
+Fonte canonica: [https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html).
+
+Responsabile: systemd.
+
+Versione: systemd 262, consultata il 2026-12-07.
+
+Verifica: verificata, data 2026-12-07. Verificata la sintassi delle unità con systemd-analyze in Ubuntu WSL.
+
+Lettura: parziale. OnStartupSec, OnUnitActiveSec e attivazione del servizio associato.
+
+Usi progettuali dichiarati: MS-378, timer utente dopo il login su Studio e nuova verifica a macchina accesa.
+
+Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Piano di manutenzione», riga 49.
+
+Contesto locale: Ubuntu Studio esegue il proprio controllo attraverso il gestore systemd dell'utente, due minuti dopo il suo avvio e poi a calendario giornaliero. Il timer recupera le corse saltate durante spegnimento o sospensione. Ogni esecuzione ricalcola le date a partire dall'ultimo intervento verificato. Aprire **Agenda Studio**
+
+
 ## SRC-952FCEDADA52AA79
 
 repository.veeam.com
@@ -3900,7 +3925,7 @@ Uso in [docs/10-ambiente/backup-finale-setup-2026-11.md](../../docs/10-ambiente/
 
 Contesto locale: Il risultato JSON riporta dimensione, impronta e permessi per ruolo. Conservare il risultato accanto alla ricevuta del punto. Il campione dimostra la copia di quei file e il comando non li esegue. La ricostruzione dell'intero sistema su un disco vuoto richiede l'installazione di Ubuntu, il recupero dei file e una prova
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Come procedere», riga 75.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Come procedere», riga 78.
 
 Contesto locale: - **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la procedura già provata. Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restor
 
@@ -5091,6 +5116,29 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.thomann.it/focusrite_scarlett_4i4_4th_gen.htm`, `https://www.thomann.co.uk/focusrite_scarlett_4i4_4th_gen.htm` e `https://www.thomann.it/steinberg_ur44c.htm`: non lette, risposta 404; nessun prezzo in euro del 4i4 e nessun prezzo dell'UR44C
 
 
+## SRC-DC94FB561BCE78E4
+
+License Agreement
+
+Accettazione dei termini del prodotto e dei componenti terzi per poter recuperare un Full.
+
+Fonte canonica: [https://helpcenter.veeam.com/docs/agentforlinux/userguide/license_agreement.html](https://helpcenter.veeam.com/docs/agentforlinux/userguide/license_agreement.html).
+
+Responsabile: Veeam.
+
+Versione: Veeam Agent for Linux 13, consultata il 2026-12-07.
+
+Verifica: verificata, data 2026-12-07. La CLI 6.3.2.1405 ha confermato entrambe le richieste nella macchina di prova.
+
+Lettura: parziale. Precondizione di licenza per recupero via CLI.
+
+Usi progettuali dichiarati: Procedura di prova su una nuova installazione offline.
+
+Uso in [docs/10-ambiente/backup-finale-setup-2026-11.md](../../docs/10-ambiente/backup-finale-setup-2026-11.md), sezione «Ricostruzione da copia esterna», riga 66.
+
+Contesto locale: Per un SSD sostitutivo serve una base Ubuntu compatibile. Il Full Veeam di Studio contiene file e directory. Partizioni, bootloader e sistema base si ricostruiscono con il supporto di installazione. Il collaudo usa QEMU sulla postazione, firmware UEFI, Ubuntu 26.04, Veeam 6.3.2.1405 e nessuna interfaccia di rete. Una n
+
+
 ## SRC-DCCC645C4726DFF7
 
 downloads.focusrite.com
@@ -5810,7 +5858,7 @@ Lettura: parziale. Perimetro dei file, directory incluse ed esclusioni.
 
 Usi progettuali dichiarati: MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 60.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 61.
 
 Contesto locale: Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux
 
@@ -7590,7 +7638,7 @@ Uso in [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-real
 
 Contesto locale: Per la verifica alla scrivania, conservare le misure di sinistra e destra, la posizione nominale della testa e almeno due posizioni vicine dichiarate. Registrare la ripetibilità dei picchi e delle valli nel basso e lo scostamento dal bersaglio in ambiente scelto prima del confronto. Usare il target storico come riferim
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Componenti, mobile e schermo: che cosa è una proposta», riga 139.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Componenti, mobile e schermo: che cosa è una proposta», riga 142.
 
 Contesto locale: L'obiettivo storico del diffusore montato è 60 Hz-20 kHz entro ±2 dB, con verifica in asse e a ±10° nei due piani. Il confronto alla scrivania usa misure per canale e un bersaglio in ambiente dichiarato. I risultati restano da misurare sul prototipo. [Criterio di collaudo](70-realizzazione/70-realizzazione-e-verifica.m
 

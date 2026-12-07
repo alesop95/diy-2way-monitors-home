@@ -2,6 +2,8 @@
 
 Questa sezione documenta la macchina Ubuntu Studio, la compatibilità Windows e il backup per la progettazione elettroacustica, la registrazione e il mixing. Le procedure audio per gli ingressi si aprono dalla sezione [Home recording](../home-recording/README.md).
 
+Per l'uso a casa, aprire **Agenda Studio** dal menu delle applicazioni. Il [piano di manutenzione](lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione) contiene attivazione, scadenze e comandi condivisi fra Claude e Codex. Gli interventi verificati entrano nel [rapporto generato](rapporto-interventi-studio.md).
+
 ## La macchina
 
 L'hardware è un vecchio desktop riconvertito: processore Intel i7-6700 a 3.40 GHz, 16 GB di RAM DDR4 e un SSD[^1] Crucial CT500P2SSD8 da 500 GB con firmware P2CR033, al 91 per cento di vita residua secondo SMART letto il 2026-09-07. È una macchina che Windows 11 avrebbe escluso per requisiti, e questo è il motivo per cui è stata riformattata su Linux invece di essere dismessa.

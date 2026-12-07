@@ -1,0 +1,211 @@
+"""Prove del punto d'ingresso condiviso e del rapporto persistente."""
+
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import redirect_stdout
+from datetime import date, timedelta
+from io import StringIO
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import unittest
+from unittest.mock import patch
+from uuid import uuid4
+from zipfile import ZipFile
+
+
+TOOLS = Path(__file__).resolve().parent
+REPORT = Path("docs/10-ambiente/rapporto-interventi-studio.md")
+TODAY = date.today().isoformat()
+
+
+class InterventiStudio(unittest.TestCase):
+    def setUp(self):
+        self.root = TOOLS.parent / "_notes" / f"test-interventi-{uuid4().hex}"
+        self.root.mkdir(parents=True)
+        self.addCleanup(shutil.rmtree, self.root)
+        self.state = self.root / "stato"
+
+    def cli(self, *args, state=None):
+        bootstrap = (
+            "import sys; from pathlib import Path; "
+            "sys.path.insert(0, sys.argv.pop(1)); from interventi_studio import main; "
+            "raise SystemExit(main(sys.argv[2:], radice=Path(sys.argv[1])))"
+        )
+        result = subprocess.run(
+            [sys.executable, "-B", "-c", bootstrap, str(TOOLS), str(self.root),
+             "--stato", str(state or self.state), *args],
+            capture_output=True, text=True, timeout=30,
+        )
+        self.assertTrue(result.stdout, result.stderr)
+        return result.returncode, json.loads(result.stdout)
+
+    def receipt(self, name="prova.zip", *, wrong_console=False):
+        observed = {
+            "api": {"hardware": False, "mute": True, "ready": False,
+                    "state": "Inactive", "volume": -60.0},
+            "pre_restore_boot_id": str(uuid4()), "rebuilt_boot_id": str(uuid4()),
+            "verified_bytes": 128, "verified_files": 2,
+        }
+        summary = {
+            "dati": observed, "rete": False, "sorgente_staccata_al_secondo_avvio": True,
+            "servizi_attivi": ["diy-listening-control.service", "diy-monitor-dsp.service", "pipewire.service"],
+            "full": [{"file": f"private{ext}", "sha256": "a" * 64, "byte": size}
+                     for ext, size in ((".vbk", 200), (".vbm", 8))],
+        }
+        path = self.root / name
+        with ZipFile(path, "w") as archive:
+            archive.writestr("esito.json", json.dumps(summary))
+            console = dict(observed, verified_bytes=127) if wrong_console else observed
+            archive.writestr("restored-console.log", "prompt $ " + json.dumps(console))
+            archive.writestr("restored-image-info.json", json.dumps({"format": "qcow2"}))
+        return path
+
+    def record(self, receipt, day=TODAY, **kwargs):
+        return self.cli("registra", "prova_recupero", "--ricevuta", str(receipt), "--data", day, **kwargs)
+
+    def test_contract_lists_actions_without_writes(self):
+        code, result = self.cli("contratto")
+        self.assertEqual(code, 0)
+        self.assertEqual(set(result["interventi"]),
+                         {"banco_audio", "revisione_software", "full_veeam", "copia_esterna", "prova_recupero"})
+        self.assertFalse((self.root / REPORT).exists())
+        self.assertFalse(self.state.exists())
+
+    def test_report_and_calendar_are_replayable_from_empty_local_state(self):
+        self.state.mkdir()
+        receipt = self.receipt()
+        code, result = self.record(receipt)
+        self.assertEqual((code, result["esito"]), (0, "completato"), result)
+        report = self.root / REPORT
+        first = report.read_bytes()
+        self.assertIn(b"128 byte", first)
+        self.assertNotIn(b"private", first)
+        self.assertNotIn(receipt.name.encode(), first)
+        other_state = self.root / "secondo-stato"
+        other_state.mkdir()
+        code, result = self.record(receipt, state=other_state)
+        self.assertEqual((code, result["gia_registrato"]), (0, True))
+        self.assertEqual(first, report.read_bytes())
+        calendar = json.loads((other_state / "scadenze.json").read_text(encoding="utf-8"))
+        self.assertEqual(calendar["prova_recupero"], TODAY)
+
+    def test_synchronization_preserves_newer_local_dates_and_avoids_rewrite(self):
+        earlier = (date.today() - timedelta(days=1)).isoformat()
+        self.assertEqual(self.record(self.receipt(), earlier)[0], 0)
+        new_state = self.root / "stato-studio"
+        code, result = self.cli("sincronizza", state=new_state)
+        self.assertEqual((code, result["modificato"]), (0, True))
+        local = new_state / "scadenze.json"
+        self.assertEqual(json.loads(local.read_text(encoding="utf-8"))["prova_recupero"], earlier)
+        local.write_text(json.dumps({"prova_recupero": TODAY}), encoding="utf-8")
+        mtime = local.stat().st_mtime_ns
+        code, result = self.cli("sincronizza", state=new_state)
+        self.assertEqual((code, result["modificato"]), (0, False))
+        self.assertEqual(json.loads(local.read_text(encoding="utf-8"))["prova_recupero"], TODAY)
+        self.assertEqual(local.stat().st_mtime_ns, mtime)
+
+    def test_invalid_evidence_does_not_close_calendar_or_report(self):
+        code, result = self.record(self.receipt(wrong_console=True))
+        self.assertEqual((code, result["esito"]), (2, "errore"))
+        self.assertFalse((self.root / REPORT).exists())
+        self.assertFalse((self.state / "scadenze.json").exists())
+
+    def test_concurrent_distinct_receipts_preserve_both_proofs(self):
+        self.state.mkdir()
+        a = self.receipt("prima.zip")
+        b = self.receipt("seconda.zip")
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            first = pool.submit(self.record, a)
+            second = pool.submit(self.record, b)
+            self.assertEqual(first.result()[0], 0)
+            self.assertEqual(second.result()[0], 0)
+        code, result = self.cli("stato")
+        self.assertEqual(code, 0)
+        self.assertEqual(len(result["registrazioni"]), 2)
+
+    def test_failed_bench_does_not_close_and_can_be_retried(self):
+        import interventi_studio as studio
+
+        args = ["--stato", str(self.state), "esegui", "banco_audio"]
+        with redirect_stdout(StringIO()), patch.object(studio, "su_studio"), patch.object(
+            studio, "identita_banco", return_value="a" * 64
+        ), patch.object(
+            studio, "banco_audio", side_effect=subprocess.CalledProcessError(1, "collaudo")
+        ):
+            self.assertEqual(studio.main(args, radice=self.root), 2)
+        self.assertFalse((self.state / "scadenze.json").exists())
+        self.assertFalse((self.root / REPORT).exists())
+        self.state.mkdir()
+        with redirect_stdout(StringIO()), patch.object(studio, "su_studio"), patch.object(
+            studio, "identita_banco", return_value="a" * 64
+        ), patch.object(
+            studio, "banco_audio", return_value="Banco su file a 44,1 e 48 kHz."
+        ) as bench:
+            self.assertEqual(studio.main(args, radice=self.root), 0)
+            self.assertEqual(studio.main(args, radice=self.root), 0)
+        self.assertEqual(bench.call_count, 1)
+
+    def test_audio_bench_key_changes_with_the_binary_on_the_same_day(self):
+        import interventi_studio as studio
+
+        binary = self.root / "motore"
+        binary.write_bytes(b"build-a")
+        with patch.object(studio, "MOTORE_BANCO", binary):
+            first = studio.identita_banco(TOOLS.parent, TODAY)
+            binary.write_bytes(b"build-b")
+            second = studio.identita_banco(TOOLS.parent, TODAY)
+        self.assertNotEqual(first, second)
+
+    def test_copy_replay_rechecks_the_requested_depot(self):
+        import interventi_studio as studio
+
+        self.state.mkdir()
+        receipt = self.state / "copia-esterna.json"
+        receipt.write_text('{"file_verificati": 2}', encoding="utf-8")
+        initial = self.root / "disco-uno"
+        second = self.root / "disco-due"
+        initial.mkdir()
+        second.mkdir()
+        args = ["--stato", str(self.state), "esegui", "copia_esterna", "--sessione", str(uuid4()), "--deposito-esterno"]
+        with redirect_stdout(StringIO()), patch.object(studio, "copia_esterna", side_effect=(
+            "Due file verificati.", studio.Problema("Deposito non verificato")
+        )) as copy:
+            self.assertEqual(studio.main([*args, str(initial)], radice=self.root), 0)
+            self.assertEqual(studio.main([*args, str(second)], radice=self.root), 2)
+        self.assertEqual([call.args[-1] for call in copy.call_args_list], [initial, second])
+        self.assertEqual(len(studio.leggi_rapporto(self.root / REPORT)), 1)
+
+    def test_stale_software_cache_keeps_revision_due(self):
+        import interventi_studio as studio
+
+        self.state.mkdir()
+        args = ["--stato", str(self.state), "esegui", "revisione_software"]
+        output = ["pipewire:\n  Installed: 1.0\n", "0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"]
+        with redirect_stdout(StringIO()) as result, patch.object(studio, "su_studio"), patch.object(
+            studio, "freschezza_indici_apt", return_value=False
+        ), patch("subprocess.check_output", side_effect=output):
+            self.assertEqual(studio.main(args, radice=self.root), 1)
+        self.assertEqual(json.loads(result.getvalue())["esito"], "in_attesa")
+        _, state = self.cli("stato")
+        self.assertTrue(state["scadenze"]["revisione_software"]["da_fare"])
+        self.assertTrue((self.state / "revisione-software-ultima.json").is_file())
+        self.assertFalse((self.root / REPORT).exists())
+
+    def test_full_at_retention_does_not_offer_start_or_mark_complete(self):
+        import interventi_studio as studio
+
+        args = ["--stato", str(self.state), "esegui", "full_veeam"]
+        with redirect_stdout(StringIO()) as result, patch.object(studio, "su_studio"), patch.object(
+            studio, "stato_veeam", return_value={"retention": 5, "points": 5, "points_marked_corrupt": 0}
+        ):
+            self.assertEqual(studio.main(args, radice=self.root), 1)
+        result = json.loads(result.getvalue())
+        self.assertIn("Conservazione al limite (5/5)", result["motivo"])
+        self.assertNotIn("job start", result["motivo"])
+        self.assertFalse((self.root / REPORT).exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

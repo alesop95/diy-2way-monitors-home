@@ -1853,3 +1853,47 @@ File toccati: tools/sessione_ardour.py, tools/test_sessione_ardour.py, controlli
 Il CLI Ardour esporta da cinque playlist PCM24 il master a 48 kHz con batteria sui lati, resto al centro a -3 dB per lato. Residuo di picco 6,56 × 10⁻⁸ del fondo scala, sotto soglia 2,38 × 10⁻⁷. La controprova sale a 0,12589. Il controllo locale ha riprodotto il falso rifiuto della connessione del metronomo nella sessione Dummy. Corretto il caso e verificati otto nuovi avvii. Il master da una sessione appena generata coincide per SHA-256. Lo strumento delle pendenze legge le ricevute PCM e la prova SoundCraft su Ubuntu.
 
 File toccati: tools/sessione_ardour.py, tools/test_sessione_ardour.py, tools/collaudo_ingressi_daw.py, tools/test_collaudo_ingressi_daw.py, tools/check-pending-actions.py, tools/roadmap-items.yml, ricevuta DAW, guide e mappe, fonti, recap e PDF, pendenze, timeline, contesto e memoria.
+
+## 2026-12-07 - Ricognizione del setup dopo la chiusura, MS-373
+
+**Template:** usate la ripresa verificata, la roadmap rigenerata e la ricognizione SSH in sola lettura.
+
+Chiusura della milestone Ardour sul commit 2c7e91d. Verificato che la copia del pannello su Studio ha ancora l'impronta di MS-317, mentre il kit con MS-356 passa il controllo sulla postazione. CamillaDSP abilitato, pannello attivo in mute e disabilitato al login. Veeam conferma quattro Full con limite quattro e ultimo del 19 novembre. Al prossimo intervento PC si collega la distribuzione del kit aggiornato al Full e al successivo collaudo di recupero.
+
+File toccati: ricognizione Ubuntu, registro operativo, timeline, roadmap e memoria.
+
+## 2026-12-07 - Pannello, consegna Full e manutenzione, MS-374 a MS-376
+
+**Template:** usati rinnovo del banco isolato, prove con errore indotto e registrazione del perimetro di consegna.
+
+Controllate le impronte del kit in esercizio. L'operatore ha aggiornato il pannello con ritorno datato e attivazione al login. L'API ha confermato Inactive, mute attivo, -60 dB e hardware false. La sonda di systemd ha confermato il target di login.
+
+Alzato da quattro a cinque il limite Veeam per salvare tutti i punti presenti. Full del 7 dicembre Success, rispetto dei cinque punti e 21.105.003.653 byte pubblicati fuori macchina dopo confronto di entrambi gli SHA-256. Controllo di manutenzione con esito 1 prima della pubblicazione e 0 dopo. L'anteprima Windows crea la definizione settimanale per l'utente interattivo. La registrazione è manuale. Rimossa la cartella vuota generata da una prova Python.
+
+File toccati: tools/aggiorna_pannello_studio.py, tools/consegna_full_studio.py, tools/manutenzione_studio.py, tools/programma-manutenzione-studio.ps1, tools/test_backup_ubuntu.py, tools/test_consegna_controllo.py, guide ambiente, stato, pendenze, registro operativo, timeline, agenda, contesto e memoria.
+
+## 2026-12-07 - Recupero e secondo avvio in QEMU, MS-377
+
+**Template:** usata la prova in ambiente separato e riusato il manifesto per verificare il campione. WordCraft e PdfCraft per il recap.
+
+La coppia da J è stata appoggiata localmente e riletta per SHA-256. Ubuntu 26.04 in UEFI ha importato il Full con Veeam 6.3.2.1405 offline, dopo l'autorizzazione dell'utente sui termini. Copiati 35 file per 8.556.721 byte e smontato il Full. Il secondo boot da QCOW2 autonomo ha ricalcolato le 35 impronte e trovato pannello, DSP e PipeWire attivi. API Inactive, mute e -60 dB. La consegna ripetuta del Full ha verificato entrambe le impronte già pubblicate. La prova dell'esclusione concorrente passa su Windows e rimuove il blocco temporaneo.
+
+File toccati: guida backup, ricognizione Ubuntu, tabella delle prove, recap e PDF, fonte Veeam, registro, timeline, pendenze, roadmap, contesto e memoria di progetto.
+
+## 2026-12-07 - Agenda di manutenzione sulla macchina Ubuntu, MS-378
+
+**Template:** usate procedura di rilascio manuale e prova di riuso con input alterato. Riletta la semantica dei timer utente dalla documentazione systemd.
+
+Le scadenze vengono ricalcolate al login del gestore utente e poi ogni giorno. Full e banco audio dopo 30 giorni, recupero dopo 90, copia esterna dopo ogni nuovo Full. La revisione software si registra dopo il controllo, il suo intervallo è 30 giorni. Ricevuta della copia aggiornata dal flusso Linux dopo verifica integrale. L'anteprima Windows è stata ritirata. Verificati salute e Veeam su Studio con sonda di sola lettura, unità e fixture di copia in WSL. La guida descrive l'attivazione manuale sulla macchina.
+
+File toccati: config/systemd/user/diy-studio-maintenance.service, config/systemd/user/diy-studio-maintenance.timer, tools/manutenzione_studio.py, tools/consegna_full_studio.py, tools/aggiorna_pannello_studio.py, tools/test_backup_ubuntu.py, piano, prove, roadmap, registro, timeline, recap e memoria.
+
+## 2026-12-07 - Audit manutenzione e contratto locale degli agenti, MS-379 e MS-380
+
+**Template:** consultato il catalogo per evitare un servizio aggiuntivo. Usate le regole del design personale, la verifica visiva e le prove con alterazione della ricevuta.
+
+Il controllo ha ora un timer persistente a calendario oltre al login. Guasto Veeam e altre scadenze si leggono insieme. La copia lega sessione, archivio e punto per distinguere Full dello stesso giorno. Agenda Studio è una pagina locale dal menu. Riletti 48,1 GiB su radice e 243,9 GiB su home, con gli stessi cinque servizi. Verifica Linux della consegna e della coppia corretta riuscita in fixture e nella rilettura di Studio.
+
+CLI comune con azioni a contratto, prove e report atomico versionabile. Ricevuta reale QEMU importata due volte da due stati locali, stesso SHA del rapporto. Banco CamillaDSP su Studio riuscito a 44,1 e 48 kHz con test PCM e routing. La ripetizione ha riusato la riga. Avvio Full e modifiche di sistema restano gesti dell'operatore. Prove degli interventi consolidate in docs/10-ambiente/rapporto-interventi-studio.md.
+
+File toccati: tools/agenda_studio.py, tools/interventi_studio.py, tools/test_interventi_studio.py, tools/manutenzione_studio.py, tools/consegna_full_studio.py, tools/test_backup_ubuntu.py, timer, regola di progetto, guide, rapporto Markdown, catalogo, timeline, registro, temi dell'agenda e memoria.

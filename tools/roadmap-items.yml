@@ -177,7 +177,7 @@ voci:
     dove: "macchina Ubuntu e catena audio"
     titolo: "03. Avvio al login e collaudo hardware di CamillaDSP"
     stato: "Ascolto autonomo obbligatorio ADR-051: sviluppati percorsi PC/Pi con interfaccia condivisa fra host, manuale e relazione LaTeX. Dodici profili su file verificati a 44,1/48 kHz, non calibrazione acustica o prova ARM/ALSA. Base driver SB16/SB26 in A24, finali due V3 proposti e alternativa SB15/B27 simulata; hardware e carico DAW da qualificare."
-    passo: "Pannello PC verificato con kit MS-317. MS-356 prova su file il recupero del mute dopo arresto forzato e consegna il kit aggiornato. Installazione e abilitazione al login sono manuali. Carico DAW e routing fisico sospesi."
+    passo: "MS-374 aggiorna il pannello su Studio, verifica l'API in mute e l'unità abilitata al login. MS-376 verifica l'impronta in esercizio. Carico DAW e routing fisico sospesi."
     fonte: "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md"
   - id: 30
     livello: 4
@@ -211,8 +211,8 @@ voci:
     livello: 4
     dove: "macchina Ubuntu e rete di casa"
     titolo: "Traguardo intermedio: macchina pronta da portare a casa"
-    stato: "SOSPESA su richiesta dell’utente il 2026-11-20. CPU, CAD e DSP collaudati dopo riavvio, MIDI corretto. Backup finale riletto e copia J del 19 novembre verificata; pulizia dei due file esterni del 18 conclusa il 20 novembre, MS-277. Quattro punti locali conservati. CamillaDSP interrogabile, in attesa silenziata; hardware e carico reale non qualificati."
-    passo: "MS-357 verifica i due SHA-256 della copia esterna del 19 novembre e recupera otto file dal Full locale corrispondente. Montaggio diretto del supporto esterno e avvio del sistema ricostruito restano da provare. Un Full con il pannello del 23 novembre va pianificato rispettando i quattro punti."
+    stato: "CPU, CAD e DSP collaudati dopo riavvio, MIDI corretto. Cinque Full locali. Il Full del 7 dicembre include il pannello aggiornato e le due impronte su J coincidono con le sorgenti. CamillaDSP interrogabile, in attesa silenziata."
+    passo: "MS-379 verifica l'agenda Ubuntu con recupero delle scadenze e copia associata al punto Veeam. MS-380 collauda il comando comune e il rapporto automatico. Attivare timer e voce di menu su Studio, verificare la prossima copia sul suo disco USB."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35
     livello: 4
@@ -240,7 +240,7 @@ voci:
     dove: "PC, Raspberry Pi e interfaccia condivisa"
     titolo: "PA-041, qualificare autonomia, clock e quattro vie fisiche"
     stato: "SOSPESA su richiesta dell’utente il 2026-11-20. Ascolto con PC spento obbligatorio. Controller API/ALSA/PipeWire e pannello provati su file e nel browser. Kit aggiornato con motore e pannello di sistema del Pi, modelli verificati in ambiente Linux. Sul PC il pannello è stato installato e verificato."
-    passo: "Avvio al login del PC, installazione sul Pi e qualifica di jack, clock, volume, guasti e DAW sulla catena effettiva restano operazioni distinte."
+    passo: "MS-374 verifica pannello aggiornato e unità abilitata al login del PC. Restano installazione su Pi e qualifica di jack, clock, volume, guasti e DAW sulla catena effettiva."
     fonte: "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md"
   - id: 40
     livello: 2

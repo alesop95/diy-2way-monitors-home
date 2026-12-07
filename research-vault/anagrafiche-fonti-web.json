@@ -1649,6 +1649,46 @@
       }
     },
     {
+      "id": "SRC-94FE488B45F33969",
+      "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html",
+      "aliases": [],
+      "titolo": "systemd.timer",
+      "ente": "systemd",
+      "tipo": "documentazione_ufficiale",
+      "versione": "systemd 262, consultata il 2026-12-07",
+      "spiegazione": "Scadenze monotone relative al gestore utente e alla precedente attivazione.",
+      "usi_progettuali": "MS-378, timer utente dopo il login su Studio e nuova verifica a macchina accesa.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-07",
+        "nota": "Verificata la sintassi delle unità con systemd-analyze in Ubuntu WSL."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "OnStartupSec, OnUnitActiveSec e attivazione del servizio associato."
+      }
+    },
+    {
+      "id": "SRC-DC94FB561BCE78E4",
+      "url": "https://helpcenter.veeam.com/docs/agentforlinux/userguide/license_agreement.html",
+      "aliases": [],
+      "titolo": "License Agreement",
+      "ente": "Veeam",
+      "tipo": "manuale_produttore",
+      "versione": "Veeam Agent for Linux 13, consultata il 2026-12-07",
+      "spiegazione": "Accettazione dei termini del prodotto e dei componenti terzi per poter recuperare un Full.",
+      "usi_progettuali": "Procedura di prova su una nuova installazione offline.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-07",
+        "nota": "La CLI 6.3.2.1405 ha confermato entrambe le richieste nella macchina di prova."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Precondizione di licenza per recupero via CLI."
+      }
+    },
+    {
       "id": "SRC-ADFF2EBF07AC0863",
       "url": "https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_file.html",
       "aliases": [],

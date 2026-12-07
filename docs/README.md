@@ -6,7 +6,7 @@ Apri il [report di progetto](STATO-PROGETTO.md) per lo stato attuale, i risultat
 
 | Per fare cosa | Documenti |
 |---|---|
-| Usare Ubuntu e recuperare i file | [Ambiente Ubuntu Studio](10-ambiente/README.md), [stato e ripristino](STATO-PROGETTO.md#macchina-e-backup-verifica-del-30-novembre-2026) |
+| Usare e mantenere Ubuntu | [Ambiente Ubuntu Studio](10-ambiente/README.md), [stato e ripristino](STATO-PROGETTO.md#macchina-e-backup-verifica-del-7-dicembre-2026), [piano di manutenzione](10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione) |
 | Studiare la stanza | [Misura e requisiti](30-stanza/20-misura-stanza.md), [rilievo geometrico](30-stanza/35-rilievo-geometrico.md), [modellazione](30-stanza/30-modellazione-e-simulazione.md), [analisi con Octave](30-stanza/40-analisi-octave.md) |
 | Progettare i monitor | [Progetto del monitor](50-progettazione/50-progettazione-monitor.md), [topologie di crossover](50-progettazione/52-crossover-passivo-o-attivo.md), [ingombri](50-progettazione/59-studio-ingombri-cabinet.md), [dati di misura](50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md) |
 | Capire e ripetere il percorso audio | [Manuale DSP](60-dsp/61-camilladsp-manuale-tecnico.md), [architettura PC/Pi](latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md), [kit e verifica dopo il ripristino](../config/controllo-ascolto/README.md), [servizi del Pi](../config/pi/README.md), [progetto del cablaggio](70-realizzazione/68-cablaggio-quattro-vie.md) |

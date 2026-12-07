@@ -62,3 +62,15 @@ Osservato sulla postazione Windows il 2026-11-17. Nel primo tentativo il filtro 
 Aggiornamento 2026-11-19, MS-246/256: [DSP persistente e banco PipeWire collaudati](camilladsp-servizio-utente.md), con segnale virtuale 2/4, volume, mute a regime, controllo negativo e ripartenza dopo guasto. Installatore verificato e copia persistente nella home. I timeout audio sono stati ripristinati nel campione riavviando il solo WirePlumber; la causa interna resta aperta. Il prossimo lavoro indipendente è lo studio degli ingombri, mentre la prova CPU/CAD/DSP dopo riavvio resta da eseguire.
 
 Aggiornamento dopo il riavvio eseguito dall'utente il 2026-11-19: [collaudo CPU/CAD/DSP concluso](collaudo-dopo-riavvio-2026-11.md). Nuovo boot alle 14:21:33 CET, profilo CPU applicato, tre modelli e GUI riaperti, 82 impronte del kit coincidenti e banco DSP nuovamente riuscito. Il servizio DSP parte nella sessione utente, con Linger=no. L'unità FluidSynth allora fallita è stata [corretta e collaudata nella sessione successiva](fluidsynth-diagnosi-e-collaudo.md), PA-040 compiuta. Non occorre richiedere un altro riavvio per ripetere questa stessa verifica. Restano carico DAW, hardware, progetto acustico, backup finale e rete dopo il trasferimento.
+
+## Riscontro del 7 dicembre 2026
+
+Studio è disponibile per CAD, simulazioni e lavoro audio su file. La lettura SSH conferma Ubuntu 26.04.1 LTS, Ardour 9.0.0, Wine 10 con i386 e 48,1 GiB liberi su radice prima del nuovo Full. PipeWire, WirePlumber, FluidSynth, CamillaDSP e pannello sono attivi e abilitati. L'API restituisce Inactive, mute attivo e -60 dB.
+
+Il pannello di laboratorio installato coincide con il [kit corrente](../../config/controllo-ascolto/README.md). Include il ritorno in mute collaudato in MS-356. La nuova installazione si è avviata senza errore e l'unità appartiene al target di login. Studio è rimasto nella sessione in corso. [Intervento MS-374](../OPERATIONS-LOG.md#ms-374---2026-12-07---aggiornamento-del-pannello-di-laboratorio-su-studio).
+
+Veeam registra cinque Full con limite cinque. Il più recente è del 7 dicembre e include il pannello aggiornato. Archivio e descrittore sono stati verificati per SHA-256 su J. Conservato il Full esterno del 19 novembre. Il controllo di manutenzione ha dato esito 0 dopo la pubblicazione e trovato 243,9 GiB liberi su home. [Piano e controlli periodici](lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+
+La prova dalla copia esterna ha recuperato 35 file, verificati di nuovo dopo il boot di un sistema separato. Pannello e DSP sono attivi in attesa silenziata senza il Full collegato. [Ricostruzione da copia esterna](backup-finale-setup-2026-11.md#ricostruzione-da-copia-esterna).
+
+La configurazione del Pi e il collaudo con l'interfaccia reale rientrano nella messa in servizio della catena finale. Agenda e Veeam operano localmente su Studio. L'accesso SSH nella rete di casa, se serve, si configura secondo PA-022. [Pendenze e condizioni](../PENDING-ACTIONS.md).

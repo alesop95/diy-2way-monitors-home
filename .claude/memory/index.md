@@ -1,5 +1,9 @@
 # Snapshot di sincronizzazione
 
+## Studio, Full esterno e manutenzione, MS-373 a MS-380
+
+Pannello aggiornato e abilitato al login su Studio. Full del 7 dicembre pubblicato e riletto su J, cinque punti locali conservati. In QEMU recuperati 35 file e verificato l'avvio silenziato senza sorgente. Agenda Studio e CLI locale condivisa tengono scadenze e prove. Il rapporto contiene due interventi reali, recupero e nuovo banco audio. Attivazione del menu e del timer nell'account Ubuntu. [Piano e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+
 ## Master Ardour e rigenerazione, da MS-368 a MS-371
 
 Cinque WAV nelle playlist della sessione A24 producono un master PCM24 a 48 kHz verificato campione per campione. Una nuova sessione produce un WAV con la stessa impronta. Lo scambio dei riferimenti batteria fa fallire la verifica. Otto rigenerazioni valide dopo la correzione del controllo del metronomo Dummy. La ricevuta del banco conserva risultati, controprove e impronte.

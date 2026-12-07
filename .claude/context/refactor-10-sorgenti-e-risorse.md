@@ -45,3 +45,16 @@ La verifica di migrazione confronta le destinazioni dei link Markdown con quelle
 ## Ripristinare anche le modifiche locali di un repository
 
 Il passaggio a un unico progetto ha verificato la storia e l’albero di lavoro del precedente repository. Copiare l’ultimo commit avrebbe lasciato fuori i documenti locali e le note di progetto. Lo ZIP privato conserva entrambi. La prova rilegge le impronte dell’originale, estrae lo ZIP in una cartella di prova e controlla oggetti Git, ref e stato del lavoro. Il comando ordinario di verifica legge i documenti dalla radice unificata.
+
+## Consegna del Full e avvio del software recuperato
+
+Il controllo del 30 novembre trovava quattro Full. Il più recente precedeva l'installazione del pannello. Un nuovo Full del pannello in esercizio richiede una prova che colleghi catalogo, trasferimento e contenuto. Senza questa catena, una copia locale può risultare identica alla copia esterna e risalire comunque allo stato sbagliato.
+
+[consegna_full_studio.py](../../tools/consegna_full_studio.py) ricevuta la sessione verifica il suo esito, associa il Full alla data, rilegge la coppia dalla sorgente e la confronta sulla destinazione. La pubblicazione è l'ultima operazione.
+
+```python
+    verify(staged / RECEIPT, impronte=True)
+    staged.rename(target)
+```
+
+[manutenzione_studio.py](../../tools/manutenzione_studio.py) usa la data dell'ultima copia esterna verificata e apre una scadenza quando il catalogo locale vede un nuovo Full. MS-378 porta questo controllo sulla stessa macchina di esercizio, anche quando il disco USB è scollegato. La prova di recupero richiede una base separata, un campione di file identificato prima dell'estrazione e una prova del comportamento all'avvio senza le risorse della macchina originale. I limiti dei riscontri stanno nel [blocco ambiente](../../docs/10-ambiente/backup-finale-setup-2026-11.md).

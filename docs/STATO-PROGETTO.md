@@ -1,6 +1,6 @@
 # Progetto audio domestico: stato e documenti
 
-Aggiornamento del 2026-12-03. Il dossier riunisce stato, report e simulazioni. Controllo DSP, confronto reflex e direttività, cabinet nominali e tavola delle uscite laterali A24 sono verificati nel modello o su file. Il collaudo acustico produce un archivio ricalcolabile per la coppia di diffusori e la scrivania. Costruzione, taratura e qualifica dei dispositivi si completano sul prototipo.
+Aggiornamento del 2026-12-07. Il dossier riunisce stato, report e simulazioni. Controllo DSP, confronto reflex e direttività, cabinet nominali e tavola delle uscite laterali A24 sono verificati nel modello o su file. Il collaudo acustico produce un archivio ricalcolabile per la coppia di diffusori e la scrivania. Costruzione, taratura e qualifica dei dispositivi si completano sul prototipo.
 
 ## Fonti di verità: una per funzione
 
@@ -10,7 +10,8 @@ Aggiornamento del 2026-12-03. Il dossier riunisce stato, report e simulazioni. C
 | Catena di riferimento, distinta e budget | [Capitolo 67](70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md) |
 | Schema delle quattro vie e conversione di linea | [Capitolo 68](70-realizzazione/68-cablaggio-quattro-vie.md) |
 | Fianchi A24 e cablaggio | [Tavola dei fianchi](figure/fianchi-a24-20261130/fianchi-a24.pdf), [discesa sullo ST-120](70-realizzazione/69a-discesa-cavi-st120.md) |
-| Stato Ubuntu e backup | [Ricognizione corrente](#macchina-e-backup-verifica-del-30-novembre-2026) |
+| Stato Ubuntu e backup | [Ricognizione corrente](#macchina-e-backup-verifica-del-7-dicembre-2026) |
+| Manutenzione software | [Piano e controlli periodici](10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione) |
 | Uso e controllo del DSP | [Manuale CamillaDSP](60-dsp/61-camilladsp-manuale-tecnico.md) |
 | Montaggio e collaudo | [Procedura 70](70-realizzazione/70-realizzazione-e-verifica.md), [scheda 70a](70-realizzazione/70a-scheda-collaudo-a24.md) e [fascicolo A24](70-realizzazione/70b-fascicolo-a24.md) |
 | Pendenze e verifiche sospese | [PENDING-ACTIONS.md](PENDING-ACTIONS.md) |
@@ -35,25 +36,25 @@ Lo stato complessivo è questo: la preparazione software ha superato i collaudi 
 | Fronte | Risultato disponibile | Limite attuale |
 |---|---|---|
 | Ubuntu Studio | Ambiente di lavoro ricostruito, programmi di progettazione e CAD collaudati, profilo CPU corretto, DSP e MIDI verificati anche dopo riavvio/accesso. | Prestazioni con la futura interfaccia e il carico reale di registrazione da qualificare. |
-| Protezione del setup | Quattro Full rilevati il 30 novembre. Ricalcolate con esito positivo le due impronte del Full del 19 novembre su J:. | Recupero a livello di file. Il pannello installato il 23 novembre si ricostruisce dal kit versionato. |
+| Protezione del setup | Cinque Full locali. Full del 7 dicembre verificato su J. Recupero di 35 file e avvio del pannello e del DSP su una base Ubuntu separata. | Ripristino a livello di file. Un SSD vuoto richiede una base Ubuntu installabile. |
 | Monitor a due vie | Confronto chiusa/reflex, direttività ideale e livelli; tre assiemi nominali con frontali, incassi e rinforzo, nativi/STEP/DXF e distinte. | Giochi di lavorazione, fissaggi, ingombri reali, giunzioni, appoggi e risposta acustica restano da approvare sul prototipo. |
 | DSP sul PC | CamillaDSP 4.1.3 persistente e banco virtuale verificati; filtri, volume, mute, separazione delle vie e ripartenza controllata. | Il servizio è intenzionalmente in attesa silenziata senza profilo finale; il banco non è il crossover calibrato dei diffusori. |
-| Ascolto autonomo e controllo comune | Pannello Mix/Ascolto, WebSocket reale, volume/mute, osservazione ALSA/clock, grafo PC PipeWire e sorveglianza sviluppati; prova audio su file a 44,1/48 kHz e browser desktop/mobile. | Pannello installato e attivo in laboratorio; avvio automatico ancora disabilitato. Identità, jack, clock e percorso fisico PC/Pi restano da qualificare. |
+| Ascolto autonomo e controllo comune | Pannello Mix/Ascolto, WebSocket reale, volume/mute, osservazione ALSA/clock, grafo PC PipeWire e sorveglianza sviluppati; prova audio su file a 44,1/48 kHz e browser desktop/mobile. | Il pannello aggiornato è attivo in laboratorio e abilitato al login. Identità, jack, clock e percorso fisico PC/Pi restano da qualificare. |
 | Amplificatori posseduti | Schede Marshall MG15, Fender Frontman 65R ed EKO basso da 30 W, manuali e studio precedente acquisiti. | Nessuna caratterizzazione completa degli esemplari o diagnosi del guasto EKO eseguita. |
 
 Le prove sulla macchina sono descritte in [collaudo dopo riavvio](10-ambiente/collaudo-dopo-riavvio-2026-11.md), [servizio DSP](10-ambiente/camilladsp-servizio-utente.md), [MIDI](10-ambiente/fluidsynth-diagnosi-e-collaudo.md) e [backup finale](10-ambiente/backup-finale-setup-2026-11.md). Non occorre ripetere installazioni, riavvio o backup per poter continuare il progetto teorico.
 
-## Macchina e backup, verifica del 30 novembre 2026
+## Macchina e backup, verifica del 7 dicembre 2026
 
 ### Stato letto su Ubuntu Studio
 
-Ubuntu 26.04.1 LTS, kernel 7.0.0-43-generic, in funzione da circa undici giorni al momento della verifica SSH. La radice aveva 49 GiB liberi e /home 264 GiB. Sono due partizioni dello stesso SSD NVMe. La RAM disponibile era circa 13 GiB. Questi dati descrivono il momento della lettura.
+Ubuntu 26.04.1 LTS con radice e /home sullo stesso SSD NVMe. Il 7 dicembre la radice aveva 48,1 GiB liberi prima del Full, /home 243,9 GiB dopo il Full. Per la prossima misura si usa il [controllo di manutenzione](10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
 
 | Area | Esito verificato | Uso pratico |
 |---|---|---|
 | CPU e audio di base | Il servizio CPU è abilitato e ha terminato regolarmente con codice 0. PipeWire, WirePlumber e FluidSynth erano attivi. | Usare la postazione per studio, simulazione, MIDI e preparazione di sessioni. Il carico della DAW e la latenza di registrazione vanno misurati con l’interfaccia scelta. |
 | CAD e software Windows | Launcher FreeCAD 1.1.4 eseguibile e pacchetti Wine 10.0, incluso i386, presenti. Apertura e salvataggio CAD già collaudati. | Aprire i modelli A24 e continuare a lavorare con il corredo già installato. Vincoli di licenza e import dei GLL sono nella documentazione dei programmi. |
-| DSP e pannello | Entrambe le unità attive, con zero riavvii contati. Motore abilitato al login, pannello ancora disabilitato al login. API in laboratorio, Inactive, mute attivo e livello -60 dB. | Aprire il pannello per il banco virtuale. Per l’avvio futuro al login è disponibile il comando manuale del [manuale CamillaDSP](60-dsp/61-camilladsp-manuale-tecnico.md). Jack, clock e autonomia del Pi richiedono la qualifica fisica. |
+| DSP e pannello | Unità attive e abilitate al login. Il pannello aggiornato risponde in laboratorio con Inactive, mute attivo e livello -60 dB. | Aprire il pannello per il banco virtuale. Jack, clock e autonomia del Pi richiedono la qualifica fisica. |
 
 ### Che cosa si può recuperare
 
@@ -61,27 +62,29 @@ Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il de
 
 | Copia o risorsa | Riscontro | Copertura |
 |---|---|---|
-| Deposito Veeam su Ubuntu | Quattro Full del 17 e 21 settembre e del 18 e 19 novembre. Ognuno risulta completato e con Is corrupt false nell’elenco attuale. Limite quattro, avvio automatico e health check disabilitati. | Recupero locale di un file o di una configurazione precedente se il disco è leggibile. |
-| Full esterno su J: | Coppia del 19 novembre riletta oggi per intero. Archivio da 20 995 842 048 byte e descrittore da 35 790 byte, con SHA-256 corrispondenti alla ricevuta. | Recupero dei file inclusi anche in caso di guasto dell’SSD interno. Il punto locale è stato montato il 19 novembre e verificato con otto file del setup e 82 voci CAD. Il montaggio diretto della copia esterna resta da provare. |
-| Sorgenti Git | Codice, configurazioni, CAD e kit di controllo rigenerato da una copia pulita. | Reinstallazione del pannello del 23 novembre e rigenerazione A24. |
+| Deposito Veeam su Ubuntu | Cinque Full del 17 e 21 settembre, del 18 e 19 novembre e del 7 dicembre. Cinque punti senza segnalazioni di corruzione. Limite cinque. | Recupero locale di un file o di una configurazione precedente se il disco è leggibile. |
+| Full esterno su J: | Coppia del 7 dicembre, archivio da 21.104.959.488 byte e descrittore da 44.165 byte. Entrambe le impronte coincidono con le sorgenti. Copia precedente del 19 novembre disponibile. | Import verificato da copia di J su sistema separato, con 35 file recuperati e riletti dopo l'avvio. |
+| Sorgenti Git | Codice, configurazioni, CAD e kit di controllo rigenerato da una copia pulita. | Reinstallazione del pannello di laboratorio e rigenerazione A24. |
 
 Il 4 dicembre è stata ripetuta la verifica SHA-256 dei due file su J. Il Full locale corrispondente è stato montato da Veeam e otto file di avvio, configurazione e software sono stati copiati e verificati in una cartella isolata. La prova copre 8.224.032 byte, inclusi CamillaDSP e i launcher CAD e DAW. Il tempo osservato per montare, recuperare, rileggere e smontare è 5,13 s, ai quali si aggiunge la lettura delle impronte dell'archivio. I quattro punti del deposito sono rimasti invariati. [Prova di recupero Ubuntu](10-ambiente/backup-finale-setup-2026-11.md#prova-di-recupero-in-una-cartella-separata)
+
+Il 7 dicembre è stato aperto il nuovo Full a partire dalla coppia esterna verificata. Dopo il recupero del campione, la VM ha avviato un disco autonomo in UEFI senza rete o sorgente. Le 35 impronte coincidono. Pannello, DSP e PipeWire sono attivi e l'API risponde in attesa con mute e -60 dB. [Procedura di ricostruzione](10-ambiente/backup-finale-setup-2026-11.md#ricostruzione-da-copia-esterna).
 
 Il fascicolo privato su Windows richiede una copia distinta. I sorgenti della tesi in `docs/latex/relazione/`, le copie locali dei paper, il database dello spoglio e gli estratti sotto `_notes/` sono fuori dal versionamento e dal Full di Ubuntu. I registri tracciati conservano metadati e impronte. Il 3 dicembre la prova MS-350 ha riletto 14 sorgenti della tesi da un archivio temporaneo e li ha compilati in una cartella vuota con pdfLaTeX e Biber. Le 18 pagine coincidono nel testo con la consegna. Per la conservazione nel tempo occorre una copia del perimetro privato su un supporto distinto. [Guida LaTeX](latex/README.md#relazione-complessiva) · [Biblioteca offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato).
 
 ### Come procedere
 
-- **Per usare la macchina oggi.** Lavora su CAD, preparazione delle sessioni e banco DSP con i programmi già disponibili. Il pannello si consulta su Ubuntu all’indirizzo http://127.0.0.1:12342. Se lo vuoi a ogni login, abilita manualmente diy-listening-control.service come indicato nel manuale e controlla che il pannello apra ancora silenziato al successivo accesso.
+- **Per usare la macchina oggi.** Lavora su CAD, preparazione delle sessioni e banco DSP con i programmi già disponibili. Il pannello abilitato al login si consulta su Ubuntu all’indirizzo http://127.0.0.1:12342.
 - **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la [procedura già provata](10-ambiente/veeam-agent-linux.md). Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restore_file.html)
 - **Per ripartire dopo un guasto dell’SSD.** Prepara Ubuntu Studio e Veeam su un disco di prova o in una VM. Rendi leggibile la copia esterna, ripristina i file in una destinazione separata e ricostruisci pacchetti e unità seguendo la [scheda di reinstallazione](10-ambiente/scheda-reinstallazione.md). Riapplica il [kit di controllo](../config/controllo-ascolto/README.md) e verifica accesso, apertura CAD, MIDI e API DSP in stato silenziato. Un ripristino completo avviato e il tempo necessario restano da misurare.
-- **Per avere un punto che includa il pannello installato.** Programma un nuovo Full dopo aver deciso quali punti locali conservare. Il limite è già raggiunto. Conserva la copia esterna del 19 novembre finché quella nuova non abbia esito Success, sia stata riletta a campione e le due impronte coincidano fuori macchina. Lo spazio libero osservato permette di valutare la corsa. Per i dati privati della postazione verifica a parte cosa salvare e su quale supporto.
+- **Per mantenere il setup recuperabile.** L'agenda al login di Studio elenca Full, copia esterna, recupero, banco audio e aggiornamenti. Rivedi la conservazione prima del prossimo Full. Per i dati privati usa il perimetro di copia della ricerca. [Piano di manutenzione](10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
 
-Dalla postazione Windows il controllo da ricevuta si ripete indicando il file accanto a VBK e VBM. Con SHA-256 si legge tutto l’archivio. Per una verifica rapida delle sole dimensioni si può omettere l’ultimo argomento.
+Dal terminale di Studio il controllo da ricevuta si ripete col disco collegato. Indica il file accanto a VBK e VBM. Con SHA-256 si legge tutto l’archivio.
 
-```powershell
-cd "E:/diy-2way-monitors-home"
-$ricevuta = Read-Host "Percorso completo di verifica-copia.json"
-python tools/check-pending-actions.py --ricevuta-backup "$ricevuta" --sha256
+```bash
+cd "$HOME/diy-2way-monitors-home"
+read -r -p "Percorso di verifica-copia.json: " ricevuta
+python3 -B tools/check-pending-actions.py --ricevuta-backup "$ricevuta" --sha256
 ```
 
 ## Report dettagliati: come ricostruire il lavoro
@@ -108,7 +111,7 @@ Il [completamento nominale](latex/sorgenti/64-reflex-direttivita-e-cabinet-nomin
 - [Confronto dei tre cabinet](../build/consegna-cabinet-20261119/confronto.html): pagina locale con viste, dimensioni e collegamenti ai file. Le immagini mostrano viste statiche.
 - Per ruotare davvero il modello in FreeCAD aprire [A24](../build/consegna-cabinet-20261119/cad/A24/studio.FCStd), [B27](../build/consegna-cabinet-20261119/cad/B27/studio.FCStd) oppure [C24](../build/consegna-cabinet-20261119/cad/C24/studio.FCStd). I tre solidi sono esplorativi: non autorizzano il taglio del legno.
 
-Le figure finali sono in docs/figure; build conserva dati di simulazione e pacchetti CAD rigenerabili. Non vengono create immagini permanenti per ogni pagina PDF. Il pannello è stato installato manualmente e verificato il 23 novembre; rimane da abilitarne l'avvio al login. La [procedura di avvio e consegna](../config/controllo-ascolto/README.md) conserva comandi e verifica.
+Le figure finali sono in docs/figure; build conserva dati di simulazione e pacchetti CAD rigenerabili. Non vengono create immagini permanenti per ogni pagina PDF. Il pannello di laboratorio è stato aggiornato e abilitato al login il 7 dicembre. La [procedura di avvio e consegna](../config/controllo-ascolto/README.md) conserva comandi e verifica.
 
 ## Come funzionerà la catena
 
@@ -213,7 +216,7 @@ Il [report gain staging](latex/pdf/gain-staging.pdf) documenta formule, dati nom
 
 ## Sviluppo e attività residue
 
-Il basso protetto e la trasformazione nominale sono calcolati e verificati nel motore su file. Il controllo comune comprende API reale, osservazione ALSA, percorso PC PipeWire, pannello e sorveglianza: il [manuale](60-dsp/61-camilladsp-manuale-tecnico.md) collega codice, prove e misure. Il pannello è installato e attivo; restano abilitazione al login e qualifica hardware. Il software non certifica diffusori, jack, clock o livelli acustici reali. Il modulo WebSocket già presente su Ubuntu viene riusato senza aggiungere dipendenze al Python Windows.
+Il basso protetto e la trasformazione nominale sono calcolati e verificati nel motore su file. Il controllo comune comprende API reale, osservazione ALSA, percorso PC PipeWire, pannello e sorveglianza: il [manuale](60-dsp/61-camilladsp-manuale-tecnico.md) collega codice, prove e misure. Il pannello è installato, attivo e abilitato al login. Diffusori, jack, clock e livelli acustici richiedono misura sulla catena fisica. Il modulo WebSocket già presente su Ubuntu viene riusato senza aggiungere dipendenze al Python Windows.
 
 Il [fascicolo nominale A24](70-realizzazione/70b-fascicolo-a24.md) riunisce gli assiemi con il foro sul fianco esterno, la distinta dei pannelli, le quattro vie e i report. La scheda si compila con i componenti effettivi, dalla prova a secco al collaudo acustico.
 

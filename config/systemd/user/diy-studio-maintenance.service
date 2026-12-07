@@ -1,0 +1,13 @@
+[Unit]
+Description=Controllo locale di manutenzione Ubuntu Studio
+After=pipewire.service wireplumber.service fluidsynth.service diy-monitor-dsp.service diy-listening-control.service
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.local/lib/diy-studio-maintenance/rilascio.env
+StateDirectory=diy-studio-maintenance
+StateDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=true
+TimeoutStartSec=3min
+ExecStart=/usr/bin/python3 -B %h/.local/lib/diy-studio-maintenance/manutenzione_studio.py --sha256-pannello ${DIY_STUDIO_PANEL_SHA256} --stato %S/diy-studio-maintenance --notifica

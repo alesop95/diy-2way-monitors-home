@@ -42,6 +42,10 @@ MS-341 aggiunge il report di gain staging in `docs/latex` con pdfLaTeX e Latin M
 
 MS-335 verifica il kit del pannello da una copia pulita con tools/test_consegna_controllo.py. Il generatore riusa font_Org-A.py e il banco file legge solo sorgenti. tools/test_lint_ui.py verifica il controllo HTML sulla timeline e il riconoscimento del CSS.
 
+Su Studio, `tools/aggiorna_pannello_studio.py --locale` verifica il kit in esercizio e applica il nuovo kit su invocazione manuale, con directory di ritorno e controllo API. Per il Full esterno `tools/consegna_full_studio.py --sessione` legge Veeam e pubblica sul disco USB collegato a Ubuntu dopo il confronto integrale delle impronte. L'unità e il timer utente `diy-studio-maintenance` eseguono `tools/manutenzione_studio.py` al login del gestore utente e poi ogni giorno, con rapporto locale e notifiche delle scadenze sul bus desktop.
+
+`tools/agenda_studio.py` apre dal menu il rapporto locale con il design personale. `tools/interventi_studio.py` è il contratto JSON condiviso fra Claude e Codex. Verifica gli interventi, rigenera `docs/10-ambiente/rapporto-interventi-studio.md` sotto blocco e proietta le date nel calendario utente. `tools/test_interventi_studio.py` controlla concorrenza, riuso, sincronizzazione e rifiuto delle prove incomplete.
+
 Dal commit 49b41bf gli script di chiusura PowerShell e Bash eseguono codex-parita.py --check, cercandolo anche sotto .claude/templates/tools. Le verifiche estese della matrice valgono per la chiusura del template.
 
 MS-333 usa tools/aggiorna-timeline.py per leggere le voci datate, riusando il generatore storico. La relazione complessiva è locale in docs/latex/relazione, con pdfLaTeX e Biber. I capitoli tematici usano il preambolo precedente a MS-329.

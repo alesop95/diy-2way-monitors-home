@@ -2,7 +2,7 @@
   "schema": "fonti-usi-audio-1",
   "data": "2026-12-07",
   "perimetro": {
-    "file": 161,
+    "file": 162,
     "radici": [
       "docs",
       ".claude/context",
@@ -3355,7 +3355,7 @@
       "usi": [
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 60,
+          "riga": 61,
           "sezione": "Che cosa si può recuperare",
           "contesto": "Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux"
         }
@@ -4220,6 +4220,34 @@
       }
     },
     {
+      "id": "SRC-94FE488B45F33969",
+      "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html",
+      "aliases": [],
+      "titolo": "systemd.timer",
+      "ente": "systemd",
+      "tipo": "documentazione_ufficiale",
+      "versione": "systemd 262, consultata il 2026-12-07",
+      "spiegazione": "Scadenze monotone relative al gestore utente e alla precedente attivazione.",
+      "usi_progettuali": "MS-378, timer utente dopo il login su Studio e nuova verifica a macchina accesa.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-07",
+        "nota": "Verificata la sintassi delle unità con systemd-analyze in Ubuntu WSL."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "OnStartupSec, OnUnitActiveSec e attivazione del servizio associato."
+      },
+      "usi": [
+        {
+          "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
+          "riga": 49,
+          "sezione": "Piano di manutenzione",
+          "contesto": "Ubuntu Studio esegue il proprio controllo attraverso il gestore systemd dell'utente, due minuti dopo il suo avvio e poi a calendario giornaliero. Il timer recupera le corse saltate durante spegnimento o sospensione. Ogni esecuzione ricalcola le date a partire dall'ultimo intervento verificato. Aprire **Agenda Studio** "
+        }
+      ]
+    },
+    {
       "id": "SRC-952FCEDADA52AA79",
       "url": "https://repository.veeam.com/backup/linux/agent/dpkg/debian/public/pool/veeam/v/veeam-release-deb/veeam-release-deb_1.0.11_amd64.deb",
       "aliases": [],
@@ -4989,7 +5017,7 @@
         },
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 75,
+          "riga": 78,
           "sezione": "Come procedere",
           "contesto": "- **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la [procedura già provata](10-ambiente/veeam-agent-linux.md). Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restor"
         }
@@ -6605,6 +6633,34 @@
       }
     },
     {
+      "id": "SRC-DC94FB561BCE78E4",
+      "url": "https://helpcenter.veeam.com/docs/agentforlinux/userguide/license_agreement.html",
+      "aliases": [],
+      "titolo": "License Agreement",
+      "ente": "Veeam",
+      "tipo": "manuale_produttore",
+      "versione": "Veeam Agent for Linux 13, consultata il 2026-12-07",
+      "spiegazione": "Accettazione dei termini del prodotto e dei componenti terzi per poter recuperare un Full.",
+      "usi_progettuali": "Procedura di prova su una nuova installazione offline.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-07",
+        "nota": "La CLI 6.3.2.1405 ha confermato entrambe le richieste nella macchina di prova."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Precondizione di licenza per recupero via CLI."
+      },
+      "usi": [
+        {
+          "file": "docs/10-ambiente/backup-finale-setup-2026-11.md",
+          "riga": 66,
+          "sezione": "Ricostruzione da copia esterna",
+          "contesto": "Per un SSD sostitutivo serve una base Ubuntu compatibile. Il Full Veeam di Studio contiene file e directory. Partizioni, bootloader e sistema base si ricostruiscono con il supporto di installazione. Il collaudo usa QEMU sulla postazione, firmware UEFI, Ubuntu 26.04, Veeam 6.3.2.1405 e nessuna interfaccia di rete. Una n"
+        }
+      ]
+    },
+    {
       "id": "SRC-DCCC645C4726DFF7",
       "url": "https://downloads.focusrite.com/focusrite/scarlett-2nd-gen/scarlett-2i2-2nd-gen",
       "aliases": [],
@@ -7617,7 +7673,7 @@
       "usi": [
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 60,
+          "riga": 61,
           "sezione": "Che cosa si può recuperare",
           "contesto": "Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux"
         }
@@ -9925,7 +9981,7 @@
         },
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 139,
+          "riga": 142,
           "sezione": "Componenti, mobile e schermo: che cosa è una proposta",
           "contesto": "L'obiettivo storico del diffusore montato è 60 Hz-20 kHz entro ±2 dB, con verifica in asse e a ±10° nei due piani. Il confronto alla scrivania usa misure per canale e un bersaglio in ambiente dichiarato. I risultati restano da misurare sul prototipo. [Criterio di collaudo](70-realizzazione/70-realizzazione-e-verifica.m"
         }

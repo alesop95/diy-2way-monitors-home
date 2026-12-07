@@ -42,4 +42,102 @@ Ottimizzare non significa imporre sempre il profilo di massima prestazione. Per 
 
 Il pieno del 18 novembre è stato verificato nel deposito locale `/home/veeam-repo`, che si trova sullo stesso SSD della macchina. Il solo elenco del deposito non prova che esista una copia sulla postazione. Prima del trasferimento fisico va completata la copia fuori macchina di archivio e descrittore, confrontando entrambe le impronte. Nome della cartella, nomi esatti dei file e comandi compilati sono nelle prove private. Lo stato resta quello della [procedura del backup](backup-ottimizzazione-2026-11.md).
 
-Sul disco esterno resta un solo pieno verificato, dopo la sostituzione autorizzata dei vecchi file. La conservazione locale attuale è tre punti e tutti e tre sono da preservare: non si avvia automaticamente un quarto backup a ogni modifica. Prima di una nuova corsa si rivaluta la conservazione e la destinazione. Il software può essere pronto al trasferimento prima di schermo e diffusori; il nuovo indirizzo di casa e i futuri collaudi hardware si verificano quando diventano disponibili.
+Dal 7 dicembre ci sono cinque Full sul deposito locale. Sul disco esterno sono verificati i Full del 19 novembre e del 7 dicembre. Prima di una nuova corsa si rivalutano conservazione, spazio e destinazione. Il nuovo indirizzo di casa e i futuri collaudi hardware si verificano quando diventano disponibili.
+
+## Piano di manutenzione
+
+Ubuntu Studio esegue il proprio controllo attraverso il gestore systemd dell'utente, due minuti dopo il suo avvio e poi a calendario giornaliero. Il timer recupera le corse saltate durante spegnimento o sospensione. Ogni esecuzione ricalcola le date a partire dall'ultimo intervento verificato. Aprire **Agenda Studio** dal menu delle applicazioni per rivedere scadenze e avvisi. L'agenda mostra l'ora dell'ultima lettura e segnala uno stato vecchio. Durante l'ascolto il livello può essere diverso da -60 dB. Quando il pannello è in attesa, il controllo richiede il mute. [Manuale systemd.timer](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html).
+
+| Quando | Controllo o intervento | Criterio di completamento |
+|---|---|---|
+| Dopo il login e ogni giorno | Consultare il controllo locale di Studio. Il servizio tenta la notifica nel desktop quando c'è un errore o una scadenza. | Servizi attivi e abilitati, pannello allineato, stato leggibile, almeno 10 GiB liberi sulla radice e 60 GB su home. Un guasto Veeam lascia consultabili le scadenze indipendenti. |
+| Dopo un aggiornamento sostanziale, oppure entro 30 giorni | Avviare un Full Veeam dopo aver verificato spazio, conservazione e assenza di corse attive. | Esito Success e punto rileggibile nel catalogo locale. |
+| A ogni nuovo Full | Collegare il disco esterno a Studio e verificare la coppia VBK/VBM dalla stessa macchina. | Due SHA-256 coincidenti e ricevuta aggiornata. A disco scollegato, l'agenda usa la data dell'ultima verifica eseguita. |
+| Ogni 30 giorni e a ogni rilascio del pannello, DSP o flusso DAW | Eseguire il banco su file e registrare `banco_audio`. | Identità dei file confrontata, procedura di ritorno disponibile, DSP all'avvio silenziato, prova DAW su file. |
+| Ogni 90 giorni e dopo un cambio del metodo di backup | Ripetere da una copia esterna la prova su un sistema separato e registrare `prova_recupero`. | File ed eseguibili recuperati e riletti, configurazioni riapplicate, avvio del sistema di prova. |
+| Dopo modifiche a libreria, OCR, fonti o tesi | Eseguire il piano di copia sul sistema che ospita i dati della ricerca. | Mirror e SQLite leggibili, ricevute per impronta e campione ricompilato senza il supporto di origine. [Procedura](../90-riferimenti/biblioteca-e-vault-fonti.md#copia-e-recupero-dei-dati-della-ricerca). |
+| Ogni 30 giorni e prima di aggiornare sistema o applicazioni | Esaminare gli aggiornamenti di kernel realtime, Wine i386, Veeam, FreeCAD e Ardour. Registrare `revisione_software`. | Salvare uno stato di ritorno prima delle modifiche. Ripetere avvio, MIDI, apertura CAD e prova DSP/DAW dopo la modifica pertinente. |
+
+### Attivazione su Ubuntu Studio
+
+Dal terminale di Studio, aprire la copia locale dei sorgenti. Le unità si installano nell'account che esegue le sessioni audio. L'impronta è quella del pannello nel rilascio corrente.
+
+```bash
+cd "$HOME/diy-2way-monitors-home"
+(
+  set -eu
+  libreria="$HOME/.local/lib/diy-studio-maintenance"
+  unita="$HOME/.config/systemd/user"
+  install -d "$libreria" "$unita"
+  install -m 0644 tools/manutenzione_studio.py tools/agenda_studio.py "$libreria/"
+  install -m 0644 config/documenti/personale-tecnico.json "$libreria/agenda-stile.json"
+  install -m 0644 config/systemd/user/diy-studio-maintenance.{service,timer} "$unita/"
+  impronta=$(sha256sum tools/pannello_ascolto.py | cut -d ' ' -f1)
+  configurazione=$(mktemp "$libreria/.rilascio.XXXXXX")
+  trap 'rm -f -- "$configurazione"' EXIT
+  printf 'DIY_STUDIO_PANEL_SHA256=%s\n' "$impronta" > "$configurazione"
+  mv -f -- "$configurazione" "$libreria/rilascio.env"
+  python3 -B "$libreria/agenda_studio.py" --crea-collegamento
+  python3 -B tools/interventi_studio.py sincronizza
+  systemctl --user daemon-reload
+  systemctl --user enable --now diy-studio-maintenance.timer
+)
+systemctl --user start diy-studio-maintenance.service
+systemctl --user list-timers diy-studio-maintenance.timer
+python3 -B "$HOME/.local/lib/diy-studio-maintenance/manutenzione_studio.py" --agenda
+```
+
+I codici del controllo sono 0 per esito regolare, 1 per problemi rilevati e 2 per lettura fallita. **Agenda Studio** apre una vista locale nel browser. `--agenda` mostra lo stesso stato dal terminale. Il JSON è in `${XDG_STATE_HOME:-$HOME/.local/state}/diy-studio-maintenance/ultimo.json`. Prima prova in esercizio: aprire il menu, verificare che arrivi un avviso in presenza di una scadenza e controllare che l'ultimo rilevamento aggiorni l'orario. Gli interventi si registrano dopo averli eseguiti. Per esempio, il riscontro già archiviato del 7 dicembre si può importare direttamente nel rapporto del progetto:
+
+```bash
+cd "$HOME/diy-2way-monitors-home"
+python3 -B tools/interventi_studio.py registra prova_recupero --ricevuta "_notes/ripristino-studio-20261207-prove.zip" --data 2026-12-07
+systemctl --user start diy-studio-maintenance.service
+```
+
+Il timer si disattiva con `systemctl --user disable --now diy-studio-maintenance.timer`. I log si leggono con `journalctl --user -u diy-studio-maintenance.service`. Prima del prossimo rilascio del pannello, leggere `manifesto_sha256` con `python3 -B tools/aggiorna_pannello_studio.py --locale`. Dopo aver preparato il nuovo kit, usare `--locale --applica --sha256-installata` con quell'impronta e aggiornare `rilascio.env` con l'impronta del nuovo pannello verificato. Un cambio dell'unità audio richiede la prova della sua migrazione.
+
+### Full e copia esterna dalla stessa macchina
+
+Veeam conserva il lavoro e il repository su Studio. Dopo spazio, conservazione e assenza di corse concorrenti si può avviare il Full. Il limite corrente è cinque punti. Con cinque punti già presenti, prima del prossimo avvio si decide quali preservare. [Procedura Veeam](veeam-agent-linux.md).
+
+```bash
+veeamconfig job info --name backup-file-sistema
+veeamconfig session list
+df -h /home
+```
+
+Dopo aver verificato i risultati e deciso la conservazione, l'operatore avvia il lavoro:
+
+```bash
+veeamconfig job start --name backup-file-sistema --activeFull
+```
+
+Dopo Success, collegare e montare su Studio il disco esterno. Indicare il deposito esistente e l'ID restituito dal comando di avvio. Lo strumento controlla lavoro, intervallo orario e identità del punto. Pubblica VBK e VBM con la ricevuta dopo aver verificato le impronte. Un nuovo Full nello stesso giorno ha una cartella con l'orario e una nuova scadenza di copia. Una ripetizione rilegge la coppia già pubblicata. Attendere Success ed espellere il disco prima di staccarlo. La copia usa il disco montato in `/media` o `/mnt`, distinto dai filesystem di sistema.
+
+```bash
+cd "$HOME/diy-2way-monitors-home"
+read -r -p "ID della sessione Full Veeam: " sessione
+read -r -p "Percorso del deposito sul disco esterno: " deposito
+python3 -B tools/consegna_full_studio.py --sessione "$sessione" --deposito-esterno "$deposito"
+```
+
+### Dalla sessione Claude o Codex su Studio
+
+Aprire la sessione nella copia locale del progetto. Entrambi gli agenti usano lo stesso comando, con risposte JSON e sottocomandi predefiniti. `contratto` elenca gli input e le prove ammesse. `stato` legge il calendario e gli interventi già documentati. `sincronizza` trasferisce le date verificate dal Markdown al calendario locale. Si può ripetere dopo avere aggiornato la copia del progetto.
+
+```bash
+cd "$HOME/diy-2way-monitors-home"
+python3 -B tools/interventi_studio.py contratto
+python3 -B tools/interventi_studio.py stato
+```
+
+| Intervento | Azione ammessa | Riscontro scritto nel rapporto |
+|---|---|---|
+| Banco audio | `esegui banco_audio` | CamillaDSP su file a 44,1 e 48 kHz, controlli automatici su campioni e routing. |
+| Revisione software | `esegui revisione_software` | Simulazione APT con indici locali recenti. Se gli indici sono vecchi, aggiornali quando la rete è disponibile e ripeti. |
+| Full Veeam | `esegui full_veeam` per leggere i prerequisiti. L'operatore avvia il lavoro. `registra full_veeam --sessione ID` verifica il risultato. | Sessione Success e punto Full nel catalogo. |
+| Copia esterna | `esegui copia_esterna --sessione ID --deposito-esterno PERCORSO` | Archivio e descrittore riletti integralmente sul disco montato. |
+| Ripristino | `esegui prova_recupero` per vedere il passo richiesto. `registra prova_recupero --ricevuta ZIP --data AAAA-MM-GG` valida la prova. | Secondo avvio autonomo, rilettura per impronta e API in attesa silenziata. |
+
+Il [rapporto degli interventi](rapporto-interventi-studio.md) è generato soltanto a fronte di una prova riuscita e si aggiorna in modo atomico. La stessa prova registrata da Claude o Codex conserva una sola voce. Le verifiche ripetute della stessa coppia sul disco possono rileggere i byte. Il blocco impedisce due scritture concorrenti nello stesso albero di lavoro. I file grezzi, i percorsi privati e gli identificativi della macchina restano nel livello locale. Gli esiti 0, 1 e 2 indicano rispettivamente disponibilità o successo, intervento in attesa, errore. L'operatore usa la procedura di chiusura del progetto per versionare il rapporto.

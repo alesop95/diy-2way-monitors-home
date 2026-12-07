@@ -6,6 +6,7 @@ check-copie-modelli.py
 Test-Allineamento.py
 check-privato.py
 test_backup_ubuntu.py
+test_interventi_studio.py
 test_prova_recupero_ubuntu.py
 test_backup_ricerca.py
 aggiorna-timeline.py --self-test

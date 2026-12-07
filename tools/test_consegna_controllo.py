@@ -11,9 +11,41 @@ from uuid import uuid4
 from zipfile import ZipFile
 
 from font_Org-A import FONT_FILES
+from aggiorna_pannello_studio import cambia_kit
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+class AggiornamentoControllo(unittest.TestCase):
+    def test_ripristina_il_kit_precedente_se_l_api_non_torna_in_mute(self):
+        root = ROOT / 'build' / ('test-aggiorna-pannello-' + uuid4().hex)
+        root.mkdir(parents=True)
+        active, candidate, previous = (root / name for name in ('active', 'candidate', 'previous'))
+
+        def cleanup():
+            for path in (active, candidate, previous):
+                if path.exists():
+                    (path / 'versione').unlink(missing_ok=True)
+                    path.rmdir()
+            root.rmdir()
+
+        self.addCleanup(cleanup)
+        for path, version in ((active, 'precedente'), (candidate, 'aggiornato')):
+            path.mkdir()
+            (path / 'versione').write_text(version, encoding='utf-8')
+        events = []
+
+        def failing_check():
+            self.assertEqual((active / 'versione').read_text(encoding='utf-8'), 'aggiornato')
+            raise ValueError('API: stato estraneo')
+
+        with self.assertRaisesRegex(ValueError, 'stato estraneo'):
+            cambia_kit(active, candidate, previous, False, events.append, failing_check)
+        self.assertEqual((active / 'versione').read_text(encoding='utf-8'), 'precedente')
+        self.assertEqual((candidate / 'versione').read_text(encoding='utf-8'), 'aggiornato')
+        self.assertEqual(events, ['stop', 'start', 'stop', 'start'])
+        self.assertFalse(previous.exists())
 
 
 class KitControllo(unittest.TestCase):

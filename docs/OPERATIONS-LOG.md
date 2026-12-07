@@ -6429,6 +6429,60 @@ Perimetro: rendere verificabili dalla postazione i risultati di home recording e
 3. Riletta l'impronta del WAV consegnato in `build/collaudo-ardour-a24.wav`. Rimossi duplicati e script di diagnosi locali. Su Studio il controllo per i prefissi dei banchi conta zero cartelle temporanee. Le edizioni degli strumenti e i risultati del master, della ripetizione e della controprova sono nella [ricevuta DAW](../research-vault/collaudo-ingressi-daw-20261204.json).
 4. Il primo giro di chiusura ha segnalato i segni meno Unicode nella prosa tecnica e negli estratti della mappa. Normalizzati nei sorgenti e rigenerati i derivati con la convenzione tipografica del progetto.
 
+## MS-373 - 2026-12-07 - Stato del pannello e dei Full su Studio
+
+Perimetro: ricognizione in sola lettura dopo la chiusura del collaudo Ardour. Serve a quantificare la messa in servizio ancora aperta su PC.
+
+`systemctl --user show` conferma motore DSP, PipeWire, WirePlumber e FluidSynth attivi e abilitati. Pannello attivo, disabled al login, zero riavvii. `GET /api/status` restituisce Inactive, mute attivo e -60 dB. Confrontata l'impronta del file installato con la ricevuta di MS-317 e il sorgente corrente. Coincide con MS-317. Il kit che include MS-356 passa `tools/consegna_controllo.py --check` sulla postazione.
+
+`veeamconfig backup list` e `point list` riportano quattro Full. Le date sono 17 e 21 settembre, 18 e 19 novembre. `veeamconfig job info` conferma il limite quattro. Il punto più recente precede il pannello. Il [riscontro Ubuntu](10-ambiente/verifica-prima-del-trasferimento.md#riscontro-del-7-dicembre-2026) collega l'aggiornamento da distribuire e la prova di recupero ancora aperta.
+
+## MS-374 - 2026-12-07 - Aggiornamento del pannello di laboratorio su Studio
+
+Perimetro: aggiornare il kit del PC senza cambiare l'unità systemd, la configurazione audio o l'accesso remoto. La verifica iniziale ha riletto le 24 impronte di MS-317 e confermato il pannello in attesa silenziata.
+
+`tools/aggiorna_pannello_studio.py` verifica il kit corrente, conserva la directory precedente e rilegge l'API prima di abilitare l'avvio al login. Il test locale provoca un esito API sfavorevole e misura il ritorno alla directory precedente con riavvio del servizio. L'operatore ha eseguito `python -B tools/aggiorna_pannello_studio.py --applica`. La ricevuta conferma la nuova impronta e il percorso di ritorno datato.
+
+Su Studio l'API riporta Inactive, mute attivo, volume -60 dB e hardware false. Una lettura SSH successiva conferma l'unità nelle dipendenze del target di login. Questa verifica riguarda il servizio e la configurazione persistita. La prova d'avvio del sistema recuperato è il passo successivo.
+
+## MS-375 - 2026-12-07 - Nuovo Full del pannello aggiornato
+
+Prima dell'avvio, verificati il mute, l'impronta del pannello, l'abilitazione al login e 263,6 GiB liberi su home. Veeam dichiarava zero corse attive e quattro punti. L'opzione `--maxPoints 5` è stata riletta nell'help della versione installata. Il limite è passato da quattro a cinque e il confronto ha ritrovato gli stessi quattro punti prima dell'avvio.
+
+Il Full attivo è iniziato alle 10:02:30 e ha terminato Success. Il catalogo riporta cinque Full. Il nuovo VBK misura 21.104.959.488 byte e il VBM 44.165. Il primo lettore dello stato falliva sulla spaziatura dell'output Veeam. Corretto il parser e ripetuta la verifica. `tools/consegna_full_studio.py` ha pubblicato la coppia del 7 dicembre su J dopo il confronto integrale di entrambi gli SHA-256. La ricevuta è accanto al Full e la coppia del 19 novembre resta disponibile.
+
+## MS-376 - 2026-12-07 - Controllo ricorrente e manutenzione della postazione
+
+Perimetro e frequenza nel [piano di manutenzione](10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione). Il controllo in sola lettura ha registrato esito 1 mentre mancava la copia del 7 dicembre. Dopo la pubblicazione registra esito 0, cinque unità attive e abilitate, stessa impronta del pannello, API in mute, 243,9 GiB liberi su home e cinque Full senza segnalazioni di corruzione. Il controllo riconosce una sessione audio attiva e valuta livello e mute quando il pannello è in attesa. I test coprono anche vecchia ricevuta, pannello diverso e spazio insufficiente.
+
+L'anteprima del Pianificatore Windows ha prodotto un'azione per l'utente interattivo, lunedì alle 18:30, una sola istanza e limite cinque minuti. L'attivazione si esegue esplicitamente con `-Applica`. I Full e i rilasci restano autorizzati caso per caso per poter verificare conservazione e ritorno.
+
+## MS-377 - 2026-12-07 - Avvio da recupero del Full esterno
+
+Letta la coppia del 7 dicembre da J, creata una copia di prova con le stesse due SHA-256. Ubuntu 26.04 in QEMU con firmware UEFI, emulazione CPU e condivisione sorgente in sola lettura. Installati nella VM isolata i pacchetti Veeam 6.3.2.1405 verificati. All'importazione il programma ha richiesto la licenza del prodotto e dei componenti terzi. L'operatore ha autorizzato entrambe per la VM. L'importazione successiva è riuscita. L'estrattore ha adeguato la lettura delle parentesi intorno all'ID della sessione di mount, poi ha riusato la sola sessione già aperta.
+
+Il recupero ha copiato e riletto 35 file per 8.556.721 byte, inclusi manifesto, unità del pannello, kit di laboratorio e binario CamillaDSP. File come fstab sono stati conservati nel campione senza applicarli al nuovo disco. Chiuso il mount Veeam. Dopo l'arresto è stato preparato un QCOW2 autonomo, poi è stato avviato senza adattatore di rete e senza sorgente. Verificati secondo ID di boot, 35 impronte coincidenti, pannello, CamillaDSP e PipeWire attivi, API in attesa con mute e -60 dB. Controllo finale della coppia su J riuscito anche ripetendo il comando di consegna senza trasferimento. [Procedura verificata](10-ambiente/backup-finale-setup-2026-11.md#ricostruzione-da-copia-esterna).
+
+La prova è conservata nello ZIP privato `_notes/ripristino-studio-20261207-prove.zip`, con 21 elementi tra ricevuta, log e script. Verificato lo ZIP, rimossi dischi virtuali, appoggio del Full e anteprime PDF. Il recap è stato rigenerato con lo stile personale e riletto nelle dieci pagine. Il fascicolo A24 rigenerato contiene 31 file e ha superato la verifica.
+
+## MS-378 - 2026-12-07 - Agenda locale per Studio nella rete di casa
+
+L'utente ha chiarito che Studio sarà in casa e verrà acceso senza orari fissi. Ritirata la configurazione pianificata su Windows. Su Ubuntu, un timer utente prepara l'agenda dopo il login e la aggiorna ogni giorno di attività. Le scadenze derivano dalle date conservate, quindi il controllo le riprende anche dopo più settimane a macchina spenta. Un Full nuovo apre la voce della copia esterna. Revisione software e banco audio scadono dopo 30 giorni, il recupero dopo 90. [Comandi e procedura](10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+
+La sonda locale eseguita direttamente da Python su Studio ha confermato cinque servizi, mute attivo e ultimo Full del 7 dicembre. Il modo locale della consegna ha riletto quel Full, con cinque punti e la coppia disponibile. In Ubuntu WSL il controllo systemd ha accettato servizio e timer. Il test Linux ha verificato la pubblicazione, la rilettura senza ricopia e il rifiuto di un file alterato a pari dimensione. La sonda delle notifiche nel contesto SSH ha trovato il bus desktop indisponibile per timeout. Il controllo salva l'agenda prima di tentare la notifica grafica. Prima notifica in una sessione desktop, attivazione del timer e prima copia verso un disco collegato fisicamente a Studio da verificare in esercizio.
+
+## MS-379 - 2026-12-07 - Audit del calendario e agenda nel menu di Studio
+
+Il controllo ha trovato due limiti nel piano precedente. Il timer monotono poteva slittare durante la sospensione. Un errore del catalogo Veeam impediva di vedere le scadenze indipendenti. Il timer ora usa anche il calendario giornaliero persistente. Le letture di servizi audio, Veeam e spazio hanno esiti separati. La vista locale avverte quando il rapporto non è recente. Collaudata nel browser a 1240 e 430 pixel con lo stile personale.
+
+Studio ha confermato 48,1 GiB liberi sulla radice e 243,9 GiB su home, cinque servizi e pannello in mute. La rilettura del Full del 7 dicembre ha identificato lo stesso punto visto dall'agenda. Il test in Ubuntu ha simulato due punti datati lo stesso giorno e una copia alterata a pari dimensione. La consegna locale distingue i punti e sincronizza il filesystem esterno prima di registrare la ricevuta. La copia effettiva sul disco USB collegato a Studio resta una verifica in esercizio.
+
+## MS-380 - 2026-12-07 - Interventi locali e rapporto comune fra Claude e Codex
+
+Il confronto con il catalogo del template ha portato a riusare i comandi locali invece di introdurre un servizio da avviare. Il contratto JSON vincola le operazioni, registra le sole prove valide e rigenera un Markdown atomico che conserva le righe già presenti nel clone. Due processi concorrenti non possono sovrascriversi. La sincronizzazione proietta le date già verificate nel calendario utente.
+
+Su Studio, il comando comune ha eseguito il banco CamillaDSP in RAM a 44,1 e 48 kHz e i test PCM e routing DAW. Il servizio principale è rimasto nello stesso stato. Il secondo comando ha riusato l'esito senza ripetere il banco. La ricevuta del ripristino MS-377 è stata validata e registrata da due stati locali distinti, con identica impronta del Markdown al secondo passaggio. [Rapporto degli interventi](10-ambiente/rapporto-interventi-studio.md).
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

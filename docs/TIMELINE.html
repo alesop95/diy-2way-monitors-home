@@ -26,7 +26,7 @@ h1{font-family:Georgia,serif;font-size:1.6rem;margin:0 0 .3rem}
 <h1>diy-2way-monitors-home</h1>
 <p class="sub">Linea temporale del progetto, un microstep per voce, con la ragione tecnologica adottata per quel passo. Documento generato dal work-log e dal registro delle decisioni: non si scrive a mano e non si corregge a mano, si rigenera. Vive nel repository del progetto e da nessun'altra parte.</p>
 <div class="legenda">
-<span class="tag"><span class="pallino" style="background:#868E96"></span>altro (281)</span>
+<span class="tag"><span class="pallino" style="background:#868E96"></span>altro (289)</span>
 </div>
 <div class="step">
 <span class="dot" style="background:#868E96"></span>
@@ -1993,5 +1993,61 @@ h1{font-family:Georgia,serif;font-size:1.6rem;margin:0 0 .3rem}
 <div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
 <div class="meta">motivo: Perimetro: rendere verificabili dalla postazione i risultati di home recording e mantenere il recap corrente. &middot; file: rendere verificabili dalla postazione i risultati di home recording e mantenere il recap corrente. 1. Il comando delle azioni differite mostrava ancora come eventuale la prova SoundCraft di MS-358. Ora PA-034 legge l'esito della ricevuta Linux/Windows e PA-021 legge il verdetto del confronto Ardour. Verificati esito positivo, controprova negativa, file assente e un valore testuale al posto del booleano. 2. Aggiornati guida, pendenze, roadmap, mappe e fonti. WordCraft ha rigenerato il recap personale. PdfCraft ha confrontato il testo di dieci pagine e visualizzato le due variate, 8 e 9. Rimossi i render dopo aver registrato l'ispezione. 3. Riletta l'impronta del WAV consegnato in `build/collaudo-ardour-a24.wav`. Rimossi duplicati e script di diagnosi locali. Su Studio il controllo per i prefissi dei banchi conta zero cartelle temporanee. Le edizioni degli strumenti e i risultati del master, della ripetizione e della controprova sono nella [ricevuta DAW](../research-vault/collaudo-ingressi-daw-20261204.json). 4. Il primo giro di chiusura ha segnalato i segni meno Unicode nella prosa tecnica e negli estratti della mappa. Normalizzati nei sorgenti e rigenerati i derivati con la convenzione tipografica del progetto.</div>
 </div>
-<p class="nota">281 microstep, di cui 206 senza una ragione dichiarata. L'area di ciascuno si dichiara con un campo <code>Area:</code> nella voce del work-log; senza, il passo resta classificato come altro. Il colore non porta mai l'informazione da solo: accanto c'è sempre l'etichetta.</p>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-07 &middot; altro</div>
+<div class="tit">MS-373 - Stato del pannello e dei Full su Studio</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Perimetro: ricognizione in sola lettura dopo la chiusura del collaudo Ardour. Serve a quantificare la messa in servizio ancora aperta su PC. &middot; file: ricognizione in sola lettura dopo la chiusura del collaudo Ardour. Serve a quantificare la messa in servizio ancora aperta su PC. `systemctl --user show` conferma motore DSP, PipeWire, WirePlumber e FluidSynth attivi e abilitati. Pannello attivo, disabled al login, zero riavvii. `GET /api/status` restituisce Inactive, mute attivo e -60 dB. Confrontata l'impronta del file installato con la ricevuta di MS-317 e il sorgente corrente. Coincide con MS-317. Il kit che include MS-356 passa `tools/consegna_controllo.py --check` sulla postazione. `veeamconfig backup list` e `point list` riportano quattro Full. Le date sono 17 e 21 settembre, 18 e 19 novembre. `veeamconfig job info` conferma il limite quattro. Il punto più recente precede il pannello. Il [riscontro Ubuntu](10-ambiente/verifica-prima-del-trasferimento.md#riscontro-del-7-dicembre-2026) collega l'aggiornamento da distribuire e la prova di recupero ancora aperta.</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-07 &middot; altro</div>
+<div class="tit">MS-374 - Aggiornamento del pannello di laboratorio su Studio</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Perimetro: aggiornare il kit del PC senza cambiare l'unità systemd, la configurazione audio o l'accesso remoto. La verifica iniziale ha riletto le 24 impronte di MS-317 e confermato il pannello in attesa silenziata. &middot; file: aggiornare il kit del PC senza cambiare l'unità systemd, la configurazione audio o l'accesso remoto. La verifica iniziale ha riletto le 24 impronte di MS-317 e confermato il pannello in attesa silenziata. `tools/aggiorna_pannello_studio.py` verifica il kit corrente, conserva la directory precedente e rilegge l'API prima di abilitare l'avvio al login. Il test locale provoca un esito API sfavorevole e misura il ritorno alla directory precedente con riavvio del servizio. L'operatore ha eseguito `python -B tools/aggiorna_pannello_studio.py --applica`. La ricevuta conferma la nuova impronta e il percorso di ritorno datato. Su Studio l'API riporta Inactive, mute attivo, volume -60 dB e hardware false. Una lettura SSH successiva conferma l'unità nelle dipendenze del target di login. Questa verifica riguarda il servizio e la configurazione persistita. La prova d'avvio del sistema recuperato è il passo successivo.</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-07 &middot; altro</div>
+<div class="tit">MS-375 - Nuovo Full del pannello aggiornato</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Prima dell'avvio, verificati il mute, l'impronta del pannello, l'abilitazione al login e 263,6 GiB liberi su home. Veeam dichiarava zero corse attive e quattro punti. L'opzione `--maxPoints 5` è stata riletta nell'help della versione installata. Il limite è passato da quattro a cinque e il confronto ha ritrovato gli stessi quattro punti prima dell'avvio.</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-07 &middot; altro</div>
+<div class="tit">MS-376 - Controllo ricorrente e manutenzione della postazione</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Perimetro e frequenza nel [piano di manutenzione](10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione). Il controllo in sola lettura ha registrato esito 1 mentre mancava la copia del 7 dicembre. Dopo la pubblicazione registra esito 0, cinque unità attive e abilitate, stessa impronta del pannello, API in mute, 243,9 GiB liberi su home e cinque Full senza segnalazioni di corruzione. Il controllo riconosce una sessione audio attiva e valuta livello e mute quando il pannello è in attesa. I test coprono anche vecchia ricevuta, pannello diverso e spazio insufficiente.</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-07 &middot; altro</div>
+<div class="tit">MS-377 - Avvio da recupero del Full esterno</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Letta la coppia del 7 dicembre da J, creata una copia di prova con le stesse due SHA-256. Ubuntu 26.04 in QEMU con firmware UEFI, emulazione CPU e condivisione sorgente in sola lettura. Installati nella VM isolata i pacchetti Veeam 6.3.2.1405 verificati. All'importazione il programma ha richiesto la licenza del prodotto e dei componenti terzi. L'operatore ha autorizzato entrambe per la VM. L'importazione successiva è riuscita. L'estrattore ha adeguato la lettura delle parentesi intorno all'ID della sessione di mount, poi ha riusato la sola sessione già aperta.</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-07 &middot; altro</div>
+<div class="tit">MS-378 - Agenda locale per Studio nella rete di casa</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: L'utente ha chiarito che Studio sarà in casa e verrà acceso senza orari fissi. Ritirata la configurazione pianificata su Windows. Su Ubuntu, un timer utente prepara l'agenda dopo il login e la aggiorna ogni giorno di attività. Le scadenze derivano dalle date conservate, quindi il controllo le riprende anche dopo più settimane a macchina spenta. Un Full nuovo apre la voce della copia esterna. Revisione software e banco audio scadono dopo 30 giorni, il recupero dopo 90. [Comandi e procedura](10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-07 &middot; altro</div>
+<div class="tit">MS-379 - Audit del calendario e agenda nel menu di Studio</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Il controllo ha trovato due limiti nel piano precedente. Il timer monotono poteva slittare durante la sospensione. Un errore del catalogo Veeam impediva di vedere le scadenze indipendenti. Il timer ora usa anche il calendario giornaliero persistente. Le letture di servizi audio, Veeam e spazio hanno esiti separati. La vista locale avverte quando il rapporto non è recente. Collaudata nel browser a 1240 e 430 pixel con lo stile personale.</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-07 &middot; altro</div>
+<div class="tit">MS-380 - Interventi locali e rapporto comune fra Claude e Codex</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Il confronto con il catalogo del template ha portato a riusare i comandi locali invece di introdurre un servizio da avviare. Il contratto JSON vincola le operazioni, registra le sole prove valide e rigenera un Markdown atomico che conserva le righe già presenti nel clone. Due processi concorrenti non possono sovrascriversi. La sincronizzazione proietta le date già verificate nel calendario utente.</div>
+</div>
+<p class="nota">289 microstep, di cui 214 senza una ragione dichiarata. L'area di ciascuno si dichiara con un campo <code>Area:</code> nella voce del work-log; senza, il passo resta classificato come altro. Il colore non porta mai l'informazione da solo: accanto c'è sempre l'etichetta.</p>
 </div></body></html>

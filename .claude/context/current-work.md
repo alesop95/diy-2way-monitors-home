@@ -11,6 +11,16 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Pannello, Full esterno e manutenzione, MS-373 a MS-378
+
+Il pannello aggiornato su Studio risponde in laboratorio a -60 dB con mute attivo. Unità attiva e presente nel target di login. Veeam ha cinque Full. Il più recente, del 7 dicembre, è su J con entrambe le SHA-256 verificate e il precedente conservato. Le modalità di recupero e manutenzione sono nel blocco ambiente.
+
+Dalla copia di J, la prova in QEMU offline ha recuperato 35 file. Un disco ricostruito si è avviato senza sorgente ed esposto il pannello in attesa silenziata, con CamillaDSP e PipeWire attivi. Prova circoscritta al campione ripristinato su base Ubuntu.
+
+MS-378 sposta l'agenda e la copia Veeam su Studio per il futuro cambio rete. Alla prima sessione utente vengono ricalcolate le scadenze usando l'ultimo riscontro, poi ogni giorno di attività. Timer da attivare manualmente su Ubuntu.
+
+MS-379 verifica il recupero delle scadenze dopo spegnimento o sospensione e aggiunge Agenda Studio al menu. MS-380 usa il comando locale per Claude e Codex. Il report contiene il recupero verificato e il nuovo banco audio reale su file. L'attivazione grafica su Studio e la prossima copia dall'USB locale restano da verificare al primo uso.
+
 ## Master Ardour e rigenerazione, da MS-368 a MS-371
 
 Il generatore costruisce una copia di banco con le cinque playlist alimentate dai WAV e l'esportatore Ardour la rende in 48.000 frame stereo PCM24. Verificati i lati della batteria, -3 dB per ciascun lato delle piste centrali e l'errore di picco 6,56 × 10⁻⁸. Il master rigenerato ha la stessa impronta. La prova respinge il master prodotto con i due riferimenti batteria scambiati. Riconosciute le connessioni temporanee del metronomo Dummy che rendevano intermittente la rigenerazione. Locazioni, ricevuta e comandi nella guida home recording.

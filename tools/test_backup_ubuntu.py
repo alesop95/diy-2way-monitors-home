@@ -4,11 +4,85 @@ import hashlib
 import json
 from pathlib import Path
 from runpy import run_path
+import shutil
+import sys
 import unittest
+from unittest.mock import patch
 from uuid import uuid4
+from datetime import date, datetime, timezone
+
+from agenda_studio import render
+from manutenzione_studio import calendario, controlla, valuta
+from consegna_full_studio import blocco_consegna, publish
 
 
 verifica = run_path(str(Path(__file__).with_name('check-pending-actions.py')))['verifica_copia_veeam']
+
+
+class ManutenzioneStudio(unittest.TestCase):
+    def test_il_controllo_di_manutenzione_accetta_ascolto_attivo_e_respinge_api_incoerente(self):
+        state = {
+            'services': {'diy-monitor-dsp.service': ['active', 'enabled'],
+                         'diy-listening-control.service': ['active', 'enabled'],
+                         'pipewire.service': ['active', 'enabled'],
+                         'wireplumber.service': ['active', 'enabled'],
+                         'fluidsynth.service': ['active', 'enabled']},
+            'panel_sha256': 'kit',
+            'audio': {'state': 'Running', 'ready': True, 'mute': False, 'volume': -24, 'error': None},
+            'free_home_bytes': 65 * 10**9,
+            'latest_full': '2026-12-07',
+            'points': 5, 'retention': 5,
+        }
+        self.assertEqual(valuta(state, 'kit'), [])
+        with patch.dict(state['audio'], {'mute': None}):
+            warnings = valuta(state, 'kit')
+            self.assertTrue(any('API' in warning for warning in warnings))
+        state['audio']['ready'] = False
+        warnings = valuta(state, 'kit')
+        self.assertTrue(any('mute' in warning for warning in warnings))
+        state['free_home_bytes'] = 1
+        warnings = valuta(state, 'diverso')
+        for expected in ('spazio', 'versione'):
+            self.assertTrue(any(expected.casefold() in warning.casefold() for warning in warnings))
+
+    def test_le_scadenze_si_recuperano_a_login_discontinui_senza_disco(self):
+        studio_data = "2026-12-07"
+        registro = {"banco_audio": studio_data, "revisione_software": studio_data,
+                    "prova_recupero": studio_data}
+        ricevuta = {"data_full": studio_data, "file_verificati": 2}
+        before = calendario(date(2027, 1, 5), studio_data, registro, ricevuta)
+        self.assertFalse(any(row["da_fare"] for row in before.values()))
+        after = calendario(date(2027, 3, 10), studio_data, registro, ricevuta)
+        self.assertTrue(after["prova_recupero"]["da_fare"])
+        self.assertTrue(after["full_veeam"]["da_fare"])
+        self.assertTrue(after["banco_audio"]["da_fare"])
+        self.assertFalse(after["copia_esterna"]["da_fare"])
+        next_full = calendario(date(2027, 3, 10), "2027-03-10", registro, ricevuta)
+        self.assertFalse(next_full["full_veeam"]["da_fare"])
+        self.assertTrue(next_full["copia_esterna"]["da_fare"])
+        self.assertEqual(next_full["copia_esterna"]["scadenza"], "2027-03-10")
+        same_day = calendario(date(2026, 12, 7), studio_data, registro,
+                              dict(ricevuta, punto="primo"), punto="secondo")
+        self.assertTrue(same_day["copia_esterna"]["da_fare"])
+
+    def test_in_assenza_del_catalogo_la_revisione_resta_visibile(self):
+        state = Path(__file__).with_name("test_backup_ubuntu.py").parent
+        with patch("manutenzione_studio.stato_audio", side_effect=OSError("audio")):
+            with patch("manutenzione_studio.stato_veeam", side_effect=OSError("catalogo")):
+                report = controlla(state, "a" * 64, date(2026, 12, 7))
+        self.assertEqual(report["esito"], 2)
+        self.assertEqual(report["scadenze"]["copia_esterna"]["stato"], "da_verificare")
+        self.assertTrue(report["scadenze"]["revisione_software"]["da_fare"])
+        self.assertTrue(any("catalogo" in warning for warning in report["avvisi"]))
+
+    def test_agenda_stantia_e_testo_con_caratteri_html(self):
+        project = Path(__file__).resolve().parents[1]
+        style = json.loads((project / "config/documenti/personale-tecnico.json").read_text(encoding="utf-8"))
+        report = {"utc": "2026-12-07T08:00:00+00:00", "avvisi": ["Controllare <Veeam>"]}
+        html = render(report, style, datetime(2026, 12, 9, tzinfo=timezone.utc))
+        self.assertIn("L’ultimo controllo non è recente", html)
+        self.assertIn("&lt;Veeam&gt;", html)
+        self.assertNotIn("<Veeam>", html)
 
 
 class CopiaVeeam(unittest.TestCase):
@@ -32,6 +106,17 @@ class CopiaVeeam(unittest.TestCase):
     def test_entrambi_i_file_della_ricevuta(self):
         self.assertEqual(verifica(self.receipt, impronte=True), ['punto nuovo.vbk', 'backup.vbm'])
 
+    @unittest.skipUnless(sys.platform == "win32", "Blocco della consegna sulla postazione Windows")
+    def test_il_blocco_impedisce_due_consegne_e_si_rilascia(self):
+        with patch("consegna_full_studio.NOTES", self.root):
+            with blocco_consegna():
+                with self.assertRaisesRegex(ValueError, "consegna Full è in corso"):
+                    with blocco_consegna():
+                        self.fail("Una seconda scrittura dovrebbe essere respinta")
+            self.assertFalse((self.root / ".consegna-full-studio.lock").exists())
+            with blocco_consegna():
+                self.assertTrue((self.root / ".consegna-full-studio.lock").exists())
+
     def test_alterazione_a_pari_dimensione(self):
         (self.root / 'punto nuovo.vbk').write_bytes(b'fals')
         self.assertEqual(len(verifica(self.receipt)), 2)
@@ -52,6 +137,29 @@ class CopiaVeeam(unittest.TestCase):
         (self.root / 'backup.vbm').write_bytes(b'x')
         with self.assertRaisesRegex(ValueError, 'Dimensione.*backup.vbm'):
             verifica(self.receipt, impronte=True)
+
+    @unittest.skipUnless(sys.platform == "linux", "Consegna locale su Ubuntu")
+    def test_consegna_linux_rilegge_e_rifiuta_una_copia_alterata(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-07T100235",
+                  "files": [dict(row, path="/home/veeam-repo/" + row["file"]) for row in self.rows]}
+        second = dict(record, stamp="2026-12-07T120200")
+        destination = self.root / record["stamp"]
+        self.addCleanup(shutil.rmtree, destination, ignore_errors=True)
+        self.addCleanup(shutil.rmtree, self.root / second["stamp"], ignore_errors=True)
+        original_copy = shutil.copyfile
+        with patch("consegna_full_studio.shutil.copyfile",
+                   side_effect=lambda src, dst: original_copy(self.root / src.name, dst)):
+            with blocco_consegna(self.root):
+                result = publish(record, "sessione di prova", self.root, local=True)
+                another = publish(second, "altra sessione", self.root, local=True)
+        self.assertEqual(result, destination)
+        self.assertNotEqual(result, another)
+        self.assertEqual(another.name, "2026-12-07T120200")
+        with patch("consegna_full_studio.shutil.copyfile", side_effect=AssertionError("copia ripetuta")):
+            self.assertEqual(publish(record, "sessione di prova", self.root, local=True), destination)
+            (destination / "punto nuovo.vbk").write_bytes(b"fals")
+            with self.assertRaisesRegex(ValueError, "SHA-256"):
+                publish(record, "sessione di prova", self.root, local=True)
 
 
 if __name__ == '__main__':

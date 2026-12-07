@@ -116,7 +116,7 @@ Com'era e perché era fragile. La prova cambiava la destinazione dei grafici, la
 
 Il salto di qualità. Font come input dichiarato, contratti del manifesto con fixture autonome e processi reali in una copia senza i vecchi build. I controlli sulle alterazioni restano obbligatori; le fixture non sostituiscono il collaudo nativo dei CAD.
 
-Dove leggere il dettaglio: [refactor-10-sorgenti-e-risorse.md](refactor-10-sorgenti-e-risorse.md).
+Dove leggere il dettaglio: [refactor-10-sorgenti-e-risorse.md](refactor-10-sorgenti-e-risorse.md). La stessa separazione fra sorgente e ambiente di prova si applica al nuovo Full di Studio, con pubblicazione dopo il riscontro delle impronte e prova d'uso in ambiente separato.
 
 ## 11. Il file valido e il risultato che non rispetta il bersaglio
 

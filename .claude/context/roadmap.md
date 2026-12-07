@@ -13,6 +13,10 @@ last-verified-commit: 0c15525a5b6745e0fc4dc100cdba36acd2b27dc0
 
 Realizzare una postazione per registrazione multitraccia, formazione al mixing, misura e ascolto autonomo a PC spento con due monitor attivi A24. Il target storico del diffusore è 60 Hz-20 kHz entro ±2 dB. Il [collaudo](../../docs/70-realizzazione/70-realizzazione-e-verifica.md) prevede una verifica diretta e una verifica in ambiente con bersaglio dichiarato. L’[indice home recording](../../docs/home-recording/README.md) porta agli ingressi e alla produzione. Lo [stato tecnico](../../docs/STATO-PROGETTO.md) collega modelli numerici, macchina e backup.
 
+MS-374 aggiorna il pannello su Studio e abilita l'avvio al login. MS-375 consegna un Full esterno verificato. MS-377 prova recupero e avvio in QEMU. MS-378 prepara su Studio il timer utente, la copia esterna locale e le scadenze consultabili al login, indipendenti dalla rete. [Piano e controlli periodici](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+
+MS-379 aggiunge il menu Agenda Studio e il calendario persistente. MS-380 registra automaticamente il banco audio e il ripristino verificato nel rapporto condiviso. L'attivazione si fa nell'account Linux.
+
 MS-341 consegna il metodo PA-021 per il gain staging multitraccia. La scelta degli apparecchi e le misure seguono PA-012. Per le letture di produzione vale PA-033. SoundCraft per la formazione e il Pico da banco hanno criteri e decisioni propri, PA-034 e PA-043.
 
 MS-343 porta a 4.156 gli estratti storici con almeno 50 parole e registra cinque letture acustiche parziali. PA-026 e PA-027 proseguono con l’OCR locale, il registro per impronta e lo spoglio delle fonti per capitolo.
