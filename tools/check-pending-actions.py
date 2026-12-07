@@ -46,6 +46,19 @@ BACKUP_HOME_CANDIDATI = [
 BACKUP_HOME_BYTE = 4_662_927_360
 
 
+def esito_documentato(nome: str, *campi: str) -> bool:
+    percorso = Path(__file__).resolve().parents[1] / "research-vault" / nome
+    try:
+        dato = json.loads(percorso.read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        return False
+    for campo in campi:
+        if not isinstance(dato, dict):
+            return False
+        dato = dato.get(campo)
+    return dato is True
+
+
 def verifica_copia_veeam(ricevuta: Path, *, impronte: bool = False) -> list[str]:
     """Verifica i due file accanto alla ricevuta, senza aprire Veeam."""
     righe = json.loads(ricevuta.read_text(encoding='utf-8-sig'))
@@ -482,8 +495,13 @@ def controlla_voci_recenti() -> None:
 
     print("\nPA-021  Studio della catena di ingresso e report sul gain staging in LaTeX")
     riga("ok", "impianto del report in docs/latex e confronto in docs/home-recording")
-    riga("? ", "calcoli di metodo eseguibili; dati dell'esemplare subordinati a PA-012")
-    print("  APERTA: documentare livelli, impedenze, headroom, rumore e allineamento dBu/dBFS.")
+    esito_master = esito_documentato("collaudo-ingressi-daw-20261204.json",
+                                    "ardour_master_verification", "master", "passed")
+    if esito_master:
+        riga("ok", "master Ardour offline a 48 kHz verificato sul PCM stereo, MS-371")
+    else:
+        riga("? ", "confermare l'esito del master Ardour nel rapporto DAW")
+    print("  APERTA: misurare livelli, headroom, rumore e allineamento dBu/dBFS dopo PA-012.")
 
     print("\nPA-019  Verificare la catena audio da una sessione grafica attiva sulla console")
     riga("ok", "profilo analogico disponibile dopo il collegamento delle cuffie, MS-154")
@@ -602,7 +620,10 @@ def controlla_voci_recenti() -> None:
 
     print("\nPA-034  SoundCraft per la formazione al mixing")
     riga("ok", "rilascio ufficiale 0.21.0 verificato per il bounce didattico su file da Windows")
-    riga("? ", "eventuale prova di adozione su Ubuntu Studio; criteri e ricevuta nell'indice home recording")
+    if esito_documentato("esercizio-mixing-20261204.json", "ubuntu_parity", "within_tolerance"):
+        riga("ok", "cinque bounce verificati anche su Ubuntu Studio, MS-358")
+    else:
+        riga("? ", "confermare la parita' del bounce su Ubuntu nel rapporto di mixing")
 
     print("\nPA-043  Analizzatore con Raspberry Pi Pico")
     riga("? ", "valutazione importata; l'eventuale avvio richiede la scelta del perimetro")

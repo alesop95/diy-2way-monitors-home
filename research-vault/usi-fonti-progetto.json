@@ -1,6 +1,6 @@
 {
   "schema": "fonti-usi-audio-1",
-  "data": "2026-12-04",
+  "data": "2026-12-07",
   "perimetro": {
     "file": 161,
     "radici": [
@@ -923,7 +923,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 864,
+          "riga": 866,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -5229,6 +5229,80 @@
       ]
     },
     {
+      "id": "SRC-ARDOUR-MANUALE-MONO-PANNER",
+      "url": "https://manual.ardour.org/mixing/panning/mono_panner/",
+      "aliases": [],
+      "titolo": "The Ardour Manual, Mono Panner",
+      "ente": "Ardour e contributori",
+      "tipo": "documentazione_software",
+      "versione": "Manuale online",
+      "spiegazione": "Distribuzione di un ingresso mono sui due canali e posizione del panorama.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-07",
+        "nota": "Confrontato con le prove effettuate su Ubuntu Studio."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Sezione Mono Panner e comportamento agli estremi e al centro."
+      },
+      "usi_progettuali": "MS-369: interpretazione dei collegamenti e del panorama al master.",
+      "usi": [
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 73,
+          "sezione": "Dal banco a cinque WAV al master stereo",
+          "contesto": "Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La "
+        },
+        {
+          "file": "docs/OPERATIONS-LOG.md",
+          "riga": 6407,
+          "sezione": "MS-369 - 2026-12-04 - Primo master Ardour misurato sui cinque marcatori",
+          "contesto": "Il prodotto scalare fra ciascun riferimento e le due uscite dà [1, 0] per la batteria sinistra e [0, 1] per la destra. Chitarra, basso e voce danno 0,70794575 su entrambi i lati. Il primo confronto con 1/√2 lascia un residuo di picco 1,06 × 10⁻⁴ del fondo scala. Il sorgente del panner dichiara -3 dB, da cui 10^(-3/20)."
+        },
+        {
+          "file": "docs/TIMELINE.html",
+          "riga": 1973,
+          "sezione": "Documento",
+          "contesto": "<div class=\"meta\">motivo: Perimetro: prova su file per PA-021. Copiata in un albero temporaneo la sessione standard A24. Ogni playlist legge il proprio WAV PCM24 da `interchange`. L'esportatore Ardour installato su Studio ha prodotto 48.000 frame stereo PCM24 senza normalizzazione. &middot; file: prova su file per PA-0"
+        }
+      ]
+    },
+    {
+      "id": "SRC-ARDOUR-SESSION-UTILITIES",
+      "url": "https://github.com/Ardour/ardour/blob/master/session_utils/README",
+      "aliases": [],
+      "titolo": "Ardour Session Utilities",
+      "ente": "Ardour e contributori",
+      "tipo": "documentazione_software",
+      "versione": "README corrente",
+      "spiegazione": "Utility non interattive che usano il backend Dummy.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-07",
+        "nota": "Confrontato con le prove effettuate su Ubuntu Studio."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Scopo delle utility, dipendenza dal backend Dummy ed entry point di esportazione."
+      },
+      "usi_progettuali": "MS-368: percorso headless dell?esportatore installato su Studio.",
+      "usi": [
+        {
+          "file": "docs/OPERATIONS-LOG.md",
+          "riga": 6399,
+          "sezione": "MS-368 - 2026-12-04 - Contratto del banco di esportazione Ardour",
+          "contesto": "Su Studio l'eseguibile `ardour9-export --help` conferma l'esportazione stereo dal master sull'intervallo di sessione e la scelta della profondità. Il banco userà i cinque WAV di riferimento già disponibili per misurare il passaggio dalle playlist al PCM. Il lato previsto dei due marcatori batteria e i tre livelli centr"
+        },
+        {
+          "file": "docs/TIMELINE.html",
+          "riga": 1966,
+          "sezione": "Documento",
+          "contesto": "<div class=\"meta\">motivo: Perimetro: prova software PA-021 su sorgenti sintetiche. Base `b2184dc` allineata al riferimento locale di `origin/main`. L'impronta di ripresa coincide e gli otto file del template hanno l'apposito marcatore. &middot; file: prova software PA-021 su sorgenti sintetiche. Base `b2184dc` allineat"
+        }
+      ]
+    },
+    {
       "id": "SRC-ARDOUR90-NATIVE-TRACK",
       "url": "https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session.cc#L2920",
       "aliases": [],
@@ -5305,6 +5379,46 @@
           "riga": 1945,
           "sezione": "Documento",
           "contesto": "<div class=\"meta\">motivo: 1. Il marcatore dopo `load_session` è comparso anche nelle esecuzioni terminate con segnale 11. Il backtrace ha localizzato l'arresto in `libardour.so.3`. La prova di avvio grafico su Xvfb non ha prodotto una sessione operativa entro il tempo del banco. 2. Nel [sorgente Ardour 9.0](https://raw"
+        }
+      ]
+    },
+    {
+      "id": "SRC-ARDOUR98-MONO-PANNER-CODE",
+      "url": "https://fossies.org/linux/Ardour/libs/panners/1in2out/panner_1in2out.cc",
+      "aliases": [],
+      "titolo": "Ardour 9.8.0, panner_1in2out.cc",
+      "ente": "Ardour e contributori, copia Fossies",
+      "tipo": "documentazione_software",
+      "versione": "9.8.0",
+      "spiegazione": "Costante del panner da un canale a due, pubblicata nel sorgente.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-07",
+        "nota": "Confrontato con le prove effettuate su Ubuntu Studio."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Estratto consultato con attenuazione centrale di -3 dB e riscontro indipendente sul binario 9.0.0 installato."
+      },
+      "usi_progettuali": "MS-369/371: coefficiente 10^(-3/20) nel confronto PCM del master.",
+      "usi": [
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 73,
+          "sezione": "Dal banco a cinque WAV al master stereo",
+          "contesto": "Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La "
+        },
+        {
+          "file": "docs/OPERATIONS-LOG.md",
+          "riga": 6407,
+          "sezione": "MS-369 - 2026-12-04 - Primo master Ardour misurato sui cinque marcatori",
+          "contesto": "Il prodotto scalare fra ciascun riferimento e le due uscite dà [1, 0] per la batteria sinistra e [0, 1] per la destra. Chitarra, basso e voce danno 0,70794575 su entrambi i lati. Il primo confronto con 1/√2 lascia un residuo di picco 1,06 × 10⁻⁴ del fondo scala. Il sorgente del panner dichiara -3 dB, da cui 10^(-3/20)."
+        },
+        {
+          "file": "docs/TIMELINE.html",
+          "riga": 1973,
+          "sezione": "Documento",
+          "contesto": "<div class=\"meta\">motivo: Perimetro: prova su file per PA-021. Copiata in un albero temporaneo la sessione standard A24. Ogni playlist legge il proprio WAV PCM24 da `interchange`. L'esportatore Ardour installato su Studio ha prodotto 48.000 frame stereo PCM24 senza normalizzazione. &middot; file: prova su file per PA-0"
         }
       ]
     },
@@ -7052,7 +7166,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 864,
+          "riga": 866,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -9337,7 +9451,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 104,
+          "riga": 128,
           "sezione": "Verifica incrociata con Ubuntu Studio",
           "contesto": "Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://gi"
         }
@@ -9365,7 +9479,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 75,
+          "riga": 99,
           "sezione": "Bounce didattico ripetibile",
           "contesto": "Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. [SoundCraft 0.21.0, For agents and scripts](https://github.com/storytold/soundcraft/blob/v0.21.0/README.md#for-agents-and-scripts)."
         }
@@ -9393,7 +9507,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 83,
+          "riga": 107,
           "sezione": "Esercizio su fader ed EQ",
           "contesto": "Il [banco su file](../../tools/esercizio_mixing.py) usa SoundCraft CLI 0.21.0 e la stessa finestra di quattro secondi. Prepara base, solo fader, solo EQ e interventi combinati. In tutti i casi inserisce l'EQ nello stesso slot libero del Bass e fissa centro a 110 Hz e Q a 1. Nella variante EQ cambia il guadagno della ba"
         }

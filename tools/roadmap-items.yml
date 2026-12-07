@@ -117,7 +117,7 @@ voci:
     livello: 1
     dove: docs/home-recording e docs/latex
     titolo: PA-021, studio della catena di ingresso e report sul gain staging
-    stato: "Metodo LaTeX e calcoli ripetibili in MS-341. Banco WAV a cinque ingressi in MS-361/362. Sessione Ardour nativa a 48 kHz generata e riaperta in MS-366."
+    stato: "Metodo LaTeX e calcoli ripetibili in MS-341. Banco WAV a cinque ingressi in MS-361/362. MS-371 verifica rigenerazione della sessione e PCM stereo esportato da Ardour a 48 kHz."
     passo: "Dopo PA-012 verificare sorgente e routing per ogni traccia, poi registrare taratura ADC, livelli e rumore per via."
     fonte: "docs/PENDING-ACTIONS.md"
 

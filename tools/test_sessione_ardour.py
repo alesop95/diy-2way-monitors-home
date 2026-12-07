@@ -90,6 +90,24 @@ class RoutingTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "backend virtuale"):
             self.check(allow_dummy_monitor=True)
 
+    def test_il_click_del_banco_puo_collegarsi_solo_all_uscita_dummy_corrispondente(self):
+        engine = ET.SubElement(self.root, "EngineState")
+        ET.SubElement(engine, "PortEngine", backend="Dummy")
+        master = self.root.findall("./Routes/Route[@name='Master']/IO[@direction='Output']/Port")
+        for channel, port in enumerate(master, 1):
+            ET.SubElement(port, "Connection", other=f"system:playback_{channel}")
+        io = ET.SubElement(ET.SubElement(self.root, "Click"), "IO", direction="Output")
+        right = ET.SubElement(io, "Port", name="Click/audio_out 2", type="audio", direction="Output")
+        click_connection = ET.SubElement(right, "Connection", other="system:playback_2")
+        self.check(allow_dummy_monitor=True)
+        click_connection.set("other", "system:playback_1")
+        with self.assertRaisesRegex(ValueError, "collegamenti fuori"):
+            self.check(allow_dummy_monitor=True)
+        for port in master:
+            port.remove(port.find("Connection"))
+        with self.assertRaisesRegex(ValueError, "collegamenti fuori"):
+            self.check()
+
 
 if __name__ == "__main__":
     unittest.main()

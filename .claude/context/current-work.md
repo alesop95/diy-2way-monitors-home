@@ -11,6 +11,10 @@ last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
 
 # Lavoro corrente
 
+## Master Ardour e rigenerazione, da MS-368 a MS-371
+
+Il generatore costruisce una copia di banco con le cinque playlist alimentate dai WAV e l'esportatore Ardour la rende in 48.000 frame stereo PCM24. Verificati i lati della batteria, -3 dB per ciascun lato delle piste centrali e l'errore di picco 6,56 × 10⁻⁸. Il master rigenerato ha la stessa impronta. La prova respinge il master prodotto con i due riferimenti batteria scambiati. Riconosciute le connessioni temporanee del metronomo Dummy che rendevano intermittente la rigenerazione. Locazioni, ricevuta e comandi nella guida home recording.
+
 ## Sessione Ardour e banco WAV, da MS-360 a MS-366
 
 L'arresto emerso in MS-360 è stato riprodotto nella costruzione della traccia. Con le firme Lua complete e la ricerca per nome, Ardour 9.0 genera e riapre la sessione A24 con cinque piste mono a 48 kHz. Il file consegnato omette destinazioni esterne e configurazione del backend. Il salvataggio del secondo processo conferma il grafo e registra soltanto le due uscite virtuali del master. Restano nel rapporto anche le prove PCM24 e PCM16 del banco a 44,1 e 48 kHz.

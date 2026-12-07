@@ -98,3 +98,13 @@ Questi rimandi completano le voci del [registro operativo](../OPERATIONS-LOG.md)
 | MS-365 | Firme dell'API verificate sul sorgente Ardour 9.0. Creazione e salvataggio della prima traccia con collegamento al master. | Base per il generatore ripetibile. |
 | MS-366 | Creazione, pubblicazione su ZIP e riapertura in un secondo processo. Verificati 48 kHz, cinque playlist, panorama, dieci collegamenti interni e assenza di destinazioni esterne memorizzate nello ZIP. | [Sessione riusabile](../home-recording/README.md#sessione-ardour-a24) prima della qualifica su dispositivi reali. |
 | MS-367 | PDF personale rigenerato, pagina cambiata ispezionata e sei cartelle Xvfb rimosse. Controlli mirati dello Stack e della consegna PDF ripetuti. | [Recap corrente](../latex/pdf/recap-progetto.pdf) e diario operativo. |
+
+## Evidenze dal MS-368 al MS-372
+
+| Microstep | Ingressi, verifica ed esito | Collegamento al progetto |
+|---|---|---|
+| MS-368 | Help dell'esportatore installato. Confermati formato PCM24, master e intervallo di sessione. | Scelta del punto d'ingresso nativo per il collaudo PA-021. |
+| MS-369 | Cinque WAV nelle playlist Ardour, master stereo da 48.000 frame e guadagno centrale -3 dB. Residuo massimo 6,56 × 10⁻⁸. | [Controllo digitale del master](../home-recording/README.md#dal-banco-a-cinque-wav-al-master-stereo). |
+| MS-370 | Scambio dei riferimenti batteria respinto sul PCM. Al primo nuovo progetto emerge l'esito intermittente del secondo salvataggio. | Controprova del banco e regressione della rigenerazione isolata. |
+| MS-371 | Identificate le connessioni del metronomo su Dummy. Otto generazioni riuscite dopo la correzione, poi master ripetuto a parità di impronta con sessione nuova. | [Ricevuta del collaudo DAW](../../research-vault/collaudo-ingressi-daw-20261204.json). |
+| MS-372 | Le pendenze leggono le ricevute. Impronta del WAV verificata, viste temporanee rimosse e pagine 8 e 9 del recap controllate. | [Recap corrente](../latex/pdf/recap-progetto.pdf) e diario operativo. |

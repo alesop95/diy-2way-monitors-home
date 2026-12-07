@@ -2,9 +2,9 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-04. La mappa contiene 332 identità e 558 punti d’uso nei 161 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-07. La mappa contiene 335 identità e 566 punti d’uso nei 161 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
-Letture documentate: 142 (1 a copertura integrale, 141 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
+Letture documentate: 145 (1 a copertura integrale, 144 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -196,8 +196,11 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-ALLEN-BERKLEY-1979](#src-allen-berkley-1979) | Image Method for Efficiently Simulating Small-Room Acoustics | articolo_scientifico | verificata | 0 |
 | [SRC-ALSAUTILS-AMIXER-1-2-14](#src-alsautils-amixer-1-2-14) | amixer manual | documentazione_software_primaria | verificata | 2 |
 | [SRC-ARDOUR-MANUALE-LUA](#src-ardour-manuale-lua) | The Ardour Manual, Lua Scripting | documentazione_software | verificata | 1 |
+| [SRC-ARDOUR-MANUALE-MONO-PANNER](#src-ardour-manuale-mono-panner) | The Ardour Manual, Mono Panner | documentazione_software | verificata | 3 |
+| [SRC-ARDOUR-SESSION-UTILITIES](#src-ardour-session-utilities) | Ardour Session Utilities | documentazione_software | verificata | 2 |
 | [SRC-ARDOUR90-NATIVE-TRACK](#src-ardour90-native-track) | Ardour 9.0, Session::new_audio_track | documentazione_software | verificata | 3 |
 | [SRC-ARDOUR90-SAVE-STATE](#src-ardour90-save-state) | Ardour 9.0, Session::save_state | documentazione_software | verificata | 3 |
+| [SRC-ARDOUR98-MONO-PANNER-CODE](#src-ardour98-mono-panner-code) | Ardour 9.8.0, panner_1in2out.cc | documentazione_software | verificata | 3 |
 | [SRC-ART-DTI-MANUAL](#src-art-dti-manual) | DTI Dual Transformer/Isolator | manuale_produttore | verificata | 1 |
 | [SRC-ARTA-MANUAL-198](#src-arta-manual-198) | ARTA User Manual | documentazione_tecnica_primaria | verificata | 1 |
 | [SRC-B1FDA5FE1237A13C](#src-b1fda5fe1237a13c) | eprel.ec.europa.eu | riferimento_storico_da_classificare | da_verificare | 2 |
@@ -986,7 +989,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 864.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 866.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -4083,6 +4086,64 @@ Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sez
 Contesto locale: La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua
 
 
+## SRC-ARDOUR-MANUALE-MONO-PANNER
+
+The Ardour Manual, Mono Panner
+
+Distribuzione di un ingresso mono sui due canali e posizione del panorama.
+
+Fonte canonica: [https://manual.ardour.org/mixing/panning/mono_panner/](https://manual.ardour.org/mixing/panning/mono_panner/).
+
+Responsabile: Ardour e contributori.
+
+Versione: Manuale online.
+
+Verifica: verificata, data 2026-12-07. Confrontato con le prove effettuate su Ubuntu Studio.
+
+Lettura: parziale. Sezione Mono Panner e comportamento agli estremi e al centro.
+
+Usi progettuali dichiarati: MS-369: interpretazione dei collegamenti e del panorama al master.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Dal banco a cinque WAV al master stereo», riga 73.
+
+Contesto locale: Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La
+
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-369 - 2026-12-04 - Primo master Ardour misurato sui cinque marcatori», riga 6407.
+
+Contesto locale: Il prodotto scalare fra ciascun riferimento e le due uscite dà [1, 0] per la batteria sinistra e [0, 1] per la destra. Chitarra, basso e voce danno 0,70794575 su entrambi i lati. Il primo confronto con 1/√2 lascia un residuo di picco 1,06 × 10⁻⁴ del fondo scala. Il sorgente del panner dichiara -3 dB, da cui 10^(-3/20).
+
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1973.
+
+Contesto locale: <div class="meta">motivo: Perimetro: prova su file per PA-021. Copiata in un albero temporaneo la sessione standard A24. Ogni playlist legge il proprio WAV PCM24 da `interchange`. L'esportatore Ardour installato su Studio ha prodotto 48.000 frame stereo PCM24 senza normalizzazione. &middot; file: prova su file per PA-0
+
+
+## SRC-ARDOUR-SESSION-UTILITIES
+
+Ardour Session Utilities
+
+Utility non interattive che usano il backend Dummy.
+
+Fonte canonica: [https://github.com/Ardour/ardour/blob/master/session_utils/README](https://github.com/Ardour/ardour/blob/master/session_utils/README).
+
+Responsabile: Ardour e contributori.
+
+Versione: README corrente.
+
+Verifica: verificata, data 2026-12-07. Confrontato con le prove effettuate su Ubuntu Studio.
+
+Lettura: parziale. Scopo delle utility, dipendenza dal backend Dummy ed entry point di esportazione.
+
+Usi progettuali dichiarati: MS-368: percorso headless dell?esportatore installato su Studio.
+
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-368 - 2026-12-04 - Contratto del banco di esportazione Ardour», riga 6399.
+
+Contesto locale: Su Studio l'eseguibile `ardour9-export --help` conferma l'esportazione stereo dal master sull'intervallo di sessione e la scelta della profondità. Il banco userà i cinque WAV di riferimento già disponibili per misurare il passaggio dalle playlist al PCM. Il lato previsto dei due marcatori batteria e i tre livelli centr
+
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1966.
+
+Contesto locale: <div class="meta">motivo: Perimetro: prova software PA-021 su sorgenti sintetiche. Base `b2184dc` allineata al riferimento locale di `origin/main`. L'impronta di ripresa coincide e gli otto file del template hanno l'apposito marcatore. &middot; file: prova software PA-021 su sorgenti sintetiche. Base `b2184dc` allineat
+
+
 ## SRC-ARDOUR90-NATIVE-TRACK
 
 Ardour 9.0, Session::new_audio_track
@@ -4143,6 +4204,37 @@ Contesto locale: 2. Nel sorgente Ardour 9.0 `new_audio_track` prende due boolean
 Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1945.
 
 Contesto locale: <div class="meta">motivo: 1. Il marcatore dopo `load_session` è comparso anche nelle esecuzioni terminate con segnale 11. Il backtrace ha localizzato l'arresto in `libardour.so.3`. La prova di avvio grafico su Xvfb non ha prodotto una sessione operativa entro il tempo del banco. 2. Nel [sorgente Ardour 9.0](https://raw
+
+
+## SRC-ARDOUR98-MONO-PANNER-CODE
+
+Ardour 9.8.0, panner_1in2out.cc
+
+Costante del panner da un canale a due, pubblicata nel sorgente.
+
+Fonte canonica: [https://fossies.org/linux/Ardour/libs/panners/1in2out/panner_1in2out.cc](https://fossies.org/linux/Ardour/libs/panners/1in2out/panner_1in2out.cc).
+
+Responsabile: Ardour e contributori, copia Fossies.
+
+Versione: 9.8.0.
+
+Verifica: verificata, data 2026-12-07. Confrontato con le prove effettuate su Ubuntu Studio.
+
+Lettura: parziale. Estratto consultato con attenuazione centrale di -3 dB e riscontro indipendente sul binario 9.0.0 installato.
+
+Usi progettuali dichiarati: MS-369/371: coefficiente 10^(-3/20) nel confronto PCM del master.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Dal banco a cinque WAV al master stereo», riga 73.
+
+Contesto locale: Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La
+
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-369 - 2026-12-04 - Primo master Ardour misurato sui cinque marcatori», riga 6407.
+
+Contesto locale: Il prodotto scalare fra ciascun riferimento e le due uscite dà [1, 0] per la batteria sinistra e [0, 1] per la destra. Chitarra, basso e voce danno 0,70794575 su entrambi i lati. Il primo confronto con 1/√2 lascia un residuo di picco 1,06 × 10⁻⁴ del fondo scala. Il sorgente del panner dichiara -3 dB, da cui 10^(-3/20).
+
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1973.
+
+Contesto locale: <div class="meta">motivo: Perimetro: prova su file per PA-021. Copiata in un albero temporaneo la sessione standard A24. Ogni playlist legge il proprio WAV PCM24 da `interchange`. L'esportatore Ardour installato su Studio ha prodotto 48.000 frame stereo PCM24 senza normalizzazione. &middot; file: prova su file per PA-0
 
 
 ## SRC-ART-DTI-MANUAL
@@ -5403,7 +5495,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 864.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 866.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -7114,7 +7206,7 @@ Lettura: parziale. Voce del tarball Linux x86-64, con nome, architettura e impro
 
 Usi progettuali dichiarati: MS-358, provenienza del binario Linux per il confronto dei bounce con Windows.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Verifica incrociata con Ubuntu Studio», riga 104.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Verifica incrociata con Ubuntu Studio», riga 128.
 
 Contesto locale: Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://gi
 
@@ -7137,7 +7229,7 @@ Lettura: parziale. For agents and scripts, avvio demo, modifica del mixer, bounc
 
 Usi progettuali dichiarati: PA-034, esercizio offline con differenza rispetto alla base e ripetibilità a pari impostazioni.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 75.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 99.
 
 Contesto locale: Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. SoundCraft 0.21.0, For agents and scripts.
 
@@ -7160,7 +7252,7 @@ Lettura: parziale. Command-line tool, sottocomandi, Output and exit codes. Param
 
 Usi progettuali dichiarati: PA-034, banco ripetibile che separa fader ed EQ, controlla il mixer e misura il PCM di ciascun bounce.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Esercizio su fader ed EQ», riga 83.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Esercizio su fader ed EQ», riga 107.
 
 Contesto locale: Il banco su file usa SoundCraft CLI 0.21.0 e la stessa finestra di quattro secondi. Prepara base, solo fader, solo EQ e interventi combinati. In tutti i casi inserisce l'EQ nello stesso slot libero del Bass e fissa centro a 110 Hz e Q a 1. Nella variante EQ cambia il guadagno della ba
 

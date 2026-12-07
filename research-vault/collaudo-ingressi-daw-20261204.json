@@ -216,5 +216,106 @@
     "physical_audio_qualified": false,
     "local_tests": 7
   },
+  "ardour_master_verification": {
+    "verification_date": "2026-12-07",
+    "microsteps": [
+      368,
+      369,
+      370,
+      371
+    ],
+    "ardour_version": "1:9.0.0+ds-1ubuntu2",
+    "physical_audio_qualified": false,
+    "session_template_sha256": "e175d1142ab96ca0c0b46856cb6577c37529c9597a2a9bec9205d00ad95dd4e6",
+    "rebuilt_session_sha256": "1840cd91f0ce68d5208955799d2bd0589d7895c33f1a29889d97f188eef9e988",
+    "input_reference_archive_sha256": "17389cafe4bae7f4b39e91bc68025ccd505d36acb5c7b096c1fcaa9610cf7455",
+    "session_tool_sha256": "4443a0658b2951e3aaf5af068847ef8ecf6a78373d3d09545629f79531bc0dfb",
+    "measurement_tool_sha256": "fd9d95e0bfa819b61173cf21409df426d1166c2cd7aa2d7bb8438346cc220430",
+    "master_sha256": "c2d1b0bd6c87609cc31af856472f61e3917a33d001ad73370e81c5587c197c4f",
+    "master": {
+      "samplerate_hz": 48000,
+      "frames": 48000,
+      "bitdepth": 24,
+      "gains": {
+        "batteria-l": [
+          1.0,
+          0.0
+        ],
+        "batteria-r": [
+          0.0,
+          1.0
+        ],
+        "chitarra-di": [
+          0.7079457503175955,
+          0.7079457503175955
+        ],
+        "basso-di": [
+          0.7079457503175955,
+          0.7079457503175955
+        ],
+        "voce": [
+          0.7079457503175955,
+          0.7079457503175955
+        ]
+      },
+      "max_peak_error": 6.558535077527683e-08,
+      "rms_error_by_channel": [
+        1.1443100304676256e-08,
+        1.1443100304676256e-08
+      ],
+      "peak_by_channel": [
+        0.1258925199508667,
+        0.1258925199508667
+      ],
+      "peak_error_limit": 2.384185791015625e-07,
+      "passed": true
+    },
+    "rebuilt_master_sha256": "c2d1b0bd6c87609cc31af856472f61e3917a33d001ad73370e81c5587c197c4f",
+    "swapped_drum_wav_sha256": "c82e5206c4f96292d970bdd366d1f3caaa6e19977d912f4b376fb2a8be76d3e8",
+    "swapped_drum_wav": {
+      "samplerate_hz": 48000,
+      "frames": 48000,
+      "bitdepth": 24,
+      "gains": {
+        "batteria-l": [
+          0.0,
+          1.0
+        ],
+        "batteria-r": [
+          1.0,
+          0.0
+        ],
+        "chitarra-di": [
+          0.7079457503175955,
+          0.7079457503175955
+        ],
+        "basso-di": [
+          0.7079457503175955,
+          0.7079457503175955
+        ],
+        "voce": [
+          0.7079457503175955,
+          0.7079457503175955
+        ]
+      },
+      "max_peak_error": 0.1258925199508667,
+      "rms_error_by_channel": [
+        0.014661054884822196,
+        0.014661054884822196
+      ],
+      "peak_by_channel": [
+        0.1258925199508667,
+        0.1258925199508667
+      ],
+      "peak_error_limit": 2.384185791015625e-07,
+      "passed": false
+    },
+    "session_build_attempts": {
+      "before_click_guard": 8,
+      "passed_before": 4,
+      "after_click_guard": 8,
+      "passed_after": 8
+    }
+  },
   "numpy_version": "2.2.2"
 }

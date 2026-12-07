@@ -38,7 +38,7 @@ Il banco ha verificato il kit PCM24 e le cinque conversioni FFmpeg a PCM16 per c
 
 Il pacchetto `build/sessione-ardour-a24.zip` contiene `Sessione-A24/Sessione-A24.ardour` e la ricevuta SHA-256. Si estrae la cartella intera e si apre il file in Ardour. La sessione parte a 48 kHz con cinque tracce mono e un master stereo. Batteria L e Batteria R occupano le estremità del panorama. Chitarra DI, Basso DI e Voce partono al centro. Ogni traccia ha una playlist vuota.
 
-In fase di generazione vengono tolti i collegamenti esterni e i riferimenti al backend del banco. Su Ubuntu sono stati verificati apertura e nuovo salvataggio in un secondo processo. Il grafo interno resta lo stesso. Alla riapertura, Ardour ha collegato il master alle due uscite virtuali del backend Dummy. Nell'uso con la catena reale si controllano ingresso di ciascuna traccia e destinazione del master prima di avviare ascolto o registrazione. [Ricevuta DAW](../../research-vault/collaudo-ingressi-daw-20261204.json).
+In fase di generazione vengono tolti i collegamenti esterni e i riferimenti al backend del banco. Su Ubuntu sono stati verificati apertura e nuovo salvataggio in un secondo processo. Il grafo interno resta lo stesso. Il backend Dummy può collegare automaticamente il master e il metronomo alle uscite virtuali corrispondenti. Il generatore verifica quel caso nella copia temporanea e mantiene lo ZIP privo di connessioni esterne. Nell'uso con la catena reale si controllano ingresso di ciascuna traccia e destinazione del master prima di avviare ascolto o registrazione. [Ricevuta DAW](../../research-vault/collaudo-ingressi-daw-20261204.json).
 
 La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manual.ardour.org/lua-scripting/) · [Firma di creazione](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session.cc#L2920) · [Firma di salvataggio](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L710).
 
@@ -54,6 +54,30 @@ Verifica dell'archivio dalla postazione Windows.
 cd "E:/diy-2way-monitors-home"
 python -B tools/sessione_ardour.py --verify "build/sessione-ardour-a24.zip"
 ```
+
+### Dal banco a cinque WAV al master stereo
+
+Dalla radice del progetto su Ubuntu, con i due ZIP già generati e l'esportatore Ardour installato. Il comando usa una copia temporanea e mette ciascun riferimento sul proprio canale. Il file di destinazione deve essere nuovo.
+
+```bash
+python3 -B tools/sessione_ardour.py --render "build/sessione-ardour-a24.zip" --references "build/collaudo-ingressi-daw.zip" --out "build/collaudo-ardour-a24.wav"
+```
+
+Dalla postazione Windows si analizza il WAV esportato. Il verificatore ricostruisce il master atteso dai cinque riferimenti quantizzati e dal panorama iniziale.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/collaudo_ingressi_daw.py --check-master "build/collaudo-ardour-a24.wav"
+```
+
+Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La soglia di picco è due passi del PCM24, pari a 2,38 × 10⁻⁷ del fondo scala. [Panner mono di Ardour](https://manual.ardour.org/mixing/panning/mono_panner/) · [Legge nel sorgente del panner](https://fossies.org/linux/Ardour/libs/panners/1in2out/panner_1in2out.cc).
+
+Su Studio il residuo massimo misurato è 6,56 × 10⁻⁸. Rigenerando la sessione il WAV mantiene la stessa impronta. Scambiando i riferimenti della batteria, Ardour esporta ancora un WAV valido, ma il residuo sale a 0,12589 del fondo scala e il verificatore restituisce 1. Il percorso misurato va dalle playlist di Ardour al master digitale. [Risultati e impronte](../../research-vault/collaudo-ingressi-daw-20261204.json).
+
+| Sintomo osservato | Causa riscontrata | Rimedio |
+|---|---|---|
+| Riapertura respinta a intermittenza su Studio il 7 dicembre | Nel secondo salvataggio il metronomo prende una o entrambe le uscite virtuali Dummy. | Rigenerare con lo strumento corrente, che verifica quei due collegamenti per nome e canale nel banco temporaneo. |
+| Residuo circa 1,06 × 10⁻⁴ applicando 1/√2 al centro | Il panner di prova usa -3 dB esatti, con guadagno 0,70794578. | Usare il confronto del master con la legge misurata e riscontrata sul sorgente. |
 
 ## Prime letture del lotto PA-033
 

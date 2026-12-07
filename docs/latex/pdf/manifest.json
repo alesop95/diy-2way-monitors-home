@@ -1,14 +1,14 @@
 {
   "schema": "documenti-consegna-1",
-  "data": "2026-12-04",
+  "data": "2026-12-07",
   "documenti": [
     {
       "pdf": "docs/latex/pdf/recap-progetto.pdf",
-      "sha256": "03daa5cb8e90bdd4aea827289ac1c2f409f432787c19e9c91cfc30b2c76bc927",
-      "bytes": 182197,
+      "sha256": "74a23da6a2dcd55779274c6c29c194874d2663c905d2400a59572730b7f33cee",
+      "bytes": 200792,
       "pagine": 10,
       "sorgenti": {
-        "docs/STATO-PROGETTO.md": "7560eade00d9a22089a68bf14d8e4130303181c663a47afd23fe007ebde265ca",
+        "docs/STATO-PROGETTO.md": "eb871b13822369e7728f81fa6047937c924ce406e82964967e7c1eb479792b18",
         "config/documenti/personale-tecnico.json": "e73fb76892e6f9ddc6aed4be35bfb512f76157c846f46d9311cc59c4aeecc23a",
         "tools/consegna_documenti.py": "f37b1f0d66ffd5a5e2e9f3343e2f4bd4ccb56db6e005c9348ecaf059c18213c3"
       },
@@ -23,15 +23,16 @@
       },
       "ispezione_visiva": {
         "pagine_correnti": [
+          8,
           9
         ],
         "esito": "Testo, formule e tabelle leggibili nelle pagine ispezionate; nessun taglio rilevato.",
         "png_conservate": false,
-        "data": "2026-12-04"
+        "data": "2026-12-07"
       },
       "collegamenti_pdf": 5,
       "limiti": "Il recap è copia di lettura senza link; la navigazione completa resta nel Markdown.",
-      "rigenerazione": "2026-12-04"
+      "rigenerazione": "2026-12-07"
     },
     {
       "pdf": "docs/latex/pdf/crossover-pc-pi-analogico.pdf",

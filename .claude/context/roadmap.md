@@ -43,6 +43,8 @@ MS-358 completa la verifica di SoundCraft per il bounce offline su Windows e Ubu
 
 MS-361/362 consegnano il collaudo dei cinque ingressi su WAV. MS-363/366 completano diagnosi e generazione della sessione Ardour nativa. Il futuro percorso PA-021 può usare il progetto a cinque tracce e i riferimenti per verificare ordine, polarità e scarti di tempo nelle esportazioni. Routing e livelli reali seguono PA-012.
 
+MS-371 aggiunge il master PCM24 verificato direttamente da Ardour. Rigenerazione e metronomo Dummy sono coperti dalla prova. Il comando delle azioni differite vede anche la parità SoundCraft già documentata. Rimangono da misurare gli ingressi fisici, la taratura e le prestazioni dal vivo.
+
 ## Stato del percorso
 
 Controllo API/ALSA/PipeWire e pannello sviluppati e collaudati su file; installazione verificata in MS-317, enable al login manuale. Modelli HP35/LT, reflex/direttività e cabinet con frontali/rinforzo consegnati in MS-319. Ricostruzione da sorgenti e risorse esplicite verificata in MS-320, commit19e56b3. Nessuna qualifica fisica dedotta e nessuna ripetizione del setup richiesta.

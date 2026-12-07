@@ -6392,6 +6392,43 @@ Perimetro: integrità della consegna software PA-021 e pulizia degli artefatti c
 2. Controllato il deposito temporaneo su Ubuntu. Le sei cartelle delle prove grafiche Xvfb risultavano ancora presenti. Accertati proprietà, perimetro e assenza di processi che le usassero, sono state rimosse e la seconda lettura ne ha contate zero.
 3. La prima chiusura di controllo ha segnalato il nome del nuovo test assente nello Stack e il PNG di ispezione ancora in build. Registrato il test nello Stack e rimossa quella sola anteprima. Le due verifiche mirate ora passano.
 
+## MS-368 - 2026-12-04 - Contratto del banco di esportazione Ardour
+
+Perimetro: prova software PA-021 su sorgenti sintetiche. Base `b2184dc` allineata al riferimento locale di `origin/main`. L'impronta di ripresa coincide e gli otto file del template hanno l'apposito marcatore.
+
+Su Studio l'eseguibile `ardour9-export --help` conferma l'esportazione stereo dal master sull'intervallo di sessione e la scelta della profondità. Il banco userà i cinque WAV di riferimento già disponibili per misurare il passaggio dalle playlist al PCM. Il lato previsto dei due marcatori batteria e i tre livelli centrati forniscono un riferimento indipendente dal file esportato. [Documentazione delle utility ufficiali di Ardour](https://github.com/Ardour/ardour/blob/master/session_utils/README).
+
+L'apertura Codex ha incontrato una negazione del sandbox nel creare una sottocartella temporanea. La verifica di parità fuori dal sandbox è riuscita. Verificata anche l'assenza del residuo temporaneo della prima esecuzione.
+
+## MS-369 - 2026-12-04 - Primo master Ardour misurato sui cinque marcatori
+
+Perimetro: prova su file per PA-021. Copiata in un albero temporaneo la sessione standard A24. Ogni playlist legge il proprio WAV PCM24 da `interchange`. L'esportatore Ardour installato su Studio ha prodotto 48.000 frame stereo PCM24 senza normalizzazione.
+
+Il prodotto scalare fra ciascun riferimento e le due uscite dà [1, 0] per la batteria sinistra e [0, 1] per la destra. Chitarra, basso e voce danno 0,70794575 su entrambi i lati. Il primo confronto con 1/√2 lascia un residuo di picco 1,06 × 10⁻⁴ del fondo scala. Il sorgente del panner dichiara -3 dB, da cui 10^(-3/20). Con quella legge, il residuo scende a 6,56 × 10⁻⁸ e il residuo RMS a 1,14 × 10⁻⁸ per canale. La soglia del banco è due passi del PCM24. [Sorgente del panner mono](https://fossies.org/linux/Ardour/libs/panners/1in2out/panner_1in2out.cc) · [Manuale del panner mono](https://manual.ardour.org/mixing/panning/mono_panner/).
+
+## MS-370 - 2026-12-04 - Controprova del master e riapertura da sessione rigenerata
+
+Perimetro: prova software PA-021 con la CLI definitiva. L'esportatore ha prodotto il master nella variante di riferimento e in una seconda esecuzione con i WAV della batteria scambiati. Il verificatore accetta il primo e restituisce codice 1 per lo scambio, con errore di picco 0,12589252 del fondo scala.
+
+La ripetizione che partiva da una nuova sessione ha invece fermato il generatore al controllo delle connessioni dopo il salvataggio. L'errore è riproducibile anche senza esportare PCM. Il controllo va mantenuto sullo ZIP e va identificato il collegamento aggiunto nel banco prima di dichiarare stabile la rigenerazione.
+
+## MS-371 - 2026-12-07 - Connessioni del metronomo e ripetizione del master
+
+Perimetro: rendere stabile la rigenerazione della sessione PA-021 e verificare il master con una sessione appena costruita.
+
+1. Otto esecuzioni della versione precedente hanno prodotto quattro rifiuti. Nei salvataggi su Dummy, `Click/audio_out 1` e `Click/audio_out 2` erano collegati alle rispettive uscite virtuali. Un caso aveva soltanto la seconda connessione. Il test locale introdotto per quella topologia falliva prima della correzione.
+2. Nella verifica del secondo salvataggio si accettano questi due collegamenti soltanto sui port audio del Click, verso il canale Dummy corrispondente. La verifica dello ZIP continua a respingere anche questi collegamenti. Il test esercita entrambi i contesti e respinge lo scambio dei canali del click.
+3. Otto nuove generazioni su Studio riuscite. Un nono giro ha creato una nuova sessione, l'ha riaperta e ne ha esportato il master. L'impronta SHA-256 del WAV coincide con quella misurata usando la sessione pubblicata in MS-366. Ripetuta la controprova con i due WAV della batteria scambiati. Esiti e impronte nel [rapporto DAW](../research-vault/collaudo-ingressi-daw-20261204.json).
+
+## MS-372 - 2026-12-07 - Ricevute delle pendenze e consegna del master
+
+Perimetro: rendere verificabili dalla postazione i risultati di home recording e mantenere il recap corrente.
+
+1. Il comando delle azioni differite mostrava ancora come eventuale la prova SoundCraft di MS-358. Ora PA-034 legge l'esito della ricevuta Linux/Windows e PA-021 legge il verdetto del confronto Ardour. Verificati esito positivo, controprova negativa, file assente e un valore testuale al posto del booleano.
+2. Aggiornati guida, pendenze, roadmap, mappe e fonti. WordCraft ha rigenerato il recap personale. PdfCraft ha confrontato il testo di dieci pagine e visualizzato le due variate, 8 e 9. Rimossi i render dopo aver registrato l'ispezione.
+3. Riletta l'impronta del WAV consegnato in `build/collaudo-ardour-a24.wav`. Rimossi duplicati e script di diagnosi locali. Su Studio il controllo per i prefissi dei banchi conta zero cartelle temporanee. Le edizioni degli strumenti e i risultati del master, della ripetizione e della controprova sono nella [ricevuta DAW](../research-vault/collaudo-ingressi-daw-20261204.json).
+4. Il primo giro di chiusura ha segnalato i segni meno Unicode nella prosa tecnica e negli estratti della mappa. Normalizzati nei sorgenti e rigenerati i derivati con la convenzione tipografica del progetto.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

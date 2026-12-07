@@ -3,11 +3,13 @@
 
 import argparse
 import hashlib
+import io
 import json
 import os
 from pathlib import Path
 import subprocess
 import tempfile
+import wave
 import xml.etree.ElementTree as ET
 import zipfile
 
@@ -114,6 +116,16 @@ def validate_state(raw, allow_dummy_monitor=False):
             pan = route.findall(".//Controllable[@name='pan-azimuth']")
             if len(pan) != 1 or float(pan[0].get("value", "nan")) != PAN[TRACKS.index(name)]:
                 raise ValueError(f"Panorama imprevisto per {name}")
+    if allow_dummy_monitor:
+        for channel in (1, 2):
+            ports = root.findall(f"./Click/IO[@direction='Output']/Port[@name='Click/audio_out {channel}']")
+            if len(ports) != 1:
+                continue
+            port = ports[0]
+            links = port.findall("Connection")
+            if (port.get("type") == "audio" and port.get("direction") == "Output"
+                    and len(links) == 1 and links[0].get("other") == f"system:playback_{channel}"):
+                route_ports.add(port)
     if root.findall(".//ExtConnection") or any(
         port.find("Connection") is not None and port not in route_ports
         for port in root.findall(".//Port")
@@ -141,17 +153,21 @@ def isolate_ports(path):
     return raw
 
 
-def ardour_run(root, folder, lua, marker):
+def isolated_environment(root):
     env = dict(os.environ, XDG_CONFIG_HOME=str(root / "config"),
                XDG_CACHE_HOME=str(root / "cache"), XDG_DATA_HOME=str(root / "data"),
                XDG_STATE_HOME=str(root / "state"), LV2_PATH=str(root / "no-lv2"),
                LADSPA_PATH=str(root / "no-ladspa"))
     env.pop("DISPLAY", None)
     env.pop("WAYLAND_DISPLAY", None)
+    return env
+
+
+def ardour_run(root, folder, lua, marker):
     script = root / "session.lua"
     script.write_text(LUA_START + lua, encoding="utf-8")
     result = subprocess.run(
-        ["ardour9-lua", str(script), str(folder), NAME], cwd=root, env=env,
+        ["ardour9-lua", str(script), str(folder), NAME], cwd=root, env=isolated_environment(root),
         capture_output=True, text=True, errors="replace", timeout=45,
     )
     if result.returncode or marker not in result.stdout.splitlines():
@@ -160,9 +176,6 @@ def ardour_run(root, folder, lua, marker):
 
 
 def build_state():
-    import resource
-
-    resource.setrlimit(resource.RLIMIT_CORE, (0, 0))
     lua_names = ", ".join(json.dumps(name) for name in TRACKS)
     lua_pan = ", ".join(str(value) for value in PAN)
     with tempfile.TemporaryDirectory(prefix="ardour-a24-") as directory:
@@ -196,7 +209,7 @@ def read_member(archive, name):
     return data
 
 
-def verify_package(path):
+def read_package(path):
     with zipfile.ZipFile(path) as archive:
         if sorted(archive.namelist()) != sorted((SESSION, RECEIPT)):
             raise ValueError("Il pacchetto deve contenere una sessione e una ricevuta")
@@ -208,7 +221,83 @@ def verify_package(path):
         expected = receipt(raw)
         if json.loads(read_member(archive, RECEIPT)) != expected:
             raise ValueError("Ricevuta e sessione non corrispondono")
-    return expected
+    return raw, expected
+
+
+def verify_package(path):
+    return read_package(path)[1]
+
+
+def read_references(path):
+    filenames = [track.lower().replace(" ", "-") + ".wav" for track in TRACKS]
+    with zipfile.ZipFile(path) as archive:
+        if sorted(archive.namelist()) != sorted(filenames + ["protocollo.json"]):
+            raise ValueError("Il banco richiede i cinque WAV di riferimento e il loro protocollo")
+        protocol = json.loads(read_member(archive, "protocollo.json"))
+        declared = protocol.get("sha256") if isinstance(protocol, dict) else None
+        references = {}
+        for name in filenames:
+            data = read_member(archive, name)
+            if not isinstance(declared, dict) or hashlib.sha256(data).hexdigest() != declared.get(name):
+                raise ValueError(f"Impronta errata per {name}")
+            with wave.open(io.BytesIO(data), "rb") as source:
+                if (source.getframerate(), source.getnchannels(),
+                        source.getsampwidth(), source.getnframes()) != (RATE, 1, 3, RATE):
+                    raise ValueError(f"Atteso un secondo di PCM24 mono a {RATE} Hz in {name}")
+                if len(source.readframes(RATE)) != RATE * 3:
+                    raise ValueError(f"WAV troncato: {name}")
+            references[name] = data
+    return references
+
+
+def render_state(raw, references, folder):
+    document = ET.fromstring(raw)
+    audio = folder / "interchange" / NAME / "audiofiles"
+    audio.mkdir(parents=True)
+    playlists = {playlist.get("orig-track-id"): playlist for playlist in document.findall("./Playlists/Playlist")}
+    route_ids = {route.get("name"): route.get("id") for route in document.findall("./Routes/Route")}
+    sources = document.find("Sources")
+    regions = document.find("Regions")
+    locations = document.find("Locations")
+    tempo_map = document.find("TempoMap")
+    if any(node is None for node in (sources, regions, locations, tempo_map)):
+        raise ValueError("La sessione non contiene le sezioni Ardour necessarie al banco")
+    base_id = int(document.get("id-counter", "0")) + 1
+    duration = int(tempo_map.get("superclocks-per-second", "0"))
+    if base_id <= 1 or duration <= 0 or len(locations):
+        raise ValueError("La sessione del banco deve avere un contatore valido e nessun intervallo")
+    end = f"a{duration}"
+    ET.SubElement(locations, "Location", id=str(base_id), name="session",
+                  start="a0", end=end, flags="IsSessionRange", locked="0")
+    for index, name in enumerate(TRACKS):
+        filename = name.lower().replace(" ", "-") + ".wav"
+        (audio / filename).write_bytes(references[filename])
+        source_id = base_id + 1 + 3 * index
+        ET.SubElement(sources, "Source", name=filename, id=str(source_id), type="audio", flags="", channel="0")
+        attrs = {"name": Path(filename).stem, "source-0": str(source_id), "master-source-0": str(source_id),
+                 "channels": "1", "type": "audio", "start": "a0", "length": f"{end}@a0",
+                 "position": "a0", "scale-amplitude": "1"}
+        ET.SubElement(regions, "Region", attrs, id=str(source_id + 1), **{"whole-file": "1"})
+        ET.SubElement(playlists[route_ids[name]], "Region", attrs, id=str(source_id + 2), **{"whole-file": "0"})
+    document.set("id-counter", str(base_id + 1 + 3 * len(TRACKS)))
+    ET.ElementTree(document).write(folder / f"{NAME}.ardour", encoding="utf-8", xml_declaration=True)
+
+
+def export_master(raw, references):
+    with tempfile.TemporaryDirectory(prefix="ardour-master-a24-") as directory:
+        root = Path(directory)
+        folder = root / NAME
+        render_state(raw, references, folder)
+        output = root / "master.wav"
+        result = subprocess.run(
+            ["ardour9-export", "-b", "24", "-o", str(output), str(folder), NAME],
+            cwd=root, env=isolated_environment(root), capture_output=True, text=True, errors="replace", timeout=45,
+        )
+        if result.returncode or not output.is_file():
+            lines = (result.stdout + result.stderr).splitlines()
+            detail = "\n".join(lines[-8:])
+            raise ValueError(f"Esportazione Ardour fallita (codice {result.returncode})\n{detail}")
+        return output.read_bytes()
 
 
 def main():
@@ -216,19 +305,39 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--build", type=Path, help="Nuovo ZIP da creare su Linux con ardour9-lua")
     mode.add_argument("--verify", type=Path, help="ZIP da verificare su questa postazione")
+    mode.add_argument("--render", type=Path, help="ZIP della sessione da esportare con ardour9-export su Linux")
+    parser.add_argument("--references", type=Path, help="ZIP dei cinque WAV richiesto da --render")
+    parser.add_argument("--out", type=Path, help="Nuovo WAV stereo richiesto da --render")
     args = parser.parse_args()
+    if args.render and (args.references is None or args.out is None):
+        parser.error("--render richiede --references e --out")
+    if not args.render and (args.references is not None or args.out is not None):
+        parser.error("--references e --out si usano con --render")
     try:
-        if args.build:
+        if args.build or args.render:
             if os.name != "posix":
-                raise ValueError("La generazione usa ardour9-lua su Linux")
+                raise ValueError("Generazione ed esportazione usano le utility Ardour su Linux")
+            import resource
+
+            resource.setrlimit(resource.RLIMIT_CORE, (0, 0))
+        if args.build:
             raw = build_state()
             args.build.parent.mkdir(parents=True, exist_ok=True)
             with zipfile.ZipFile(args.build, "x", zipfile.ZIP_DEFLATED) as archive:
                 archive.writestr(SESSION, raw)
                 archive.writestr(RECEIPT, json.dumps(receipt(raw), indent=2) + "\n")
-        print(json.dumps(verify_package(args.build or args.verify), indent=2))
+        if args.render:
+            raw, session = read_package(args.render)
+            audio = export_master(raw, read_references(args.references))
+            args.out.parent.mkdir(parents=True, exist_ok=True)
+            with args.out.open("xb") as target:
+                target.write(audio)
+            result = {"sha256": hashlib.sha256(audio).hexdigest(), "session_sha256": session["sha256"]}
+        else:
+            result = verify_package(args.build or args.verify)
+        print(json.dumps(result, indent=2))
         return 0
-    except (OSError, ValueError, ET.ParseError, subprocess.TimeoutExpired, zipfile.BadZipFile) as error:
+    except (OSError, EOFError, ValueError, ET.ParseError, subprocess.TimeoutExpired, wave.Error, zipfile.BadZipFile) as error:
         parser.exit(2, f"Sessione Ardour A24: {error}\n")
 
 

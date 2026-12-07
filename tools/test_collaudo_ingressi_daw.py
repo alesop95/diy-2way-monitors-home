@@ -1,10 +1,12 @@
 """Verifica identità, polarità, livelli e tempi con mutazioni dei WAV."""
 
+import io
 import unittest
+import wave
 
 import numpy as np
 
-from collaudo_ingressi_daw import TRACKS, check_tracks, read_wav, reference_files, wav24
+from collaudo_ingressi_daw import TRACKS, check_stereo_master, check_tracks, read_wav, reference_files, wav24
 
 
 class IngressiDaw(unittest.TestCase):
@@ -67,6 +69,43 @@ class IngressiDaw(unittest.TestCase):
         result = check_tracks(self.files, 1)
         self.assertFalse(result["passed"])
         self.assertEqual(result["tracks"]["voce"]["full_scale_samples"], 1)
+
+
+class MasterArdour(unittest.TestCase):
+    def setUp(self):
+        files = reference_files(48000)
+        source = [read_wav(files[f"{track}.wav"])[1] for track in TRACKS]
+        center = 0.7079457843841379 * sum(source[2:])
+        self.samples = np.column_stack((source[0] + center, source[1] + center))
+
+    @staticmethod
+    def encode(samples):
+        data = np.rint(samples * (1 << 23)).astype("<i4").view(np.uint8)
+        stream = io.BytesIO()
+        with wave.open(stream, "wb") as target:
+            target.setparams((2, 3, 48000, 0, "NONE", "not compressed"))
+            target.writeframes(data.reshape(-1, 4)[:, :3].tobytes())
+        return stream.getvalue()
+
+    def test_accetta_legge_pan_esatta_e_quantizzata(self):
+        result = check_stereo_master(self.encode(self.samples))
+        self.assertTrue(result["passed"])
+        self.assertAlmostEqual(result["gains"]["voce"][0], 0.7079457843841379, places=6)
+
+    def test_rifiuta_lati_scambiati_ritardo_e_abbassamento_del_master(self):
+        for result in (self.samples[:, ::-1], np.roll(self.samples, 1, axis=0), self.samples * 0.99):
+            with self.subTest():
+                self.assertFalse(check_stereo_master(self.encode(result))["passed"])
+
+    def test_rifiuta_contaminazione_anche_fuori_dai_marcatori(self):
+        self.samples[100, 1] = 4 / (1 << 23)
+        result = check_stereo_master(self.encode(self.samples))
+        self.assertFalse(result["passed"])
+        self.assertEqual(result["max_peak_error"], 4 / (1 << 23))
+
+    def test_rifiuta_un_master_troncato(self):
+        with self.assertRaisesRegex(ValueError, "48000 frame"):
+            check_stereo_master(self.encode(self.samples[:-1]))
 
 
 if __name__ == "__main__":

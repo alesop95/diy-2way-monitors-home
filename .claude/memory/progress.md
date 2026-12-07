@@ -1845,3 +1845,11 @@ File toccati: tools/collaudo_ingressi_daw.py, tools/test_collaudo_ingressi_daw.p
 La riapertura minima raggiunge il marcatore anche dentro `xpcall`. Il percorso di creazione usa le firme Ardour 9.0 con argomenti espliciti e cerca la traccia per nome. La prova salva cinque ingressi mono a 48 kHz e li rilegge nel secondo processo con il master stereo. Nel pacchetto non si salvano porte esterne o metadati del backend. Nel secondo processo Ardour collega automaticamente le sole uscite virtuali del master. Sette test locali esercitano la verifica del grafo.
 
 File toccati: tools/sessione_ardour.py, tools/test_sessione_ardour.py, controlli, guida home recording, ricevuta DAW, recap e PDF, mappa delle prove, registro operativo, timeline, fonti, pendenze, roadmap, contesto e memoria.
+
+## 2026-12-07 - Master stereo Ardour e ripetibilità, da MS-368 a MS-371
+
+**Template:** usato il banco remoto isolato con controllo sui campioni, controprova con input scambiato e WordCraft/PdfCraft per il recap.
+
+Il CLI Ardour esporta da cinque playlist PCM24 il master a 48 kHz con batteria sui lati, resto al centro a -3 dB per lato. Residuo di picco 6,56 × 10⁻⁸ del fondo scala, sotto soglia 2,38 × 10⁻⁷. La controprova sale a 0,12589. Il controllo locale ha riprodotto il falso rifiuto della connessione del metronomo nella sessione Dummy. Corretto il caso e verificati otto nuovi avvii. Il master da una sessione appena generata coincide per SHA-256. Lo strumento delle pendenze legge le ricevute PCM e la prova SoundCraft su Ubuntu.
+
+File toccati: tools/sessione_ardour.py, tools/test_sessione_ardour.py, tools/collaudo_ingressi_daw.py, tools/test_collaudo_ingressi_daw.py, tools/check-pending-actions.py, tools/roadmap-items.yml, ricevuta DAW, guide e mappe, fonti, recap e PDF, pendenze, timeline, contesto e memoria.

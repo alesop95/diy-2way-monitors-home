@@ -3444,6 +3444,66 @@
         "copertura": "Scopo del servizio e corrispondenza dei binari tramite build ID."
       },
       "usi_progettuali": "MS-363: recupero tentato dei simboli di libardour, trasferimento interrotto."
+    },
+    {
+      "id": "SRC-ARDOUR-SESSION-UTILITIES",
+      "url": "https://github.com/Ardour/ardour/blob/master/session_utils/README",
+      "aliases": [],
+      "titolo": "Ardour Session Utilities",
+      "ente": "Ardour e contributori",
+      "tipo": "documentazione_software",
+      "versione": "README corrente",
+      "spiegazione": "Utility non interattive che usano il backend Dummy.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-07",
+        "nota": "Confrontato con le prove effettuate su Ubuntu Studio."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Scopo delle utility, dipendenza dal backend Dummy ed entry point di esportazione."
+      },
+      "usi_progettuali": "MS-368: percorso headless dell?esportatore installato su Studio."
+    },
+    {
+      "id": "SRC-ARDOUR-MANUALE-MONO-PANNER",
+      "url": "https://manual.ardour.org/mixing/panning/mono_panner/",
+      "aliases": [],
+      "titolo": "The Ardour Manual, Mono Panner",
+      "ente": "Ardour e contributori",
+      "tipo": "documentazione_software",
+      "versione": "Manuale online",
+      "spiegazione": "Distribuzione di un ingresso mono sui due canali e posizione del panorama.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-07",
+        "nota": "Confrontato con le prove effettuate su Ubuntu Studio."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Sezione Mono Panner e comportamento agli estremi e al centro."
+      },
+      "usi_progettuali": "MS-369: interpretazione dei collegamenti e del panorama al master."
+    },
+    {
+      "id": "SRC-ARDOUR98-MONO-PANNER-CODE",
+      "url": "https://fossies.org/linux/Ardour/libs/panners/1in2out/panner_1in2out.cc",
+      "aliases": [],
+      "titolo": "Ardour 9.8.0, panner_1in2out.cc",
+      "ente": "Ardour e contributori, copia Fossies",
+      "tipo": "documentazione_software",
+      "versione": "9.8.0",
+      "spiegazione": "Costante del panner da un canale a due, pubblicata nel sorgente.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-07",
+        "nota": "Confrontato con le prove effettuate su Ubuntu Studio."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Estratto consultato con attenuazione centrale di -3 dB e riscontro indipendente sul binario 9.0.0 installato."
+      },
+      "usi_progettuali": "MS-369/371: coefficiente 10^(-3/20) nel confronto PCM del master."
     }
   ]
 }

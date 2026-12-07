@@ -20,6 +20,11 @@ SEARCH_MS = 35
 MIN_CORRELATION = 0.98
 MAX_LEAKAGE_RATIO = 0.01
 FULL_SCALE = 1 << 23
+MASTER_RATE = 48000
+MASTER_ERROR_LIMIT = 2 / FULL_SCALE
+PAN_CENTER = 10 ** (-3 / 20)
+CENTER_ROUTE = (PAN_CENTER, PAN_CENTER)
+MASTER_GAIN = np.array(((1., 0.), (0., 1.), CENTER_ROUTE, CENTER_ROUTE, CENTER_ROUTE))
 
 
 def marker(rate):
@@ -51,14 +56,41 @@ def read_wav(raw):
     if len(pcm) != rate * width:
         raise ValueError("PCM WAV troncato")
     full_scale = 1 << (width * 8 - 1)
+    values = decode_pcm(pcm, width)
+    saturated = int(np.count_nonzero((values == -full_scale) | (values == full_scale - 1)))
+    return rate, values / full_scale, saturated
+
+
+def decode_pcm(pcm, width):
     if width == 3:
         fields = np.frombuffer(pcm, np.uint8).reshape(-1, 3).astype(np.int32)
         values = fields[:, 0] | (fields[:, 1] << 8) | (fields[:, 2] << 16)
-        values = (values ^ full_scale) - full_scale
-    else:
-        values = np.frombuffer(pcm, dtype=f"<i{width}")
-    saturated = int(np.count_nonzero((values == -full_scale) | (values == full_scale - 1)))
-    return rate, values / full_scale, saturated
+        return (values ^ FULL_SCALE) - FULL_SCALE
+    return np.frombuffer(pcm, dtype=f"<i{width}")
+
+
+def check_stereo_master(raw):
+    with wave.open(io.BytesIO(raw), "rb") as source:
+        if (source.getframerate(), source.getnchannels(),
+                source.getsampwidth(), source.getnframes()) != (MASTER_RATE, 2, 3, MASTER_RATE):
+            raise ValueError("Atteso master stereo PCM24 a 48 kHz di 48000 frame")
+        pcm = source.readframes(MASTER_RATE)
+    if len(pcm) != MASTER_RATE * 2 * 3:
+        raise ValueError("Master WAV troncato")
+    values = decode_pcm(pcm, 3)
+    samples = values.reshape(-1, 2) / FULL_SCALE
+    files = reference_files(MASTER_RATE)
+    sources = np.column_stack([read_wav(files[f"{track}.wav"])[1] for track in TRACKS])
+    residual = samples - sources @ MASTER_GAIN
+    max_error = float(np.max(np.abs(residual)))
+    gains = (sources.T @ samples) / np.sum(sources ** 2, axis=0).reshape(-1, 1)
+    return {
+        "samplerate_hz": MASTER_RATE, "frames": MASTER_RATE, "bitdepth": 24,
+        "gains": dict(zip(TRACKS, gains.tolist())), "max_peak_error": max_error,
+        "rms_error_by_channel": np.sqrt(np.mean(residual ** 2, axis=0)).tolist(),
+        "peak_by_channel": np.max(np.abs(samples), axis=0).tolist(),
+        "peak_error_limit": MASTER_ERROR_LIMIT, "passed": max_error <= MASTER_ERROR_LIMIT,
+    }
 
 
 def reference_files(rate):
@@ -154,6 +186,7 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--reference", type=Path, help="Nuovo ZIP con i cinque riferimenti")
     mode.add_argument("--check", type=Path, help="Directory o ZIP con i WAV mono esportati")
+    mode.add_argument("--check-master", type=Path, help="Master stereo del banco Ardour A24")
     parser.add_argument("--rate", choices=RATES, default=48000, type=int)
     parser.add_argument("--max-skew-samples", default=1, type=int)
     args = parser.parse_args()
@@ -170,6 +203,12 @@ def main():
                 for name, raw in sorted(files.items()):
                     entry = zipfile.ZipInfo(name)
                     archive.writestr(entry, raw, compress_type=zipfile.ZIP_DEFLATED)
+        elif args.check_master is not None:
+            with args.check_master.open("rb") as stream:
+                raw = stream.read(1024 * 1024 + 1)
+            if len(raw) > 1024 * 1024:
+                raise ValueError("WAV del master oltre il limite di un secondo più intestazione")
+            result = check_stereo_master(raw)
         else:
             result = check_tracks(load_tracks(args.check), args.max_skew_samples)
         print(json.dumps(result, indent=2, allow_nan=False))

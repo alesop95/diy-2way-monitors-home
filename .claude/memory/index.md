@@ -1,5 +1,9 @@
 # Snapshot di sincronizzazione
 
+## Master Ardour e rigenerazione, da MS-368 a MS-371
+
+Cinque WAV nelle playlist della sessione A24 producono un master PCM24 a 48 kHz verificato campione per campione. Una nuova sessione produce un WAV con la stessa impronta. Lo scambio dei riferimenti batteria fa fallire la verifica. Otto rigenerazioni valide dopo la correzione del controllo del metronomo Dummy. La ricevuta del banco conserva risultati, controprove e impronte.
+
 ## Cinque ingressi DAW e sessione Ardour, da MS-360 a MS-366
 
 Disponibile il confronto delle cinque tracce mono con riferimenti noti a 44,1 e 48 kHz. La prova PCM24 e quella convertita in PCM16 rilevano scarto intercanale nullo. La sessione Ardour a 48 kHz è stata generata e salvata dopo la riapertura su Ubuntu Studio. Il pacchetto in build conserva cinque playlist, master stereo e solo routing interno. Esiti e impronte nella ricevuta DAW, diagnosi e microstep nel registro operativo.

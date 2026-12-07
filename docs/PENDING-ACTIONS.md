@@ -598,7 +598,7 @@ Data di apertura: 2026-09-21, su richiesta esplicita dell’utente. Metodo dispo
 
 Il metodo copre impedenze, livelli, headroom, taratura della scala digitale, rumore e somma sul bus. Il calcolo è ripetibile con `tools/gain_staging.py`. I valori di prova illustrano il procedimento. Per la scelta finale si registrano valori di scheda o misura per ogni apparecchio.
 
-Il banco WAV verifica identità, polarità e scarto temporale delle esportazioni. La [sessione Ardour a cinque tracce](home-recording/README.md#sessione-ardour-a24) è stata generata e riaperta con backend virtuale. Per chiudere PA-021 servono i collegamenti verificati, la taratura e le misure sui singoli ingressi della catena scelta.
+Il banco WAV verifica identità, polarità e scarto temporale delle esportazioni. La [sessione Ardour a cinque tracce](home-recording/README.md#sessione-ardour-a24) è stata generata e riaperta con backend virtuale. Il [confronto del master](home-recording/README.md#dal-banco-a-cinque-wav-al-master-stereo) verifica sul PCM l'instradamento delle playlist, il panorama e i livelli di riferimento. Per chiudere PA-021 servono i collegamenti verificati, la taratura e le misure sui singoli ingressi della catena scelta.
 
 Perché esiste. La scelta dell'interfaccia e del mixer non si fa su una tabella comparativa ma su un calcolo, e il calcolo va scritto perché è la parte che si dimentica e che serve di nuovo a ogni cambio di apparecchio. Il gain staging in particolare è la sequenza dei guadagni che determina dove il rumore entra e dove il segnale satura, e si sbaglia in silenzio.
 
@@ -768,6 +768,8 @@ Condizione di sblocco. Il riallineamento con l'utente su che cosa debba ottenere
 Criterio di completamento. Una decisione documentata fra rilascio ufficiale e fork. Nel caso del fork servono anche il nome, la sede del repository e la prima milestone, con la verifica sulla macchina secondo `docs/10-ambiente/catena-audio-pipewire.md`.
 
 Esito del 3 dicembre 2026. Per l'esercizio offline verificato si usa il rilascio ufficiale 0.21.0. Il programma modifica la sessione demo ed esporta due bounce identici a pari impostazioni. Il confronto con la base rileva l'intervento sui campioni. La prova hardware su Ubuntu riguarda l'eventuale adozione locale e resta aperta. Un fork si rivaluta solo in presenza di un requisito concreto del percorso didattico. [Procedura e risultati](home-recording/README.md#bounce-didattico-ripetibile).
+
+MS-358 conferma anche il bounce su Ubuntu Studio. I cinque WAV ricadono nelle tolleranze del confronto con Windows. La verifica con dispositivi reali appartiene al collaudo hardware. [Riscontro di parità](home-recording/README.md#verifica-incrociata-con-ubuntu-studio).
 
 Esito del 4 dicembre 2026, MS-358. Il rilascio ufficiale ha prodotto i cinque bounce su Ubuntu Studio. Il confronto con Windows è entro le soglie su ogni WAV e sulle tre misure isolate. Il requisito di bounce offline è verificato su entrambe le piattaforme. La registrazione con dispositivi reali appartiene al collaudo della catena. [Confronto Ubuntu e Windows](home-recording/README.md#verifica-incrociata-con-ubuntu-studio).
 
