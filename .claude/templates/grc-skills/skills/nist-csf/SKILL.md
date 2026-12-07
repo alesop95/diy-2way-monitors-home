@@ -27,7 +27,7 @@ Match your output to the task type:
 
 | Task | Output Format |
 |------|--------------|
-| Gap assessment | Table: Function | Category | Subcategory ID | Current State | Target State | Gap | Priority |
+| Gap assessment | Table: Function \| Category \| Subcategory ID \| Current State \| Target State \| Gap \| Priority |
 | Profile creation | Structured profile document: Current Profile + Target Profile |
 | Tier assessment | Narrative assessment with tier rating per dimension and rationale |
 | Implementation roadmap | Prioritised action plan table with effort and impact ratings |

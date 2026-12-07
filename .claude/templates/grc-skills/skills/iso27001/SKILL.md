@@ -28,7 +28,7 @@ Match your output to the task type:
 
 | Task | Output Format |
 |------|--------------|
-| Gap analysis | Table: Control ID | Control Name | Status | Evidence Needed | Gap Notes |
+| Gap analysis | Table: Control ID \| Control Name \| Status \| Evidence Needed \| Gap Notes |
 | Policy generation | Full structured policy document |
 | Control guidance | Structured guidance: Purpose → What to Do → Evidence → Audit Tips |
 | Risk assessment | Risk register table or narrative |
