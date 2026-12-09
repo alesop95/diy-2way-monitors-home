@@ -8,7 +8,7 @@
     "tools/acustica_cabinet.py": "5cae2e62f174c0f86ff4e69cd817aacf5086b5e203b9db5fe97d7b2253efbdd2",
     "tools/progetto_cabinet.py": "124c2877237390c5b096ab354ab71abd16a14f4add76fc4eda8f214f5d0daf94",
     "tools/studia_ingombri.py": "c043056fb8086cef36ca21fbd438dff80bf3986c7243832fc47804c43f11f173",
-    "tools/studio_sistema_audio.py": "b63330880406ace311ce7b156347f85f8363e52e68f744159c5b0694ad70d04d",
+    "tools/studio_sistema_audio.py": "dcd39f881efe010734a57ee8b14198b9a06f6d59eb4f624bb1a03e33eabf1c72",
     "tools/fattibilita_basso.py": "a7b1d920a9ec0a47652ab5e51fd4d6677fed4a34e2389bf032b0bfeeebdfe453",
     "data/driver-candidati.json": "9eb2d3b543e05afb79ee7c83d69df4bf8bf07e2d1468616b454b7f0ffad61588",
     "data/driver-geometria.json": "f1146daff032afc44c018ea3c7cb876e5a3d2f0af72be54c4781aad9c71821d6",
@@ -4221,5 +4221,5 @@
     "Il limite ideale di rail non include cadute, distorsione o capacita di corrente.",
     "Gioco di taglio, montaggio e rinforzo nominali da verificare sul prototipo."
   ],
-  "generated_at": "2026-11-25T16:27:41+01:00"
+  "generated_at": "2026-12-09T14:56:26+01:00"
 }

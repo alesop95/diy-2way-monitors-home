@@ -94,7 +94,7 @@ def kit_files(raw):
                 raise ValueError("Percorso inatteso nel kit")
         manifest = json.loads(archive.read(MANIFEST))
         hashes = manifest["files"]
-        if (manifest["schema"] != "kit-ascolto-3" or manifest["hardware_qualified"] is not False
+        if (manifest["schema"] not in {"kit-ascolto-3", "kit-ascolto-4"} or manifest["hardware_qualified"] is not False
                 or manifest["auto_deploy"] is not False or set(names) != set(hashes) | {MANIFEST}
                 or not {PANEL, UNIT_MEMBER}.issubset(hashes)):
             raise ValueError("Il manifesto non descrive un kit per il laboratorio")
@@ -139,12 +139,13 @@ def remote_upgrade(raw, baseline, apply, previous_sha=None):
     updated = old_sha == new_sha
     if updated:
         verify_tree(active, new_sha, new_files)
-    elif previous_sha:
+    elif previous_sha or not apply:
+        expected_sha = previous_sha or old_sha
         installed_manifest = (active / MANIFEST).read_bytes()
-        if digest(installed_manifest) != previous_sha:
+        if digest(installed_manifest) != expected_sha:
             raise ValueError("Il manifesto presente differisce dalla ricevuta del rilascio precedente")
         installed_files = json.loads(installed_manifest)["files"]
-        verify_tree(active, previous_sha, installed_files)
+        verify_tree(active, expected_sha, installed_files)
     else:
         verify_tree(active, baseline["installed_manifest_sha256"], baseline["installed_files_sha256"])
     status = mute_state()
@@ -199,7 +200,10 @@ def main():
     parser.add_argument("--sha256-installata",
                         help="Impronta del manifesto ricavata dalla ricevuta del rilascio precedente")
     parser.add_argument("--locale", action="store_true", help="Esegue direttamente su Ubuntu Studio")
+    parser.add_argument("--kit", type=Path, help="Kit trasferito per esecuzione locale senza i font installati")
     args = parser.parse_args()
+    if args.kit and not args.locale:
+        parser.error("--kit richiede --locale")
     if args.sha256_installata and not re.fullmatch(r"[a-fA-F0-9]{64}", args.sha256_installata):
         parser.error("--sha256-installata attende 64 cifre esadecimali")
     previous_sha = args.sha256_installata.lower() if args.sha256_installata else None
@@ -207,14 +211,25 @@ def main():
     archive = root / "build/controllo-ascolto/controllo-ascolto.zip"
     path = root / "research-vault/sistema-autonomo-20261120/risultati-installazione-controllo.json"
     try:
-        from consegna_controllo import bundle
+        from consegna_controllo import PROJECT_FILES, bundle
+        from font_personali import FONT_FILES
 
         baseline = json.loads(path.read_text(encoding="utf-8"))
         if args.locale:
             if sys.platform != "linux":
                 raise ValueError("--locale va eseguito su Ubuntu Studio")
-            fonts = os.environ.get("Org-A_FONT_DIR") or Path.home() / ".local/opt/diy-listening-control/assets"
-            raw = bundle(fonts)
+            installed_fonts = Path.home() / ".local/opt/diy-listening-control/assets"
+            fonts = os.environ.get("DIY_STUDIO_FONT_DIR")
+            if fonts is None and all((installed_fonts / name).is_file() for name in FONT_FILES):
+                fonts = installed_fonts
+            if args.kit:
+                raw = args.kit.read_bytes()
+                _, kit_hashes = kit_files(raw)
+                expected = {name: digest((root / name).read_bytes()) for name in PROJECT_FILES}
+                if any(kit_hashes.get(name) != sha256 for name, sha256 in expected.items()):
+                    raise ValueError("Il kit trasferito non coincide con i sorgenti locali")
+            else:
+                raw = bundle(fonts)
             print(json.dumps(remote_upgrade(raw, baseline, args.applica, previous_sha)))
             return 0
         raw = archive.read_bytes()
@@ -233,7 +248,7 @@ def main():
             ["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=8", "studio", "python3", "-B", "-"],
             input=worker.encode("utf-8"), timeout=130,
         ).returncode
-    except (OSError, ValueError, subprocess.TimeoutExpired) as error:
+    except (OSError, ValueError, KeyError, TypeError, zipfile.BadZipFile, subprocess.TimeoutExpired) as error:
         parser.exit(2, f"Pannello Studio: {error}\n")
 
 

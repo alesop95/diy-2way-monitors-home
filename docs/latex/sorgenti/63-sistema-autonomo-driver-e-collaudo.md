@@ -156,7 +156,7 @@ Una foto con il tavolo intero può fornire una prima stima di ingombri e colloca
 
 Le orecchie, lo schienale e le pareti non appartengono tutti al piano del ripiano: da una sola omografia non si ricavano le loro coordinate 3D. Una foto frontale e una laterale con pavimento, tavolo e seduta visibili aiutano a costruire intervalli plausibili; per l'altezza delle orecchie deve essere visibile l'ascoltatore nella posizione abituale. Senza quella vista il campo resta ignoto. Una foto grandangolare o un punto fuori piano può introdurre un errore sistematico non stimabile dai soli pixel.
 
-Per esempio 1180 mm distribuiti su 900 pixel danno 1,31 mm/pixel nella sola scala locale semplificata; un errore di due pixel vale 2,62 mm, senza contare prospettiva, distorsione o punto fuori piano. Non è l'incertezza totale né un intervallo statistico. Distingueremo quote ufficiali, stime da immagine e controlli fisici necessari prima di fresare o ordinare i tagli. La foto non è ancora arrivata e non sono state inventate misure della stanza.
+Per esempio 1180 mm distribuiti su 900 pixel danno 1,31 mm/pixel nella scala locale semplificata. Un errore di due pixel vale 2,62 mm, prima di considerare prospettiva, distorsione e punti fuori piano. Il confronto con la scrivania reale usa le quote già note e la prova a secco della [scheda A24](../../70-realizzazione/70a-scheda-collaudo-a24.md).
 
 ## Basso protetto, trasformazione e sensibilità: risultati verificati
 

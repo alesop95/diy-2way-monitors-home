@@ -8,7 +8,7 @@ import sys
 import tempfile
 import unittest
 
-from font_Org-A import resolve_fonts
+from font_personali import resolve_fonts
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -27,7 +27,7 @@ class CleanSourceReconstruction(unittest.TestCase):
         relative='.claude/templates/tools/rigenera_sicuro.py'
         destination=cls.clean/relative;destination.parent.mkdir(parents=True)
         shutil.copyfile(ROOT/relative,destination)
-        cls.environment=dict(os.environ,Org-A_FONT_DIR=str(resolve_fonts()),PYTHONPATH='')
+        cls.environment=dict(os.environ,DIY_STUDIO_FONT_DIR=str(resolve_fonts()),PYTHONPATH='')
         cls.environment.pop('CODEX_HOME',None);cls.environment.pop('CLAUDE_CONFIG_DIR',None)
 
     def run_command(self,*arguments,environment=None):
@@ -66,10 +66,10 @@ class CleanSourceReconstruction(unittest.TestCase):
         self.assertIn('Ran 5 tests',result.stderr)
 
     def test_missing_explicit_font_fails_before_creating_output(self):
-        environment=dict(self.environment,Org-A_FONT_DIR=str(self.clean/'absent-fonts'))
+        environment=dict(self.environment,DIY_STUDIO_FONT_DIR=str(self.clean/'absent-fonts'))
         result=self.run_command('tools/figure_completamento.py','--out','build/must-not-exist',environment=environment)
         self.assertNotEqual(result.returncode,0)
-        self.assertIn('Altro-Grotesk-Book.ttf',result.stderr)
+        self.assertIn('Lato-Regular.ttf',result.stderr)
         self.assertFalse((self.clean/'build/must-not-exist').exists())
 
     def test_acoustic_evidence_replays_without_the_original_project_build(self):

@@ -1,21 +1,6 @@
-% Stili A4 per i capitoli tecnici. Il kit Altro si legge dalla macchina.
-% Sovrascrivere \AltroFontPath prima di caricare questo file per un altro catalogo.
-\providecommand{\AltroFontPath}{X:/cartella-lavoro-4/Org-A-design/assets/fonts/}
-\setmainfont{Altro-Grotesk-Book.ttf}[
-  Path=\AltroFontPath,
-  BoldFont=Altro-Grotesk-Medium.ttf,
-  ItalicFont=Altro-Grotesk-Book.ttf,
-  ItalicFeatures={FakeSlant=0.16},
-  BoldItalicFont=Altro-Grotesk-Medium.ttf,
-  BoldItalicFeatures={FakeSlant=0.16}
-]
-\newfontfamily\Org-ADisplay{Altro-Serif-Light.ttf}[Path=\AltroFontPath,Scale=1]
-\setmonofont{Consolas}[Scale=MatchLowercase]
-
-\definecolor{Org-AViolet}{HTML}{2E4A7D}
-\definecolor{Org-AInk}{HTML}{0A0A0A}
-\definecolor{Org-ARule}{HTML}{8AA7CC}
-\AtBeginDocument{\color{Org-AInk}}
+% Impaginazione A4 dei capitoli tecnici con i caratteri LaTeX di base.
+\definecolor{TechnicalLink}{HTML}{263645}
+\definecolor{TechnicalRule}{HTML}{8C9299}
 
 \usepackage{titlesec}
 \usepackage{listings}
@@ -28,11 +13,11 @@
   showstringspaces=false
 }
 \titleformat{\section}
-  {\Org-ADisplay\Large\color{Org-AViolet}}{\thesection}{0.7em}{}
+  {\normalfont\bfseries\Large\color{TechnicalLink}}{\thesection}{0.7em}{}
 \titleformat{\subsection}
-  {\Org-ADisplay\large\color{Org-AViolet}}{\thesubsection}{0.7em}{}
+  {\normalfont\bfseries\large\color{TechnicalLink}}{\thesubsection}{0.7em}{}
 \titleformat{\subsubsection}
-  {\Org-ADisplay\normalsize\color{Org-AViolet}}{\thesubsubsection}{0.7em}{}
+  {\normalfont\bfseries\normalsize\color{TechnicalLink}}{\thesubsubsection}{0.7em}{}
 \titlespacing*{\section}{0pt}{2.1ex plus 0.4ex}{0.75ex}
 \titlespacing*{\subsection}{0pt}{1.6ex plus 0.3ex}{0.55ex}
 \titlespacing*{\subsubsection}{0pt}{1.2ex plus 0.3ex}{0.4ex}
@@ -41,15 +26,15 @@
 \renewcommand{\@maketitle}{%
   \begingroup
     \raggedright
-    \color{Org-AViolet}\Org-ADisplay
+    \color{TechnicalLink}\normalfont\bfseries
     \fontsize{29}{31}\selectfont \@title\par
   \endgroup
   \vspace{0.65em}%
-  {\color{Org-ARule}\hrule height 0.5pt}%
+  {\color{TechnicalRule}\hrule height 0.5pt}%
   \vspace{0.75em}%
 }
 % Booktabs usa già questo hook per il colore dei filetti.
-\newcommand*{\CT@arc@}{\color{Org-ARule}}
+\newcommand*{\CT@arc@}{\color{TechnicalRule}}
 \makeatother
 \AtBeginDocument{%
   \ifdefined\heavyrulewidth

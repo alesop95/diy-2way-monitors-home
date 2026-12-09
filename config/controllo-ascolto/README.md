@@ -44,7 +44,7 @@ scp build/controllo-ascolto/controllo-ascolto.zip studio:controllo-ascolto.zip
 ssh -t studio
 ```
 
-La generazione parte dai sorgenti e dai due font Altro già disponibili. Se il risolutore non li trova, indicare la loro cartella con `--font-dir` o `Org-A_FONT_DIR`. Il kit v3 distribuisce i 29 file elencati dal generatore, tra cui i servizi, le mappe di esempio PC/Pi e i profili di laboratorio. Il manuale si apre sotto `docs/60-dsp/`. Una sessione compilata per la propria macchina va salvata con il backup della macchina. Aggiungerla alla cartella degli esempi la lascia fuori dallo ZIP.
+La generazione parte dai sorgenti e dai font Lato e Roboto Slab già disponibili. Se il risolutore richiede una cartella, indicarla con `--font-dir` o `DIY_STUDIO_FONT_DIR`. Il kit v4 include i font personali, i servizi, le mappe di esempio PC/Pi e i profili di laboratorio. Il verificatore accetta anche i manifesti v1, v2 e v3. Il manuale si apre sotto `docs/60-dsp/`. La sessione compilata per la propria macchina si conserva nel backup locale.
 
 Dopo l’estrazione, `--verify-installed` richiede tutti i file previsti e ne controlla le impronte. Se manca la mappa PC anche dal manifesto, il comando indica il nome del file mancante. Il verificatore corrente accetta anche il percorso di una copia v1 o v2 estratta.
 

@@ -155,20 +155,20 @@
   "input_sha256": {
     "data/driver-candidati.json": "9eb2d3b543e05afb79ee7c83d69df4bf8bf07e2d1468616b454b7f0ffad61588",
     "config/cabinet/studio-st120.json": "f1b2af052d5c80692eb569e7f88ba97978045f0c4593722ebe85c66eb6c64b5a",
-    "tools/studio_sistema_audio.py": "b63330880406ace311ce7b156347f85f8363e52e68f744159c5b0694ad70d04d"
+    "tools/studio_sistema_audio.py": "dcd39f881efe010734a57ee8b14198b9a06f6d59eb4f624bb1a03e33eabf1c72"
   },
   "engine": {
     "passed": true,
     "hardware_test": false,
-    "binary_sha256": "cfd8d7ae8318d9a8cd3b64850fe3114ea348e766eb14d241fae7d54ffa0c65f9",
+    "binary_sha256": "933502e484f4696a218a0a935d8fa240ba0045e2a4af929fc920d54195180081",
     "cases": [
       {
         "driver": "SB16PFCR25-8",
         "box": "A24",
         "rate": 44100,
         "measured_gain_60_db": -9.560891025915803,
-        "expected_gain_60_db": -9.560903238343569,
-        "error_db": 1.2212427765945222e-05,
+        "expected_gain_60_db": -9.560903238343567,
+        "error_db": 1.2212427764168865e-05,
         "peak": 0.010924323461949825
       },
       {
@@ -176,8 +176,8 @@
         "box": "A24",
         "rate": 48000,
         "measured_gain_60_db": -9.560892916305184,
-        "expected_gain_60_db": -9.560903238343569,
-        "error_db": 1.0322038384913412e-05,
+        "expected_gain_60_db": -9.560903238343567,
+        "error_db": 1.0322038383137055e-05,
         "peak": 0.010923775844275951
       },
       {
@@ -211,9 +211,9 @@
         "driver": "SB16PFCR25-8",
         "box": "C24",
         "rate": 48000,
-        "measured_gain_60_db": -9.852958896830504,
+        "measured_gain_60_db": -9.8529588968305,
         "expected_gain_60_db": -9.852966261937512,
-        "error_db": 7.365107007828442e-06,
+        "error_db": 7.365107011381156e-06,
         "peak": 0.010471561923623085
       },
       {
@@ -221,17 +221,17 @@
         "box": "A24",
         "rate": 44100,
         "measured_gain_60_db": -8.921753613289727,
-        "expected_gain_60_db": -8.921761213036545,
-        "error_db": 7.5997468176325356e-06,
+        "expected_gain_60_db": -8.921761213036548,
+        "error_db": 7.599746821185249e-06,
         "peak": 0.011535868048667908
       },
       {
         "driver": "SB15NRX2C30-8",
         "box": "A24",
         "rate": 48000,
-        "measured_gain_60_db": -8.921754816987498,
-        "expected_gain_60_db": -8.921761213036545,
-        "error_db": 6.3960490468417674e-06,
+        "measured_gain_60_db": -8.921754816987495,
+        "expected_gain_60_db": -8.921761213036548,
+        "error_db": 6.396049053947195e-06,
         "peak": 0.011533647775650024
       },
       {
@@ -247,27 +247,27 @@
         "driver": "SB15NRX2C30-8",
         "box": "B27",
         "rate": 48000,
-        "measured_gain_60_db": -8.742376976448293,
+        "measured_gain_60_db": -8.742376976448291,
         "expected_gain_60_db": -8.74238569786023,
-        "error_db": 8.721411937528956e-06,
+        "error_db": 8.721411939305312e-06,
         "peak": 0.011884871870279312
       },
       {
         "driver": "SB15NRX2C30-8",
         "box": "C24",
         "rate": 44100,
-        "measured_gain_60_db": -8.946476605424861,
+        "measured_gain_60_db": -8.946476605424863,
         "expected_gain_60_db": -8.94648335745138,
-        "error_db": 6.752026518341836e-06,
+        "error_db": 6.752026516565479e-06,
         "peak": 0.011439239606261253
       },
       {
         "driver": "SB15NRX2C30-8",
         "box": "C24",
         "rate": 48000,
-        "measured_gain_60_db": -8.946477662792402,
+        "measured_gain_60_db": -8.9464776627924,
         "expected_gain_60_db": -8.94648335745138,
-        "error_db": 5.694658977262179e-06,
+        "error_db": 5.694658979038536e-06,
         "peak": 0.011438470333814621
       }
     ],

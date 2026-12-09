@@ -75,7 +75,7 @@
 \setlength{\emergencystretch}{3em} % prevent overfull lines
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
-\input{Org-A-header.tex}
+\input{tecnico-header.tex}
 \usepackage{bookmark}
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
@@ -87,10 +87,10 @@
   pdftitle={PC{,} Raspberry Pi e crossover analogico: confronto e verifiche},
   pdflang={it-IT},
   colorlinks=true,
-  linkcolor={Org-AViolet},
-  filecolor={Org-AViolet},
-  citecolor={Org-AViolet},
-  urlcolor={Org-AViolet},
+  linkcolor={TechnicalLink},
+  filecolor={TechnicalLink},
+  citecolor={TechnicalLink},
+  urlcolor={TechnicalLink},
   pdfcreator={LaTeX via pandoc}}
 
 \title{PC, Raspberry Pi e crossover analogico: confronto e verifiche}
@@ -224,13 +224,11 @@ LR4}.
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[width=.92\linewidth,keepaspectratio,alt={LR4 ideale: modulo e fase}]{../../build/studio-crossover-20261120-v2/lr4-modulo-fase.pdf}}
-\caption{LR4 ideale: modulo e fase}
+\pandocbounded{\includegraphics[width=.92\linewidth,keepaspectratio,alt={Modello LR4 ideale. Il pannello superiore mostra i due rami e il modulo costante della somma coerente. Il pannello inferiore mostra la fase variabile della somma. Il modello è unitario, senza driver, stanza o convertitori.}]{../../build/studio-crossover-20261120-v2/lr4-modulo-fase.pdf}}
+\caption{Modello LR4 ideale. Il pannello superiore mostra i due rami e il modulo costante
+della somma coerente. Il pannello inferiore mostra la fase variabile della somma. Il modello
+è unitario, senza driver, stanza o convertitori.}
 \end{figure}
-
-Figura prodotta dal nostro modello: due rami, somma coerente e fase della somma. La linea
-piatta nel pannello superiore non implica fase costante nel pannello inferiore. Modello
-unitario senza driver, stanza o convertitori.
 
 \section{Dimostrazione 2: biquad digitale e frequenza
 normalizzata}\label{dimostrazione-2-biquad-digitale-e-frequenza-normalizzata}

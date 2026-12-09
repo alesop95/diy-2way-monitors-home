@@ -26,7 +26,7 @@ def fixture(root,sources):
             'input_sha256':{'config/cabinet/progetto-candidato.json':digest('config/cabinet/progetto-candidato.json')},'variants':[]}
     gui={'status':'captured','source_sha256':digest('tools/cabinet-dettagli-vista.FCMacro'),'variants':[]}
     cad={'status':'success','source_sha256':digest('tools/cabinet-dettagli-cadcraft.py'),
-         'dependency_sha256':{'tools/font_Org-A.py':digest('tools/font_Org-A.py')},'variants':[]}
+         'dependency_sha256':{'tools/font_personali.py':digest('tools/font_personali.py')},'variants':[]}
     payloads={}
     for variant in ('A24','B27','C24'):
         def artifact(directory,name):
@@ -106,7 +106,7 @@ class NominalKitIntegrity(unittest.TestCase):
                 self.s.bundle()
 
     def test_changed_cad_dependency_is_rejected_before_signing(self):
-        (self.s.ROOT/'tools/font_Org-A.py').write_bytes(b'dipendenza modificata')
+        (self.s.ROOT/'tools/font_personali.py').write_bytes(b'dipendenza modificata')
         with self.assertRaisesRegex(ValueError,'Dipendenza CADCraft'):
             self.s.bundle()
 

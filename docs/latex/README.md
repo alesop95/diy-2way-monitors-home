@@ -50,7 +50,7 @@ Il report sul gain staging di PA-021 usa pdfLaTeX e Latin Modern. Lo stesso coma
 
 ### Relazioni tematiche
 
-Si corregge il Markdown. [converti.py](converti.py) genera i tre TeX con Pandoc e il [preambolo tematico originario](Org-A-header.tex). Questi tre documenti usano LuaLaTeX. Il preambolo cerca i font Altro del design system installato sulla postazione. La compilazione richiede anche i grafici PDF vettoriali citati dai capitoli 62, 63 e 64. I comandi nei capitoli rigenerano i grafici a partire dai loro modelli.
+Si corregge il Markdown. [converti.py](converti.py) genera i tre TeX con Pandoc e il [preambolo tecnico condiviso](tecnico-header.tex). Questi tre documenti usano LuaLaTeX con i caratteri LaTeX di base. La compilazione richiede anche i grafici PDF vettoriali citati dai capitoli 62, 63 e 64. I comandi nei capitoli rigenerano i grafici dai loro modelli.
 
 Dalla radice Windows, compilazione e controllo dei PDF consegnati:
 

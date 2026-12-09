@@ -65,7 +65,7 @@
         },
         {
           "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
-          "riga": 90,
+          "riga": 88,
           "sezione": "Dimostrazione 4: il filtro elettrico non garantisce la somma acustica",
           "contesto": "Per un lato stereo, in regime lineare, raccogliamo driver montato, guadagni, direttività, cammino e ambiente nelle funzioni complesse Gw e Gt. [Linkwitz, §2, confronto tra risposta elettrica e acustica](https://www.linkwitzlab.com/filters.htm#2)."
         },
@@ -5055,7 +5055,7 @@
         },
         {
           "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
-          "riga": 124,
+          "riga": 122,
           "sezione": "Headroom, escursione, rumore e latenza",
           "contesto": "Un intervallo di 1024 campioni a 48 kHz dura 21,333 ms. Un FIR[^3] causale a fase lineare con N=1025 coefficienti ha ritardo di gruppo (N-1)/(2fs)=10,667 ms, cui si aggiunge il resto del percorso. Un IIR può avere fase e ritardo dipendenti dalla frequenza. Anche l'analogico ha ritardo di gruppo. Il progetto riserva un "
         },
@@ -5250,7 +5250,7 @@
       "usi": [
         {
           "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
-          "riga": 147,
+          "riga": 149,
           "sezione": "Dalla sessione Claude o Codex su Studio",
           "contesto": "La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento "
         }
@@ -9798,7 +9798,7 @@
       "usi": [
         {
           "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
-          "riga": 76,
+          "riga": 74,
           "sezione": "Dimostrazione 3: l'analogico richiede Q e guadagno corretti",
           "contesto": "Per la cella Sallen-Key passa-basso con resistenze e capacità a coppie uguali, si ricavano frequenza e Q dalle equazioni dell'appendice A.1.4. [Karki, TI SLOA049D, p. 19](https://www.ti.com/lit/an/sloa049d/sloa049d.pdf#page=19)."
         },
@@ -10206,7 +10206,7 @@
       "usi": [
         {
           "file": "docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md",
-          "riga": 58,
+          "riga": 56,
           "sezione": "Dimostrazione 2: biquad digitale e frequenza normalizzata",
           "contesto": "Con w0=2*pi*fc/fs e alpha=sin(w0)/(2Q), i coefficienti LPF/HPF del cookbook W3C si normalizzano dividendo per a0. Due sezioni identiche per ramo producono il LR4. [Bristow-Johnson, Audio EQ Cookbook, §2](https://www.w3.org/TR/2021/NOTE-audio-eq-cookbook-20210608/)."
         },

@@ -12,7 +12,7 @@ from uuid import uuid4
 from datetime import date, datetime, timezone
 
 from agenda_studio import render
-from manutenzione_studio import calendario, controlla, valuta
+from manutenzione_studio import INTERVENTI, calendario, controlla, valuta
 from consegna_full_studio import blocco_consegna, publish
 
 
@@ -64,6 +64,18 @@ class ManutenzioneStudio(unittest.TestCase):
         same_day = calendario(date(2026, 12, 7), studio_data, registro,
                               dict(ricevuta, punto="primo"), punto="secondo")
         self.assertTrue(same_day["copia_esterna"]["da_fare"])
+
+    def test_la_prima_copia_chiede_un_deposito_configurato(self):
+        studio_data = "2026-12-07"
+        oggi = date(2026, 12, 9)
+        pending = calendario(oggi, studio_data, {}, {}, punto="primo")["copia_esterna"]
+        self.assertTrue(pending["da_fare"])
+        self.assertIn("deposito definitivo", pending["nota"])
+        self.assertEqual(INTERVENTI["copia_esterna"], "Verificare la copia esterna Veeam")
+        proof = {"data_full": studio_data, "file_verificati": 2, "punto": "primo"}
+        completed = calendario(oggi, studio_data, {}, proof, punto="primo")["copia_esterna"]
+        self.assertFalse(completed["da_fare"])
+        self.assertNotIn("nota", completed)
 
     def test_in_assenza_del_catalogo_la_revisione_resta_visibile(self):
         state = Path(__file__).with_name("test_backup_ubuntu.py").parent

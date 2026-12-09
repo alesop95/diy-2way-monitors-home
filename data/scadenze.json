@@ -60,13 +60,13 @@
     },
     {
       "id": "BACKUP-DESTINAZIONE-PROVVISORIA",
-      "afferma": "I punti di ripristino Veeam della macchina stanno su una destinazione provvisoria in attesa del NAS",
-      "stato": "Al 2026-09-21 due punti pieni indipendenti, l'ultimo di MS-149, con la copia fuori macchina verificata per impronta",
-      "verificata_il": "2026-09-21",
+      "afferma": "Il deposito esterno definitivo dei Full Veeam resta da scegliere",
+      "stato": "Cinque Full locali. La copia del 7 dicembre su supporto collegato a Windows è verificata per impronta",
+      "verificata_il": "2026-12-09",
       "validita_giorni": 60,
-      "domanda": "Il NAS e' arrivato, oppure la destinazione dei punti di ripristino e' cambiata? Se si', PA-013 va compiuta prima del backup successivo, e la pagina veeam-agent-linux.md va aggiornata.",
+      "domanda": "Il deposito esterno definitivo è disponibile da Studio? Quando sarà accessibile, verificare la coppia Veeam e aggiornare il piano di manutenzione.",
       "a_chi": "L'utente",
-      "dove": "docs/10-ambiente/veeam-agent-linux.md"
+      "dove": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md"
     },
     {
       "id": "GH-CLI-AUTORIZZAZIONE",

@@ -2,7 +2,7 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="345.6pt" viewBox="0 0 792 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
-<metadata id="provenienza-diy">{&quot;report_sha256&quot;: &quot;2114c443680627c29e3537c8bc11f4eab354d4a5fb63be7a71521601764ebbd9&quot;, &quot;generator_sha256&quot;: &quot;46ea0c8288d5c29405a3df73fa5fd3dbe2c098c1d775d2a3a62d00e6e7789bbb&quot;, &quot;font_sha256&quot;: {&quot;Altro-Grotesk-Book.ttf&quot;: &quot;be5074b2b8d3db4fb14a03b1eb8cc0ae357677ef5ca8f7fe2a046af585d8aa29&quot;, &quot;Altro-Serif-Light.ttf&quot;: &quot;5284d919f645fa5bd8dedccf49e102666a3a02c23d1ffb2fc002632dd45592b2&quot;}, &quot;status&quot;: &quot;Modelli nominali, non misure&quot;}</metadata>
+<metadata id="provenienza-diy">{&quot;report_sha256&quot;: &quot;5d94453861bd581629f7514dc8c677634303ad83419aceed65b1e3f2c4899f98&quot;, &quot;generator_sha256&quot;: &quot;b772f30e74db7ef58a5ad2f3066d96dda723270782bbf353309a30acb856bfd4&quot;, &quot;font_sha256&quot;: {&quot;Lato-Regular.ttf&quot;: &quot;6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780&quot;, &quot;RobotoSlab-Regular.otf&quot;: &quot;c89cde9ffd67dec03babec06702e936fe6de6667b549cf99ea46f6b3120efa0f&quot;}, &quot;status&quot;: &quot;Modelli nominali, non misure&quot;}</metadata>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -21,1995 +21,2696 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 345.6 
-L 792 345.6 
-L 792 0 
-L 0 0 
+   <path d="M 0 345.6
+L 792 345.6
+L 792 0
+L 0 0
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 42.54524 305.19976 
-L 393.408984 305.19976 
-L 393.408984 30.30024 
-L 42.54524 30.30024 
+    <path d="M 44.14024 309.59976
+L 395.23 309.59976
+L 395.23 28.27024
+L 44.14024 28.27024
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
-      <path d="M 58.493592 305.19976 
-L 58.493592 30.30024 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 60.098865 309.59976
+L 60.098865 28.27024
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_2">
       <defs>
-       <path id="m6e36f10fc9" d="M 0 0 
-L 0 3.5 
+       <path id="m6e36f10fc9" d="M 0 0
+L 0 3.5
 " style="stroke: #0a0a0a; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m6e36f10fc9" x="58.493592" y="305.19976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m6e36f10fc9" x="60.098865" y="309.59976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
       <!-- 200 -->
-      <g style="fill: #0a0a0a" transform="translate(49.088592 322.64976) scale(0.11 -0.11)">
+      <g style="fill: #0a0a0a" transform="translate(50.528865 325.45476) scale(0.11 -0.11)">
        <defs>
-        <path id="AltroGrotesk-Book-4f" d="M 282 410 
-L 282 0 
-L 3123 0 
-L 3123 467 
-L 1050 467 
-C 2554 1773 3021 2470 3021 3277 
-C 3021 4083 2496 4576 1664 4576 
-C 851 4576 326 4134 262 3258 
-L 742 3258 
-C 806 3846 1120 4096 1632 4096 
-C 2157 4096 2470 3795 2470 3258 
-C 2470 2598 2112 2010 282 410 
+        <path id="Lato-Regular-191" d="M 3158 541
+Q 3251 541 3305 486
+Q 3360 432 3360 346
+L 3360 0
+L 301 0
+L 301 195
+Q 301 256 326 320
+Q 352 384 406 438
+L 1875 1914
+Q 2058 2099 2208 2270
+Q 2358 2442 2464 2614
+Q 2570 2787 2627 2964
+Q 2685 3142 2685 3344
+Q 2685 3546 2621 3698
+Q 2557 3850 2446 3949
+Q 2336 4048 2185 4097
+Q 2035 4147 1862 4147
+Q 1686 4147 1539 4096
+Q 1392 4045 1278 3953
+Q 1165 3862 1088 3737
+Q 1011 3613 979 3462
+Q 941 3350 875 3313
+Q 810 3277 691 3293
+L 394 3344
+Q 438 3658 568 3899
+Q 698 4141 894 4304
+Q 1091 4467 1344 4552
+Q 1597 4637 1891 4637
+Q 2182 4637 2435 4550
+Q 2688 4464 2873 4299
+Q 3059 4134 3164 3897
+Q 3270 3661 3270 3360
+Q 3270 3104 3193 2885
+Q 3117 2666 2985 2467
+Q 2854 2269 2683 2080
+Q 2512 1891 2320 1699
+L 1110 464
+Q 1238 499 1369 520
+Q 1501 541 1622 541
+L 3158 541
 z
 " transform="scale(0.015625)"/>
-        <path id="AltroGrotesk-Book-4d" d="M 1958 -96 
-C 2957 -96 3558 755 3558 2240 
-C 3558 3725 2957 4576 1958 4576 
-C 960 4576 358 3725 358 2240 
-C 358 749 960 -96 1958 -96 
+        <path id="Lato-Regular-18f" d="M 3520 2291
+Q 3520 1690 3390 1250
+Q 3261 810 3037 522
+Q 2813 234 2507 93
+Q 2202 -48 1853 -48
+Q 1501 -48 1198 93
+Q 896 234 672 522
+Q 448 810 320 1250
+Q 192 1690 192 2291
+Q 192 2893 320 3334
+Q 448 3776 672 4065
+Q 896 4355 1198 4496
+Q 1501 4637 1853 4637
+Q 2202 4637 2507 4496
+Q 2813 4355 3037 4065
+Q 3261 3776 3390 3334
+Q 3520 2893 3520 2291
 z
-M 1965 384 
-C 1274 384 896 1037 896 2240 
-C 896 3443 1274 4096 1965 4096 
-C 2643 4096 3021 3443 3021 2240 
-C 3021 1037 2643 384 1965 384 
+M 2928 2291
+Q 2928 2816 2840 3173
+Q 2752 3530 2603 3747
+Q 2454 3965 2259 4059
+Q 2064 4154 1853 4154
+Q 1642 4154 1446 4059
+Q 1251 3965 1104 3747
+Q 957 3530 869 3173
+Q 781 2816 781 2291
+Q 781 1766 869 1411
+Q 957 1056 1104 838
+Q 1251 621 1446 526
+Q 1642 432 1853 432
+Q 2064 432 2259 526
+Q 2454 621 2603 838
+Q 2752 1056 2840 1411
+Q 2928 1766 2928 2291
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#AltroGrotesk-Book-4f"/>
-       <use xlink:href="#AltroGrotesk-Book-4d" transform="translate(49.796875 0)"/>
-       <use xlink:href="#AltroGrotesk-Book-4d" transform="translate(109.796875 0)"/>
+       <use xlink:href="#Lato-Regular-191"/>
+       <use xlink:href="#Lato-Regular-18f" transform="translate(58 0)"/>
+       <use xlink:href="#Lato-Regular-18f" transform="translate(116 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
-      <path d="M 189.719213 305.19976 
-L 189.719213 30.30024 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 191.409018 309.59976
+L 191.409018 28.27024
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m6e36f10fc9" x="189.719213" y="305.19976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m6e36f10fc9" x="191.409018" y="309.59976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
       <!-- 1k -->
-      <g style="fill: #0a0a0a" transform="translate(185.071713 322.64976) scale(0.11 -0.11)">
+      <g style="fill: #0a0a0a" transform="translate(185.42519 325.45476) scale(0.11 -0.11)">
        <defs>
-        <path id="AltroGrotesk-Book-4e" d="M 1184 0 
-L 1734 0 
-L 1734 13 
-L 1734 333 
-L 1734 4480 
-L 1267 4480 
-L 230 3910 
-L 230 3354 
-L 1184 3878 
-L 1184 333 
-L 1184 13 
-L 1184 0 
+        <path id="Lato-Regular-190" d="M 3258 435
+L 3258 0
+L 800 0
+L 800 435
+L 1782 435
+L 1782 3562
+Q 1782 3702 1792 3846
+L 976 3146
+Q 934 3110 892 3102
+Q 851 3094 816 3100
+Q 781 3107 750 3126
+Q 720 3146 704 3168
+L 525 3414
+L 1891 4595
+L 2355 4595
+L 2355 435
+L 3258 435
 z
 " transform="scale(0.015625)"/>
-        <path id="AltroGrotesk-Book-33" d="M 384 0 
-L 896 0 
-L 896 13 
-L 896 333 
-L 896 992 
-L 1485 1574 
-L 2490 0 
-L 3066 0 
-L 2842 352 
-L 1830 1920 
-L 2630 2714 
-L 2989 3072 
-L 2362 3072 
-L 2016 2720 
-L 896 1600 
-L 896 4608 
-L 390 4608 
-L 384 333 
-L 384 13 
-L 384 0 
+        <path id="Lato-Regular-68" d="M 1024 4714
+L 1024 1939
+L 1171 1939
+Q 1235 1939 1278 1956
+Q 1322 1974 1370 2029
+L 2394 3126
+Q 2438 3181 2488 3211
+Q 2538 3242 2621 3242
+L 3136 3242
+L 1942 1971
+Q 1856 1862 1757 1802
+Q 1814 1763 1860 1713
+Q 1907 1664 1949 1600
+L 3216 0
+L 2707 0
+Q 2634 0 2581 24
+Q 2528 48 2490 112
+L 1424 1440
+Q 1376 1507 1329 1528
+Q 1283 1549 1187 1549
+L 1024 1549
+L 1024 0
+L 451 0
+L 451 4714
+L 1024 4714
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#AltroGrotesk-Book-4e"/>
-       <use xlink:href="#AltroGrotesk-Book-33" transform="translate(35.90625 0)"/>
+       <use xlink:href="#Lato-Regular-190"/>
+       <use xlink:href="#Lato-Regular-68" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
-      <path d="M 267.626898 305.19976 
-L 267.626898 30.30024 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 269.366889 309.59976
+L 269.366889 28.27024
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m6e36f10fc9" x="267.626898" y="305.19976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m6e36f10fc9" x="269.366889" y="309.59976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
       <!-- 2,6k -->
-      <g style="fill: #0a0a0a" transform="translate(258.007054 322.64976) scale(0.11 -0.11)">
+      <g style="fill: #0a0a0a" transform="translate(258.944389 325.45476) scale(0.11 -0.11)">
        <defs>
-        <path id="AltroGrotesk-Book-1ba" d="M 358 -384 
-L 358 -678 
-C 806 -678 934 -397 934 205 
-L 934 755 
-L 320 755 
-L 320 0 
-L 595 0 
-C 595 -301 525 -384 358 -384 
+        <path id="Lato-Regular-137" d="M 416 -774
+Q 390 -752 380 -733
+Q 371 -714 371 -685
+Q 371 -662 385 -640
+Q 400 -618 419 -598
+Q 451 -563 500 -505
+Q 550 -448 601 -369
+Q 653 -291 696 -196
+Q 739 -102 758 3
+Q 749 0 737 0
+Q 726 0 717 0
+Q 550 0 446 110
+Q 342 221 342 394
+Q 342 544 446 649
+Q 550 755 723 755
+Q 819 755 892 720
+Q 966 685 1016 622
+Q 1066 560 1091 478
+Q 1117 397 1117 301
+Q 1117 157 1077 1
+Q 1037 -154 958 -306
+Q 880 -458 768 -602
+Q 656 -746 512 -867
+L 416 -774
 z
 " transform="scale(0.015625)"/>
-        <path id="AltroGrotesk-Book-53" d="M 1869 -90 
-C 2733 -90 3315 538 3315 1466 
-C 3315 2342 2739 2970 1933 2970 
-C 1453 2970 1069 2752 864 2336 
-C 922 3642 1325 4109 1901 4109 
-C 2298 4109 2592 3891 2688 3398 
-L 3187 3398 
-C 3072 4173 2592 4557 1933 4557 
-C 934 4557 358 3808 358 1952 
-C 358 698 858 -90 1869 -90 
+        <path id="Lato-Regular-475" d="M 1850 422
+Q 2080 422 2267 496
+Q 2454 570 2587 701
+Q 2720 832 2792 1011
+Q 2864 1190 2864 1402
+Q 2864 1626 2793 1806
+Q 2723 1987 2593 2113
+Q 2464 2240 2285 2307
+Q 2106 2374 1891 2374
+Q 1661 2374 1475 2296
+Q 1290 2218 1160 2085
+Q 1030 1952 961 1777
+Q 893 1603 893 1414
+Q 893 1194 957 1011
+Q 1021 829 1144 697
+Q 1267 566 1444 494
+Q 1622 422 1850 422
 z
-M 1862 339 
-C 1280 339 928 794 928 1453 
-C 928 2118 1299 2560 1862 2560 
-C 2432 2560 2803 2118 2803 1453 
-C 2803 781 2432 339 1862 339 
+M 1517 2867
+Q 1456 2790 1400 2718
+Q 1344 2646 1293 2576
+Q 1456 2688 1651 2749
+Q 1846 2810 2077 2810
+Q 2355 2810 2601 2718
+Q 2848 2627 3032 2452
+Q 3216 2278 3325 2024
+Q 3434 1770 3434 1443
+Q 3434 1126 3318 854
+Q 3203 582 2996 380
+Q 2790 179 2500 64
+Q 2211 -51 1862 -51
+Q 1517 -51 1235 59
+Q 954 170 757 373
+Q 560 576 453 865
+Q 346 1155 346 1514
+Q 346 1814 478 2155
+Q 611 2496 902 2883
+L 2067 4448
+Q 2112 4506 2190 4546
+Q 2269 4586 2371 4586
+L 2877 4586
+L 1517 2867
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#AltroGrotesk-Book-4f"/>
-       <use xlink:href="#AltroGrotesk-Book-1ba" transform="translate(51.203125 0)"/>
-       <use xlink:href="#AltroGrotesk-Book-53" transform="translate(70.609375 0)"/>
-       <use xlink:href="#AltroGrotesk-Book-33" transform="translate(126.3125 0)"/>
+       <use xlink:href="#Lato-Regular-191"/>
+       <use xlink:href="#Lato-Regular-137" transform="translate(58 0)"/>
+       <use xlink:href="#Lato-Regular-475" transform="translate(80.703125 0)"/>
+       <use xlink:href="#Lato-Regular-68" transform="translate(138.703125 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
-      <path d="M 377.460632 305.19976 
-L 377.460632 30.30024 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 379.271375 309.59976
+L 379.271375 28.27024
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_8">
       <g>
-       <use xlink:href="#m6e36f10fc9" x="377.460632" y="305.19976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m6e36f10fc9" x="379.271375" y="309.59976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
       <!-- 10k -->
-      <g style="fill: #0a0a0a" transform="translate(369.496804 322.64976) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-4e"/>
-       <use xlink:href="#AltroGrotesk-Book-4d" transform="translate(35.296875 0)"/>
-       <use xlink:href="#AltroGrotesk-Book-33" transform="translate(96.203125 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(370.097546 325.45476) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-190"/>
+       <use xlink:href="#Lato-Regular-18f" transform="translate(58 0)"/>
+       <use xlink:href="#Lato-Regular-68" transform="translate(116 0)"/>
       </g>
      </g>
     </g>
     <g id="text_5">
      <!-- Frequenza [Hz] -->
-     <g style="fill: #0a0a0a" transform="translate(183.954456 339.84976) scale(0.11 -0.11)">
+     <g style="fill: #0a0a0a" transform="translate(183.404886 340.45476) scale(0.11 -0.11)">
       <defs>
-       <path id="AltroGrotesk-Book-8" d="M 416 0 
-L 941 0 
-L 941 13 
-L 941 333 
-L 941 2022 
-L 2893 2022 
-L 2893 2509 
-L 941 2509 
-L 941 3994 
-L 3040 3994 
-L 3040 4480 
-L 416 4480 
-L 416 4467 
-L 416 4147 
-L 416 333 
-L 416 13 
-L 416 0 
+       <path id="Lato-Regular-d" d="M 1206 4080
+L 1206 2477
+L 3091 2477
+L 3091 1971
+L 1206 1971
+L 1206 0
+L 586 0
+L 586 4586
+L 3411 4586
+L 3411 4080
+L 1206 4080
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-3a" d="M 384 0 
-L 896 0 
-L 896 13 
-L 896 333 
-L 896 1574 
-C 896 2336 1267 2720 1805 2720 
-C 1888 2720 1971 2714 2067 2701 
-L 2067 3155 
-C 1997 3162 1933 3168 1862 3168 
-C 1491 3168 1088 2970 870 2630 
-L 870 3072 
-L 384 3072 
-L 384 333 
-L 384 13 
-L 384 0 
+       <path id="Lato-Regular-75" d="M 992 2592
+Q 1146 2925 1370 3112
+Q 1594 3299 1917 3299
+Q 2019 3299 2113 3276
+Q 2208 3254 2282 3206
+L 2240 2781
+Q 2221 2701 2144 2701
+Q 2099 2701 2012 2720
+Q 1926 2739 1818 2739
+Q 1664 2739 1544 2694
+Q 1424 2650 1329 2562
+Q 1235 2474 1160 2344
+Q 1085 2214 1024 2048
+L 1024 0
+L 451 0
+L 451 3242
+L 778 3242
+Q 870 3242 905 3206
+Q 941 3171 954 3085
+L 992 2592
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-2a" d="M 1741 -96 
-C 2483 -96 3002 326 3104 1005 
-L 2598 1005 
-C 2522 595 2189 346 1741 346 
-C 1152 346 781 762 742 1434 
-L 3104 1434 
-L 3104 1658 
-C 3104 2605 2579 3168 1741 3168 
-C 800 3168 224 2541 224 1536 
-C 224 531 800 -96 1741 -96 
+       <path id="Lato-Regular-3b" d="M 2621 1974
+Q 2621 2173 2565 2337
+Q 2509 2502 2401 2622
+Q 2294 2742 2140 2808
+Q 1987 2874 1792 2874
+Q 1382 2874 1144 2635
+Q 906 2397 848 1974
+L 2621 1974
 z
-M 768 1843 
-C 858 2387 1210 2733 1741 2733 
-C 2253 2733 2566 2381 2586 1843 
-L 768 1843 
-z
-" transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-39" d="M 2746 -1242 
-L 3245 -1242 
-L 3245 -1229 
-L 3245 -909 
-L 3245 3072 
-L 2746 3072 
-L 2746 2630 
-C 2541 2957 2125 3168 1626 3168 
-C 832 3168 224 2592 224 1536 
-C 224 493 813 -96 1606 -96 
-C 2131 -96 2541 115 2746 442 
-L 2746 -909 
-L 2746 -1229 
-L 2746 -1242 
-z
-M 1715 346 
-C 1114 346 742 806 742 1536 
-C 742 2266 1120 2733 1728 2733 
-C 2349 2733 2739 2278 2739 1574 
-L 2739 1498 
-C 2739 794 2336 346 1715 346 
-z
-" transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-3d" d="M 1402 -96 
-C 1875 -96 2266 64 2477 422 
-L 2477 0 
-L 2970 0 
-L 2970 3072 
-L 2451 3072 
-L 2451 1427 
-C 2451 806 2170 333 1574 333 
-C 1101 333 864 608 864 1165 
-L 864 3072 
-L 352 3072 
-L 352 1088 
-C 352 358 749 -96 1402 -96 
+M 3082 454
+Q 2976 326 2829 232
+Q 2682 138 2514 77
+Q 2346 16 2166 -14
+Q 1987 -45 1811 -45
+Q 1475 -45 1192 68
+Q 909 182 702 401
+Q 496 621 381 944
+Q 266 1267 266 1686
+Q 266 2026 370 2320
+Q 474 2614 669 2830
+Q 864 3046 1145 3169
+Q 1427 3293 1779 3293
+Q 2070 3293 2318 3195
+Q 2566 3098 2747 2914
+Q 2928 2730 3030 2459
+Q 3133 2189 3133 1843
+Q 3133 1709 3104 1664
+Q 3075 1619 2995 1619
+L 829 1619
+Q 838 1312 913 1085
+Q 989 858 1123 706
+Q 1258 554 1443 478
+Q 1629 403 1859 403
+Q 2074 403 2229 452
+Q 2384 502 2496 560
+Q 2608 618 2683 667
+Q 2758 717 2813 717
+Q 2883 717 2922 662
+L 3082 454
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-36" d="M 384 0 
-L 896 0 
-L 896 13 
-L 896 333 
-L 896 1645 
-C 896 2298 1229 2720 1773 2720 
-C 2253 2720 2483 2451 2483 1901 
-L 2483 333 
-L 2483 13 
-L 2483 0 
-L 2995 0 
-L 2995 13 
-L 2995 333 
-L 2995 1978 
-C 2995 2707 2579 3168 1914 3168 
-C 1491 3168 1069 2963 870 2637 
-L 870 3072 
-L 384 3072 
-L 384 333 
-L 384 13 
-L 384 0 
+       <path id="Lato-Regular-74" d="M 2563 2474
+Q 2410 2678 2221 2766
+Q 2032 2854 1802 2854
+Q 1350 2854 1107 2531
+Q 864 2208 864 1610
+Q 864 1293 918 1067
+Q 973 842 1078 696
+Q 1184 550 1337 483
+Q 1491 416 1686 416
+Q 1968 416 2177 544
+Q 2387 672 2563 906
+L 2563 2474
+z
+M 3133 3242
+L 3133 -1098
+L 2563 -1098
+L 2563 483
+Q 2362 246 2099 100
+Q 1837 -45 1501 -45
+Q 1222 -45 995 62
+Q 768 170 608 378
+Q 448 586 361 896
+Q 275 1206 275 1610
+Q 275 1968 371 2277
+Q 467 2586 646 2813
+Q 826 3040 1086 3169
+Q 1347 3299 1674 3299
+Q 1990 3299 2211 3187
+Q 2432 3075 2602 2874
+L 2640 3123
+Q 2672 3242 2794 3242
+L 3133 3242
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-42" d="M 205 0 
-L 2611 0 
-L 2611 416 
-L 851 416 
-L 2483 2701 
-L 2483 3072 
-L 301 3072 
-L 301 2656 
-L 1869 2656 
-L 205 358 
-L 205 0 
+       <path id="Lato-Regular-86" d="M 3117 3242
+L 3117 0
+L 2778 0
+Q 2656 0 2624 118
+L 2579 467
+Q 2368 234 2105 91
+Q 1843 -51 1504 -51
+Q 1238 -51 1035 37
+Q 832 125 694 285
+Q 557 445 488 672
+Q 419 899 419 1174
+L 419 3242
+L 989 3242
+L 989 1174
+Q 989 806 1157 604
+Q 1325 403 1670 403
+Q 1923 403 2142 523
+Q 2362 643 2547 854
+L 2547 3242
+L 3117 3242
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-26" d="M 1165 -96 
-C 1651 -96 2016 64 2227 371 
-C 2278 58 2458 -58 2733 -58 
-C 2861 -58 2982 -38 3091 -19 
-L 3091 358 
-C 3040 352 2989 352 2938 352 
-C 2778 352 2726 422 2720 602 
-L 2720 2170 
-C 2720 2854 2317 3168 1581 3168 
-C 768 3168 358 2797 288 2144 
-L 794 2144 
-C 838 2547 1056 2733 1549 2733 
-C 1971 2733 2202 2522 2202 2170 
-L 2202 1818 
-C 851 1939 192 1581 192 806 
-C 192 243 570 -96 1165 -96 
-z
-M 691 838 
-C 691 1318 1101 1485 2202 1389 
-C 2182 698 1798 346 1312 346 
-C 915 346 691 493 691 838 
-z
-" transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-1" transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-1e2" d="M 224 -1101 
-L 1267 -1101 
-L 1267 -704 
-L 666 -704 
-L 666 4314 
-L 1267 4314 
-L 1267 4710 
-L 224 4710 
-L 224 -1101 
+       <path id="Lato-Regular-6d" d="M 989 2771
+Q 1094 2890 1212 2986
+Q 1331 3082 1464 3150
+Q 1597 3219 1745 3256
+Q 1894 3293 2067 3293
+Q 2333 3293 2536 3205
+Q 2739 3117 2875 2955
+Q 3011 2794 3081 2566
+Q 3152 2339 3152 2064
+L 3152 0
+L 2579 0
+L 2579 2064
+Q 2579 2432 2411 2635
+Q 2243 2838 1901 2838
+Q 1648 2838 1429 2716
+Q 1210 2595 1024 2387
+L 1024 0
+L 451 0
+L 451 3242
+L 794 3242
+Q 915 3242 944 3123
+L 989 2771
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-a" d="M 416 0 
-L 941 0 
-L 941 13 
-L 941 333 
-L 941 2074 
-L 3277 2074 
-L 3277 333 
-L 3277 13 
-L 3277 0 
-L 3802 0 
-L 3802 13 
-L 3802 333 
-L 3802 4147 
-L 3802 4467 
-L 3802 4480 
-L 3277 4480 
-L 3277 4467 
-L 3277 4147 
-L 3277 2554 
-L 941 2554 
-L 941 4147 
-L 941 4467 
-L 941 4480 
-L 416 4480 
-L 416 4467 
-L 416 4147 
-L 416 333 
-L 416 13 
-L 416 0 
+       <path id="Lato-Regular-8c" d="M 2688 2998
+Q 2688 2938 2667 2880
+Q 2646 2822 2611 2781
+L 854 445
+L 2627 445
+L 2627 0
+L 186 0
+L 186 237
+Q 186 278 205 334
+Q 224 390 262 442
+L 2029 2794
+L 285 2794
+L 285 3242
+L 2688 3242
+L 2688 2998
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-1e3" d="M 1491 4704 
-L 448 4704 
-L 448 4307 
-L 1050 4307 
-L 1050 -710 
-L 448 -710 
-L 448 -1107 
-L 1491 -1107 
-L 1491 4704 
+       <path id="Lato-Regular-2d" d="M 2208 1459
+Q 1814 1446 1537 1396
+Q 1261 1347 1086 1267
+Q 912 1187 833 1078
+Q 755 970 755 835
+Q 755 707 796 614
+Q 838 522 910 462
+Q 982 403 1080 376
+Q 1178 349 1290 349
+Q 1440 349 1565 379
+Q 1690 410 1800 467
+Q 1910 525 2011 605
+Q 2112 685 2208 787
+L 2208 1459
+z
+M 368 2784
+Q 637 3043 947 3171
+Q 1258 3299 1635 3299
+Q 1907 3299 2118 3209
+Q 2330 3120 2474 2960
+Q 2618 2800 2691 2573
+Q 2765 2346 2765 2074
+L 2765 0
+L 2512 0
+Q 2429 0 2384 27
+Q 2339 54 2314 134
+L 2250 442
+Q 2122 323 2000 232
+Q 1878 141 1744 78
+Q 1610 16 1458 -17
+Q 1306 -51 1120 -51
+Q 931 -51 764 1
+Q 598 54 475 160
+Q 352 266 280 427
+Q 208 589 208 810
+Q 208 1002 313 1179
+Q 419 1357 656 1494
+Q 893 1632 1273 1720
+Q 1654 1808 2208 1821
+L 2208 2074
+Q 2208 2451 2045 2644
+Q 1882 2838 1568 2838
+Q 1357 2838 1214 2785
+Q 1072 2733 968 2667
+Q 864 2602 789 2549
+Q 714 2496 640 2496
+Q 582 2496 540 2526
+Q 499 2557 470 2602
+L 368 2784
+z
+" transform="scale(0.015625)"/>
+       <path id="Lato-Regular-2" transform="scale(0.015625)"/>
+       <path id="Lato-Regular-152" d="M 1062 4531
+L 1062 -547
+L 1603 -547
+Q 1674 -547 1717 -592
+Q 1760 -637 1760 -701
+L 1760 -925
+L 582 -925
+L 582 4906
+L 1760 4906
+L 1760 4682
+Q 1760 4618 1717 4574
+Q 1674 4531 1603 4531
+L 1062 4531
+z
+" transform="scale(0.015625)"/>
+       <path id="Lato-Regular-f" d="M 4301 4586
+L 4301 0
+L 3680 0
+L 3680 2086
+L 1206 2086
+L 1206 0
+L 586 0
+L 586 4586
+L 1206 4586
+L 1206 2541
+L 3680 2541
+L 3680 4586
+L 4301 4586
+z
+" transform="scale(0.015625)"/>
+       <path id="Lato-Regular-153" d="M 1376 -925
+L 198 -925
+L 198 -701
+Q 198 -637 241 -592
+Q 285 -547 355 -547
+L 896 -547
+L 896 4531
+L 355 4531
+Q 285 4531 241 4574
+Q 198 4618 198 4682
+L 198 4906
+L 1376 4906
+L 1376 -925
 z
 " transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#AltroGrotesk-Book-8"/>
-      <use xlink:href="#AltroGrotesk-Book-3a" transform="translate(46 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(75.90625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-39" transform="translate(128.609375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3d" transform="translate(184.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(236.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-36" transform="translate(288.90625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-42" transform="translate(340.40625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-26" transform="translate(382.203125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(431 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1e2" transform="translate(457 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-a" transform="translate(483.796875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-42" transform="translate(549 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1e3" transform="translate(591.796875 0)"/>
+      <use xlink:href="#Lato-Regular-d"/>
+      <use xlink:href="#Lato-Regular-75" transform="translate(52.25 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(86.609375 0)"/>
+      <use xlink:href="#Lato-Regular-74" transform="translate(139.40625 0)"/>
+      <use xlink:href="#Lato-Regular-86" transform="translate(195.40625 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(251.15625 0)"/>
+      <use xlink:href="#Lato-Regular-6d" transform="translate(303.953125 0)"/>
+      <use xlink:href="#Lato-Regular-8c" transform="translate(359.75 0)"/>
+      <use xlink:href="#Lato-Regular-2d" transform="translate(404.953125 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(454.65625 0)"/>
+      <use xlink:href="#Lato-Regular-152" transform="translate(480.25 0)"/>
+      <use xlink:href="#Lato-Regular-f" transform="translate(510.84375 0)"/>
+      <use xlink:href="#Lato-Regular-8c" transform="translate(586.09375 0)"/>
+      <use xlink:href="#Lato-Regular-153" transform="translate(629.046875 0)"/>
      </g>
     </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_9">
-      <path d="M 42.54524 305.19976 
-L 393.408984 305.19976 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 44.14024 309.59976
+L 395.23 309.59976
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_10">
       <defs>
-       <path id="m79a8d51a56" d="M 0 0 
-L -3.5 0 
+       <path id="m79a8d51a56" d="M 0 0
+L -3.5 0
 " style="stroke: #0a0a0a; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m79a8d51a56" x="42.54524" y="305.19976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="44.14024" y="309.59976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
       <!-- −16 -->
-      <g style="fill: #0a0a0a" transform="translate(20.80524 310.42476) scale(0.11 -0.11)">
+      <g style="fill: #0a0a0a" transform="translate(18.00024 314.02726) scale(0.11 -0.11)">
        <defs>
-        <path id="AltroGrotesk-Book-21d" d="M 429 1856 
-L 3174 1856 
-L 3174 2266 
-L 429 2266 
-L 429 1856 
+        <path id="Lato-Regular-1b4" d="M 480 2365
+L 3232 2365
+L 3232 1933
+L 480 1933
+L 480 2365
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#AltroGrotesk-Book-21d"/>
-       <use xlink:href="#AltroGrotesk-Book-4e" transform="translate(43 0)"/>
-       <use xlink:href="#AltroGrotesk-Book-53" transform="translate(78.296875 0)"/>
+       <use xlink:href="#Lato-Regular-1b4"/>
+       <use xlink:href="#Lato-Regular-190" transform="translate(58 0)"/>
+       <use xlink:href="#Lato-Regular-475" transform="translate(116 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_11">
-      <path d="M 42.54524 272.85864 
-L 393.408984 272.85864 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 44.14024 276.502169
+L 395.23 276.502169
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_12">
       <g>
-       <use xlink:href="#m79a8d51a56" x="42.54524" y="272.85864" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="44.14024" y="276.502169" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
       <!-- −14 -->
-      <g style="fill: #0a0a0a" transform="translate(20.827584 278.08364) scale(0.11 -0.11)">
+      <g style="fill: #0a0a0a" transform="translate(18.00024 280.929669) scale(0.11 -0.11)">
        <defs>
-        <path id="AltroGrotesk-Book-51" d="M 250 1082 
-L 2278 1082 
-L 2278 333 
-L 2278 13 
-L 2278 0 
-L 2778 0 
-L 2778 13 
-L 2778 333 
-L 2778 1082 
-L 3354 1082 
-L 3354 1530 
-L 2778 1530 
-L 2778 2509 
-L 2278 2509 
-L 2278 1530 
-L 851 1530 
-L 2630 4448 
-L 2630 4480 
-L 2106 4480 
-L 250 1421 
-L 250 1082 
+        <path id="Lato-Regular-193" d="M 2336 1654
+L 2336 3546
+Q 2336 3629 2342 3728
+Q 2349 3827 2362 3930
+L 691 1654
+L 2336 1654
+z
+M 3530 1654
+L 3530 1328
+Q 3530 1277 3499 1241
+Q 3469 1206 3405 1206
+L 2835 1206
+L 2835 0
+L 2336 0
+L 2336 1206
+L 301 1206
+Q 237 1206 190 1243
+Q 144 1280 131 1334
+L 74 1626
+L 2304 4586
+L 2835 4586
+L 2835 1654
+L 3530 1654
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#AltroGrotesk-Book-21d"/>
-       <use xlink:href="#AltroGrotesk-Book-4e" transform="translate(43 0)"/>
-       <use xlink:href="#AltroGrotesk-Book-51" transform="translate(77.296875 0)"/>
+       <use xlink:href="#Lato-Regular-1b4"/>
+       <use xlink:href="#Lato-Regular-190" transform="translate(58 0)"/>
+       <use xlink:href="#Lato-Regular-193" transform="translate(116 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_13">
-      <path d="M 42.54524 240.51752 
-L 393.408984 240.51752 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 44.14024 243.404579
+L 395.23 243.404579
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_14">
       <g>
-       <use xlink:href="#m79a8d51a56" x="42.54524" y="240.51752" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="44.14024" y="243.404579" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
       <!-- −12 -->
-      <g style="fill: #0a0a0a" transform="translate(21.179927 245.74252) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-21d"/>
-       <use xlink:href="#AltroGrotesk-Book-4e" transform="translate(43 0)"/>
-       <use xlink:href="#AltroGrotesk-Book-4f" transform="translate(77.59375 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(18.00024 247.832079) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-1b4"/>
+       <use xlink:href="#Lato-Regular-190" transform="translate(58 0)"/>
+       <use xlink:href="#Lato-Regular-191" transform="translate(116 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_15">
-      <path d="M 42.54524 208.1764 
-L 393.408984 208.1764 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 44.14024 210.306988
+L 395.23 210.306988
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_16">
       <g>
-       <use xlink:href="#m79a8d51a56" x="42.54524" y="208.1764" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="44.14024" y="210.306988" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_9">
       <!-- −10 -->
-      <g style="fill: #0a0a0a" transform="translate(20.20024 213.4014) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-21d"/>
-       <use xlink:href="#AltroGrotesk-Book-4e" transform="translate(43 0)"/>
-       <use xlink:href="#AltroGrotesk-Book-4d" transform="translate(78.296875 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(18.00024 214.734488) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-1b4"/>
+       <use xlink:href="#Lato-Regular-190" transform="translate(58 0)"/>
+       <use xlink:href="#Lato-Regular-18f" transform="translate(116 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_17">
-      <path d="M 42.54524 175.83528 
-L 393.408984 175.83528 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 44.14024 177.209398
+L 395.23 177.209398
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_18">
       <g>
-       <use xlink:href="#m79a8d51a56" x="42.54524" y="175.83528" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="44.14024" y="177.209398" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_10">
       <!-- −8 -->
-      <g style="fill: #0a0a0a" transform="translate(23.422896 181.06028) scale(0.11 -0.11)">
+      <g style="fill: #0a0a0a" transform="translate(24.38024 181.636898) scale(0.11 -0.11)">
        <defs>
-        <path id="AltroGrotesk-Book-55" d="M 1741 -90 
-C 2611 -90 3194 454 3194 1229 
-C 3194 1798 2835 2259 2342 2445 
-C 2778 2630 3072 2995 3072 3443 
-C 3072 4128 2522 4557 1728 4557 
-C 941 4557 384 4122 384 3424 
-C 384 2989 653 2592 1107 2394 
-C 589 2202 262 1773 262 1229 
-C 262 454 858 -90 1741 -90 
+        <path id="Lato-Regular-476" d="M 1856 403
+Q 2080 403 2257 465
+Q 2435 528 2558 641
+Q 2682 755 2747 913
+Q 2813 1072 2813 1264
+Q 2813 1501 2734 1669
+Q 2656 1837 2523 1942
+Q 2390 2048 2217 2097
+Q 2045 2147 1856 2147
+Q 1667 2147 1494 2097
+Q 1322 2048 1189 1942
+Q 1056 1837 977 1669
+Q 899 1501 899 1264
+Q 899 1072 964 913
+Q 1030 755 1153 641
+Q 1277 528 1454 465
+Q 1632 403 1856 403
 z
-M 787 1274 
-C 787 1805 1165 2176 1709 2176 
-C 2234 2176 2669 1837 2669 1274 
-C 2669 704 2285 358 1741 358 
-C 1165 358 787 704 787 1274 
+M 1856 4195
+Q 1651 4195 1496 4134
+Q 1341 4074 1237 3968
+Q 1133 3862 1080 3721
+Q 1027 3581 1027 3421
+Q 1027 3264 1072 3117
+Q 1117 2970 1216 2856
+Q 1315 2742 1473 2673
+Q 1632 2605 1856 2605
+Q 2080 2605 2238 2673
+Q 2397 2742 2496 2856
+Q 2595 2970 2640 3117
+Q 2685 3264 2685 3421
+Q 2685 3581 2632 3721
+Q 2579 3862 2475 3968
+Q 2371 4074 2216 4134
+Q 2061 4195 1856 4195
 z
-M 896 3392 
-C 896 3846 1235 4109 1728 4109 
-C 2227 4109 2560 3846 2560 3392 
-C 2560 2982 2214 2637 1741 2637 
-C 1242 2637 896 2976 896 3392 
+M 2512 2390
+Q 2941 2269 3171 1984
+Q 3402 1699 3402 1254
+Q 3402 954 3288 712
+Q 3174 470 2971 300
+Q 2768 131 2483 40
+Q 2198 -51 1856 -51
+Q 1514 -51 1229 40
+Q 944 131 739 300
+Q 534 470 422 712
+Q 310 954 310 1254
+Q 310 1699 540 1984
+Q 771 2269 1200 2390
+Q 838 2525 654 2792
+Q 470 3059 470 3430
+Q 470 3683 569 3904
+Q 669 4125 851 4288
+Q 1034 4451 1288 4544
+Q 1542 4637 1856 4637
+Q 2166 4637 2422 4544
+Q 2678 4451 2860 4288
+Q 3043 4125 3142 3904
+Q 3242 3683 3242 3430
+Q 3242 3059 3058 2792
+Q 2874 2525 2512 2390
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#AltroGrotesk-Book-21d"/>
-       <use xlink:href="#AltroGrotesk-Book-55" transform="translate(56.203125 0)"/>
+       <use xlink:href="#Lato-Regular-1b4"/>
+       <use xlink:href="#Lato-Regular-476" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_6">
      <g id="line2d_19">
-      <path d="M 42.54524 143.49416 
-L 393.408984 143.49416 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 44.14024 144.111807
+L 395.23 144.111807
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_20">
       <g>
-       <use xlink:href="#m79a8d51a56" x="42.54524" y="143.49416" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="44.14024" y="144.111807" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_11">
       <!-- −6 -->
-      <g style="fill: #0a0a0a" transform="translate(23.235552 148.71916) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-21d"/>
-       <use xlink:href="#AltroGrotesk-Book-53" transform="translate(56.203125 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(24.38024 148.539307) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-1b4"/>
+       <use xlink:href="#Lato-Regular-475" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_7">
      <g id="line2d_21">
-      <path d="M 42.54524 111.15304 
-L 393.408984 111.15304 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 44.14024 111.014216
+L 395.23 111.014216
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_22">
       <g>
-       <use xlink:href="#m79a8d51a56" x="42.54524" y="111.15304" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="44.14024" y="111.014216" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_12">
       <!-- −4 -->
-      <g style="fill: #0a0a0a" transform="translate(23.840553 116.37804) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-21d"/>
-       <use xlink:href="#AltroGrotesk-Book-51" transform="translate(49.90625 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(24.38024 115.441716) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-1b4"/>
+       <use xlink:href="#Lato-Regular-193" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_8">
      <g id="line2d_23">
-      <path d="M 42.54524 78.81192 
-L 393.408984 78.81192 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 44.14024 77.916626
+L 395.23 77.916626
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_24">
       <g>
-       <use xlink:href="#m79a8d51a56" x="42.54524" y="78.81192" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="44.14024" y="77.916626" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_13">
       <!-- −2 -->
-      <g style="fill: #0a0a0a" transform="translate(25.502584 84.03692) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-21d"/>
-       <use xlink:href="#AltroGrotesk-Book-4f" transform="translate(38.296875 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(24.38024 82.344126) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-1b4"/>
+       <use xlink:href="#Lato-Regular-191" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_9">
      <g id="line2d_25">
-      <path d="M 42.54524 46.4708 
-L 393.408984 46.4708 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 44.14024 44.819035
+L 395.23 44.819035
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_26">
       <g>
-       <use xlink:href="#m79a8d51a56" x="42.54524" y="46.4708" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="44.14024" y="44.819035" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_14">
       <!-- 0 -->
-      <g style="fill: #0a0a0a" transform="translate(28.812896 51.6958) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-4d"/>
+      <g style="fill: #0a0a0a" transform="translate(30.76024 49.246535) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-18f"/>
       </g>
      </g>
     </g>
     <g id="text_15">
      <!-- Livello relativo [dB] -->
-     <g style="fill: #0a0a0a" transform="translate(13.45024 210.497031) rotate(-90) scale(0.11 -0.11)">
+     <g style="fill: #0a0a0a" transform="translate(11.85524 215.037031) rotate(-90) scale(0.11 -0.11)">
       <defs>
-       <path id="AltroGrotesk-Book-f" d="M 3123 0 
-L 3123 474 
-L 941 474 
-L 941 4147 
-L 941 4467 
-L 941 4480 
-L 416 4480 
-L 416 4467 
-L 416 4147 
-L 416 333 
-L 416 13 
-L 416 0 
-L 3123 0 
+       <path id="Lato-Regular-15" d="M 3187 522
+L 3187 0
+L 586 0
+L 586 4586
+L 1203 4586
+L 1203 522
+L 3187 522
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-2e" d="M 384 0 
-L 890 0 
-L 890 13 
-L 890 333 
-L 890 3072 
-L 384 3072 
-L 384 333 
-L 384 13 
-L 384 0 
+       <path id="Lato-Regular-62" d="M 1053 3242
+L 1053 0
+L 483 0
+L 483 3242
+L 1053 3242
 z
-M 371 3674 
-L 902 3674 
-L 902 4371 
-L 371 4371 
-L 371 3674 
-z
-" transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-3e" d="M 154 2720 
-L 1158 0 
-L 1779 0 
-L 2784 2720 
-L 2918 3072 
-L 2374 3072 
-L 2253 2720 
-L 1472 512 
-L 698 2720 
-L 576 3072 
-L 26 3072 
-L 154 2720 
+M 1174 4259
+Q 1174 4176 1140 4104
+Q 1107 4032 1051 3976
+Q 995 3920 920 3888
+Q 845 3856 762 3856
+Q 678 3856 606 3888
+Q 534 3920 480 3976
+Q 426 4032 394 4104
+Q 362 4176 362 4259
+Q 362 4342 394 4417
+Q 426 4493 480 4549
+Q 534 4605 606 4637
+Q 678 4669 762 4669
+Q 845 4669 920 4637
+Q 995 4605 1051 4549
+Q 1107 4493 1140 4417
+Q 1174 4342 1174 4259
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-34" d="M 384 0 
-L 896 0 
-L 896 13 
-L 896 333 
-L 896 4608 
-L 384 4608 
-L 384 333 
-L 384 13 
-L 384 0 
+       <path id="Lato-Regular-88" d="M 3229 3242
+L 1907 0
+L 1395 0
+L 74 3242
+L 538 3242
+Q 608 3242 653 3206
+Q 698 3171 714 3123
+L 1536 1037
+Q 1574 918 1603 806
+Q 1632 694 1658 582
+Q 1683 694 1712 806
+Q 1741 918 1782 1037
+L 2614 3123
+Q 2634 3174 2678 3208
+Q 2723 3242 2784 3242
+L 3229 3242
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-37" d="M 1747 -96 
-C 2675 -96 3264 531 3264 1523 
-C 3264 2541 2675 3168 1747 3168 
-C 813 3168 224 2541 224 1523 
-C 224 531 813 -96 1747 -96 
-z
-M 1747 346 
-C 1126 346 742 800 742 1523 
-C 742 2272 1126 2733 1747 2733 
-C 2355 2733 2739 2272 2739 1523 
-C 2739 800 2355 346 1747 346 
+       <path id="Lato-Regular-474" d="M 1040 4714
+L 1040 0
+L 470 0
+L 470 4714
+L 1040 4714
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-3c" d="M 1357 -77 
-C 1523 -77 1702 -51 1856 -19 
-L 1856 378 
-L 1472 378 
-C 1171 378 1050 499 1050 858 
-L 1050 2643 
-L 1843 2643 
-L 1843 3072 
-L 1050 3072 
-L 1050 3974 
-L 538 3974 
-L 538 3072 
-L 19 3072 
-L 19 2643 
-L 538 2643 
-L 538 819 
-C 538 275 749 -77 1357 -77 
+       <path id="Lato-Regular-6f" d="M 1818 3293
+Q 2173 3293 2457 3174
+Q 2742 3056 2944 2838
+Q 3146 2621 3253 2312
+Q 3360 2003 3360 1622
+Q 3360 1238 3253 931
+Q 3146 624 2944 406
+Q 2742 189 2457 72
+Q 2173 -45 1818 -45
+Q 1459 -45 1172 72
+Q 886 189 684 406
+Q 483 624 376 931
+Q 269 1238 269 1622
+Q 269 2003 376 2312
+Q 483 2621 684 2838
+Q 886 3056 1172 3174
+Q 1459 3293 1818 3293
+z
+M 1818 400
+Q 2298 400 2534 721
+Q 2771 1043 2771 1619
+Q 2771 2198 2534 2521
+Q 2298 2845 1818 2845
+Q 1574 2845 1393 2761
+Q 1213 2678 1093 2521
+Q 973 2365 913 2136
+Q 854 1907 854 1619
+Q 854 1043 1092 721
+Q 1331 400 1818 400
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-29" d="M 1632 -96 
-C 2125 -96 2534 115 2739 448 
-L 2733 0 
-L 3245 0 
-L 3245 4608 
-L 2733 4608 
-L 2733 2637 
-C 2522 2976 2125 3168 1626 3168 
-C 762 3168 224 2541 224 1536 
-C 224 531 762 -96 1632 -96 
+       <path id="Lato-Regular-99e" d="M 3459 0
+L 2890 0
+L 2890 2765
+L 1219 2765
+L 1219 819
+Q 1219 614 1318 515
+Q 1418 416 1574 416
+Q 1664 416 1729 440
+Q 1795 464 1843 493
+Q 1891 522 1924 546
+Q 1958 570 1984 570
+Q 2029 570 2064 515
+L 2230 243
+Q 2083 106 1875 27
+Q 1667 -51 1446 -51
+Q 1062 -51 856 163
+Q 650 378 650 781
+L 650 2765
+L 259 2765
+Q 208 2765 173 2795
+Q 138 2826 138 2890
+L 138 3117
+L 669 3187
+L 800 4186
+Q 810 4234 843 4264
+Q 877 4294 931 4294
+L 1219 4294
+L 1219 3178
+L 3459 3178
+L 3459 0
 z
-M 1728 346 
-C 1120 346 742 806 742 1536 
-C 742 2266 1120 2733 1728 2733 
-C 2342 2733 2726 2330 2726 1574 
-L 2726 1504 
-C 2726 755 2342 346 1728 346 
+M 3600 4282
+Q 3600 4198 3566 4126
+Q 3533 4054 3477 4000
+Q 3421 3946 3347 3914
+Q 3274 3882 3191 3882
+Q 3108 3882 3036 3914
+Q 2964 3946 2909 4000
+Q 2855 4054 2823 4126
+Q 2791 4198 2791 4282
+Q 2791 4365 2823 4440
+Q 2855 4515 2909 4571
+Q 2964 4627 3036 4659
+Q 3108 4691 3191 4691
+Q 3274 4691 3347 4659
+Q 3421 4627 3477 4571
+Q 3533 4515 3566 4440
+Q 3600 4365 3600 4282
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-4" d="M 2048 0 
-C 2970 0 3552 480 3552 1242 
-C 3552 1843 3226 2253 2675 2362 
-C 3136 2490 3411 2874 3411 3392 
-C 3411 4058 2886 4480 2048 4480 
-L 416 4480 
-L 416 4467 
-L 416 4147 
-L 416 333 
-L 416 13 
-L 416 0 
-L 2048 0 
+       <path id="Lato-Regular-37" d="M 2563 2470
+Q 2403 2685 2217 2769
+Q 2032 2854 1802 2854
+Q 1350 2854 1107 2531
+Q 864 2208 864 1610
+Q 864 1293 918 1067
+Q 973 842 1078 696
+Q 1184 550 1337 483
+Q 1491 416 1686 416
+Q 1968 416 2177 544
+Q 2387 672 2563 906
+L 2563 2470
 z
-M 2022 486 
-L 941 486 
-L 941 2099 
-L 2016 2099 
-C 2618 2099 3008 1779 3008 1267 
-C 3008 794 2624 486 2022 486 
+M 3133 4714
+L 3133 0
+L 2794 0
+Q 2672 0 2640 118
+L 2589 512
+Q 2381 262 2115 108
+Q 1850 -45 1501 -45
+Q 1222 -45 995 62
+Q 768 170 608 378
+Q 448 586 361 896
+Q 275 1206 275 1610
+Q 275 1968 371 2277
+Q 467 2586 646 2813
+Q 826 3040 1086 3169
+Q 1347 3299 1674 3299
+Q 1971 3299 2184 3198
+Q 2397 3098 2563 2918
+L 2563 4714
+L 3133 4714
 z
-M 941 2586 
-L 941 3994 
-L 2016 3994 
-C 2534 3994 2867 3738 2867 3334 
-C 2867 2867 2528 2586 1984 2586 
-L 941 2586 
+" transform="scale(0.015625)"/>
+       <path id="Lato-Regular-6" d="M 2195 493
+Q 2461 493 2653 553
+Q 2845 614 2968 724
+Q 3091 835 3148 987
+Q 3206 1139 3206 1322
+Q 3206 1677 2953 1883
+Q 2701 2090 2195 2090
+L 1203 2090
+L 1203 493
+L 2195 493
+z
+M 1203 4096
+L 1203 2531
+L 2022 2531
+Q 2285 2531 2478 2588
+Q 2672 2646 2798 2748
+Q 2925 2851 2985 2996
+Q 3046 3142 3046 3315
+Q 3046 3722 2803 3909
+Q 2560 4096 2048 4096
+L 1203 4096
+z
+M 2048 4586
+Q 2470 4586 2776 4502
+Q 3082 4419 3278 4265
+Q 3475 4112 3568 3889
+Q 3661 3667 3661 3389
+Q 3661 3219 3608 3064
+Q 3555 2909 3449 2774
+Q 3344 2640 3182 2533
+Q 3021 2426 2803 2358
+Q 3309 2262 3563 1998
+Q 3818 1734 3818 1306
+Q 3818 1014 3710 774
+Q 3603 534 3396 361
+Q 3190 189 2889 94
+Q 2589 0 2205 0
+L 586 0
+L 586 4586
+L 2048 4586
 z
 " transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#AltroGrotesk-Book-f"/>
-      <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(48 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3e" transform="translate(67.40625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(111.90625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-34" transform="translate(164.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-34" transform="translate(184.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(203.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(258.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3a" transform="translate(284.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(314.015625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-34" transform="translate(366.21875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-26" transform="translate(386.21875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3c" transform="translate(433.609375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(464.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3e" transform="translate(483.515625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(528.015625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(582.421875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1e2" transform="translate(608.421875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-29" transform="translate(635.21875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-4" transform="translate(692.125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1e3" transform="translate(750.421875 0)"/>
+      <use xlink:href="#Lato-Regular-15"/>
+      <use xlink:href="#Lato-Regular-62" transform="translate(51.34375 0)"/>
+      <use xlink:href="#Lato-Regular-88" transform="translate(75.34375 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(125.53125 0)"/>
+      <use xlink:href="#Lato-Regular-474" transform="translate(178.328125 0)"/>
+      <use xlink:href="#Lato-Regular-474" transform="translate(201.921875 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(225.515625 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(282.21875 0)"/>
+      <use xlink:href="#Lato-Regular-75" transform="translate(307.8125 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(342.171875 0)"/>
+      <use xlink:href="#Lato-Regular-474" transform="translate(394.96875 0)"/>
+      <use xlink:href="#Lato-Regular-2d" transform="translate(418.5625 0)"/>
+      <use xlink:href="#Lato-Regular-99e" transform="translate(467.609375 0)"/>
+      <use xlink:href="#Lato-Regular-88" transform="translate(529.203125 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(579.390625 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(636.09375 0)"/>
+      <use xlink:href="#Lato-Regular-152" transform="translate(661.6875 0)"/>
+      <use xlink:href="#Lato-Regular-37" transform="translate(688.875 0)"/>
+      <use xlink:href="#Lato-Regular-6" transform="translate(744.125 0)"/>
+      <use xlink:href="#Lato-Regular-153" transform="translate(807.625 0)"/>
      </g>
     </g>
    </g>
    <g id="line2d_27">
-    <path d="M 58.493592 282.937281 
-L 74.441944 256.614088 
-L 88.263849 234.21176 
-L 99.959307 215.657098 
-L 110.591542 199.197952 
-L 120.160553 184.794165 
-L 128.666341 172.378736 
-L 136.108905 161.861408 
-L 143.551469 151.709243 
-L 150.994034 141.963181 
-L 157.373375 133.963267 
-L 163.752715 126.315588 
-L 170.132056 119.042356 
-L 175.448173 113.281466 
-L 180.764291 107.803492 
-L 186.080408 102.615757 
-L 191.396525 97.723328 
-L 196.712643 93.128846 
-L 202.02876 88.832445 
-L 207.344878 84.83174 
-L 212.660995 81.121913 
-L 217.977112 77.695867 
-L 223.29323 74.544454 
-L 228.609347 71.656756 
-L 233.925464 69.020392 
-L 239.241582 66.621861 
-L 244.557699 64.446865 
-L 249.873816 62.480637 
-L 256.253157 60.375689 
-L 262.632498 58.524207 
-L 269.011839 56.901251 
-L 276.454403 55.264928 
-L 283.896967 53.871921 
-L 291.339531 52.689881 
-L 299.845319 51.560062 
-L 309.41433 50.525423 
-L 320.046565 49.615104 
-L 331.742023 48.843995 
-L 345.563928 48.169764 
-L 361.51228 47.624199 
-L 377.460632 47.252848 
-L 377.460632 47.252848 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #2E4A7D; stroke-width: 1.5; stroke-linecap: square"/>
+    <path d="M 60.098865 286.816553
+L 76.057491 259.877651
+L 89.8883 236.951325
+L 101.591292 217.962663
+L 112.230375 201.118531
+L 121.805551 186.377834
+L 130.316817 173.672004
+L 137.764176 162.908672
+L 145.211535 152.519044
+L 152.658893 142.545018
+L 159.042343 134.357983
+L 165.425793 126.531422
+L 171.809244 119.088066
+L 177.128785 113.192427
+L 182.448327 107.586321
+L 187.767869 102.277244
+L 193.087411 97.270378
+L 198.406953 92.56843
+L 203.726495 88.171534
+L 209.046036 84.077251
+L 214.365578 80.28065
+L 219.68512 76.774468
+L 225.004662 73.549343
+L 230.324204 70.5941
+L 235.643745 67.896071
+L 240.963287 65.441437
+L 246.282829 63.215567
+L 251.602371 61.203348
+L 257.985821 59.049165
+L 264.369271 57.154376
+L 270.752721 55.493459
+L 277.136172 54.042032
+L 284.58353 52.582972
+L 292.030889 51.344344
+L 300.542156 50.159966
+L 310.117331 49.074955
+L 320.756415 48.119989
+L 332.459407 47.310814
+L 345.226307 46.649661
+L 361.184932 46.062073
+L 379.271375 45.619376
+L 379.271375 45.619376
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #2e4a7d; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_28">
-    <path d="M 58.493592 46.475548 
-L 128.666341 46.598873 
-L 153.120481 46.843955 
-L 170.132056 47.222835 
-L 183.953961 47.75573 
-L 195.649419 48.435075 
-L 206.281654 49.280267 
-L 216.913889 50.357782 
-L 230.735794 52.01999 
-L 243.494475 53.507802 
-L 250.93704 54.143562 
-L 257.31638 54.449532 
-L 262.632498 54.503799 
-L 269.011839 54.325544 
-L 275.391179 53.916255 
-L 283.896967 53.12384 
-L 313.667224 50.100396 
-L 325.362682 49.229438 
-L 338.121364 48.503237 
-L 353.006493 47.888786 
-L 371.081292 47.384425 
-L 377.460632 47.252832 
-L 377.460632 47.252832 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke: #8AA7CC; stroke-width: 1.5; stroke-linecap: square"/>
+    <path d="M 60.098865 44.823894
+L 130.316817 44.950104
+L 154.78671 45.200918
+L 171.809244 45.58866
+L 184.576144 46.082487
+L 196.279136 46.755567
+L 206.91822 47.596939
+L 217.557303 48.676578
+L 230.324204 50.226918
+L 245.218921 52.020635
+L 252.666279 52.671266
+L 259.049729 52.984393
+L 264.369271 53.039929
+L 270.752721 52.857505
+L 277.136172 52.438642
+L 285.647439 51.627693
+L 315.436873 48.533529
+L 327.139865 47.642199
+L 339.906765 46.899012
+L 354.801482 46.270188
+L 371.824016 45.778567
+L 379.271375 45.619359
+L 379.271375 45.619359
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke: #8aa7cc; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_29">
-    <path d="M 42.54524 46.4708 
-L 393.408984 46.4708 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #8AA7CC; stroke-width: 1.5"/>
+    <path d="M 44.14024 44.819035
+L 395.23 44.819035
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #8aa7cc; stroke-width: 1.5"/>
    </g>
    <g id="line2d_30">
-    <path d="M 267.626898 305.19976 
-L 267.626898 30.30024 
-" clip-path="url(#p092023bbc4)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #8AA7CC; stroke-width: 1.5"/>
+    <path d="M 269.366889 309.59976
+L 269.366889 28.27024
+" clip-path="url(#p370a8f65fa)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #8aa7cc; stroke-width: 1.5"/>
    </g>
    <g id="patch_3">
-    <path d="M 42.54524 305.19976 
-L 42.54524 30.30024 
-" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 44.14024 309.59976
+L 44.14024 28.27024
+" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
-    <path d="M 393.408984 305.19976 
-L 393.408984 30.30024 
-" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 395.23 309.59976
+L 395.23 28.27024
+" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
-    <path d="M 42.54524 305.19976 
-L 393.408984 305.19976 
-" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 44.14024 309.59976
+L 395.23 309.59976
+" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
-    <path d="M 42.54524 30.30024 
-L 393.408984 30.30024 
-" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 44.14024 28.27024
+L 395.23 28.27024
+" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_16">
     <!-- La protezione entra nel crossover -->
-    <g style="fill: #0a0a0a" transform="translate(120.948362 16.30024) scale(0.14 -0.14)">
+    <g style="fill: #0a0a0a" transform="translate(117.916057 14.27024) scale(0.14 -0.14)">
      <defs>
-      <path id="AltroGrotesk-Book-38" d="M 384 -1242 
-L 890 -1242 
-L 890 -1229 
-L 890 -909 
-L 890 435 
-C 1107 77 1523 -96 2022 -96 
-C 2848 -96 3405 531 3405 1536 
-C 3405 2547 2842 3168 2016 3168 
-C 1523 3168 1107 2995 890 2630 
-L 890 3072 
-L 384 3072 
-L 384 -909 
-L 384 -1229 
-L 384 -1242 
+      <path id="Lato-Regular-72" d="M 1024 781
+Q 1181 570 1366 483
+Q 1552 397 1782 397
+Q 2237 397 2480 720
+Q 2723 1043 2723 1642
+Q 2723 1958 2667 2185
+Q 2611 2413 2505 2558
+Q 2400 2704 2246 2771
+Q 2093 2838 1898 2838
+Q 1619 2838 1409 2710
+Q 1200 2582 1024 2349
+L 1024 781
 z
-M 1901 346 
-C 1306 346 896 710 896 1498 
-L 896 1574 
-C 896 2355 1299 2733 1901 2733 
-C 2477 2733 2886 2317 2886 1536 
-C 2886 768 2477 346 1901 346 
-z
-" transform="scale(0.015625)"/>
-      <path id="AltroGrotesk-Book-28" d="M 1741 -96 
-C 2522 -96 3053 358 3104 1069 
-L 2605 1069 
-C 2560 621 2227 346 1741 346 
-C 1126 346 742 800 742 1542 
-C 742 2272 1126 2733 1741 2733 
-C 2214 2733 2554 2464 2605 2016 
-L 3104 2016 
-C 3053 2720 2528 3168 1741 3168 
-C 806 3168 224 2541 224 1542 
-C 224 538 806 -96 1741 -96 
+M 995 2739
+Q 1200 2992 1469 3145
+Q 1738 3299 2083 3299
+Q 2365 3299 2592 3192
+Q 2819 3085 2979 2875
+Q 3139 2666 3225 2355
+Q 3312 2045 3312 1642
+Q 3312 1283 3216 974
+Q 3120 666 2939 440
+Q 2758 214 2497 84
+Q 2237 -45 1910 -45
+Q 1613 -45 1400 56
+Q 1187 157 1024 336
+L 1024 -1098
+L 451 -1098
+L 451 3242
+L 794 3242
+Q 915 3242 944 3123
+L 995 2739
 z
 " transform="scale(0.015625)"/>
-      <path id="AltroGrotesk-Book-3b" d="M 1440 -96 
-C 2176 -96 2650 230 2650 813 
-C 2650 1350 2323 1619 1562 1811 
-C 986 1958 832 2016 832 2336 
-C 832 2573 1024 2720 1459 2720 
-C 1856 2720 2093 2573 2125 2259 
-L 2138 2266 
-L 2592 2259 
-C 2566 2842 2138 3168 1453 3168 
-C 717 3168 333 2842 333 2330 
-C 333 1805 666 1542 1370 1370 
-C 1907 1235 2150 1152 2150 806 
-C 2150 525 1907 346 1453 346 
-C 1043 346 736 486 723 915 
-L 224 915 
-C 243 390 614 -96 1440 -96 
+      <path id="Lato-Regular-7c" d="M 1446 -51
+Q 1062 -51 856 163
+Q 650 378 650 781
+L 650 2765
+L 259 2765
+Q 208 2765 173 2795
+Q 138 2826 138 2890
+L 138 3117
+L 669 3184
+L 800 4186
+Q 810 4234 843 4264
+Q 877 4294 931 4294
+L 1219 4294
+L 1219 3178
+L 2157 3178
+L 2157 2765
+L 1219 2765
+L 1219 819
+Q 1219 614 1318 515
+Q 1418 416 1574 416
+Q 1664 416 1729 440
+Q 1795 464 1843 493
+Q 1891 522 1924 546
+Q 1958 570 1984 570
+Q 2029 570 2064 515
+L 2230 243
+Q 2083 106 1875 27
+Q 1667 -51 1446 -51
+z
+" transform="scale(0.015625)"/>
+      <path id="Lato-Regular-31" d="M 2707 2666
+Q 2682 2630 2656 2611
+Q 2630 2592 2586 2592
+Q 2538 2592 2480 2632
+Q 2422 2672 2337 2720
+Q 2253 2768 2129 2808
+Q 2006 2848 1827 2848
+Q 1587 2848 1404 2763
+Q 1222 2678 1099 2518
+Q 976 2358 913 2131
+Q 851 1904 851 1622
+Q 851 1328 918 1099
+Q 986 870 1109 715
+Q 1232 560 1406 478
+Q 1581 397 1798 397
+Q 2006 397 2140 446
+Q 2275 496 2363 557
+Q 2451 618 2510 667
+Q 2570 717 2627 717
+Q 2698 717 2736 662
+L 2896 454
+Q 2790 323 2656 230
+Q 2522 138 2366 75
+Q 2211 13 2041 -16
+Q 1872 -45 1696 -45
+Q 1392 -45 1131 67
+Q 870 179 678 392
+Q 486 605 377 915
+Q 269 1226 269 1622
+Q 269 1984 369 2291
+Q 470 2598 664 2820
+Q 858 3043 1141 3168
+Q 1424 3293 1792 3293
+Q 2134 3293 2395 3182
+Q 2656 3072 2858 2870
+L 2707 2666
+z
+" transform="scale(0.015625)"/>
+      <path id="Lato-Regular-76" d="M 2339 2707
+Q 2301 2637 2221 2637
+Q 2173 2637 2112 2672
+Q 2051 2707 1963 2750
+Q 1875 2794 1753 2830
+Q 1632 2867 1466 2867
+Q 1322 2867 1206 2830
+Q 1091 2794 1009 2730
+Q 928 2666 885 2581
+Q 842 2496 842 2397
+Q 842 2272 914 2189
+Q 986 2106 1104 2045
+Q 1222 1984 1372 1937
+Q 1523 1891 1681 1838
+Q 1840 1786 1990 1722
+Q 2141 1658 2259 1562
+Q 2378 1466 2450 1326
+Q 2522 1187 2522 992
+Q 2522 768 2442 577
+Q 2362 387 2205 248
+Q 2048 109 1821 29
+Q 1594 -51 1296 -51
+Q 957 -51 681 59
+Q 406 170 214 342
+L 349 560
+Q 374 602 409 624
+Q 445 646 499 646
+Q 557 646 621 601
+Q 685 557 776 502
+Q 867 448 998 403
+Q 1130 358 1325 358
+Q 1491 358 1616 401
+Q 1741 445 1824 518
+Q 1907 592 1947 688
+Q 1987 784 1987 893
+Q 1987 1027 1915 1115
+Q 1843 1203 1724 1265
+Q 1606 1328 1454 1374
+Q 1302 1421 1144 1472
+Q 986 1523 834 1588
+Q 682 1654 563 1753
+Q 445 1853 373 1998
+Q 301 2144 301 2352
+Q 301 2538 377 2709
+Q 454 2880 601 3009
+Q 749 3139 963 3216
+Q 1178 3293 1453 3293
+Q 1773 3293 2027 3192
+Q 2282 3091 2467 2915
+L 2339 2707
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#AltroGrotesk-Book-f"/>
-     <use xlink:href="#AltroGrotesk-Book-26" transform="translate(48.09375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-1" transform="translate(96.890625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-38" transform="translate(122.890625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3a" transform="translate(179.1875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-37" transform="translate(209.09375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3c" transform="translate(262.203125 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(292.296875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-42" transform="translate(342.796875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(385 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-37" transform="translate(404.5 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-36" transform="translate(458.5 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(510.59375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-1" transform="translate(562.09375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(588.09375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-36" transform="translate(640.296875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3c" transform="translate(691.59375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3a" transform="translate(722.1875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-26" transform="translate(752.59375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-1" transform="translate(801.390625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-36" transform="translate(827.390625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(879.484375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-34" transform="translate(931.6875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-1" transform="translate(951.6875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-28" transform="translate(977.6875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3a" transform="translate(1028.984375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-37" transform="translate(1058.890625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3b" transform="translate(1113.296875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3b" transform="translate(1158.5 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-37" transform="translate(1203.609375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3e" transform="translate(1256.515625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(1301.015625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3a" transform="translate(1353.21875 0)"/>
+     <use xlink:href="#Lato-Regular-15"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(51.34375 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(101.046875 0)"/>
+     <use xlink:href="#Lato-Regular-72" transform="translate(126.640625 0)"/>
+     <use xlink:href="#Lato-Regular-75" transform="translate(182.6875 0)"/>
+     <use xlink:href="#Lato-Regular-6f" transform="translate(217.046875 0)"/>
+     <use xlink:href="#Lato-Regular-7c" transform="translate(272.84375 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(308.4375 0)"/>
+     <use xlink:href="#Lato-Regular-8c" transform="translate(361.234375 0)"/>
+     <use xlink:href="#Lato-Regular-62" transform="translate(406.4375 0)"/>
+     <use xlink:href="#Lato-Regular-6f" transform="translate(430.4375 0)"/>
+     <use xlink:href="#Lato-Regular-6d" transform="translate(487.140625 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(542.9375 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(595.734375 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(621.328125 0)"/>
+     <use xlink:href="#Lato-Regular-6d" transform="translate(674.125 0)"/>
+     <use xlink:href="#Lato-Regular-7c" transform="translate(729.21875 0)"/>
+     <use xlink:href="#Lato-Regular-75" transform="translate(765.0625 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(800.671875 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(850.375 0)"/>
+     <use xlink:href="#Lato-Regular-6d" transform="translate(875.96875 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(931.765625 0)"/>
+     <use xlink:href="#Lato-Regular-474" transform="translate(984.5625 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(1008.15625 0)"/>
+     <use xlink:href="#Lato-Regular-31" transform="translate(1033.75 0)"/>
+     <use xlink:href="#Lato-Regular-75" transform="translate(1081.5 0)"/>
+     <use xlink:href="#Lato-Regular-6f" transform="translate(1115.859375 0)"/>
+     <use xlink:href="#Lato-Regular-76" transform="translate(1172.5625 0)"/>
+     <use xlink:href="#Lato-Regular-76" transform="translate(1215.859375 0)"/>
+     <use xlink:href="#Lato-Regular-6f" transform="translate(1259.15625 0)"/>
+     <use xlink:href="#Lato-Regular-88" transform="translate(1314.453125 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(1364.640625 0)"/>
+     <use xlink:href="#Lato-Regular-75" transform="translate(1417.4375 0)"/>
     </g>
    </g>
    <g id="legend_1">
     <g id="line2d_31">
-     <path d="M 265.734141 276.39976 
-L 274.734141 276.39976 
-L 283.734141 276.39976 
-" style="fill: none; stroke: #2E4A7D; stroke-width: 1.5; stroke-linecap: square"/>
+     <path d="M 261.155312 283.09476
+L 270.155312 283.09476
+L 279.155312 283.09476
+" style="fill: none; stroke: #2e4a7d; stroke-width: 1.5; stroke-linecap: square"/>
     </g>
     <g id="text_17">
      <!-- Solo RC, 3,2 ohm e 47 µF -->
-     <g style="fill: #0a0a0a" transform="translate(290.934141 279.54976) scale(0.09 -0.09)">
+     <g style="fill: #0a0a0a" transform="translate(286.355312 286.24476) scale(0.09 -0.09)">
       <defs>
-       <path id="AltroGrotesk-Book-16" d="M 1792 -90 
-C 2758 -90 3379 397 3379 1178 
-C 3379 2816 915 2317 915 3443 
-C 915 3866 1254 4090 1741 4090 
-C 2310 4090 2669 3859 2739 3290 
-L 3296 3290 
-C 3219 4070 2733 4576 1760 4576 
-C 928 4576 371 4096 371 3437 
-C 371 1856 2835 2336 2835 1152 
-C 2835 691 2438 397 1811 397 
-C 1190 397 794 653 768 1312 
-L 205 1312 
-C 250 467 736 -90 1792 -90 
+       <path id="Lato-Regular-22" d="M 2931 3869
+Q 2902 3821 2868 3797
+Q 2835 3773 2787 3773
+Q 2733 3773 2659 3827
+Q 2586 3882 2475 3947
+Q 2365 4013 2209 4067
+Q 2054 4122 1834 4122
+Q 1626 4122 1467 4066
+Q 1309 4010 1201 3914
+Q 1094 3818 1040 3688
+Q 986 3558 986 3408
+Q 986 3216 1080 3089
+Q 1174 2963 1329 2873
+Q 1485 2784 1681 2718
+Q 1878 2653 2084 2582
+Q 2291 2512 2488 2424
+Q 2685 2336 2840 2201
+Q 2995 2067 3089 1872
+Q 3184 1677 3184 1392
+Q 3184 1091 3081 827
+Q 2979 563 2782 368
+Q 2586 173 2299 61
+Q 2013 -51 1648 -51
+Q 1200 -51 835 110
+Q 470 272 211 547
+L 390 842
+Q 416 877 453 901
+Q 490 925 534 925
+Q 576 925 629 891
+Q 682 858 749 806
+Q 816 755 902 694
+Q 989 634 1099 582
+Q 1210 531 1350 497
+Q 1491 464 1667 464
+Q 1888 464 2061 525
+Q 2234 586 2354 696
+Q 2474 806 2538 960
+Q 2602 1114 2602 1302
+Q 2602 1510 2507 1643
+Q 2413 1776 2259 1865
+Q 2106 1955 1907 2017
+Q 1709 2080 1504 2145
+Q 1299 2211 1100 2297
+Q 902 2384 748 2521
+Q 595 2659 500 2865
+Q 406 3072 406 3376
+Q 406 3619 500 3846
+Q 595 4074 776 4250
+Q 957 4426 1221 4531
+Q 1485 4637 1827 4637
+Q 2211 4637 2526 4515
+Q 2842 4394 3082 4163
+L 2931 3869
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-15" d="M 416 0 
-L 941 0 
-L 941 13 
-L 941 333 
-L 941 1824 
-L 1875 1824 
-L 3053 0 
-L 3654 0 
-L 3418 352 
-L 2445 1862 
-C 3168 1997 3533 2483 3533 3168 
-C 3533 4000 2976 4480 1958 4480 
-L 416 4480 
-L 416 4467 
-L 416 4147 
-L 416 333 
-L 416 13 
-L 416 0 
+       <path id="Lato-Regular-21" d="M 1856 2365
+Q 2125 2365 2331 2430
+Q 2538 2496 2677 2616
+Q 2816 2736 2886 2902
+Q 2957 3069 2957 3270
+Q 2957 3680 2688 3888
+Q 2419 4096 1882 4096
+L 1203 4096
+L 1203 2365
+L 1856 2365
 z
-M 1933 2291 
-L 941 2291 
-L 941 4045 
-L 1933 4045 
-C 2643 4045 2963 3725 2963 3168 
-C 2963 2586 2643 2291 1933 2291 
-z
-" transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-5" d="M 2349 -96 
-C 3405 -96 4115 474 4224 1459 
-L 3686 1459 
-C 3590 736 3034 390 2349 390 
-C 1408 390 838 1126 838 2240 
-C 838 3354 1421 4090 2355 4090 
-C 3002 4090 3565 3750 3654 3078 
-L 4186 3078 
-C 4109 3936 3405 4576 2355 4576 
-C 1094 4576 256 3635 256 2240 
-C 256 832 1088 -96 2349 -96 
+M 3974 0
+L 3424 0
+Q 3254 0 3174 131
+L 1984 1770
+Q 1930 1846 1867 1880
+Q 1805 1914 1674 1914
+L 1203 1914
+L 1203 0
+L 586 0
+L 586 4586
+L 1882 4586
+Q 2317 4586 2633 4498
+Q 2950 4410 3156 4243
+Q 3363 4077 3462 3841
+Q 3562 3606 3562 3315
+Q 3562 3072 3485 2861
+Q 3408 2650 3262 2482
+Q 3117 2314 2907 2195
+Q 2698 2077 2432 2016
+Q 2550 1949 2637 1821
+L 3974 0
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-50" d="M 1728 -96 
-C 2662 -96 3181 448 3181 1248 
-C 3181 1869 2854 2253 2310 2368 
-C 2746 2502 3027 2880 3027 3424 
-C 3027 4122 2554 4576 1728 4576 
-C 858 4576 384 4122 346 3270 
-L 858 3270 
-C 883 3840 1171 4115 1709 4115 
-C 2259 4115 2509 3840 2509 3366 
-C 2509 2822 2246 2534 1376 2534 
-L 1376 2118 
-C 2112 2118 2650 2035 2650 1261 
-C 2650 678 2298 365 1728 365 
-C 1158 365 787 666 787 1254 
-L 269 1254 
-C 269 397 832 -96 1728 -96 
+       <path id="Lato-Regular-7" d="M 3805 947
+Q 3856 947 3894 906
+L 4141 640
+Q 3859 314 3457 131
+Q 3056 -51 2486 -51
+Q 1994 -51 1590 120
+Q 1187 291 902 600
+Q 618 909 461 1341
+Q 304 1773 304 2291
+Q 304 2810 467 3242
+Q 630 3674 926 3984
+Q 1222 4294 1635 4465
+Q 2048 4637 2547 4637
+Q 3037 4637 3411 4480
+Q 3786 4323 4070 4054
+L 3866 3770
+Q 3846 3738 3816 3717
+Q 3786 3696 3734 3696
+Q 3677 3696 3593 3758
+Q 3510 3821 3376 3897
+Q 3242 3974 3040 4036
+Q 2838 4099 2544 4099
+Q 2189 4099 1894 3976
+Q 1600 3853 1387 3619
+Q 1174 3386 1056 3050
+Q 938 2714 938 2291
+Q 938 1862 1061 1526
+Q 1184 1190 1397 958
+Q 1610 726 1899 604
+Q 2189 483 2525 483
+Q 2730 483 2894 507
+Q 3059 531 3198 582
+Q 3338 634 3458 712
+Q 3578 790 3696 899
+Q 3750 947 3805 947
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-2d" d="M 384 0 
-L 896 0 
-L 896 13 
-L 896 333 
-L 896 1645 
-C 896 2298 1229 2720 1773 2720 
-C 2253 2720 2483 2451 2483 1901 
-L 2483 333 
-L 2483 13 
-L 2483 0 
-L 2995 0 
-L 2995 13 
-L 2995 333 
-L 2995 1978 
-C 2995 2707 2579 3168 1914 3168 
-C 1517 3168 1107 2982 896 2682 
-L 896 4608 
-L 384 4608 
-L 384 333 
-L 384 13 
-L 384 0 
+       <path id="Lato-Regular-192" d="M 416 3344
+Q 461 3658 589 3899
+Q 717 4141 913 4304
+Q 1110 4467 1364 4552
+Q 1619 4637 1914 4637
+Q 2205 4637 2451 4553
+Q 2698 4470 2875 4316
+Q 3053 4163 3152 3945
+Q 3251 3728 3251 3462
+Q 3251 3245 3195 3073
+Q 3139 2902 3035 2774
+Q 2931 2646 2784 2556
+Q 2637 2467 2454 2410
+Q 2902 2294 3128 2014
+Q 3354 1734 3354 1315
+Q 3354 998 3234 745
+Q 3114 493 2906 315
+Q 2698 138 2421 43
+Q 2144 -51 1827 -51
+Q 1462 -51 1203 40
+Q 944 131 765 291
+Q 586 451 470 670
+Q 355 890 275 1146
+L 522 1248
+Q 618 1290 709 1270
+Q 800 1251 842 1165
+Q 883 1075 945 950
+Q 1008 826 1117 710
+Q 1226 595 1394 515
+Q 1562 435 1821 435
+Q 2061 435 2241 513
+Q 2422 592 2542 717
+Q 2662 842 2723 995
+Q 2784 1149 2784 1299
+Q 2784 1485 2736 1638
+Q 2688 1792 2557 1904
+Q 2426 2016 2197 2080
+Q 1968 2144 1610 2144
+L 1610 2557
+Q 1904 2560 2110 2621
+Q 2317 2682 2446 2787
+Q 2576 2893 2635 3040
+Q 2694 3187 2694 3366
+Q 2694 3565 2632 3712
+Q 2570 3859 2461 3955
+Q 2352 4051 2203 4099
+Q 2054 4147 1882 4147
+Q 1709 4147 1560 4096
+Q 1411 4045 1297 3953
+Q 1184 3862 1107 3737
+Q 1030 3613 998 3462
+Q 957 3350 894 3313
+Q 832 3277 714 3293
+L 416 3344
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-35" d="M 384 0 
-L 896 0 
-L 896 13 
-L 896 333 
-L 896 1645 
-C 896 2272 1171 2720 1709 2720 
-C 2125 2720 2355 2464 2355 1926 
-L 2355 333 
-L 2355 13 
-L 2355 0 
-L 2867 0 
-L 2867 13 
-L 2867 333 
-L 2867 1645 
-C 2867 2272 3136 2720 3674 2720 
-C 4083 2720 4320 2464 4320 1926 
-L 4320 333 
-L 4320 13 
-L 4320 0 
-L 4838 0 
-L 4838 13 
-L 4838 333 
-L 4838 1984 
-C 4838 2771 4429 3168 3834 3168 
-C 3379 3168 2963 2950 2765 2566 
-C 2611 2976 2285 3168 1875 3168 
-C 1472 3168 1094 2989 877 2662 
-L 877 3072 
-L 384 3072 
-L 384 333 
-L 384 13 
-L 384 0 
+       <path id="Lato-Regular-5f" d="M 1024 2810
+Q 1232 3030 1485 3161
+Q 1738 3293 2067 3293
+Q 2333 3293 2536 3205
+Q 2739 3117 2875 2955
+Q 3011 2794 3081 2566
+Q 3152 2339 3152 2064
+L 3152 0
+L 2579 0
+L 2579 2064
+Q 2579 2432 2411 2635
+Q 2243 2838 1901 2838
+Q 1648 2838 1429 2716
+Q 1210 2595 1024 2387
+L 1024 0
+L 451 0
+L 451 4714
+L 1024 4714
+L 1024 2810
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-54" d="M 864 0 
-L 1408 0 
-C 1734 1690 2093 2566 3014 4134 
-L 3014 4480 
-L 397 4480 
-L 397 4032 
-L 2432 4032 
-C 1613 2669 1222 1722 864 0 
+       <path id="Lato-Regular-6c" d="M 451 0
+L 451 3242
+L 794 3242
+Q 915 3242 944 3123
+L 986 2790
+Q 1165 3011 1389 3152
+Q 1613 3293 1907 3293
+Q 2234 3293 2437 3110
+Q 2640 2928 2730 2618
+Q 2800 2794 2910 2922
+Q 3021 3050 3158 3133
+Q 3296 3216 3451 3254
+Q 3606 3293 3766 3293
+Q 4022 3293 4222 3211
+Q 4422 3130 4561 2973
+Q 4701 2816 4774 2587
+Q 4848 2358 4848 2064
+L 4848 0
+L 4275 0
+L 4275 2064
+Q 4275 2445 4108 2641
+Q 3942 2838 3629 2838
+Q 3488 2838 3361 2788
+Q 3235 2739 3139 2643
+Q 3043 2547 2987 2401
+Q 2931 2256 2931 2064
+L 2931 0
+L 2358 0
+L 2358 2064
+Q 2358 2454 2201 2646
+Q 2045 2838 1744 2838
+Q 1533 2838 1353 2724
+Q 1174 2611 1024 2416
+L 1024 0
+L 451 0
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-231" d="M 1555 -90 
-C 2003 -90 2355 147 2541 563 
-L 2541 0 
-L 3034 0 
-L 3034 3059 
-L 2522 3059 
-L 2522 1446 
-C 2522 794 2227 333 1645 333 
-C 1158 333 922 608 922 1158 
-L 922 3059 
-L 410 3059 
-L 410 -1242 
-L 909 -1242 
-L 909 134 
-C 1069 -13 1293 -90 1555 -90 
+       <path id="Lato-Regular-195" d="M 3459 4586
+L 3459 4330
+Q 3459 4221 3435 4150
+Q 3411 4080 3389 4032
+L 1488 202
+Q 1446 118 1372 59
+Q 1299 0 1178 0
+L 768 0
+L 2694 3782
+Q 2736 3862 2781 3929
+Q 2826 3997 2877 4058
+L 483 4058
+Q 429 4058 387 4101
+Q 346 4144 346 4198
+L 346 4586
+L 3459 4586
+z
+" transform="scale(0.015625)"/>
+       <path id="Lato-Regular-a7f" d="M 3933 397
+L 3933 166
+Q 3933 93 3832 30
+Q 3731 -32 3546 -32
+Q 3411 -32 3288 6
+Q 3165 45 3064 126
+Q 2963 208 2889 331
+Q 2816 454 2784 624
+Q 2592 336 2347 177
+Q 2102 19 1795 19
+Q 1555 19 1377 94
+Q 1200 170 1078 314
+Q 1098 182 1106 46
+Q 1114 -90 1114 -205
+L 1114 -1098
+L 829 -1098
+Q 707 -1098 641 -1034
+Q 576 -970 576 -854
+L 576 3242
+L 1149 3242
+L 1149 1280
+Q 1149 915 1317 702
+Q 1485 490 1827 490
+Q 2122 490 2341 648
+Q 2560 806 2707 1094
+L 2707 3242
+L 3277 3242
+L 3277 877
+Q 3277 627 3405 512
+Q 3533 397 3744 397
+L 3933 397
 z
 " transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#AltroGrotesk-Book-16"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(56.5 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-34" transform="translate(110.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(130.296875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(184.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-15" transform="translate(210.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-5" transform="translate(269.09375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1ba" transform="translate(336.1875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(355.59375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-50" transform="translate(381.59375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1ba" transform="translate(433.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-4f" transform="translate(453.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(506.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(532.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2d" transform="translate(586.3125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-35" transform="translate(638.609375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(719.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(745.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(797.203125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-51" transform="translate(823.203125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-54" transform="translate(871.609375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(922.8125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-231" transform="translate(948.8125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-8" transform="translate(999.609375 0)"/>
+      <use xlink:href="#Lato-Regular-22"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(53.953125 0)"/>
+      <use xlink:href="#Lato-Regular-474" transform="translate(110.65625 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(134.25 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(190.953125 0)"/>
+      <use xlink:href="#Lato-Regular-21" transform="translate(216.546875 0)"/>
+      <use xlink:href="#Lato-Regular-7" transform="translate(278.5 0)"/>
+      <use xlink:href="#Lato-Regular-137" transform="translate(345.296875 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(368 0)"/>
+      <use xlink:href="#Lato-Regular-192" transform="translate(393.59375 0)"/>
+      <use xlink:href="#Lato-Regular-137" transform="translate(451.59375 0)"/>
+      <use xlink:href="#Lato-Regular-191" transform="translate(474.296875 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(532.296875 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(557.890625 0)"/>
+      <use xlink:href="#Lato-Regular-5f" transform="translate(614.59375 0)"/>
+      <use xlink:href="#Lato-Regular-6c" transform="translate(670.390625 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(752.640625 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(778.234375 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(831.03125 0)"/>
+      <use xlink:href="#Lato-Regular-193" transform="translate(856.625 0)"/>
+      <use xlink:href="#Lato-Regular-195" transform="translate(914.625 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(972.625 0)"/>
+      <use xlink:href="#Lato-Regular-a7f" transform="translate(998.21875 0)"/>
+      <use xlink:href="#Lato-Regular-d" transform="translate(1063.171875 0)"/>
      </g>
     </g>
     <g id="line2d_32">
-     <path d="M 265.734141 291.69976 
-L 274.734141 291.69976 
-L 283.734141 291.69976 
-" style="fill: none; stroke: #8AA7CC; stroke-width: 1.5; stroke-linecap: square"/>
+     <path d="M 261.155312 296.59476
+L 270.155312 296.59476
+L 279.155312 296.59476
+" style="fill: none; stroke: #8aa7cc; stroke-width: 1.5; stroke-linecap: square"/>
     </g>
     <g id="text_18">
      <!-- Somma LR4 con RC -->
-     <g style="fill: #0a0a0a" transform="translate(290.934141 294.84976) scale(0.09 -0.09)">
-      <use xlink:href="#AltroGrotesk-Book-16"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(56.5 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-35" transform="translate(110.5 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-35" transform="translate(191.59375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-26" transform="translate(272.28125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(321.078125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-f" transform="translate(347.078125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-15" transform="translate(394.875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-51" transform="translate(453.96875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(510.46875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-28" transform="translate(536.46875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(587.875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-36" transform="translate(641.875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(694.171875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-15" transform="translate(720.171875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-5" transform="translate(778.5625 0)"/>
+     <g style="fill: #0a0a0a" transform="translate(286.355312 299.74476) scale(0.09 -0.09)">
+      <use xlink:href="#Lato-Regular-22"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(53.953125 0)"/>
+      <use xlink:href="#Lato-Regular-6c" transform="translate(110.65625 0)"/>
+      <use xlink:href="#Lato-Regular-6c" transform="translate(192.90625 0)"/>
+      <use xlink:href="#Lato-Regular-2d" transform="translate(275.15625 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(324.859375 0)"/>
+      <use xlink:href="#Lato-Regular-15" transform="translate(350.453125 0)"/>
+      <use xlink:href="#Lato-Regular-21" transform="translate(401.796875 0)"/>
+      <use xlink:href="#Lato-Regular-193" transform="translate(464.453125 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(522.453125 0)"/>
+      <use xlink:href="#Lato-Regular-31" transform="translate(548.046875 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(594.890625 0)"/>
+      <use xlink:href="#Lato-Regular-6d" transform="translate(651.59375 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(707.390625 0)"/>
+      <use xlink:href="#Lato-Regular-21" transform="translate(732.984375 0)"/>
+      <use xlink:href="#Lato-Regular-7" transform="translate(794.9375 0)"/>
      </g>
     </g>
    </g>
   </g>
   <g id="axes_2">
    <g id="patch_7">
-    <path d="M 438.136016 305.19976 
-L 788.99976 305.19976 
-L 788.99976 30.30024 
-L 438.136016 30.30024 
+    <path d="M 437.91 309.59976
+L 788.99976 309.59976
+L 788.99976 28.27024
+L 437.91 28.27024
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_3">
     <g id="xtick_5">
      <g id="line2d_33">
-      <path d="M 454.084368 305.19976 
-L 454.084368 30.30024 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 453.868625 309.59976
+L 453.868625 28.27024
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_34">
       <g>
-       <use xlink:href="#m6e36f10fc9" x="454.084368" y="305.19976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m6e36f10fc9" x="453.868625" y="309.59976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_19">
       <!-- 20 -->
-      <g style="fill: #0a0a0a" transform="translate(447.979368 322.64976) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-4f"/>
-       <use xlink:href="#AltroGrotesk-Book-4d" transform="translate(49.796875 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(447.488625 325.45476) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-191"/>
+       <use xlink:href="#Lato-Regular-18f" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_35">
-      <path d="M 613.567888 305.19976 
-L 613.567888 30.30024 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 613.45488 309.59976
+L 613.45488 28.27024
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_36">
       <g>
-       <use xlink:href="#m6e36f10fc9" x="613.567888" y="305.19976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m6e36f10fc9" x="613.45488" y="309.59976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_20">
       <!-- 26 -->
-      <g style="fill: #0a0a0a" transform="translate(607.74906 322.64976) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-4f"/>
-       <use xlink:href="#AltroGrotesk-Book-53" transform="translate(50.09375 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(607.07488 325.45476) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-191"/>
+       <use xlink:href="#Lato-Regular-475" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_7">
      <g id="line2d_37">
-      <path d="M 773.051408 305.19976 
-L 773.051408 30.30024 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 773.041135 309.59976
+L 773.041135 28.27024
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_38">
       <g>
-       <use xlink:href="#m6e36f10fc9" x="773.051408" y="305.19976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m6e36f10fc9" x="773.041135" y="309.59976" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_21">
       <!-- 32 -->
-      <g style="fill: #0a0a0a" transform="translate(767.331408 322.64976) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-50"/>
-       <use xlink:href="#AltroGrotesk-Book-4f" transform="translate(51 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(766.661135 325.45476) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-192"/>
+       <use xlink:href="#Lato-Regular-191" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="text_22">
      <!-- Guadagno del finale ipotizzato [dB] -->
-     <g style="fill: #0a0a0a" transform="translate(533.823044 339.84976) scale(0.11 -0.11)">
+     <g style="fill: #0a0a0a" transform="translate(529.443239 340.45476) scale(0.11 -0.11)">
       <defs>
-       <path id="AltroGrotesk-Book-9" d="M 2234 -96 
-C 2893 -96 3405 205 3680 653 
-C 3686 454 3699 250 3718 0 
-L 4147 0 
-L 4147 2253 
-L 2336 2253 
-L 2336 1773 
-L 3616 1773 
-L 3616 1683 
-C 3616 826 2938 390 2272 390 
-C 1382 390 838 1152 838 2240 
-C 838 3334 1421 4090 2317 4090 
-C 2912 4090 3462 3738 3552 3098 
-L 4122 3098 
-C 4019 3981 3290 4576 2317 4576 
-C 1101 4576 256 3610 256 2240 
-C 256 870 1030 -96 2234 -96 
+       <path id="Lato-Regular-e" d="M 4310 2205
+L 4310 445
+Q 3965 195 3573 72
+Q 3181 -51 2714 -51
+Q 2160 -51 1715 120
+Q 1270 291 955 600
+Q 640 909 470 1341
+Q 301 1773 301 2291
+Q 301 2816 465 3248
+Q 630 3680 934 3989
+Q 1238 4298 1673 4467
+Q 2109 4637 2646 4637
+Q 2918 4637 3152 4597
+Q 3386 4557 3584 4481
+Q 3782 4406 3952 4299
+Q 4122 4192 4269 4058
+L 4093 3776
+Q 4051 3712 3985 3694
+Q 3920 3677 3840 3725
+Q 3763 3770 3664 3834
+Q 3565 3898 3422 3957
+Q 3280 4016 3086 4057
+Q 2893 4099 2627 4099
+Q 2240 4099 1926 3972
+Q 1613 3846 1392 3611
+Q 1171 3376 1052 3041
+Q 934 2707 934 2291
+Q 934 1859 1057 1518
+Q 1181 1178 1409 939
+Q 1638 701 1964 576
+Q 2291 451 2698 451
+Q 3018 451 3266 523
+Q 3514 595 3750 723
+L 3750 1731
+L 3037 1731
+Q 2976 1731 2939 1766
+Q 2902 1802 2902 1853
+L 2902 2205
+L 4310 2205
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-2c" d="M 1395 -1338 
-C 2419 -1338 2982 -998 2982 -371 
-C 2982 70 2630 397 1920 397 
-L 1114 397 
-C 928 397 838 474 838 627 
-C 838 742 877 845 998 966 
-C 1152 902 1331 870 1523 870 
-C 2234 870 2688 1318 2688 1997 
-C 2688 2272 2611 2496 2470 2669 
-L 3040 2650 
-L 3040 3072 
-L 2016 3078 
-C 1869 3136 1696 3168 1517 3168 
-C 819 3168 352 2720 352 2016 
-C 352 1626 506 1306 755 1107 
-C 525 966 365 742 365 461 
-C 365 307 429 166 570 70 
-C 314 -32 122 -243 122 -582 
-C 122 -909 365 -1338 1395 -1338 
+       <path id="Lato-Regular-5d" d="M 1581 1584
+Q 1754 1584 1885 1632
+Q 2016 1680 2105 1766
+Q 2195 1853 2240 1973
+Q 2285 2093 2285 2237
+Q 2285 2534 2104 2710
+Q 1923 2886 1581 2886
+Q 1235 2886 1054 2710
+Q 874 2534 874 2237
+Q 874 2093 920 1973
+Q 966 1853 1056 1766
+Q 1146 1680 1277 1632
+Q 1408 1584 1581 1584
 z
-M 1530 1293 
-C 1133 1293 870 1568 870 2016 
-C 870 2470 1133 2739 1530 2739 
-C 1920 2739 2182 2470 2182 2016 
-C 2182 1568 1920 1293 1530 1293 
+M 2608 -176
+Q 2608 -58 2541 16
+Q 2474 90 2360 131
+Q 2246 173 2096 190
+Q 1946 208 1778 217
+Q 1610 227 1437 236
+Q 1264 246 1104 269
+Q 925 186 811 59
+Q 698 -67 698 -237
+Q 698 -346 754 -440
+Q 810 -534 925 -603
+Q 1040 -672 1214 -712
+Q 1389 -752 1626 -752
+Q 1856 -752 2038 -710
+Q 2221 -669 2347 -592
+Q 2474 -515 2541 -409
+Q 2608 -304 2608 -176
 z
-M 640 -422 
-C 640 -262 723 -109 832 -32 
-C 896 -45 979 -51 1069 -51 
-L 1843 -51 
-C 2285 -51 2464 -186 2464 -390 
-C 2464 -704 2170 -922 1491 -922 
-C 864 -922 640 -755 640 -422 
+M 3187 3114
+L 3187 2902
+Q 3187 2797 3053 2768
+L 2685 2720
+Q 2794 2509 2794 2253
+Q 2794 2016 2702 1822
+Q 2611 1629 2451 1491
+Q 2291 1354 2067 1280
+Q 1843 1206 1581 1206
+Q 1354 1206 1152 1261
+Q 1050 1197 995 1125
+Q 941 1053 941 979
+Q 941 864 1035 805
+Q 1130 746 1283 720
+Q 1437 694 1633 688
+Q 1830 682 2036 667
+Q 2243 653 2440 617
+Q 2637 582 2790 502
+Q 2944 422 3038 281
+Q 3133 141 3133 -83
+Q 3133 -291 3029 -486
+Q 2925 -682 2729 -834
+Q 2534 -986 2251 -1077
+Q 1968 -1168 1613 -1168
+Q 1258 -1168 992 -1097
+Q 726 -1027 550 -908
+Q 374 -790 286 -635
+Q 198 -480 198 -310
+Q 198 -70 348 96
+Q 499 262 762 362
+Q 618 426 533 533
+Q 448 640 448 822
+Q 448 893 473 968
+Q 499 1043 552 1118
+Q 605 1194 681 1261
+Q 758 1328 861 1379
+Q 621 1514 486 1736
+Q 352 1958 352 2253
+Q 352 2490 443 2683
+Q 534 2877 697 3013
+Q 861 3149 1086 3222
+Q 1312 3296 1581 3296
+Q 1792 3296 1974 3249
+Q 2157 3203 2307 3114
+L 3187 3114
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-14c" d="M 582 0 
-L 1101 0 
-L 1101 13 
-L 1101 333 
-L 1101 2643 
-L 1958 2643 
-L 1958 3072 
-L 1101 3072 
-L 1101 3648 
-C 1101 4102 1235 4250 1549 4250 
-L 1965 4250 
-L 1965 4653 
-C 1766 4678 1632 4685 1485 4685 
-C 819 4685 582 4326 582 3674 
-L 582 3072 
-L 45 3072 
-L 45 2643 
-L 582 2643 
-L 582 333 
-L 582 13 
-L 582 0 
-z
-M 2310 0 
-L 2816 0 
-L 2816 13 
-L 2816 333 
-L 2816 3072 
-L 2310 3072 
-L 2310 333 
-L 2310 13 
-L 2310 0 
-z
-M 2298 3674 
-L 2829 3674 
-L 2829 4371 
-L 2298 4371 
-L 2298 3674 
+       <path id="Lato-Regular-43" d="M 669 0
+L 669 2755
+L 310 2797
+Q 240 2813 198 2846
+Q 157 2880 157 2944
+L 157 3178
+L 669 3178
+L 669 3357
+Q 669 3654 761 3902
+Q 854 4150 1040 4329
+Q 1226 4509 1502 4608
+Q 1779 4707 2144 4707
+Q 2266 4707 2394 4691
+Q 2522 4675 2614 4643
+L 2592 4346
+Q 2589 4314 2568 4301
+Q 2547 4288 2512 4285
+Q 2477 4282 2424 4283
+Q 2371 4285 2304 4285
+Q 1734 4285 1478 4049
+Q 1222 3814 1222 3341
+L 1222 3178
+L 3181 3178
+L 3181 0
+L 2608 0
+L 2608 2765
+L 1238 2765
+L 1238 0
+L 669 0
 z
 " transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#AltroGrotesk-Book-9"/>
-      <use xlink:href="#AltroGrotesk-Book-3d" transform="translate(69.09375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-26" transform="translate(121.5 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-29" transform="translate(169.59375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-26" transform="translate(226.296875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2c" transform="translate(274.5 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-36" transform="translate(323.609375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(375.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(430.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-29" transform="translate(456.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(512.609375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-34" transform="translate(564.8125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(584.8125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-14c" transform="translate(610.8125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-36" transform="translate(660.8125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-26" transform="translate(712.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-34" transform="translate(761.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(781.296875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(832.796875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(858.796875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-38" transform="translate(878.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(935.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3c" transform="translate(988.8125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(1019.3125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-42" transform="translate(1038.421875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-42" transform="translate(1081.421875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-26" transform="translate(1123.21875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3c" transform="translate(1170.609375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(1200.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(1255.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1e2" transform="translate(1281.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-29" transform="translate(1307.90625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-4" transform="translate(1364.8125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1e3" transform="translate(1423.109375 0)"/>
+      <use xlink:href="#Lato-Regular-e"/>
+      <use xlink:href="#Lato-Regular-86" transform="translate(72.203125 0)"/>
+      <use xlink:href="#Lato-Regular-2d" transform="translate(127.953125 0)"/>
+      <use xlink:href="#Lato-Regular-37" transform="translate(177.65625 0)"/>
+      <use xlink:href="#Lato-Regular-2d" transform="translate(233.65625 0)"/>
+      <use xlink:href="#Lato-Regular-5d" transform="translate(283.359375 0)"/>
+      <use xlink:href="#Lato-Regular-6d" transform="translate(335.359375 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(391.15625 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(447.859375 0)"/>
+      <use xlink:href="#Lato-Regular-37" transform="translate(473.453125 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(529.453125 0)"/>
+      <use xlink:href="#Lato-Regular-474" transform="translate(582.25 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(605.84375 0)"/>
+      <use xlink:href="#Lato-Regular-43" transform="translate(631.4375 0)"/>
+      <use xlink:href="#Lato-Regular-6d" transform="translate(688.6875 0)"/>
+      <use xlink:href="#Lato-Regular-2d" transform="translate(744.484375 0)"/>
+      <use xlink:href="#Lato-Regular-474" transform="translate(794.1875 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(817.78125 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(870.578125 0)"/>
+      <use xlink:href="#Lato-Regular-62" transform="translate(896.171875 0)"/>
+      <use xlink:href="#Lato-Regular-72" transform="translate(920.171875 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(976.21875 0)"/>
+      <use xlink:href="#Lato-Regular-99e" transform="translate(1032.015625 0)"/>
+      <use xlink:href="#Lato-Regular-8c" transform="translate(1093.609375 0)"/>
+      <use xlink:href="#Lato-Regular-8c" transform="translate(1138.8125 0)"/>
+      <use xlink:href="#Lato-Regular-2d" transform="translate(1184.015625 0)"/>
+      <use xlink:href="#Lato-Regular-7c" transform="translate(1233.0625 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(1268.65625 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(1325.359375 0)"/>
+      <use xlink:href="#Lato-Regular-152" transform="translate(1350.953125 0)"/>
+      <use xlink:href="#Lato-Regular-37" transform="translate(1378.140625 0)"/>
+      <use xlink:href="#Lato-Regular-6" transform="translate(1433.390625 0)"/>
+      <use xlink:href="#Lato-Regular-153" transform="translate(1496.890625 0)"/>
      </g>
     </g>
    </g>
    <g id="matplotlib.axis_4">
     <g id="ytick_10">
      <g id="line2d_39">
-      <path d="M 438.136016 295.783623 
-L 788.99976 295.783623 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 437.91 299.963376
+L 788.99976 299.963376
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_40">
       <g>
-       <use xlink:href="#m79a8d51a56" x="438.136016" y="295.783623" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="437.91" y="299.963376" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_23">
       <!-- 10 -->
-      <g style="fill: #0a0a0a" transform="translate(420.521016 301.008623) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-4e"/>
-       <use xlink:href="#AltroGrotesk-Book-4d" transform="translate(35.296875 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(418.15 304.390876) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-190"/>
+       <use xlink:href="#Lato-Regular-18f" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_11">
      <g id="line2d_41">
-      <path d="M 438.136016 261.707883 
-L 788.99976 261.707883 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 437.91 265.090593
+L 788.99976 265.090593
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_42">
       <g>
-       <use xlink:href="#m79a8d51a56" x="438.136016" y="261.707883" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="437.91" y="265.090593" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_24">
       <!-- 15 -->
-      <g style="fill: #0a0a0a" transform="translate(421.093359 266.932883) scale(0.11 -0.11)">
+      <g style="fill: #0a0a0a" transform="translate(418.15 269.518093) scale(0.11 -0.11)">
        <defs>
-        <path id="AltroGrotesk-Book-52" d="M 1837 -96 
-C 2733 -96 3290 531 3290 1459 
-C 3290 2342 2778 2976 1997 2976 
-C 1581 2976 1248 2829 1018 2541 
-L 1165 4032 
-L 2957 4032 
-L 2957 4480 
-L 717 4480 
-L 493 2003 
-L 998 1958 
-C 1165 2362 1466 2566 1901 2566 
-C 2406 2566 2765 2138 2765 1459 
-C 2765 774 2413 346 1830 346 
-C 1280 346 947 653 896 1184 
-L 390 1184 
-C 448 365 998 -96 1837 -96 
+        <path id="Lato-Regular-194" d="M 1158 2854
+Q 1517 2931 1818 2931
+Q 2176 2931 2451 2825
+Q 2726 2720 2910 2534
+Q 3094 2349 3188 2096
+Q 3283 1843 3283 1546
+Q 3283 1181 3156 886
+Q 3030 592 2808 382
+Q 2586 173 2285 61
+Q 1984 -51 1635 -51
+Q 1434 -51 1248 -11
+Q 1062 29 900 96
+Q 739 163 601 249
+Q 464 336 358 432
+L 534 675
+Q 592 758 685 758
+Q 749 758 829 708
+Q 909 659 1024 598
+Q 1139 538 1294 488
+Q 1450 438 1664 438
+Q 1904 438 2096 515
+Q 2288 592 2425 734
+Q 2563 877 2636 1075
+Q 2710 1274 2710 1520
+Q 2710 1734 2648 1907
+Q 2586 2080 2459 2201
+Q 2333 2323 2144 2390
+Q 1955 2458 1702 2458
+Q 1530 2458 1342 2429
+Q 1155 2400 960 2336
+L 602 2442
+L 970 4586
+L 3142 4586
+L 3142 4336
+Q 3142 4214 3067 4136
+Q 2992 4058 2810 4058
+L 1370 4058
+L 1158 2854
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#AltroGrotesk-Book-4e"/>
-       <use xlink:href="#AltroGrotesk-Book-52" transform="translate(34.796875 0)"/>
+       <use xlink:href="#Lato-Regular-190"/>
+       <use xlink:href="#Lato-Regular-194" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_12">
      <g id="line2d_43">
-      <path d="M 438.136016 227.632144 
-L 788.99976 227.632144 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 437.91 230.217809
+L 788.99976 230.217809
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_44">
       <g>
-       <use xlink:href="#m79a8d51a56" x="438.136016" y="227.632144" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="437.91" y="230.217809" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_25">
       <!-- 20 -->
-      <g style="fill: #0a0a0a" transform="translate(418.926016 232.857144) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-4f"/>
-       <use xlink:href="#AltroGrotesk-Book-4d" transform="translate(49.796875 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(418.15 234.645309) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-191"/>
+       <use xlink:href="#Lato-Regular-18f" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_13">
      <g id="line2d_45">
-      <path d="M 438.136016 193.556404 
-L 788.99976 193.556404 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 437.91 195.345025
+L 788.99976 195.345025
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_46">
       <g>
-       <use xlink:href="#m79a8d51a56" x="438.136016" y="193.556404" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="437.91" y="195.345025" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_26">
       <!-- 25 -->
-      <g style="fill: #0a0a0a" transform="translate(419.476016 198.781404) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-4f"/>
-       <use xlink:href="#AltroGrotesk-Book-52" transform="translate(49.5 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(418.15 199.772525) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-191"/>
+       <use xlink:href="#Lato-Regular-194" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_14">
      <g id="line2d_47">
-      <path d="M 438.136016 159.480664 
-L 788.99976 159.480664 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 437.91 160.472241
+L 788.99976 160.472241
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_48">
       <g>
-       <use xlink:href="#m79a8d51a56" x="438.136016" y="159.480664" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="437.91" y="160.472241" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_27">
       <!-- 30 -->
-      <g style="fill: #0a0a0a" transform="translate(418.661328 164.705664) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-50"/>
-       <use xlink:href="#AltroGrotesk-Book-4d" transform="translate(52.203125 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(418.15 164.899741) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-192"/>
+       <use xlink:href="#Lato-Regular-18f" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_15">
      <g id="line2d_49">
-      <path d="M 438.136016 125.404925 
-L 788.99976 125.404925 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 437.91 125.599458
+L 788.99976 125.599458
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_50">
       <g>
-       <use xlink:href="#m79a8d51a56" x="438.136016" y="125.404925" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="437.91" y="125.599458" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_28">
       <!-- 35 -->
-      <g style="fill: #0a0a0a" transform="translate(419.288672 130.629925) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-50"/>
-       <use xlink:href="#AltroGrotesk-Book-52" transform="translate(51.203125 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(418.15 130.026958) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-192"/>
+       <use xlink:href="#Lato-Regular-194" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_16">
      <g id="line2d_51">
-      <path d="M 438.136016 91.329185 
-L 788.99976 91.329185 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 437.91 90.726674
+L 788.99976 90.726674
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_52">
       <g>
-       <use xlink:href="#m79a8d51a56" x="438.136016" y="91.329185" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="437.91" y="90.726674" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_29">
       <!-- 40 -->
-      <g style="fill: #0a0a0a" transform="translate(418.528984 96.554185) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-51"/>
-       <use xlink:href="#AltroGrotesk-Book-4d" transform="translate(53.40625 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(418.15 95.154174) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-193"/>
+       <use xlink:href="#Lato-Regular-18f" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_17">
      <g id="line2d_53">
-      <path d="M 438.136016 57.253445 
-L 788.99976 57.253445 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 437.91 55.85389
+L 788.99976 55.85389
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_54">
       <g>
-       <use xlink:href="#m79a8d51a56" x="438.136016" y="57.253445" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
+       <use xlink:href="#m79a8d51a56" x="437.91" y="55.85389" style="fill: #0a0a0a; stroke: #0a0a0a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_30">
       <!-- 45 -->
-      <g style="fill: #0a0a0a" transform="translate(419.113359 62.478445) scale(0.11 -0.11)">
-       <use xlink:href="#AltroGrotesk-Book-51"/>
-       <use xlink:href="#AltroGrotesk-Book-52" transform="translate(52.796875 0)"/>
+      <g style="fill: #0a0a0a" transform="translate(418.15 60.28139) scale(0.11 -0.11)">
+       <use xlink:href="#Lato-Regular-193"/>
+       <use xlink:href="#Lato-Regular-194" transform="translate(58 0)"/>
       </g>
      </g>
     </g>
     <g id="text_31">
      <!-- Tensione woofer [Vrms] -->
-     <g style="fill: #0a0a0a" transform="translate(411.778984 221.486719) rotate(-90) scale(0.11 -0.11)">
+     <g style="fill: #0a0a0a" transform="translate(412.005 225.635703) rotate(-90) scale(0.11 -0.11)">
       <defs>
-       <path id="AltroGrotesk-Book-17" d="M 1414 0 
-L 1946 0 
-L 1946 13 
-L 1946 333 
-L 1946 4019 
-L 3309 4019 
-L 3309 4480 
-L 45 4480 
-L 45 4019 
-L 1414 4019 
-L 1414 333 
-L 1414 13 
-L 1414 0 
+       <path id="Lato-Regular-24" d="M 3686 4064
+L 2202 4064
+L 2202 0
+L 1584 0
+L 1584 4064
+L 96 4064
+L 96 4586
+L 3686 4586
+L 3686 4064
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-3f" d="M 134 2720 
-L 954 0 
-L 1504 0 
-L 2246 2534 
-L 2995 0 
-L 3546 0 
-L 4365 2720 
-L 4474 3072 
-L 3962 3072 
-C 3930 2957 3904 2842 3866 2720 
-L 3251 493 
-L 2618 2720 
-L 2515 3072 
-L 1978 3072 
-L 1888 2720 
-L 1248 493 
-L 634 2720 
-L 538 3072 
-L 26 3072 
-L 134 2720 
+       <path id="Lato-Regular-89" d="M 4922 3242
+L 3872 0
+L 3421 0
+Q 3338 0 3306 109
+L 2589 2307
+Q 2563 2381 2547 2456
+Q 2531 2531 2515 2605
+Q 2499 2531 2483 2456
+Q 2467 2381 2442 2304
+L 1712 109
+Q 1683 0 1584 0
+L 1155 0
+L 106 3242
+L 554 3242
+Q 621 3242 667 3206
+Q 714 3171 730 3123
+L 1350 1037
+Q 1405 806 1437 602
+Q 1466 707 1496 816
+Q 1526 925 1562 1037
+L 2246 3136
+Q 2262 3184 2302 3216
+Q 2342 3248 2400 3248
+L 2650 3248
+Q 2714 3248 2755 3216
+Q 2797 3184 2813 3136
+L 3482 1037
+Q 3517 925 3545 816
+Q 3574 707 3600 602
+Q 3616 707 3640 814
+Q 3664 922 3693 1037
+L 4326 3123
+Q 4342 3174 4387 3208
+Q 4432 3242 4493 3242
+L 4922 3242
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-2b" d="M 582 0 
-L 1101 0 
-L 1101 13 
-L 1101 333 
-L 1101 2643 
-L 1958 2643 
-L 1958 3072 
-L 1101 3072 
-L 1101 3648 
-C 1101 4102 1235 4250 1549 4250 
-L 1965 4250 
-L 1965 4653 
-C 1766 4678 1632 4685 1485 4685 
-C 819 4685 582 4326 582 3674 
-L 582 3072 
-L 45 3072 
-L 45 2643 
-L 582 2643 
-L 582 333 
-L 582 13 
-L 582 0 
+       <path id="Lato-Regular-3d" d="M 662 0
+L 662 2755
+L 304 2797
+Q 237 2813 193 2846
+Q 150 2880 150 2944
+L 150 3178
+L 662 3178
+L 662 3491
+Q 662 3770 740 3986
+Q 819 4202 964 4350
+Q 1110 4499 1315 4576
+Q 1520 4653 1776 4653
+Q 1994 4653 2176 4589
+L 2163 4304
+Q 2157 4227 2078 4220
+Q 2000 4214 1869 4214
+Q 1722 4214 1602 4176
+Q 1482 4138 1395 4051
+Q 1309 3965 1262 3824
+Q 1216 3683 1216 3475
+L 1216 3178
+L 2150 3178
+L 2150 2765
+L 1235 2765
+L 1235 0
+L 662 0
 z
 " transform="scale(0.015625)"/>
-       <path id="AltroGrotesk-Book-19" d="M 160 4128 
-L 1670 0 
-L 2253 0 
-L 3770 4128 
-L 3898 4480 
-L 3341 4480 
-L 3213 4128 
-L 1958 614 
-L 704 4128 
-L 582 4480 
-L 32 4480 
-L 160 4128 
+       <path id="Lato-Regular-28" d="M 4314 4586
+L 2445 0
+L 1888 0
+L 19 4586
+L 515 4586
+Q 598 4586 649 4544
+Q 701 4502 726 4438
+L 2019 1203
+Q 2061 1094 2101 966
+Q 2141 838 2173 698
+Q 2205 838 2240 966
+Q 2275 1094 2317 1203
+L 3606 4438
+Q 3626 4493 3682 4539
+Q 3738 4586 3818 4586
+L 4314 4586
 z
 " transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#AltroGrotesk-Book-17"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(41.90625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-36" transform="translate(94.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3b" transform="translate(146.40625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(192.015625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(211.515625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-36" transform="translate(265.515625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(317.609375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(369.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3f" transform="translate(395.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(464.40625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(519.109375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2b" transform="translate(572.3125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(601.3125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3a" transform="translate(653.515625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(686.421875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1e2" transform="translate(712.421875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-19" transform="translate(739.21875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3a" transform="translate(796.625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-35" transform="translate(828.734375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3b" transform="translate(909.828125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1e3" transform="translate(950.234375 0)"/>
+      <use xlink:href="#Lato-Regular-24"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(46.84375 0)"/>
+      <use xlink:href="#Lato-Regular-6d" transform="translate(99.640625 0)"/>
+      <use xlink:href="#Lato-Regular-76" transform="translate(155.4375 0)"/>
+      <use xlink:href="#Lato-Regular-62" transform="translate(198.734375 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(222.734375 0)"/>
+      <use xlink:href="#Lato-Regular-6d" transform="translate(279.4375 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(335.234375 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(388.03125 0)"/>
+      <use xlink:href="#Lato-Regular-89" transform="translate(411.578125 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(489.421875 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(546.125 0)"/>
+      <use xlink:href="#Lato-Regular-3d" transform="translate(601.734375 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(635.125 0)"/>
+      <use xlink:href="#Lato-Regular-75" transform="translate(687.921875 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(722.234375 0)"/>
+      <use xlink:href="#Lato-Regular-152" transform="translate(747.828125 0)"/>
+      <use xlink:href="#Lato-Regular-28" transform="translate(779.265625 0)"/>
+      <use xlink:href="#Lato-Regular-75" transform="translate(841.375 0)"/>
+      <use xlink:href="#Lato-Regular-6c" transform="translate(877.78125 0)"/>
+      <use xlink:href="#Lato-Regular-76" transform="translate(960.03125 0)"/>
+      <use xlink:href="#Lato-Regular-153" transform="translate(1000.328125 0)"/>
      </g>
     </g>
    </g>
    <g id="line2d_55">
-    <path d="M 454.084368 286.913993 
-L 613.567888 210.257784 
-L 773.051408 57.308541 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #2E4A7D; stroke-width: 1.5; stroke-linecap: square"/>
+    <path d="M 453.868625 290.886282
+L 613.45488 212.437057
+L 773.041135 55.910275
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #2e4a7d; stroke-width: 1.5; stroke-linecap: square"/>
     <defs>
-     <path id="mae92ed7026" d="M 0 3 
-C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
-C 2.683901 1.55874 3 0.795609 3 0 
-C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
-C 1.55874 -2.683901 0.795609 -3 0 -3 
-C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
-C -2.683901 -1.55874 -3 -0.795609 -3 0 
-C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
-C -1.55874 2.683901 -0.795609 3 0 3 
+     <path id="m8588d1b171" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
 z
-" style="stroke: #2E4A7D"/>
+" style="stroke: #2e4a7d"/>
     </defs>
-    <g clip-path="url(#p86b12b4773)">
-     <use xlink:href="#mae92ed7026" x="454.084368" y="286.913993" style="fill: #2E4A7D; stroke: #2E4A7D"/>
-     <use xlink:href="#mae92ed7026" x="613.567888" y="210.257784" style="fill: #2E4A7D; stroke: #2E4A7D"/>
-     <use xlink:href="#mae92ed7026" x="773.051408" y="57.308541" style="fill: #2E4A7D; stroke: #2E4A7D"/>
+    <g clip-path="url(#pf7585a543b)">
+     <use xlink:href="#m8588d1b171" x="453.868625" y="290.886282" style="fill: #2e4a7d; stroke: #2e4a7d"/>
+     <use xlink:href="#m8588d1b171" x="613.45488" y="212.437057" style="fill: #2e4a7d; stroke: #2e4a7d"/>
+     <use xlink:href="#m8588d1b171" x="773.041135" y="55.910275" style="fill: #2e4a7d; stroke: #2e4a7d"/>
     </g>
    </g>
    <g id="line2d_56">
-    <path d="M 454.084368 283.268525 
-L 613.567888 202.98412 
-L 773.051408 42.795673 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #8AA7CC; stroke-width: 1.5; stroke-linecap: square"/>
+    <path d="M 453.868625 287.155545
+L 613.45488 204.993259
+L 773.041135 41.057945
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #8aa7cc; stroke-width: 1.5; stroke-linecap: square"/>
     <defs>
-     <path id="mf6809a7176" d="M 0 3 
-C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
-C 2.683901 1.55874 3 0.795609 3 0 
-C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
-C 1.55874 -2.683901 0.795609 -3 0 -3 
-C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
-C -2.683901 -1.55874 -3 -0.795609 -3 0 
-C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
-C -1.55874 2.683901 -0.795609 3 0 3 
+     <path id="me75cd2e0b5" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
 z
-" style="stroke: #8AA7CC"/>
+" style="stroke: #8aa7cc"/>
     </defs>
-    <g clip-path="url(#p86b12b4773)">
-     <use xlink:href="#mf6809a7176" x="454.084368" y="283.268525" style="fill: #8AA7CC; stroke: #8AA7CC"/>
-     <use xlink:href="#mf6809a7176" x="613.567888" y="202.98412" style="fill: #8AA7CC; stroke: #8AA7CC"/>
-     <use xlink:href="#mf6809a7176" x="773.051408" y="42.795673" style="fill: #8AA7CC; stroke: #8AA7CC"/>
+    <g clip-path="url(#pf7585a543b)">
+     <use xlink:href="#me75cd2e0b5" x="453.868625" y="287.155545" style="fill: #8aa7cc; stroke: #8aa7cc"/>
+     <use xlink:href="#me75cd2e0b5" x="613.45488" y="204.993259" style="fill: #8aa7cc; stroke: #8aa7cc"/>
+     <use xlink:href="#me75cd2e0b5" x="773.041135" y="41.057945" style="fill: #8aa7cc; stroke: #8aa7cc"/>
     </g>
    </g>
    <g id="line2d_57">
-    <path d="M 454.084368 292.704327 
-L 613.567888 221.811021 
-L 773.051408 80.360278 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke: #3D5A8C; stroke-width: 1.5; stroke-linecap: square"/>
+    <path d="M 453.868625 296.812055
+L 613.45488 224.260528
+L 773.041135 79.501201
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke: #3d5a8c; stroke-width: 1.5; stroke-linecap: square"/>
     <defs>
-     <path id="m796fda8f3e" d="M 0 3 
-C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
-C 2.683901 1.55874 3 0.795609 3 0 
-C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
-C 1.55874 -2.683901 0.795609 -3 0 -3 
-C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
-C -2.683901 -1.55874 -3 -0.795609 -3 0 
-C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
-C -1.55874 2.683901 -0.795609 3 0 3 
+     <path id="mbeea654f67" d="M 0 3
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132
+C 2.683901 1.55874 3 0.795609 3 0
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132
+C 1.55874 -2.683901 0.795609 -3 0 -3
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132
+C -2.683901 -1.55874 -3 -0.795609 -3 0
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132
+C -1.55874 2.683901 -0.795609 3 0 3
 z
-" style="stroke: #3D5A8C"/>
+" style="stroke: #3d5a8c"/>
     </defs>
-    <g clip-path="url(#p86b12b4773)">
-     <use xlink:href="#m796fda8f3e" x="454.084368" y="292.704327" style="fill: #3D5A8C; stroke: #3D5A8C"/>
-     <use xlink:href="#m796fda8f3e" x="613.567888" y="221.811021" style="fill: #3D5A8C; stroke: #3D5A8C"/>
-     <use xlink:href="#m796fda8f3e" x="773.051408" y="80.360278" style="fill: #3D5A8C; stroke: #3D5A8C"/>
+    <g clip-path="url(#pf7585a543b)">
+     <use xlink:href="#mbeea654f67" x="453.868625" y="296.812055" style="fill: #3d5a8c; stroke: #3d5a8c"/>
+     <use xlink:href="#mbeea654f67" x="613.45488" y="224.260528" style="fill: #3d5a8c; stroke: #3d5a8c"/>
+     <use xlink:href="#mbeea654f67" x="773.041135" y="79.501201" style="fill: #3d5a8c; stroke: #3d5a8c"/>
     </g>
    </g>
    <g id="line2d_58">
-    <path d="M 438.136016 209.725908 
-L 788.99976 209.725908 
-" clip-path="url(#p86b12b4773)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #0a0a0a; stroke-width: 1.5"/>
+    <path d="M 437.91 211.89274
+L 788.99976 211.89274
+" clip-path="url(#pf7585a543b)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #0a0a0a; stroke-width: 1.5"/>
    </g>
    <g id="patch_8">
-    <path d="M 438.136016 305.19976 
-L 438.136016 30.30024 
-" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 437.91 309.59976
+L 437.91 28.27024
+" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_9">
-    <path d="M 788.99976 305.19976 
-L 788.99976 30.30024 
-" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 788.99976 309.59976
+L 788.99976 28.27024
+" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_10">
-    <path d="M 438.136016 305.19976 
-L 788.99976 305.19976 
-" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 437.91 309.59976
+L 788.99976 309.59976
+" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_11">
-    <path d="M 438.136016 30.30024 
-L 788.99976 30.30024 
-" style="fill: none; stroke: #8AA7CC; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 437.91 28.27024
+L 788.99976 28.27024
+" style="fill: none; stroke: #8aa7cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_32">
     <!-- Richiesta prima del clipping -->
-    <g style="fill: #0a0a0a" transform="translate(533.305232 16.30024) scale(0.14 -0.14)">
-     <use xlink:href="#AltroGrotesk-Book-15"/>
-     <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(59.09375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-28" transform="translate(78.59375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2d" transform="translate(129.890625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(182.1875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(201.6875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3b" transform="translate(254.59375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3c" transform="translate(299.203125 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-26" transform="translate(329.609375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-1" transform="translate(378.40625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-38" transform="translate(404.40625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-3a" transform="translate(460.703125 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(492.8125 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-35" transform="translate(512.71875 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-26" transform="translate(593.40625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-1" transform="translate(642.203125 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-29" transform="translate(668.203125 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(724.703125 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-34" transform="translate(776.90625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-1" transform="translate(796.90625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-28" transform="translate(822.90625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-34" transform="translate(874.203125 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(894.203125 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-38" transform="translate(914.109375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-38" transform="translate(970.40625 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(1026.703125 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-36" transform="translate(1046.609375 0)"/>
-     <use xlink:href="#AltroGrotesk-Book-2c" transform="translate(1098.703125 0)"/>
+    <g style="fill: #0a0a0a" transform="translate(530.018161 14.27024) scale(0.14 -0.14)">
+     <use xlink:href="#Lato-Regular-21"/>
+     <use xlink:href="#Lato-Regular-62" transform="translate(61.953125 0)"/>
+     <use xlink:href="#Lato-Regular-31" transform="translate(85.953125 0)"/>
+     <use xlink:href="#Lato-Regular-5f" transform="translate(133.703125 0)"/>
+     <use xlink:href="#Lato-Regular-62" transform="translate(189.5 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(213.5 0)"/>
+     <use xlink:href="#Lato-Regular-76" transform="translate(266.296875 0)"/>
+     <use xlink:href="#Lato-Regular-7c" transform="translate(309.59375 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(345.4375 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(395.140625 0)"/>
+     <use xlink:href="#Lato-Regular-72" transform="translate(420.734375 0)"/>
+     <use xlink:href="#Lato-Regular-75" transform="translate(476.78125 0)"/>
+     <use xlink:href="#Lato-Regular-62" transform="translate(513.1875 0)"/>
+     <use xlink:href="#Lato-Regular-6c" transform="translate(537.1875 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(619.4375 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(669.140625 0)"/>
+     <use xlink:href="#Lato-Regular-37" transform="translate(694.734375 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(750.734375 0)"/>
+     <use xlink:href="#Lato-Regular-474" transform="translate(803.53125 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(827.125 0)"/>
+     <use xlink:href="#Lato-Regular-31" transform="translate(852.71875 0)"/>
+     <use xlink:href="#Lato-Regular-474" transform="translate(900.46875 0)"/>
+     <use xlink:href="#Lato-Regular-62" transform="translate(924.0625 0)"/>
+     <use xlink:href="#Lato-Regular-72" transform="translate(948.0625 0)"/>
+     <use xlink:href="#Lato-Regular-72" transform="translate(1004.109375 0)"/>
+     <use xlink:href="#Lato-Regular-62" transform="translate(1060.15625 0)"/>
+     <use xlink:href="#Lato-Regular-6d" transform="translate(1084.15625 0)"/>
+     <use xlink:href="#Lato-Regular-5d" transform="translate(1139.953125 0)"/>
     </g>
    </g>
    <g id="legend_2">
     <g id="line2d_59">
-     <path d="M 446.236016 43.80024 
-L 455.236016 43.80024 
-L 464.236016 43.80024 
-" style="fill: none; stroke: #2E4A7D; stroke-width: 1.5; stroke-linecap: square"/>
+     <path d="M 446.01 40.46524
+L 455.01 40.46524
+L 464.01 40.46524
+" style="fill: none; stroke: #2e4a7d; stroke-width: 1.5; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mae92ed7026" x="455.236016" y="43.80024" style="fill: #2E4A7D; stroke: #2E4A7D"/>
+      <use xlink:href="#m8588d1b171" x="455.01" y="40.46524" style="fill: #2e4a7d; stroke: #2e4a7d"/>
      </g>
     </g>
     <g id="text_33">
      <!-- A24 -->
-     <g style="fill: #0a0a0a" transform="translate(471.436016 46.95024) scale(0.09 -0.09)">
+     <g style="fill: #0a0a0a" transform="translate(471.21 43.61524) scale(0.09 -0.09)">
       <defs>
-       <path id="AltroGrotesk-Book-3" d="M 32 0 
-L 563 0 
-L 685 352 
-L 992 1216 
-L 2886 1216 
-L 3194 352 
-L 3322 0 
-L 3891 0 
-L 3757 352 
-L 2246 4480 
-L 1664 4480 
-L 160 352 
-L 32 0 
+       <path id="Lato-Regular-3" d="M 3021 1702
+L 2301 3568
+Q 2269 3651 2233 3761
+Q 2198 3872 2166 3997
+Q 2099 3738 2029 3565
+L 1309 1702
+L 3021 1702
 z
-M 1139 1626 
-L 1946 3885 
-L 2746 1626 
-L 1139 1626 
+M 4314 0
+L 3834 0
+Q 3750 0 3699 41
+Q 3648 83 3622 147
+L 3194 1254
+L 1136 1254
+L 707 147
+Q 688 90 633 45
+Q 579 0 499 0
+L 19 0
+L 1853 4586
+L 2480 4586
+L 4314 0
 z
 " transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#AltroGrotesk-Book-3"/>
-      <use xlink:href="#AltroGrotesk-Book-4f" transform="translate(61.296875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-51" transform="translate(106.703125 0)"/>
+      <use xlink:href="#Lato-Regular-3"/>
+      <use xlink:href="#Lato-Regular-191" transform="translate(67.703125 0)"/>
+      <use xlink:href="#Lato-Regular-193" transform="translate(125.703125 0)"/>
      </g>
     </g>
     <g id="line2d_60">
-     <path d="M 446.236016 59.10024 
-L 455.236016 59.10024 
-L 464.236016 59.10024 
-" style="fill: none; stroke: #8AA7CC; stroke-width: 1.5; stroke-linecap: square"/>
+     <path d="M 446.01 53.96524
+L 455.01 53.96524
+L 464.01 53.96524
+" style="fill: none; stroke: #8aa7cc; stroke-width: 1.5; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mf6809a7176" x="455.236016" y="59.10024" style="fill: #8AA7CC; stroke: #8AA7CC"/>
+      <use xlink:href="#me75cd2e0b5" x="455.01" y="53.96524" style="fill: #8aa7cc; stroke: #8aa7cc"/>
      </g>
     </g>
     <g id="text_34">
      <!-- B27 -->
-     <g style="fill: #0a0a0a" transform="translate(471.436016 62.25024) scale(0.09 -0.09)">
-      <use xlink:href="#AltroGrotesk-Book-4"/>
-      <use xlink:href="#AltroGrotesk-Book-4f" transform="translate(58.296875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-54" transform="translate(106.390625 0)"/>
+     <g style="fill: #0a0a0a" transform="translate(471.21 57.11524) scale(0.09 -0.09)">
+      <use xlink:href="#Lato-Regular-6"/>
+      <use xlink:href="#Lato-Regular-191" transform="translate(64.65625 0)"/>
+      <use xlink:href="#Lato-Regular-195" transform="translate(122.65625 0)"/>
      </g>
     </g>
     <g id="line2d_61">
-     <path d="M 446.236016 74.40024 
-L 455.236016 74.40024 
-L 464.236016 74.40024 
-" style="fill: none; stroke: #3D5A8C; stroke-width: 1.5; stroke-linecap: square"/>
+     <path d="M 446.01 67.46524
+L 455.01 67.46524
+L 464.01 67.46524
+" style="fill: none; stroke: #3d5a8c; stroke-width: 1.5; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#m796fda8f3e" x="455.236016" y="74.40024" style="fill: #3D5A8C; stroke: #3D5A8C"/>
+      <use xlink:href="#mbeea654f67" x="455.01" y="67.46524" style="fill: #3d5a8c; stroke: #3d5a8c"/>
      </g>
     </g>
     <g id="text_35">
      <!-- C24 -->
-     <g style="fill: #0a0a0a" transform="translate(471.436016 77.55024) scale(0.09 -0.09)">
-      <use xlink:href="#AltroGrotesk-Book-5"/>
-      <use xlink:href="#AltroGrotesk-Book-4f" transform="translate(68.59375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-51" transform="translate(114 0)"/>
+     <g style="fill: #0a0a0a" transform="translate(471.21 70.61524) scale(0.09 -0.09)">
+      <use xlink:href="#Lato-Regular-7"/>
+      <use xlink:href="#Lato-Regular-191" transform="translate(66.796875 0)"/>
+      <use xlink:href="#Lato-Regular-193" transform="translate(124.796875 0)"/>
      </g>
     </g>
     <g id="line2d_62">
-     <path d="M 446.236016 89.70024 
-L 455.236016 89.70024 
-L 464.236016 89.70024 
+     <path d="M 446.01 80.96524
+L 455.01 80.96524
+L 464.01 80.96524
 " style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #0a0a0a; stroke-width: 1.5"/>
     </g>
     <g id="text_36">
      <!-- Rail 32 V: tetto ideale -->
-     <g style="fill: #0a0a0a" transform="translate(471.436016 92.85024) scale(0.09 -0.09)">
+     <g style="fill: #0a0a0a" transform="translate(471.21 84.11524) scale(0.09 -0.09)">
       <defs>
-       <path id="AltroGrotesk-Book-1bb" d="M 314 0 
-L 928 0 
-L 928 755 
-L 314 755 
-L 314 0 
+       <path id="Lato-Regular-139" d="M 400 352
+Q 400 435 430 508
+Q 461 582 514 636
+Q 567 691 640 723
+Q 714 755 797 755
+Q 880 755 953 723
+Q 1027 691 1081 636
+Q 1136 582 1168 508
+Q 1200 435 1200 352
+Q 1200 266 1168 194
+Q 1136 122 1081 67
+Q 1027 13 953 -17
+Q 880 -48 797 -48
+Q 714 -48 640 -17
+Q 567 13 514 67
+Q 461 122 430 194
+Q 400 266 400 352
 z
-M 314 2317 
-L 928 2317 
-L 928 3072 
-L 314 3072 
-L 314 2317 
+M 400 2752
+Q 400 2835 430 2908
+Q 461 2982 514 3036
+Q 567 3091 640 3123
+Q 714 3155 797 3155
+Q 880 3155 953 3123
+Q 1027 3091 1081 3036
+Q 1136 2982 1168 2908
+Q 1200 2835 1200 2752
+Q 1200 2666 1168 2594
+Q 1136 2522 1081 2467
+Q 1027 2413 953 2382
+Q 880 2352 797 2352
+Q 714 2352 640 2382
+Q 567 2413 514 2467
+Q 461 2522 430 2594
+Q 400 2666 400 2752
+z
+" transform="scale(0.015625)"/>
+       <path id="Lato-Regular-82" d="M 1446 -51
+Q 1062 -51 856 163
+Q 650 378 650 781
+L 650 2765
+L 259 2765
+Q 208 2765 173 2795
+Q 138 2826 138 2890
+L 138 3117
+L 669 3184
+L 800 4186
+Q 810 4234 843 4264
+Q 877 4294 931 4294
+L 1219 4294
+L 1219 3178
+L 2746 3178
+L 2877 4186
+Q 2886 4234 2920 4264
+Q 2954 4294 3008 4294
+L 3296 4294
+L 3296 3178
+L 4234 3178
+L 4234 2765
+L 3296 2765
+L 3296 819
+Q 3296 614 3397 515
+Q 3498 416 3651 416
+Q 3741 416 3806 440
+Q 3872 464 3920 493
+Q 3968 522 4001 546
+Q 4035 570 4061 570
+Q 4109 570 4141 515
+L 4310 243
+Q 4160 106 3952 27
+Q 3744 -51 3523 -51
+Q 3142 -51 2934 163
+Q 2726 378 2726 781
+L 2726 2765
+L 1219 2765
+L 1219 819
+Q 1219 614 1318 515
+Q 1418 416 1574 416
+Q 1664 416 1729 440
+Q 1795 464 1843 493
+Q 1891 522 1924 546
+Q 1958 570 1984 570
+Q 2029 570 2064 515
+L 2230 243
+Q 2083 106 1875 27
+Q 1667 -51 1446 -51
 z
 " transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#AltroGrotesk-Book-15"/>
-      <use xlink:href="#AltroGrotesk-Book-26" transform="translate(58.390625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(107.390625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-34" transform="translate(127.296875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(147.296875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-50" transform="translate(173.296875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-4f" transform="translate(224.296875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(277.296875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-19" transform="translate(303.296875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1bb" transform="translate(364.703125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(384 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3c" transform="translate(410 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(440.09375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3c" transform="translate(491.1875 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-3c" transform="translate(522.984375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-37" transform="translate(553.078125 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-1" transform="translate(607.484375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2e" transform="translate(633.484375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-29" transform="translate(652.984375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(709.484375 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-26" transform="translate(761.390625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-34" transform="translate(810.390625 0)"/>
-      <use xlink:href="#AltroGrotesk-Book-2a" transform="translate(829.984375 0)"/>
+      <use xlink:href="#Lato-Regular-21"/>
+      <use xlink:href="#Lato-Regular-2d" transform="translate(61.90625 0)"/>
+      <use xlink:href="#Lato-Regular-62" transform="translate(111.609375 0)"/>
+      <use xlink:href="#Lato-Regular-474" transform="translate(135.609375 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(159.203125 0)"/>
+      <use xlink:href="#Lato-Regular-192" transform="translate(184.796875 0)"/>
+      <use xlink:href="#Lato-Regular-191" transform="translate(242.796875 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(300.796875 0)"/>
+      <use xlink:href="#Lato-Regular-28" transform="translate(322.796875 0)"/>
+      <use xlink:href="#Lato-Regular-139" transform="translate(389.046875 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(414.046875 0)"/>
+      <use xlink:href="#Lato-Regular-7c" transform="translate(439.640625 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(475.234375 0)"/>
+      <use xlink:href="#Lato-Regular-82" transform="translate(527.6875 0)"/>
+      <use xlink:href="#Lato-Regular-6f" transform="translate(595.734375 0)"/>
+      <use xlink:href="#Lato-Regular-2" transform="translate(652.4375 0)"/>
+      <use xlink:href="#Lato-Regular-62" transform="translate(678.03125 0)"/>
+      <use xlink:href="#Lato-Regular-37" transform="translate(702.03125 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(758.03125 0)"/>
+      <use xlink:href="#Lato-Regular-2d" transform="translate(810.828125 0)"/>
+      <use xlink:href="#Lato-Regular-474" transform="translate(860.53125 0)"/>
+      <use xlink:href="#Lato-Regular-3b" transform="translate(884.125 0)"/>
      </g>
     </g>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p092023bbc4">
-   <rect x="42.54524" y="30.30024" width="350.863744" height="274.89952"/>
+  <clipPath id="p370a8f65fa">
+   <rect x="44.14024" y="28.27024" width="351.08976" height="281.32952"/>
   </clipPath>
-  <clipPath id="p86b12b4773">
-   <rect x="438.136016" y="30.30024" width="350.863744" height="274.89952"/>
+  <clipPath id="pf7585a543b">
+   <rect x="437.91" y="28.27024" width="351.08976" height="281.32952"/>
   </clipPath>
  </defs>
 </svg>

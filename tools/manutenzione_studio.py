@@ -20,7 +20,7 @@ SERVICES = ("diy-monitor-dsp.service", "diy-listening-control.service",
 CADENZE = {"revisione_software": 30, "banco_audio": 30, "prova_recupero": 90}
 INTERVENTI = {
     "full_veeam": "Preparare un Full Veeam",
-    "copia_esterna": "Collegare il disco e verificare la copia esterna",
+    "copia_esterna": "Verificare la copia esterna Veeam",
     "revisione_software": "Rivedere aggiornamenti e compatibilità",
     "banco_audio": "Ripetere il banco audio su file",
     "prova_recupero": "Provare il recupero su un sistema separato",
@@ -66,7 +66,7 @@ def stato_veeam():
     date_pattern = re.compile(r"20\d\d-\d\d-\d\d")
     point_rows = [(match.group(), line) for line in points.splitlines() if (match := date_pattern.search(line))]
     full_rows = [(value, found.group(1).lower(), found.group(2)) for value, line in point_rows
-                 if (found := re.search(r"(\{[a-fA-F0-9-]{36}\})\s+Full\s+\d{4}-\d\d-\d\d\s+(\d\X:\d\d)\S*\s+false\b", line, re.I))]
+                 if (found := re.search(r"(\{[a-fA-F0-9-]{36}\})\s+Full\s+\d{4}-\d\d-\d\d\s+(\d\d:\d\d)\S*\s+false\b", line, re.I))]
     latest = max(full_rows, key=lambda row: (row[0], row[2]), default=(None, None, None))
     return {"latest_full": latest[0], "latest_full_id": latest[1], "points": len(point_rows),
             "points_marked_corrupt": len(re.findall(r"\btrue\b", points, re.I)),
@@ -122,6 +122,8 @@ def calendario(oggi, ultimo_full, registro, copia, *, punto=None, catalogo_dispo
     tasks["copia_esterna"] = {"ultima": external, "scadenza": ultimo_full, "da_fare": bool(
         latest and (not verified or verified != latest or verified > oggi or (punto and copia.get("punto") != punto))
     )}
+    if latest and not verified:
+        tasks["copia_esterna"]["nota"] = "Prima verifica della coppia VBK/VBM sul deposito definitivo."
     if not catalogo_disponibile:
         for name in ("full_veeam", "copia_esterna"):
             tasks[name].update(scadenza=None, da_fare=False, stato="da_verificare")

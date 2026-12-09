@@ -7,7 +7,7 @@ import math
 from pathlib import Path
 import subprocess
 from progetto_cabinet import ROOT, load_project, analyse_variant
-from font_Org-A import resolve_fonts, font_hashes
+from font_personali import resolve_fonts, font_hashes
 
 
 def run(app,args):
@@ -42,10 +42,10 @@ def main():
             'manufacturing_release':False,'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
     try:
         if args.font is None:
-            args.font=resolve_fonts(required=('Altro-Grotesk-Book.ttf',))/'Altro-Grotesk-Book.ttf'
-        if not args.font.is_file(): raise FileNotFoundError('Font Org-A assente: correggere --font')
+            args.font=resolve_fonts(required=('Lato-Regular.ttf',))/'Lato-Regular.ttf'
+        if not args.font.is_file(): raise FileNotFoundError('Font personali assente: correggere --font')
         report['font_sha256']=font_hashes(args.font.parent,required=(args.font.name,))
-        report['dependency_sha256']={'tools/font_Org-A.py':hashlib.sha256((ROOT/'tools/font_Org-A.py').read_bytes()).hexdigest()}
+        report['dependency_sha256']={'tools/font_personali.py':hashlib.sha256((ROOT/'tools/font_personali.py').read_bytes()).hexdigest()}
         config,drivers=load_project()
         for variant in config['variants']:
             geo=analyse_variant(variant,drivers);w,d,h=geo['external_dimensions_mm']

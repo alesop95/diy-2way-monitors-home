@@ -32,7 +32,7 @@
     "config/cabinet/progetto-candidato.json": "6fa4e92e3614855465b405482259550ad25814bab5f422cebdb204b47e190b64",
     "config/cabinet/studio-st120.json": "f1b2af052d5c80692eb569e7f88ba97978045f0c4593722ebe85c66eb6c64b5a",
     "data/driver-geometria.json": "f1146daff032afc44c018ea3c7cb876e5a3d2f0af72be54c4781aad9c71821d6",
-    "tools/cabinet-dettagli-cadcraft.py": "caea35f97d792a5a973a5a49755f93a8d97445e3d286b12d86ea8d155f22ab8e",
+    "tools/cabinet-dettagli-cadcraft.py": "ee9c13d4162893983710dbbcb305fff9f3eb7f21f7bb85680fef38a914502858",
     "tools/progetto_cabinet.py": "124c2877237390c5b096ab354ab71abd16a14f4add76fc4eda8f214f5d0daf94",
     "tools/studia_ingombri.py": "c043056fb8086cef36ca21fbd438dff80bf3986c7243832fc47804c43f11f173",
     "tools/tavola_fianchi_a24.py": "917fffff13eb5129d22305b94e41e6e61d063d76c392679f5c78acb0ab254422"

@@ -75,7 +75,7 @@
 \setlength{\emergencystretch}{3em} % prevent overfull lines
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
-\input{Org-A-header.tex}
+\input{tecnico-header.tex}
 \usepackage{bookmark}
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
@@ -87,10 +87,10 @@
   pdftitle={Reflex{,} direttività e cabinet: progetto nominale completato},
   pdflang={it-IT},
   colorlinks=true,
-  linkcolor={Org-AViolet},
-  filecolor={Org-AViolet},
-  citecolor={Org-AViolet},
-  urlcolor={Org-AViolet},
+  linkcolor={TechnicalLink},
+  filecolor={TechnicalLink},
+  citecolor={TechnicalLink},
+  urlcolor={TechnicalLink},
   pdfcreator={LaTeX via pandoc}}
 
 \title{Reflex, direttività e cabinet: progetto nominale completato}
@@ -510,8 +510,8 @@ precedente; tre test della consegna richiedevano anche CAD e PDF già generati. 
 precedenti descrivevano la postazione su cui erano stati eseguiti e non dimostravano quel
 caso.
 
-La selezione condivisa in tools/font\_Org-A.py usa prima l'argomento esplicito, poi
-Org-A\_FONT\_DIR, quindi la skill dell'account attivo e i font installati. Un percorso
+La selezione condivisa in tools/font\_personali.py usa prima l'argomento esplicito, poi
+DIY\_STUDIO\_FONT\_DIR, quindi la skill dell'account attivo e i font installati. Un percorso
 esplicito incompleto fallisce; non viene sostituita la famiglia tipografica. Le figure
 registrano gli hash dei font, le tavole anche quello del modulo che li seleziona. Nessun
 font viene installato o pubblicato nel repository. Per le figure è disponibile --font-dir;
@@ -526,7 +526,7 @@ risorsa mancante. I comandi osservati sulla postazione sono:
 
 \begin{lstlisting}
 cd "E:/diy-2way-monitors-home"
-python tools/test_font_Org-A.py
+python tools/test_font_personali.py
 python tools/test_ricostruzione_sorgenti.py
 python tools/test_consegna_completamento.py
 \end{lstlisting}

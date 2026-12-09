@@ -1,8 +1,10 @@
 # Snapshot di sincronizzazione
 
-## Studio, Full esterno e manutenzione, MS-373 a MS-381
+## Studio, Full esterno e manutenzione, MS-373 a MS-383
 
-Pannello aggiornato e abilitato al login su Studio. Full del 7 dicembre pubblicato e riletto su J, cinque punti locali conservati. In QEMU recuperati 35 file e verificato l'avvio silenziato senza sorgente. Agenda Studio installata e timer verificato il 9 dicembre. Il rapporto contiene recupero, banco audio e revisione APT, da sincronizzare nel clone Linux. [Piano e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+Pannello aggiornato e abilitato al login su Studio. Full del 7 dicembre pubblicato e riletto su J da Windows, cinque punti locali conservati. In QEMU recuperati 35 file e verificato l'avvio silenziato senza sorgente. Agenda Studio installata, timer verificato e rapporto sincronizzato il 9 dicembre. Il deposito esterno definitivo resta da scegliere e collaudare. [Piano e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+
+Dopo la riscrittura Git sono stati ricostruiti il kit v4, i documenti pubblicati e la consegna nominale. Banco DSP ripetuto e tesi locale ricompilata. Il nuovo kit deve ricevere il rilascio manuale su Studio. Nel collaudo reale restano la notifica grafica, il deposito definitivo e la qualifica della catena con interfaccia e Pi.
 
 ## Master Ardour e rigenerazione, da MS-368 a MS-371
 

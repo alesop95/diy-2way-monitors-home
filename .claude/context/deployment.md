@@ -5,18 +5,26 @@ generated-date: 2026-09-30
 covers-paths:
   - .claude/context/deployment.md
   - docs/10-ambiente/veeam-agent-linux.md
-last-verified-commit: 624ca92c235dc758b3b79069215177dc2ea46f22
+last-verified-commit: b4a9d54b71585179847bc51fc158d2b763b67122
 ---
 
 # Deployment
 
-Aggiornamento corrente 2026-11-23, ADR-057 e MS-317: il proprietario ha installato e avviato il pannello. Verifica SSH successiva in sola lettura: 24 file integri, unità coincidente, servizio active/running da 103,4 s senza riavvii, pagina/API/font HTTP 200. DSP principale Inactive/mute/-60, nessun profilo preparato. Avvio al login ancora disabled alla prova; enable resta manuale. Rapporto pubblico anonimizzato nel vault del sistema; nessuna modifica a runtime, impostazioni SPICE o dipendenze eseguita dall’agente. Le due correzioni documentali del kit successive all’installazione non richiedono un nuovo deploy. Le descrizioni R0 sotto conservano la scelta storica del settembre 2026; il perimetro corrente comprende runtime e pannello. CPU/CAD/DSP/MIDI e backup restano i collaudi delle procedure di novembre.
+## Studio al 9 dicembre 2026
+
+Il pannello di laboratorio e Agenda Studio partono nella sessione utente. MS-381 ha verificato l'esecuzione del timer. L'anteprima MS-383 vede il servizio attivo, l'unità attesa e il DSP in mute a -60 dB. Il nuovo kit v4 è pronto per il rilascio manuale con riconoscimento del manifesto installato e possibilità di ritorno alla versione precedente. [Procedura di rilascio e manutenzione](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+
+La prova del 7 dicembre ha ricostruito e avviato in QEMU un sistema separato, con 35 file riletti e i servizi audio attivi. Il Full Veeam è una copia a livello di file. Un SSD sostitutivo richiede una base Ubuntu compatibile. La destinazione esterna definitiva deve essere collaudata quando scelta. [Prova di recupero](../../docs/10-ambiente/backup-finale-setup-2026-11.md#ricostruzione-da-copia-esterna).
+
+## Riscontri storici
+
+Il 2026-11-23, ADR-057 e MS-317, il proprietario ha installato e avviato il pannello. La verifica SSH ha rilevato 24 file integri, unità coincidente, servizio attivo da 103,4 s senza riavvii e HTTP 200 su pagina, API e font. Il DSP era in attesa silenziata a -60 dB. L'avvio al login era ancora disabilitato. Il rapporto anonimizzato è nel vault del sistema.
 
 Aggiornamento 2026-11-18, MS-241 e MS-242: il pieno precedente all'ottimizzazione CPU è copiato e verificato anche sul disco esterno, in una cartella datata nuova. Dopo autorizzazione sui tre nomi esatti sono stati rimossi soltanto i vecchi file esterni di settembre; i tre punti locali restano su Ubuntu. La correzione CPU è riuscita nella sessione corrente; la persistenza dopo riavvio e il ripristino completo restano non provati. Dettagli e limiti nelle procedure del backup e del lavoro remoto del blocco ambiente.
 
 > Questo progetto non ha codice applicativo né un rilascio: la scheda esiste dal 2026-09-30 per la sola sezione del modello di separazione, chiesta dal gate dell'inizializzazione. Fino a quella data era dichiarata non creata per scelta, e il suo equivalente per il trasferimento dei materiali resta `docs/TRANSFER-MANIFEST.md`. Commit e push restano operazioni manuali dell'utente.
 
-## Modello di separazione fra test e produzione
+## Modello di separazione adottato a settembre 2026
 
 > Scelto al gate del 2026-09-30 fra i modelli del catalogo `.claude/skills/separazione-ambienti/RIFERIMENTO.md`, registrato come ADR-024 in `memory/decisions.md`. La spiegazione di ciascuna forma sta in `docs/separazione-ambienti/GUIDA.md`, con le fonti in `docs/separazione-ambienti/FONTI.md`.
 

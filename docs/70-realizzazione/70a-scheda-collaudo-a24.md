@@ -13,6 +13,8 @@ Modello da compilare nel livello privato dopo la riapertura delle verifiche fisi
 
 ## A-B. Dalla distinta al mobile
 
+Per la prima prova sulla Stagecaptain, segnare due posizioni simmetriche a partire dai bordi del ripiano. Usare la spina e il cavo effettivi nei circa 11 cm già riscontrati per lato. Registrare per ogni fianco se innesto, sgancio e curva del cavo restano liberi con il ripiano a filo parete. Rilevare una quota nuova dove compare un'interferenza. [Tavola e quote nominali](69a-discesa-cavi-st120.md#discesa-dai-due-fianchi-esterni-a-filo-parete).
+
 | Campo | Dato o prova |
 |---|---|
 | Posizione della presa, spazio laterale al ripiano e discesa del cavo L/R | |

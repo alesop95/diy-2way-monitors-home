@@ -34,6 +34,7 @@ const [port,url,out]=process.argv.slice(1);
   $('volume').value='-24';$('volume').dispatchEvent(new Event('input'));$('enable').click();await wait(()=>$('state').textContent==='Ascolto in corso');
   $('volume').value='-18';$('volume').dispatchEvent(new Event('input'));$('volume').dispatchEvent(new Event('change'));await wait(()=>$('actual').textContent.includes('-18 dB'));
   return {profiles:2,playing:true,volume_ui:-18,desktop_overflow:document.body.scrollWidth>innerWidth,
+          playing_badge_color:getComputedStyle($('mode')).color,
           fonts:[document.fonts.check('20px "Lato"'),document.fonts.check('300 48px "Roboto Slab"')]};
  })()`);
  let shot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true});fs.writeFileSync(out+'/desktop-qa.png',Buffer.from(shot.data,'base64'));
@@ -85,6 +86,7 @@ def main():
             if result.returncode: raise RuntimeError(result.stderr)
             data=json.loads(result.stdout)
             assert data['fonts']==[True,True] and not data['desktop_overflow'] and not data['mobile']['overflow']
+            assert data['playing_badge_color'] == 'rgb(255, 255, 255)'
             assert data['mobile']['buttons'] and data['mobile']['mute'] and data['mobile']['profile']=='ascolto'
             data.update(passed=True,backend='Peer controllato: prova UI, non audio o hardware',source_sha256=hashes)
             report.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

@@ -18,7 +18,7 @@ from fattibilita_basso import lr4_hp,transform,target_frequency
 from studio_sistema_audio import closed_box
 from studio_completamento import ROOT,build_report
 from progetto_cabinet import load_project
-from font_Org-A import resolve_fonts, font_hashes
+from font_personali import resolve_fonts, font_hashes
 
 REPORT=ROOT/'research-vault/completamento-20261125/risultati.json'
 PUBLIC=ROOT/'docs/figure/completamento-20261125'
@@ -28,7 +28,7 @@ COLORS=['#2E4A7D','#8AA7CC','#3D5A8C','#0A0A0A']
 def render(fontdir):
     report=json.loads(REPORT.read_text(encoding='utf-8'));report.pop('generated_at',None)
     if report!=build_report(): raise RuntimeError('Rapporto non corrente: rigenerare prima dei grafici')
-    for filename in ('Altro-Grotesk-Book.ttf','Altro-Serif-Light.ttf'):
+    for filename in ('Lato-Regular.ttf','RobotoSlab-Regular.otf'):
         font=fontdir/filename
         if not font.is_file(): raise FileNotFoundError('Font di account assente: '+filename)
         fontManager.addfont(str(font))
@@ -116,7 +116,8 @@ def render(fontdir):
                 'status':'Modelli nominali, non misure'}
     for name,fig in figures.items():
         svg=io.StringIO();fig.savefig(svg,format='svg',metadata={'Date':None,'Creator':'figure_completamento.py'})
-        data=svg.getvalue();pos=data.index('>',data.index('<svg'))+1
+        data='\n'.join(line.rstrip() for line in svg.getvalue().split('\n'))
+        pos=data.index('>',data.index('<svg'))+1
         data=data[:pos]+'\n<metadata id="provenienza-diy">'+html.escape(json.dumps(provenance))+'</metadata>'+data[pos:]
         pdf=io.BytesIO();fig.savefig(pdf,format='pdf',dpi=180,metadata={'CreationDate':None,'ModDate':None,'Creator':'figure_completamento.py'})
         result[name]={'svg':data.encode('utf-8'),'pdf':pdf.getvalue()};plt.close(fig)
@@ -126,7 +127,7 @@ def render(fontdir):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out',type=Path,default=ROOT/'build/completamento-20261125-figure')
-    parser.add_argument('--font-dir',type=Path,help='Font Org-A; alternativa a Org-A_FONT_DIR')
+    parser.add_argument('--font-dir',type=Path,help='Font personali; alternativa a DIY_STUDIO_FONT_DIR')
     parser.add_argument('--check',action='store_true')
     args=parser.parse_args();figures=render(resolve_fonts(args.font_dir))
     if args.check:

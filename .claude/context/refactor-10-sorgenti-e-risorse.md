@@ -62,3 +62,7 @@ Il controllo del 30 novembre trovava quattro Full. Il più recente precedeva l'i
 ## La data del Release nella revisione APT
 
 Il Release base di Ubuntu conservava la data di aprile anche dopo un aggiornamento degli indici a dicembre. Per decidere se la simulazione è abbastanza recente per chiudere la scadenza, [interventi_studio.py](../../tools/interventi_studio.py) legge il marcatore scritto dall'hook post-aggiornamento di APT e riscontra la presenza degli indici. La prova automatica conserva un Release vecchio e varia il marcatore. Su Studio, la CLI corretta ha prodotto due risposte con lo stesso riscontro e una sola riga nel [rapporto](../../docs/10-ambiente/rapporto-interventi-studio.md).
+
+## Ricostruzione delle consegne dopo la riscrittura
+
+MS-383 ha ritrovato sette import invalidi nel sorgente pubblicato. Il risolutore [font_personali.py](../../tools/font_personali.py) usa identificatori Python validi e risorse installate. Il nuovo kit dichiara la versione 4. La prova estrae anche una struttura equivalente a quella dei kit precedenti e ne verifica la compatibilità. La compilazione LaTeX usa il suo [preambolo tecnico](../../docs/latex/tecnico-header.tex). La rilettura di quote e ricevute riparte dai sorgenti correnti. Una mutazione della diagonale verifica che la prova CAD possa respingere un errore reale nelle quote.

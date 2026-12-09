@@ -6491,6 +6491,24 @@ La simulazione con `--no-download` usciva con codice 100 su Studio. Gli stessi i
 
 La CLI corretta, eseguita in RAM sulla macchina, ha contato 191 aggiornabili e 15 trattenuti, con zero installazioni nuove e zero rimozioni. Risultato riusato alla seconda chiamata e rapporto identico. Il sistema richiede un riavvio. La prova ha eseguito la sola simulazione. La ricevuta aggregata è nel rapporto versionato, da sincronizzare sul clone Ubuntu. [Rapporto degli interventi](10-ambiente/rapporto-interventi-studio.md).
 
+## MS-382 - 2026-12-09 - Agenda sincronizzata e deposito Veeam definitivo
+
+L'operatore ha aggiornato il clone Ubuntu e sincronizzato il rapporto degli interventi. Il controllo delle 10:37 CET registra zero avvisi. Revisione software prevista l'8 gennaio 2027, Full e banco audio il 6 gennaio, prova di recupero il 7 marzo. La notifica grafica resta da verificare al login.
+
+Il supporto della prova da Windows conserva il Full verificato del 7 dicembre. Su indicazione del proprietario, la prima prova dell'intervento periodico attende il deposito definitivo accessibile da Studio. L'agenda nomina il deposito e mantiene in attesa la verifica finché manca una ricevuta valida. I controlli per il Full successivo e per un secondo punto nello stesso giorno restano coperti.
+
+## MS-383 - 2026-12-09 - Ripristino delle consegne dopo la riscrittura Git
+
+La chiusura MS-382 trovava 19 controlli falliti. Il commit pubblicato conteneva sette import Python con un nome di modulo invalido, riferimenti tipografici sostituiti e manifesti con impronte precedenti alla riscrittura. Ricostruiti il modulo dei font personali, il kit v4 compatibile in verifica con i kit precedenti e il preambolo tecnico LuaLaTeX con caratteri di base. Rilette le pagine campionate dei cinque PDF e ricompilata la relazione privata con Biber, 26 chiavi di citazione.
+
+Su Studio, il banco CamillaDSP ha verificato i file a 44,1 e 48 kHz, i due stati silenziati e la perdita di clock indotta. La prova del basso ha passato tutti e dodici i casi. Il browser ha riletto i due profili a 1280 e 390 pixel e caricato Lato e Roboto Slab. La rigenerazione LR4 conserva gli stessi risultati numerici e aggiorna l'impronta del generatore.
+
+CADCraft ha riletto in millimetri i dodici profili per ciascuna variante e i 22 profili della tavola dei fianchi. Il collaudo ha respinto una diagonale modificata. Le prove FreeCAD restano legate alle stesse impronte dei sorgenti e degli input. Verificati assiemi sinistro e destro con nativi e STEP. La prima verifica in sede usa spina e cavo reali negli spazi laterali già noti. [Scheda di collaudo A24](70-realizzazione/70a-scheda-collaudo-a24.md).
+
+L'ultimo controllo utente su Studio risponde con esito positivo. La ricognizione ALSA vede le sole uscite integrate del PC. Restano notifica al login grafico, deposito definitivo e prove di interfaccia, Pi e prototipo. Il rilascio del nuovo kit di laboratorio si esegue dal clone aggiornato con verifica del manifesto.
+
+Il codice Veeam corretto ha riletto il catalogo reale con cinque punti e la sessione Success del 7 dicembre. Sono stati riletti i due file del Full locale. L'anteprima del rilascio ha verificato l'unità, l'impronta del manifesto installato e lo stato in mute. La prova automatica conferma che l'applicazione resta vincolata al manifesto atteso.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

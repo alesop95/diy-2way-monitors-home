@@ -381,7 +381,7 @@ Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../
 
 Contesto locale: La topologia e le condizioni acustiche per l'incrocio sono discusse da Linkwitz e da Cecchi et al. La fattorizzazione e il riscontro numerico valgono per i rami ideali. Occorre la risposta degli altoparlanti montati per applicare il modello al diffusore. Linkwitz, §2 · [Cecc
 
-Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Dimostrazione 4: il filtro elettrico non garantisce la somma acustica», riga 90.
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Dimostrazione 4: il filtro elettrico non garantisce la somma acustica», riga 88.
 
 Contesto locale: Per un lato stereo, in regime lineare, raccogliamo driver montato, guadagni, direttività, cammino e ambiente nelle funzioni complesse Gw e Gt. Linkwitz, §2, confronto tra risposta elettrica e acustica.
 
@@ -3955,7 +3955,7 @@ Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../
 
 Contesto locale: La topologia e le condizioni acustiche per l'incrocio sono discusse da Linkwitz e da Cecchi et al. La fattorizzazione e il riscontro numerico valgono per i rami ideali. Occorre la risposta degli altoparlanti montati per applicare il modello al diffusore. Linkwitz, §2 · [Cecc
 
-Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Headroom, escursione, rumore e latenza», riga 124.
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Headroom, escursione, rumore e latenza», riga 122.
 
 Contesto locale: Un intervallo di 1024 campioni a 48 kHz dura 21,333 ms. Un FIR[^3] causale a fase lineare con N=1025 coefficienti ha ritardo di gruppo (N-1)/(2fs)=10,667 ms, cui si aggiunge il resto del percorso. Un IIR può avere fase e ritardo dipendenti dalla frequenza. Anche l'analogico ha ritardo di gruppo. Il progetto riserva un
 
@@ -4107,7 +4107,7 @@ Lettura: parziale. Opzioni --simulate, --no-download e --no-remove.
 
 Usi progettuali dichiarati: MS-381, revisione software in sola lettura.
 
-Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Dalla sessione Claude o Codex su Studio», riga 147.
+Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Dalla sessione Claude o Codex su Studio», riga 149.
 
 Contesto locale: La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento
 
@@ -7497,7 +7497,7 @@ Lettura: parziale. Secondo ordine, cascate e appendice A.1.4, pagina stampata19;
 
 Usi progettuali dichiarati: Doc62, dimostrazione3: componenti uguali, Q=1/(3-K), tolleranze RC come modello deterministico.
 
-Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Dimostrazione 3: l'analogico richiede Q e guadagno corretti», riga 76.
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Dimostrazione 3: l'analogico richiede Q e guadagno corretti», riga 74.
 
 Contesto locale: Per la cella Sallen-Key passa-basso con resistenze e capacità a coppie uguali, si ricavano frequenza e Q dalle equazioni dell'appendice A.1.4. Karki, TI SLOA049D, p. 19.
 
@@ -7814,7 +7814,7 @@ Lettura: parziale. Sezione2, forma generale e coefficienti LPF/HPF; non ogni fam
 
 Usi progettuali dichiarati: Doc62, coefficienti di tools/verifica-matematica-crossover.py e spiegazione didattica5.
 
-Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Dimostrazione 2: biquad digitale e frequenza normalizzata», riga 58.
+Uso in [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md), sezione «Dimostrazione 2: biquad digitale e frequenza normalizzata», riga 56.
 
 Contesto locale: Con w0=2*pi*fc/fs e alpha=sin(w0)/(2Q), i coefficienti LPF/HPF del cookbook W3C si normalizzano dividendo per a0. Due sezioni identiche per ramo producono il LR4. Bristow-Johnson, Audio EQ Cookbook, §2.
 

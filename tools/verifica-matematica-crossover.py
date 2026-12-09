@@ -8,6 +8,7 @@ import platform
 from pathlib import Path
 
 import numpy as np
+from font_personali import resolve_fonts
 
 
 def analog_lr4(frequency, cutoff):
@@ -40,8 +41,9 @@ def db(value):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dest', type=Path, required=True)
-    parser.add_argument('--font-dir', type=Path, default=Path('build/consegna-cabinet-20261119/assets'))
+    parser.add_argument('--font-dir', type=Path)
     args = parser.parse_args()
+    args.font_dir = resolve_fonts(args.font_dir)
     cutoff, samplerate, sound_speed = 2000.0, 48000.0, 343.0
     frequency = np.unique(np.r_[np.geomspace(20, 20000, 8193), cutoff])
     low, high = analog_lr4(frequency, cutoff)
@@ -122,16 +124,16 @@ def main():
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
     from matplotlib import font_manager
-    for filename in ('Altro-Grotesk-Book.ttf', 'Altro-Serif-Light.ttf'):
+    for filename in ('Lato-Regular.ttf', 'RobotoSlab-Regular.otf'):
         path = args.font_dir / filename
         if not path.is_file(): raise FileNotFoundError(path)
         font_manager.fontManager.addfont(str(path))
-    body = font_manager.FontProperties(fname=str(args.font_dir/'Altro-Grotesk-Book.ttf')).get_name()
+    body = font_manager.FontProperties(fname=str(args.font_dir/'Lato-Regular.ttf')).get_name()
     plt.rcParams.update({'font.family': body, 'font.size': 11, 'text.color': '#0A0A0A',
         'axes.labelcolor': '#0A0A0A', 'axes.edgecolor': '#8AA7CC', 'grid.color': '#8AA7CC',
         'figure.facecolor': 'white', 'axes.facecolor': 'white', 'svg.fonttype': 'path',
         'legend.fancybox': False, 'legend.framealpha': 1, 'legend.edgecolor': '#8AA7CC'})
-    title_font = font_manager.FontProperties(fname=str(args.font_dir/'Altro-Serif-Light.ttf'), size=18)
+    title_font = font_manager.FontProperties(fname=str(args.font_dir/'RobotoSlab-Regular.otf'), size=18)
     args.dest.mkdir(parents=True, exist_ok=False)
     fig, axes = plt.subplots(2, 1, figsize=(9, 7), sharex=True, layout='constrained')
     axes[0].semilogx(frequency, db(low), color='#2E4A7D', label='Passa-basso LR4')
@@ -158,6 +160,8 @@ def main():
     axis.grid(True, which='both', alpha=.7)
     axis.legend(loc='lower left')
     for suffix in ('svg', 'png', 'pdf'): fig.savefig(args.dest/('cammino-e-somma.'+suffix), dpi=160)
+    for drawing in args.dest.glob('*.svg'):
+        drawing.write_bytes(b'\n'.join(line.rstrip() for line in drawing.read_bytes().split(b'\n')))
     plt.close(fig)
     with (args.dest/'frequenze.csv').open('x', newline='', encoding='utf-8') as handle:
         writer = csv.writer(handle)

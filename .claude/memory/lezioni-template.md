@@ -49,3 +49,7 @@ Il facsimile di un articolo riportava insieme una formula esatta e un decimale i
 ## L-011 - 2026-12-09 - La data del contenuto e quella del controllo rispondono a domande diverse
 
 Un indice statico conservava la data di pubblicazione anche dopo l'aggiornamento della cache. Per calcolare una prossima scadenza, usare il riscontro prodotto dal controllo riuscito e verificare la presenza dei dati che gli servono. La prova tiene fermo un contenuto vecchio e varia il riscontro fra recente, scaduto e assente. Evidenza in MS-381 e tools/test_interventi_studio.py.
+
+## L-012 - 2026-12-09 - Dopo la riscrittura rileggere il codice e rifare le consegne
+
+Una sostituzione con un trattino ha reso invalidi sette import Python. Altri file cambiati dalla stessa riscrittura avevano ancora impronte riferite alle versioni precedenti. Prima di pubblicare una storia riscritta, analizzare la sintassi, eseguire i test di ricostruzione e rigenerare gli artefatti che dipendono dai sorgenti cambiati. Passare le prove complete tanto sul lavoro locale quanto sulla versione candidata alla pubblicazione. Evidenza in MS-383.

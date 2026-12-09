@@ -42,19 +42,19 @@ Ottimizzare non significa imporre sempre il profilo di massima prestazione. Per 
 
 Il pieno del 18 novembre è stato verificato nel deposito locale `/home/veeam-repo`, che si trova sullo stesso SSD della macchina. Il solo elenco del deposito non prova che esista una copia sulla postazione. Prima del trasferimento fisico va completata la copia fuori macchina di archivio e descrittore, confrontando entrambe le impronte. Nome della cartella, nomi esatti dei file e comandi compilati sono nelle prove private. Lo stato resta quello della [procedura del backup](backup-ottimizzazione-2026-11.md).
 
-Dal 7 dicembre ci sono cinque Full sul deposito locale. Sul disco esterno sono verificati i Full del 19 novembre e del 7 dicembre. Prima di una nuova corsa si rivalutano conservazione, spazio e destinazione. Il nuovo indirizzo di casa e i futuri collaudi hardware si verificano quando diventano disponibili.
+Dal 7 dicembre ci sono cinque Full sul deposito locale. Sul supporto usato dalla postazione Windows sono verificati i Full del 19 novembre e del 7 dicembre. Il deposito esterno definitivo resta da scegliere. Prima di una nuova corsa si rivalutano conservazione, spazio e destinazione. Il nuovo indirizzo di casa e i futuri collaudi hardware si verificano quando diventano disponibili.
 
 ## Piano di manutenzione
 
 Ubuntu Studio esegue il proprio controllo attraverso il gestore systemd dell'utente, due minuti dopo il suo avvio e poi a calendario giornaliero. Il timer recupera le corse saltate durante spegnimento o sospensione. Ogni esecuzione ricalcola le date a partire dall'ultimo intervento verificato. Aprire **Agenda Studio** dal menu delle applicazioni per rivedere scadenze e avvisi. L'agenda mostra l'ora dell'ultima lettura e segnala uno stato vecchio. Durante l'ascolto il livello può essere diverso da -60 dB. Quando il pannello è in attesa, il controllo richiede il mute. [Manuale systemd.timer](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html).
 
-Timer e collegamento del menu installati il 7 dicembre 2026. Il controllo automatico del 9 dicembre è riuscito alle 00:00:54 CET. Durante la verifica via SSH la notifica grafica era indisponibile. La prova della notifica nella sessione desktop si fa al prossimo accesso locale.
+Timer e collegamento del menu installati il 7 dicembre 2026. Il 9 dicembre il timer ha eseguito il controllo automatico alle 00:00:54 CET. Dopo la sincronizzazione del rapporto, il controllo delle 10:37 CET ha restituito zero avvisi e prossima revisione l'8 gennaio 2027. La prova della notifica nella sessione desktop si fa al prossimo accesso locale.
 
 | Quando | Controllo o intervento | Criterio di completamento |
 |---|---|---|
 | Dopo il login e ogni giorno | Consultare il controllo locale di Studio. Il servizio tenta la notifica nel desktop quando c'è un errore o una scadenza. | Servizi attivi e abilitati, pannello allineato, stato leggibile, almeno 10 GiB liberi sulla radice e 60 GB su home. Un guasto Veeam lascia consultabili le scadenze indipendenti. |
 | Dopo un aggiornamento sostanziale, oppure entro 30 giorni | Avviare un Full Veeam dopo aver verificato spazio, conservazione e assenza di corse attive. | Esito Success e punto rileggibile nel catalogo locale. |
-| A ogni nuovo Full | Collegare il disco esterno a Studio e verificare la coppia VBK/VBM dalla stessa macchina. | Due SHA-256 coincidenti e ricevuta aggiornata. A disco scollegato, l'agenda usa la data dell'ultima verifica eseguita. |
+| A ogni nuovo Full | Verificare la coppia VBK/VBM sul deposito esterno scelto. | Due SHA-256 coincidenti e ricevuta associata al punto corrente. L'agenda conserva la data dell'ultima verifica e segnala quando occorre la prima prova sul deposito definitivo. |
 | Ogni 30 giorni e a ogni rilascio del pannello, DSP o flusso DAW | Eseguire il banco su file e registrare `banco_audio`. | Identità dei file confrontata, procedura di ritorno disponibile, DSP all'avvio silenziato, prova DAW su file. |
 | Ogni 90 giorni e dopo un cambio del metodo di backup | Ripetere da una copia esterna la prova su un sistema separato e registrare `prova_recupero`. | File ed eseguibili recuperati e riletti, configurazioni riapplicate, avvio del sistema di prova. |
 | Dopo modifiche a libreria, OCR, fonti o tesi | Eseguire il piano di copia sul sistema che ospita i dati della ricerca. | Mirror e SQLite leggibili, ricevute per impronta e campione ricompilato senza il supporto di origine. [Procedura](../90-riferimenti/biblioteca-e-vault-fonti.md#copia-e-recupero-dei-dati-della-ricerca). |
@@ -97,9 +97,11 @@ python3 -B tools/interventi_studio.py registra prova_recupero --ricevuta "_notes
 systemctl --user start diy-studio-maintenance.service
 ```
 
-Il timer si disattiva con `systemctl --user disable --now diy-studio-maintenance.timer`. I log si leggono con `journalctl --user -u diy-studio-maintenance.service`. Prima del prossimo rilascio del pannello, leggere `manifesto_sha256` con `python3 -B tools/aggiorna_pannello_studio.py --locale`. Dopo aver preparato il nuovo kit, usare `--locale --applica --sha256-installata` con quell'impronta e aggiornare `rilascio.env` con l'impronta del nuovo pannello verificato. Un cambio dell'unità audio richiede la prova della sua migrazione.
+Il timer si disattiva con `systemctl --user disable --now diy-studio-maintenance.timer`. I log si leggono con `journalctl --user -u diy-studio-maintenance.service`. Prima del prossimo rilascio del pannello, trasferire il kit v4 e leggere `manifesto_sha256` con `python3 -B tools/aggiorna_pannello_studio.py --locale --kit PERCORSO`. Il comando confronta il kit con i sorgenti del clone e verifica le impronte del manifesto. Per installare il kit usare anche `--applica --sha256-installata` con l'impronta rilevata, poi aggiornare `rilascio.env` con l'impronta del nuovo pannello verificato. Un cambio dell'unità audio richiede la prova della sua migrazione.
 
 ### Full e copia esterna dalla stessa macchina
+
+Il Full locale e il recupero del campione del 7 dicembre sono già stati provati. Per completare la consegna periodica serve un deposito esterno definitivo, raggiungibile da Ubuntu Studio sulla rete di casa o tramite un volume dedicato. Il supporto usato dalla postazione Windows resta la copia esterna verificata di quel punto. La prova sul deposito definitivo può essere fatta anche con un Full successivo.
 
 Veeam conserva il lavoro e il repository su Studio. Dopo spazio, conservazione e assenza di corse concorrenti si può avviare il Full. Il limite corrente è cinque punti. Con cinque punti già presenti, prima del prossimo avvio si decide quali preservare. [Procedura Veeam](veeam-agent-linux.md).
 
@@ -115,12 +117,12 @@ Dopo aver verificato i risultati e deciso la conservazione, l'operatore avvia il
 veeamconfig job start --name backup-file-sistema --activeFull
 ```
 
-Dopo Success, collegare e montare su Studio il disco esterno. Indicare il deposito esistente e l'ID restituito dal comando di avvio. Lo strumento controlla lavoro, intervallo orario e identità del punto. Pubblica VBK e VBM con la ricevuta dopo aver verificato le impronte. Un nuovo Full nello stesso giorno ha una cartella con l'orario e una nuova scadenza di copia. Una ripetizione rilegge la coppia già pubblicata. Attendere Success ed espellere il disco prima di staccarlo. La copia usa il disco montato in `/media` o `/mnt`, distinto dai filesystem di sistema.
+Dopo Success, rendere disponibile il deposito scelto in `/media` o `/mnt` su un filesystem distinto da radice e home. Indicare il percorso del deposito e l'ID restituito dal comando di avvio. Lo strumento controlla lavoro, intervallo orario e identità del punto. Pubblica VBK e VBM con la ricevuta dopo aver verificato le impronte. Un nuovo Full nello stesso giorno ha una cartella con l'orario e una nuova scadenza di copia. Una ripetizione rilegge la coppia già pubblicata.
 
 ```bash
 cd "$HOME/diy-2way-monitors-home"
 read -r -p "ID della sessione Full Veeam: " sessione
-read -r -p "Percorso del deposito sul disco esterno: " deposito
+read -r -p "Percorso del deposito esterno montato: " deposito
 python3 -B tools/consegna_full_studio.py --sessione "$sessione" --deposito-esterno "$deposito"
 ```
 
@@ -139,7 +141,7 @@ python3 -B tools/interventi_studio.py stato
 | Banco audio | `esegui banco_audio` | CamillaDSP su file a 44,1 e 48 kHz, controlli automatici su campioni e routing. |
 | Revisione software | `esegui revisione_software` | Simulazione APT con indici presenti e ultimo aggiornamento locale registrato entro 30 giorni. |
 | Full Veeam | `esegui full_veeam` per leggere i prerequisiti. L'operatore avvia il lavoro. `registra full_veeam --sessione ID` verifica il risultato. | Sessione Success e punto Full nel catalogo. |
-| Copia esterna | `esegui copia_esterna --sessione ID --deposito-esterno PERCORSO` | Archivio e descrittore riletti integralmente sul disco montato. |
+| Copia esterna | `esegui copia_esterna --sessione ID --deposito-esterno PERCORSO` | Archivio e descrittore riletti integralmente sul deposito montato. |
 | Ripristino | `esegui prova_recupero` per vedere il passo richiesto. `registra prova_recupero --ricevuta ZIP --data AAAA-MM-GG` valida la prova. | Secondo avvio autonomo, rilettura per impronta e API in attesa silenziata. |
 
 Il [rapporto degli interventi](rapporto-interventi-studio.md) è generato soltanto a fronte di una prova riuscita e si aggiorna in modo atomico. La stessa prova registrata da Claude o Codex conserva una sola voce. Le verifiche ripetute della stessa coppia sul disco possono rileggere i byte. Il blocco impedisce due scritture concorrenti nello stesso albero di lavoro. I file grezzi, i percorsi privati e gli identificativi della macchina restano nel livello locale. Gli esiti 0, 1 e 2 indicano rispettivamente disponibilità o successo, intervento in attesa, errore. L'operatore usa la procedura di chiusura del progetto per versionare il rapporto.

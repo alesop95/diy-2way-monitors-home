@@ -4,6 +4,7 @@ import csv
 import json
 import math
 from pathlib import Path
+from font_personali import resolve_fonts
 import subprocess
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -33,9 +34,11 @@ def main():
     parser.add_argument('--app',type=Path,default=Path('C:/Program Files/CADCraft/cadcraft-cli.exe'))
     parser.add_argument('--config',type=Path,default=ROOT/'config/cabinet/studio-st120.json')
     parser.add_argument('--out',type=Path,required=True)
-    parser.add_argument('--font',type=Path,default=Path('X:/cartella-lavoro-4/Org-A-design/assets/fonts/Altro-Grotesk-Book.ttf'))
+    parser.add_argument('--font',type=Path)
     parser.add_argument('--errore-scala-per-prova',action='store_true')
     args=parser.parse_args()
+    if args.font is None:
+        args.font = resolve_fonts(required=('Lato-Regular.ttf',)) / 'Lato-Regular.ttf'
     args.out.mkdir(parents=True,exist_ok=False)
     config=json.loads(args.config.read_text(encoding='utf-8'))
     report={'status':'running','variants':[],'not_for_manufacturing':True}

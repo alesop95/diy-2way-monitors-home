@@ -30,7 +30,7 @@ def command(*args):
 
 state = command("veeamconfig","session","info","--id",session_id)
 status_match = re.search(r"^[ \t]*State:[ \t]*(\w+)",state,re.M)
-start_match = re.search(r"^[ \t]*Start time:[ \t]*(\d{4}-\d\d-\d\d \d\X:\d\X:\d\d)",state,re.M)
+start_match = re.search(r"^[ \t]*Start time:[ \t]*(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d)",state,re.M)
 if not re.search(r"^[ \t]*Job name:[ \t]*backup-file-sistema[ \t]*$", state, re.M):
     raise SystemExit("La sessione non appartiene al lavoro backup-file-sistema")
 if status_match is None or start_match is None:
@@ -48,7 +48,7 @@ if (expected_points is not None and len(dates)!=expected_points) or len(re.finda
 if len(re.findall(r"\bfalse\b",points,re.I))<len(dates):
     raise SystemExit("Integrita dei punti Full da confermare nel catalogo")
 repo = pathlib.Path("/home/veeam-repo").resolve()
-end_match = re.search(r"^[ \t]*End time:[ \t]*(\d{4}-\d\d-\d\d \d\X:\d\X:\d\d)",state,re.M)
+end_match = re.search(r"^[ \t]*End time:[ \t]*(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d)",state,re.M)
 if end_match is None:
     raise SystemExit("Orario di conclusione del Full assente")
 end = datetime.fromisoformat(end_match.group(1))
@@ -64,7 +64,7 @@ if len(archive)!=1:
 archive, created = archive[0]
 first_minute = start.replace(second=0)
 last_minute = created.replace(second=0)
-rows = re.findall(r"(\{[a-fA-F0-9-]{36}\})\s+Full\s+(\d{4}-\d\d-\d\d \d\X:\d\d)\S*\s+false\b", points, re.I)
+rows = re.findall(r"(\{[a-fA-F0-9-]{36}\})\s+Full\s+(\d{4}-\d\d-\d\d \d\d:\d\d)\S*\s+false\b", points, re.I)
 candidates = [identifier.lower() for identifier, moment in rows
               if first_minute <= datetime.fromisoformat(moment) <= last_minute]
 if len(candidates) != 1:
@@ -217,7 +217,7 @@ def main():
                                               text=True, timeout=8).strip()
             if (not mounted.startswith(("/media/", "/mnt/"))
                     or deposit.stat().st_dev in {Path("/").stat().st_dev, Path("/home").stat().st_dev}):
-                raise ValueError("Indicare un deposito sul disco esterno già montato in /media o /mnt")
+                raise ValueError("Indicare un deposito su un filesystem esterno montato in /media o /mnt")
         record, session = inspect(args.avvio, args.sessione)
         if record["state"] != "Success":
             print(json.dumps(record))

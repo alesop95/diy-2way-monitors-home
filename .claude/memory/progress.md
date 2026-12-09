@@ -1907,3 +1907,25 @@ L'installazione utente del 7 dicembre ha abilitato timer e menu. Lettura da Stud
 APT usciva 100 con il vincolo sugli archivi già scaricati. La data del Release base rendeva inoltre scaduta la cache a ogni prova. La correzione usa la sola simulazione con divieto di rimozioni e data la cache dal marcatore APT di Ubuntu. La CLI in RAM ha generato un esito reale, riusato alla seconda chiamata. La revisione conta 191 aggiornabili e 15 trattenuti. La riga è nel rapporto di progetto. Il clone Studio deve ricevere la modifica e sincronizzare il calendario.
 
 File toccati: tools/interventi_studio.py, tools/test_interventi_studio.py, tools/roadmap-items.yml, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/10-ambiente/rapporto-interventi-studio.md, docs/PENDING-ACTIONS.md, docs/OPERATIONS-LOG.md, docs/TIMELINE.html, research-vault/anagrafiche-fonti-web.json, research-vault/usi-fonti-progetto.json, docs/90-riferimenti/fonti-progetto.md, .claude/context/current-work.md, .claude/context/roadmap.md, .claude/context/refactor-10-sorgenti-e-risorse.md, .claude/memory/index.md, .claude/memory/lezioni-template.md, .claude/memory/progress.md.
+
+## 2026-12-09 - Consegna sul futuro deposito di backup, MS-382
+
+**Template:** usato il registro di lavoro con prova della prima copia e prova di riuso della ricevuta. La regola di tracciamento delle prove resta la stessa.
+
+Il log dell'operatore attesta la sincronizzazione del clone Studio e il controllo con zero avvisi. La storia riscritta sul remoto contiene la revisione APT pubblicata. Il proprietario lascia sulla postazione Windows il supporto della copia già verificata. L'agenda nomina il deposito definitivo. La scelta e il collaudo di quel deposito restano aperti, con VBK e VBM da verificare insieme. Il test copre la prima verifica senza ricevuta e la chiusura con il punto corretto. La dicitura aggiornata entra al prossimo rilascio del controllo utente su Studio.
+
+File toccati: tools/manutenzione_studio.py, tools/consegna_full_studio.py, tools/test_backup_ubuntu.py, tools/roadmap-items.yml, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/OPERATIONS-LOG.md, docs/TIMELINE.html, docs/90-riferimenti/fonti-progetto.md, research-vault/usi-fonti-progetto.json, .claude/context/current-work.md, .claude/context/roadmap.md, .claude/memory/index.md, .claude/memory/progress.md.
+
+## 2026-12-09 - Ripristino delle consegne e collaudi, MS-383
+
+**Template:** usate le prove per mutazione, la rigenerazione dei riferimenti, PdfCraft, WordCraft e CADCraft. L-012 registra il collaudo necessario dopo una riscrittura Git.
+
+Nel punto pubblicato erano invalidi sette import e risultavano scadute le impronte di varie consegne. Verificata la sintassi dei 141 script Python sotto tools. Font personali ripristinati e kit v4 compatibile in verifica con i tre schemi precedenti. Il collaudo browser conferma font caricati e badge leggibile durante l'ascolto su desktop. CamillaDSP reale su Studio riesegue il banco su file a 44,1 e 48 kHz e i dodici casi del basso.
+
+I risultati numerici LR4 coincidono con quelli precedenti. Ricostruite figure, tavole e kit nominale. CADCraft rilegge 12 profili per variante e 22 profili per la tavola dei fianchi. FreeCAD conserva nativi e STEP verificati con gli input corrispondenti. Cinque PDF ricompilati con ispezione visiva campionata. Relazione privata ricompilata in 18 pagine con pdfLaTeX e Biber, 26 chiavi di citazione e riferimenti risolti. La scheda A24 indica come provare spina e cavo nelle posizioni simmetriche già scelte.
+
+Il timer utente di Studio è attivo. L'inventario rileva le uscite integrate del PC. Il kit v4 e la dicitura aggiornata del deposito restano da rilasciare manualmente. Notifica al login, deposito di backup definitivo e collaudi fisici conservano le proprie dipendenze.
+
+L'anteprima ha verificato il manifesto installato attraverso SSH. La prova positiva legge lo stato corrente e quella alterata respinge l'applicazione priva dell'impronta attesa. Il nuovo lettore ha trovato cinque punti e riletto i due file del Full locale della sessione Success del 7 dicembre. Le prove del deposito sono state ripetute con fixture su Ubuntu. La scheda deployment e le scadenze riflettono il deposito definitivo da scegliere.
+
+File toccati: tools/aggiorna_pannello_studio.py, tools/cabinet-cadcraft.py, tools/cabinet-dettagli-cadcraft.py, tools/collauda-pannello-browser.py, tools/consegna_completamento.py, tools/consegna_controllo.py, tools/consegna_documenti.py, tools/consegna_full_studio.py, tools/manutenzione_studio.py, tools/controlli-progetto.txt, tools/figure_completamento.py, tools/font_personali.py, tools/font_Org-A.py, tools/pannello_ascolto.py, tools/rendi-studio-cabinet.py, tools/test_consegna_completamento.py, tools/test_consegna_controllo.py, tools/test_font_personali.py, tools/test_font_Org-A.py, tools/test_ricostruzione_sorgenti.py, tools/verifica-matematica-crossover.py, tools/visualizza_simulazioni.py, config/controllo-ascolto, data/scadenze.json, docs/latex, docs/figure, catalogo, mappa delle fonti, report di banco nel vault, stato, schede di progetto, cronologia e memoria.

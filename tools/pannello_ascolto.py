@@ -161,9 +161,9 @@ def make_server(session,port=12342,assets=None,fonts=None):
                 page=(assets/'index.html').read_text(encoding='utf-8').replace('__TOKEN__',token)
                 self.send(200,page.encode(),'text/html; charset=utf-8')
             elif self.path=='/api/status': self.respond(200,session.status())
-            elif fonts and self.path in ('/fonts/Altro-Grotesk-Book.ttf','/fonts/Altro-Serif-Light.ttf'):
+            elif fonts and self.path in ('/fonts/Lato-Regular.ttf','/fonts/RobotoSlab-Regular.otf'):
                 path=Path(fonts)/self.path.rsplit('/',1)[-1]
-                if path.is_file(): self.send(200,path.read_bytes(),'font/ttf')
+                if path.is_file(): self.send(200,path.read_bytes(),'font/otf' if path.suffix=='.otf' else 'font/ttf')
                 else: self.respond(404,{'error':'Font non disponibile'})
             else: self.respond(404,{'error':'Risorsa non disponibile'})
 

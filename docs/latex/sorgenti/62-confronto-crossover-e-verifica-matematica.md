@@ -45,9 +45,7 @@ $$\tau_g(\omega_c)=\frac{2\sqrt{2}}{\omega_c}=0{,}225079\ \mathrm{ms}\quad\text{
 
 La topologia e le condizioni acustiche per l'incrocio sono discusse da Linkwitz e da Cecchi et al. La fattorizzazione e il riscontro numerico valgono per i rami ideali. Occorre la risposta degli altoparlanti montati per applicare il modello al diffusore. [Linkwitz, §2](https://www.linkwitzlab.com/filters.htm#2) · [Cecchi et al., §3.2](https://doi.org/10.17743/jaes.2022.0100) · [Calcolo LR4](../../../research-vault/crossover-pc-pi-analogico/risultati-modello.json).
 
-![LR4 ideale: modulo e fase](../../figure/crossover-20261120/lr4-modulo-fase.svg)
-
-Figura prodotta dal nostro modello: due rami, somma coerente e fase della somma. La linea piatta nel pannello superiore non implica fase costante nel pannello inferiore. Modello unitario senza driver, stanza o convertitori.
+![Modello LR4 ideale. Il pannello superiore mostra i due rami e il modulo costante della somma coerente. Il pannello inferiore mostra la fase variabile della somma. Il modello è unitario, senza driver, stanza o convertitori.](../../figure/crossover-20261120/lr4-modulo-fase.svg)
 
 ## Dimostrazione 2: biquad digitale e frequenza normalizzata
 

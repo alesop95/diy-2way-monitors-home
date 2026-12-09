@@ -17,7 +17,7 @@ TARGET=ROOT/'build/consegna-completamento-20261125'
 ZIP=ROOT/'build/consegna-completamento-20261125.zip'
 RECORD=ROOT/'research-vault/completamento-20261125/consegna.json'
 DOC_MANIFEST=ROOT/'docs/latex/pdf/manifest.json'
-SOURCES=('tools/font_Org-A.py','tools/test_font_Org-A.py','tools/test_ricostruzione_sorgenti.py',
+SOURCES=('tools/font_personali.py','tools/test_font_personali.py','tools/test_ricostruzione_sorgenti.py',
     'tools/acustica_cabinet.py','tools/progetto_cabinet.py','tools/studio_completamento.py',
     'tools/figure_completamento.py','tools/cabinet-dettagli-cadcraft.py','tools/cabinet-dettagli-freecad.py',
     'tools/cabinet-dettagli-vista.FCMacro','tools/collauda-cabinet-dettagli.py','tools/consegna_completamento.py',
@@ -117,8 +117,10 @@ def main():
         record=json.loads(RECORD.read_text(encoding='utf-8')) if RECORD.is_file() else {}
         valid=valid and record.get('zip_sha256')==sha(raw)
         print('Consegna nominale: '+('coerente' if valid else 'da rigenerare'));return 0 if valid else 1
+    previous_files = set()
     if TARGET.exists():
         verify_installed(TARGET)
+        previous_files = set(json.loads((TARGET/'manifest.json').read_text(encoding='utf-8'))['files'])
         if ZIP.is_file() and ZIP.read_bytes()!=raw:
             backup=ROOT/'_notes/archivio-prove/completamento-20261125'/('kit-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.zip')
             backup.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ZIP,backup)
@@ -127,8 +129,11 @@ def main():
     with zipfile.ZipFile(io.BytesIO(raw)) as archive:
         for name in archive.namelist():
             path=TARGET/name;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(archive.read(name))
+        obsolete = previous_files.difference(archive.namelist())
     ZIP.write_bytes(raw)
     count=verify_installed(TARGET)
+    for name in sorted(obsolete):
+        (TARGET/name).unlink()
     record={'schema':1,'generated_at':datetime.now().astimezone().isoformat(timespec='seconds'),
             'directory':TARGET.relative_to(ROOT).as_posix(),'zip':ZIP.relative_to(ROOT).as_posix(),
             'zip_sha256':sha(raw),'verified_files':count,'hardware_qualified':False,'manufacturing_release':False,

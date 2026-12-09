@@ -212,7 +212,7 @@ voci:
     dove: "macchina Ubuntu e rete di casa"
     titolo: "Traguardo intermedio: macchina pronta da portare a casa"
     stato: "CPU, CAD e DSP collaudati dopo riavvio, MIDI corretto. Cinque Full locali. Il Full del 7 dicembre include il pannello aggiornato e le due impronte su J coincidono con le sorgenti. CamillaDSP interrogabile, in attesa silenziata."
-    passo: "Agenda installata su Studio, timer verificato e revisione APT collaudata in MS-381. Sincronizzare il rapporto nel clone Ubuntu, verificare la notifica al login grafico e rileggere la coppia Veeam sul disco USB collegato a Studio."
+    passo: "Agenda installata e rapporto sincronizzato su Studio in MS-381. Verificare la notifica al login grafico. Collaudare la coppia Veeam dopo la scelta del deposito esterno definitivo, come da MS-382."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35
     livello: 4

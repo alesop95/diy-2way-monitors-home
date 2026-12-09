@@ -96,12 +96,12 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [docs/latex/README.md](../../docs/latex/README.md) |
 | [docs/latex/crossover-pc-pi-analogico.tex](../../docs/latex/crossover-pc-pi-analogico.tex) |
 | [docs/latex/gain-staging.tex](../../docs/latex/gain-staging.tex) |
-| [docs/latex/Org-A-header.tex](../../docs/latex/Org-A-header.tex) |
 | [docs/latex/reflex-direttivita-cabinet.tex](../../docs/latex/reflex-direttivita-cabinet.tex) |
 | [docs/latex/sistema-autonomo-driver-e-collaudo.tex](../../docs/latex/sistema-autonomo-driver-e-collaudo.tex) |
 | [docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md](../../docs/latex/sorgenti/62-confronto-crossover-e-verifica-matematica.md) |
 | [docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md](../../docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md) |
 | [docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md](../../docs/latex/sorgenti/64-reflex-direttivita-e-cabinet-nominale.md) |
+| [docs/latex/tecnico-header.tex](../../docs/latex/tecnico-header.tex) |
 | [docs/piani/2026-11-19-cabinet-parametrici.md](../../docs/piani/2026-11-19-cabinet-parametrici.md) |
 | [docs/piani/2026-11-19-dsp-persistente.md](../../docs/piani/2026-11-19-dsp-persistente.md) |
 | [docs/piani/2026-11-20-ascolto-autonomo-e-relazione.md](../../docs/piani/2026-11-20-ascolto-autonomo-e-relazione.md) |

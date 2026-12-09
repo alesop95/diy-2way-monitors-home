@@ -5,7 +5,7 @@ generated-date: 2026-09-04
 covers-paths:
   - tools/**
   - docs/**
-last-verified-commit: 3a64ff109f802f670ddd7c2850321f245b2345d4
+last-verified-commit: b4a9d54b71585179847bc51fc158d2b763b67122
 ---
 
 # Stack del progetto
@@ -40,7 +40,7 @@ MS-344 completa il lotto storico con SQLite privato per i checkpoint per pagina,
 
 MS-341 aggiunge il report di gain staging in `docs/latex` con pdfLaTeX e Latin Modern. `tools/gain_staging.py` calcola le tabelle e verifica carico, conversione di picco, sovraccarico e somma. Il manifesto registra i cinque PDF e gli input. Il fascicolo A24 include i suoi quattro PDF e il corrispondente estratto del manifesto. La mappa della ricerca calcola gli stati di lettura e l’ultima data di verifica registrata.
 
-MS-335 verifica il kit del pannello da una copia pulita con tools/test_consegna_controllo.py. Il generatore riusa font_Org-A.py e il banco file legge solo sorgenti. tools/test_lint_ui.py verifica il controllo HTML sulla timeline e il riconoscimento del CSS.
+MS-335 verifica il kit del pannello da una copia pulita con tools/test_consegna_controllo.py. In MS-383 il kit v4 usa font_personali.py e la verifica riapre anche i kit precedenti. tools/test_lint_ui.py verifica il controllo HTML sulla timeline e il riconoscimento del CSS.
 
 Su Studio, `tools/aggiorna_pannello_studio.py --locale` verifica il kit in esercizio e applica il nuovo kit su invocazione manuale, con directory di ritorno e controllo API. Per il Full esterno `tools/consegna_full_studio.py --sessione` legge Veeam e pubblica sul disco USB collegato a Ubuntu dopo il confronto integrale delle impronte. L'unità e il timer utente `diy-studio-maintenance` eseguono `tools/manutenzione_studio.py` al login del gestore utente e poi ogni giorno, con rapporto locale e notifiche delle scadenze sul bus desktop.
 
@@ -224,7 +224,7 @@ Aggiornamento 2026-11-23: `tools/controllo_ascolto.py` è il nucleo canonico/asi
 
 ## Ricostruzione da sorgenti, MS-320
 
-`tools/font_Org-A.py` seleziona le risorse da argomento, ambiente, account attivo o font installati, senza dipendere dal vecchio build. `tools/test_font_Org-A.py` esercita sei casi di precedenza e rifiuto. I due generatori scientifici e CADCraft condividono la selezione; le figure dichiarano impronte dei font e il collaudo delle tavole anche l'hash della dipendenza. Non viene installato o pubblicato alcun font.
+`tools/font_personali.py` seleziona Lato e Roboto Slab da argomento, ambiente, account attivo o font installati. `tools/test_font_personali.py` esercita sei casi di precedenza e rifiuto. I generatori scientifici e CADCraft condividono la selezione. Figure e tavole dichiarano le impronte delle risorse. I font sono distribuiti nel kit locale. I capitoli LaTeX usano i caratteri LaTeX di base.
 
 `tools/test_consegna_completamento.py` ha cinque contratti autonomi con fixture esplicite di soli byte: integrità e composizione, non validità del formato CAD. `tools/test_ricostruzione_sorgenti.py` esegue quattro prove da una copia senza vecchi build: generatori reali, SVG confrontati, dodici profili per tre DXF, contratti del kit senza CAD/PDF preesistenti e risorsa mancante. Il generatore della consegna continua a richiedere gli artefatti realmente collaudati. I due nuovi controlli entrano nella chiusura ordinaria, ora con 39 comandi locali. Il master didattico ha dieci approfondimenti; procedura e limiti nel capitolo64 e nel piano della ricostruzione.
 

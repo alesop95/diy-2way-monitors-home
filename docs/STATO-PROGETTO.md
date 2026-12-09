@@ -1,6 +1,6 @@
 # Progetto audio domestico: stato e documenti
 
-Aggiornamento del 2026-12-07. Il dossier riunisce stato, report e simulazioni. Controllo DSP, confronto reflex e direttività, cabinet nominali e tavola delle uscite laterali A24 sono verificati nel modello o su file. Il collaudo acustico produce un archivio ricalcolabile per la coppia di diffusori e la scrivania. Costruzione, taratura e qualifica dei dispositivi si completano sul prototipo.
+Aggiornamento del 2026-12-09. Il dossier riunisce stato, report e simulazioni. Controllo DSP, confronto reflex e direttività, cabinet nominali e tavola delle uscite laterali A24 sono verificati nel modello o su file. Agenda Studio è in esercizio e la copia Veeam del 7 dicembre ha permesso il recupero del campione. Il collaudo periodico della copia attende il deposito definitivo. Costruzione, taratura e qualifica dei dispositivi si completano sul prototipo.
 
 ## Fonti di verità: una per funzione
 
@@ -212,7 +212,7 @@ I risultati correnti sono in `build/studio-crossover-20261120-v2/`, `build/siste
 
 La [mappa delle fonti](90-riferimenti/fonti-progetto.md) calcola il totale e lo stato delle letture dagli usi registrati. L’[indice del vault](../research-vault/00-START.md) indica dove si conservano bibliografia, lotti e testi estratti. Linkwitz Lab e OpenCV sono prioritari per indicazione del proprietario. La guida Dayton EMM-6 è stata verificata per calibrazione e alimentazione. Il file individuale si acquisirà al collaudo.
 
-Il [report gain staging](latex/pdf/gain-staging.pdf) documenta formule, dati nominali, esempi e protocollo per la catena multitraccia. Restano le misure della catena reale. Sette lezioni per il template attendono recepimento. PA-042 conserva la valutazione manuale degli identificatori nelle revisioni Git precedenti.
+Il [report gain staging](latex/pdf/gain-staging.pdf) documenta formule, dati nominali, esempi e protocollo per la catena multitraccia. Restano le misure della catena reale. Le lezioni da trasferire si consultano nel [registro del template](../.claude/memory/lezioni-template.md). PA-042 conserva la valutazione manuale degli identificatori nelle revisioni Git precedenti.
 
 ## Sviluppo e attività residue
 
