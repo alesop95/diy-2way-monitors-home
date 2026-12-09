@@ -1,10 +1,10 @@
 ---
-generated-from-commit: 17a70affed584c1b7443d0f250e5cbd552b980f8
+generated-from-commit: 713fd8ff6e990fedb59c226a2fe708c1ec574bd1
 generated-from-branch: main
 generated-date: 2026-09-04
 covers-paths:
   - docs/**
-last-verified-commit: 0c15525a5b6745e0fc4dc100cdba36acd2b27dc0
+last-verified-commit: f4d82731ab4027ed0fea349e0651b4e6e71de76b
 ---
 
 # Roadmap

@@ -1,11 +1,11 @@
 ---
-generated-from-commit: 17a70affed584c1b7443d0f250e5cbd552b980f8
+generated-from-commit: 713fd8ff6e990fedb59c226a2fe708c1ec574bd1
 generated-from-branch: main
 generated-date: 2026-09-04
 covers-paths:
   - tools/**
   - docs/**
-last-verified-commit: 8090a26c876c602f74b900ede1ff78f1d50ce765
+last-verified-commit: 3a64ff109f802f670ddd7c2850321f245b2345d4
 ---
 
 # Stack del progetto

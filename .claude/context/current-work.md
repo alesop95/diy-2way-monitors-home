@@ -1,12 +1,12 @@
 ---
-generated-from-commit: 17a70affed584c1b7443d0f250e5cbd552b980f8
+generated-from-commit: 713fd8ff6e990fedb59c226a2fe708c1ec574bd1
 generated-from-branch: main
 generated-date: 2026-09-04
 covers-paths:
   - docs/**
   - tools/**
   - .claude/**
-last-verified-commit: cf177180ef9f2a3ef325247dd07c973eb544d949
+last-verified-commit: e9f8cada85f4c4d59bde44946492a103b5b2386c
 ---
 
 # Lavoro corrente

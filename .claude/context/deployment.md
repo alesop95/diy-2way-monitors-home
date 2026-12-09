@@ -1,11 +1,11 @@
 ---
-generated-from-commit: 3e04096547340c6a19eea6767b8ef57b009b15f7
+generated-from-commit: 850f2187ad02f8f5acfbc63cbc65f3102e2ed83b
 generated-from-branch: main
 generated-date: 2026-09-30
 covers-paths:
   - .claude/context/deployment.md
   - docs/10-ambiente/veeam-agent-linux.md
-last-verified-commit: ea70a7b7ecef44fff5989b19fac6d5edcb680f6c
+last-verified-commit: 624ca92c235dc758b3b79069215177dc2ea46f22
 ---
 
 # Deployment
