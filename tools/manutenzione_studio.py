@@ -130,6 +130,26 @@ def calendario(oggi, ultimo_full, registro, copia, *, punto=None, catalogo_dispo
     return tasks
 
 
+def scadenze_studio(oggi, studio, registro, copia):
+    if not isinstance(studio, dict):
+        raise ValueError("Stato della macchina non valido")
+    tasks = calendario(oggi, studio.get("latest_full"), registro, copia,
+                       punto=studio.get("latest_full_id"), catalogo_disponibile="latest_full" in studio)
+    retention = studio.get("retention")
+    if tasks["full_veeam"]["da_fare"] and retention and studio["points"] >= retention:
+        tasks["full_veeam"]["nota"] = "Prima del Full decidere quali punti Veeam conservare"
+    return tasks
+
+
+def leggi_agenda(stato_dir, oggi):
+    report = leggi_stato(stato_dir / "ultimo.json")
+    if report:
+        report["scadenze"] = scadenze_studio(oggi, report.get("studio", {}),
+                                             leggi_stato(stato_dir / "scadenze.json"),
+                                             leggi_stato(stato_dir / "copia-esterna.json"))
+    return report
+
+
 def scrivi_testo(destination, text):
     destination.parent.mkdir(parents=True, exist_ok=True, mode=0o777 if os.name == "nt" else 0o700)
     with NamedTemporaryFile(dir=destination.parent, delete=False, mode="w", encoding="utf-8", newline="\n") as handle:
@@ -160,10 +180,9 @@ def controlla(stato_dir, sha256, oggi):
         except (OSError, ValueError, subprocess.SubprocessError) as error:
             errori.append(f"{label} indisponibile ({error})")
     try:
-        report["scadenze"] = calendario(oggi, stato.get("latest_full"), leggi_stato(stato_dir / "scadenze.json"),
-                                        leggi_stato(stato_dir / "copia-esterna.json"),
-                                        punto=stato.get("latest_full_id"), catalogo_disponibile="latest_full" in stato)
-    except (OSError, ValueError, TypeError) as error:
+        report["scadenze"] = scadenze_studio(oggi, stato, leggi_stato(stato_dir / "scadenze.json"),
+                                             leggi_stato(stato_dir / "copia-esterna.json"))
+    except (OSError, ValueError, TypeError, KeyError) as error:
         errori.append(f"Agenda indisponibile ({error})")
     if not re.fullmatch(r"[a-fA-F0-9]{64}", sha256 or ""):
         errori.append("Impostare lo SHA-256 atteso dal kit del pannello")
@@ -171,9 +190,6 @@ def controlla(stato_dir, sha256, oggi):
     errori.extend(valuta(stato, (sha256 or "").lower()))
     if report["esito"] == 0 and errori:
         report["esito"] = 1
-    backup_due = report.get("scadenze", {}).get("full_veeam", {}).get("da_fare")
-    if backup_due and stato.get("retention") and stato["points"] >= stato["retention"]:
-        report["scadenze"]["full_veeam"]["nota"] = "Prima del Full decidere quali punti Veeam conservare"
     return report
 
 
@@ -184,7 +200,7 @@ def main():
     parser.add_argument("--sha256-pannello")
     action = parser.add_mutually_exclusive_group()
     action.add_argument("--registra", choices=CADENZE, help="Registra un intervento appena verificato")
-    action.add_argument("--agenda", action="store_true", help="Legge le scadenze dell'ultimo rapporto")
+    action.add_argument("--agenda", action="store_true", help="Mostra le scadenze correnti e l'ultimo controllo")
     parser.add_argument("--data", type=date.fromisoformat, help="Data della prova o revisione già conclusa")
     parser.add_argument("--notifica", action="store_true", help="Mostra le scadenze nella sessione grafica")
     args = parser.parse_args()
@@ -193,7 +209,11 @@ def main():
         parser.error("--data richiede un intervento già concluso")
     registro = args.stato / "scadenze.json"
     if args.agenda:
-        report = leggi_stato(args.stato / "ultimo.json")
+        try:
+            report = leggi_agenda(args.stato, oggi)
+        except (OSError, ValueError, TypeError, KeyError) as error:
+            print(f"Agenda indisponibile ({error})")
+            return 2
         if not report:
             print("Nessuna corsa di manutenzione registrata.")
             return 1

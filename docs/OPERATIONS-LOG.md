@@ -6509,6 +6509,22 @@ L'ultimo controllo utente su Studio risponde con esito positivo. La ricognizione
 
 Il codice Veeam corretto ha riletto il catalogo reale con cinque punti e la sessione Success del 7 dicembre. Sono stati riletti i due file del Full locale. L'anteprima del rilascio ha verificato l'unità, l'impronta del manifesto installato e lo stato in mute. La prova automatica conferma che l'applicazione resta vincolata al manifesto atteso.
 
+Il proprietario ha applicato il bundle completo su Studio il 9 dicembre. Il clone e il suo riferimento offline coincidono, con zero commit di scarto. Verificati 29 file del kit v4, servizio audio attivo e abilitato e impronta del programma di manutenzione uguale a quella del clone. Il pannello è tornato in attesa silenziata a -60 dB. Il controllo Agenda delle 15:46 CET è riuscito con zero avvisi e ha riportato la prima verifica della copia Veeam sul deposito definitivo.
+
+Nella sessione Wayland attiva, Plasma espone il nome D-Bus delle notifiche. Sono scadute sia la chiamata del controllo Agenda sia la richiesta di sola lettura delle informazioni del servizio. L'agenda conserva lo stato locale e la notifica grafica resta da verificare.
+
+## MS-384 - 2026-12-09 - Ripristino delle notifiche di Agenda Studio
+
+Il bus utente rispondeva e il nome delle notifiche apparteneva a Plasma. KWin rispondeva al ping D-Bus, mentre la richiesta delle informazioni del servizio notifiche scadeva. Verificato che l'unità della shell grafica non propagasse l'arresto. Riavviata soltanto l'unità utente `plasma-plasmashell.service`. Il processo precedente è stato chiuso da systemd allo scadere dei 40 secondi concessi per l'arresto. Wayland è rimasto attivo e i PID di KWin, pannello audio, CamillaDSP e PipeWire sono rimasti uguali.
+
+La nuova shell ha risposto come Plasma 6.6.6. Alle 15:56:43 CET Agenda Studio ha eseguito il controllo ordinario, con esito 0, zero avvisi e la copia esterna Veeam come unica scadenza aperta. La chiamata di notifica è risultata accettata. Pannello ancora in attesa silenziata a -60 dB. La comparsa del banner a un nuovo accesso grafico si osserva dalla postazione. [Piano e controlli periodici](10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+
+## MS-385 - 2026-12-09 - Scadenze di Agenda aggiornate alla riapertura
+
+Fase di manutenzione Ubuntu Studio. La nuova registrazione del recupero aggiornava il rapporto Markdown e `scadenze.json`. Il comando `stato` mostrava la nuova data, mentre la vista HTML e `--agenda` leggevano le scadenze già calcolate in `ultimo.json`. La prova ha riprodotto il difetto nei due punti d'ingresso. Un recupero registrato il 9 dicembre restava «Da fare» con scadenza nello stesso giorno, mentre la CLI indicava il 9 marzo 2027.
+
+Le viste usano ora il calcolo condiviso con il timer e il comando `stato`. Alla riapertura leggono il registro delle verifiche e la ricevuta della copia esterna, conservando il catalogo Veeam e l'orario dell'ultima rilevazione di Studio. `python -B tools/test_interventi_studio.py` verifica il passaggio a «In programma», la nuova scadenza nelle due viste e `ultimo.json` invariato byte per byte. Le due suite di manutenzione e backup hanno eseguito 24 prove su Windows e 24 in un container Linux senza rete, con un caso specifico dell'altro sistema saltato a ogni giro. La prima prova nel container ha richiesto il completamento della copia di banco con le sorgenti DSP e DAW necessarie al test dell'impronta. La verifica in uso richiede l'aggiornamento della libreria installata su Studio secondo il [piano di manutenzione](10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

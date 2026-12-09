@@ -1928,4 +1928,22 @@ Il timer utente di Studio è attivo. L'inventario rileva le uscite integrate del
 
 L'anteprima ha verificato il manifesto installato attraverso SSH. La prova positiva legge lo stato corrente e quella alterata respinge l'applicazione priva dell'impronta attesa. Il nuovo lettore ha trovato cinque punti e riletto i due file del Full locale della sessione Success del 7 dicembre. Le prove del deposito sono state ripetute con fixture su Ubuntu. La scheda deployment e le scadenze riflettono il deposito definitivo da scegliere.
 
+Il proprietario ha installato il kit v4 dal bundle completo. Controllo successivo in sola lettura con clone pulito e allineato al bundle, 29 file verificati, pannello attivo e abilitato, timer attivo e impronta della manutenzione coincidente. L'esecuzione delle 15:46 CET è riuscita. La chiamata di notifica e la lettura delle informazioni D-Bus di Plasma hanno raggiunto il timeout a sessione Wayland attiva. Aggiornati registro operativo, deployment, lavoro corrente, indice e progresso.
+
 File toccati: tools/aggiorna_pannello_studio.py, tools/cabinet-cadcraft.py, tools/cabinet-dettagli-cadcraft.py, tools/collauda-pannello-browser.py, tools/consegna_completamento.py, tools/consegna_controllo.py, tools/consegna_documenti.py, tools/consegna_full_studio.py, tools/manutenzione_studio.py, tools/controlli-progetto.txt, tools/figure_completamento.py, tools/font_personali.py, tools/font_Org-A.py, tools/pannello_ascolto.py, tools/rendi-studio-cabinet.py, tools/test_consegna_completamento.py, tools/test_consegna_controllo.py, tools/test_font_personali.py, tools/test_font_Org-A.py, tools/test_ricostruzione_sorgenti.py, tools/verifica-matematica-crossover.py, tools/visualizza_simulazioni.py, config/controllo-ascolto, data/scadenze.json, docs/latex, docs/figure, catalogo, mappa delle fonti, report di banco nel vault, stato, schede di progetto, cronologia e memoria.
+
+## 2026-12-09 - Ripristino della notifica Plasma, MS-384
+
+**Template:** usata la verifica in esercizio con confronto delle dipendenze prima dell'intervento e dei processi dopo.
+
+Nel bus utente rispondevano il daemon e KWin. La richiesta di sola lettura al servizio notifiche di Plasma andava in timeout. Riavviata soltanto la shell grafica utente. Systemd ha terminato il processo che non rispondeva all'arresto. KWin, il pannello audio, CamillaDSP e PipeWire hanno conservato i loro PID. Plasma 6.6.6 ha risposto di nuovo. Agenda Studio alle 15:56 CET ha notificato la sola scadenza della copia esterna Veeam, con esito del controllo 0 e zero avvisi. Il banner al prossimo login resta un riscontro visivo.
+
+File toccati: docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, tools/roadmap-items.yml, .claude/context/deployment.md, .claude/context/current-work.md, .claude/memory/index.md, .claude/memory/progress.md.
+
+## 2026-12-09 - Ricalcolo delle scadenze alla riapertura, MS-385
+
+**Template:** usata la prova di non vacuità sui due punti d'ingresso e sul rapporto dell'ultima rilevazione.
+
+Dopo la registrazione del recupero la CLI indicava il 9 marzo 2027. Nelle due viste il recupero risultava dovuto il 9 dicembre. La prova è caduta in entrambe, poi è passata con il calcolo condiviso. La stessa prova verifica che `ultimo.json` mantenga i suoi byte. Il nuovo codice è pronto sulla postazione per il rilascio manuale su Studio.
+
+File toccati: tools/manutenzione_studio.py, tools/agenda_studio.py, tools/interventi_studio.py, tools/test_interventi_studio.py, tools/roadmap-items.yml, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/OPERATIONS-LOG.md, docs/TIMELINE.html, docs/90-riferimenti/fonti-progetto.md, research-vault/usi-fonti-progetto.json, .claude/context/STACK.md, .claude/context/current-work.md, .claude/context/deployment.md, .claude/memory/index.md, .claude/memory/progress.md.

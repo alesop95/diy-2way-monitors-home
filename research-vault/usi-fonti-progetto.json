@@ -5250,7 +5250,7 @@
       "usi": [
         {
           "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
-          "riga": 149,
+          "riga": 151,
           "sezione": "Dalla sessione Claude o Codex su Studio",
           "contesto": "La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento "
         }

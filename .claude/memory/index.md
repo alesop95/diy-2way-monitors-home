@@ -1,10 +1,12 @@
 # Snapshot di sincronizzazione
 
-## Studio, Full esterno e manutenzione, MS-373 a MS-383
+## Studio, Full esterno e manutenzione, MS-373 a MS-385
 
 Pannello aggiornato e abilitato al login su Studio. Full del 7 dicembre pubblicato e riletto su J da Windows, cinque punti locali conservati. In QEMU recuperati 35 file e verificato l'avvio silenziato senza sorgente. Agenda Studio installata, timer verificato e rapporto sincronizzato il 9 dicembre. Il deposito esterno definitivo resta da scegliere e collaudare. [Piano e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
 
-Dopo la riscrittura Git sono stati ricostruiti il kit v4, i documenti pubblicati e la consegna nominale. Banco DSP ripetuto e tesi locale ricompilata. Il nuovo kit deve ricevere il rilascio manuale su Studio. Nel collaudo reale restano la notifica grafica, il deposito definitivo e la qualifica della catena con interfaccia e Pi.
+Dopo la riscrittura Git sono stati ricostruiti il kit v4, i documenti pubblicati e la consegna nominale. Banco DSP ripetuto e tesi locale ricompilata. Il kit v4 è installato e verificato su Studio, con Agenda operativa e notifica accettata da Plasma dopo il riavvio della shell. Il deposito definitivo e la qualifica della catena con interfaccia e Pi restano da collaudare.
+
+La correzione MS-385 aggiorna le scadenze dell'agenda alla riapertura dopo una registrazione. Provata dalla postazione con le due viste e il contratto CLI. Aggiornamento su Studio da eseguire dal prossimo rilascio.
 
 ## Master Ardour e rigenerazione, da MS-368 a MS-371
 

@@ -11,7 +11,7 @@ last-verified-commit: e9f8cada85f4c4d59bde44946492a103b5b2386c
 
 # Lavoro corrente
 
-## Pannello, Full esterno e manutenzione, MS-373 a MS-383
+## Pannello, Full esterno e manutenzione, MS-373 a MS-385
 
 Il pannello aggiornato su Studio risponde in laboratorio a -60 dB con mute attivo. Unità attiva e presente nel target di login. Veeam ha cinque Full. Il più recente, del 7 dicembre, è su J con entrambe le SHA-256 verificate e il precedente conservato. Le modalità di recupero e manutenzione sono nel blocco ambiente.
 
@@ -21,7 +21,11 @@ MS-378 sposta l'agenda e la copia Veeam su Studio per il futuro cambio rete. All
 
 MS-379 verifica il recupero delle scadenze dopo spegnimento o sospensione e aggiunge Agenda Studio al menu. MS-380 usa il comando locale per Claude e Codex. MS-381 verifica il timer e corregge la revisione APT. Rapporto sincronizzato su Studio il 9 dicembre, con zero avvisi. MS-382 lascia la copia del 7 dicembre verificata sulla postazione Windows e rinvia il collaudo della consegna periodica al deposito definitivo. Notifica al login grafico da verificare.
 
-MS-383 ripristina le consegne invalidate dalla riscrittura Git. Kit v4 pronto, compatibilità di verifica con i kit precedenti, pannello leggibile su desktop e mobile. Su Studio CamillaDSP passa a 44,1 e 48 kHz e il banco del basso conferma i dodici casi. L'inventario ALSA mostra le uscite integrate del PC. I PDF tematici usano il preambolo LaTeX tecnico. La tesi privata è stata ricompilata e resta nel percorso locale.
+MS-383 ripristina le consegne invalidate dalla riscrittura Git e installa il kit v4 su Studio. Verificati i 29 file, il pannello in mute a -60 dB e il timer dopo il rilascio. Su Studio CamillaDSP passa a 44,1 e 48 kHz e il banco del basso conferma i dodici casi. L'inventario ALSA mostra le uscite integrate del PC. I PDF tematici usano il preambolo LaTeX tecnico. La tesi privata è stata ricompilata e resta nel percorso locale.
+
+MS-384 ripristina la risposta del servizio notifiche di Plasma. Il controllo ordinario delle 15:56 CET ha notificato la scadenza della copia esterna. KWin e servizi audio hanno conservato i loro processi. La comparsa del banner al prossimo login si verifica dalla postazione.
+
+MS-385 corregge la scadenza rimasta vecchia nelle viste subito dopo una registrazione. Il collaudo dalla postazione esercita la registrazione e le due viste. La libreria in esercizio si aggiorna al prossimo rilascio manuale su Studio.
 
 ## Master Ardour e rigenerazione, da MS-368 a MS-371
 

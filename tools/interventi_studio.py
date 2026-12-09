@@ -18,7 +18,7 @@ import time
 from uuid import UUID
 from zipfile import BadZipFile, ZipFile
 
-from manutenzione_studio import CADENZE, INTERVENTI, calendario, command, leggi_stato, scrivi_json, stato_veeam
+from manutenzione_studio import CADENZE, INTERVENTI, command, leggi_stato, scadenze_studio, scrivi_json, stato_veeam
 
 
 RADICE = Path(__file__).resolve().parents[1]
@@ -183,11 +183,8 @@ def aggiorna_scadenze(state, rows):
 def stato(state, rows, oggi):
     ultimo = leggi_stato(state / "ultimo.json")
     v = ultimo.get("studio", {})
-    tasks = calendario(oggi, v.get("latest_full"), date_periodiche(leggi_stato(state / "scadenze.json"), rows),
-                      leggi_stato(state / "copia-esterna.json"), punto=v.get("latest_full_id"),
-                      catalogo_disponibile="latest_full" in v)
-    if tasks["full_veeam"]["da_fare"] and v.get("retention") and v["points"] >= v["retention"]:
-        tasks["full_veeam"]["nota"] = "Conservazione al limite. Decidere prima come preservare i Full esistenti."
+    tasks = scadenze_studio(oggi, v, date_periodiche(leggi_stato(state / "scadenze.json"), rows),
+                           leggi_stato(state / "copia-esterna.json"))
     return {"esito": "disponibile", "ultimo_controllo_utc": ultimo.get("utc"),
             "avvisi": len(ultimo.get("avvisi", [])), "scadenze": tasks,
             "registrazioni": [{"intervento": k.partition(":")[0], **rows[k]} for k in ordina(rows)]}

@@ -11,7 +11,7 @@ import re
 import subprocess
 import sys
 
-from manutenzione_studio import INTERVENTI, leggi_stato, scrivi_testo
+from manutenzione_studio import INTERVENTI, leggi_agenda, scrivi_testo
 
 
 HERE = Path(__file__).resolve().parent
@@ -137,10 +137,11 @@ def main():
         style_path = HERE.parent / "config/documenti/personale-tecnico.json"
     style = json.loads(style_path.read_text(encoding="utf-8"))
     output = args.stato / "agenda.html"
+    now = datetime.now(timezone.utc)
     try:
-        page = render(leggi_stato(args.stato / "ultimo.json"), style, datetime.now(timezone.utc))
+        page = render(leggi_agenda(args.stato, now.astimezone().date()), style, now)
     except (OSError, ValueError, TypeError, KeyError):
-        page = render({"avvisi": ["Il rapporto non si riesce a leggere."]}, style, datetime.now(timezone.utc))
+        page = render({"avvisi": ["Il rapporto non si riesce a leggere."]}, style, now)
     scrivi_testo(output, page)
     if args.genera:
         print(output)

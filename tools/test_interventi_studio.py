@@ -2,7 +2,7 @@
 
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import redirect_stdout
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from io import StringIO
 import json
 import os
@@ -74,6 +74,36 @@ class InterventiStudio(unittest.TestCase):
                          {"banco_audio", "revisione_software", "full_veeam", "copia_esterna", "prova_recupero"})
         self.assertFalse((self.root / REPORT).exists())
         self.assertFalse(self.state.exists())
+
+    def test_agenda_mostra_la_prova_appena_registrata_senza_un_nuovo_controllo(self):
+        self.state.mkdir()
+        ultimo = self.state / "ultimo.json"
+        snapshot = {"utc": datetime.now(timezone.utc).isoformat(), "avvisi": [], "esito": 0,
+                    "studio": {"latest_full": TODAY, "latest_full_id": "punto"},
+                    "scadenze": {"prova_recupero": {"ultima": None, "scadenza": TODAY, "da_fare": True}}}
+        ultimo.write_text(json.dumps(snapshot), encoding="utf-8")
+        before = ultimo.read_bytes()
+        code, result = self.record(self.receipt())
+        self.assertEqual((code, result["esito"]), (0, "completato"), result)
+        code, status = self.cli("stato")
+        self.assertEqual(code, 0)
+        due = (date.fromisoformat(TODAY) + timedelta(days=90)).isoformat()
+        self.assertEqual(status["scadenze"]["prova_recupero"]["scadenza"], due)
+        self.assertFalse(status["scadenze"]["prova_recupero"]["da_fare"])
+
+        for script, option, expected in (
+            ("manutenzione_studio.py", "--agenda", f"Previsto - Provare il recupero su un sistema separato - {due}"),
+            ("agenda_studio.py", "--genera", f"Scadenza {due}</small></div><span class='status'>In programma"),
+        ):
+            with self.subTest(script=script):
+                result = subprocess.run(
+                    [sys.executable, "-B", str(TOOLS / script), "--stato", str(self.state), option],
+                    capture_output=True, encoding="utf-8", errors="replace", timeout=10,
+                )
+                self.assertEqual(result.returncode, 0, result.stderr)
+                output = (self.state / "agenda.html").read_text(encoding="utf-8") if option == "--genera" else result.stdout
+                self.assertIn(expected, output)
+        self.assertEqual(ultimo.read_bytes(), before)
 
     def test_report_and_calendar_are_replayable_from_empty_local_state(self):
         self.state.mkdir()

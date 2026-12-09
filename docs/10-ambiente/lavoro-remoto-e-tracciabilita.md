@@ -48,7 +48,7 @@ Dal 7 dicembre ci sono cinque Full sul deposito locale. Sul supporto usato dalla
 
 Ubuntu Studio esegue il proprio controllo attraverso il gestore systemd dell'utente, due minuti dopo il suo avvio e poi a calendario giornaliero. Il timer recupera le corse saltate durante spegnimento o sospensione. Ogni esecuzione ricalcola le date a partire dall'ultimo intervento verificato. Aprire **Agenda Studio** dal menu delle applicazioni per rivedere scadenze e avvisi. L'agenda mostra l'ora dell'ultima lettura e segnala uno stato vecchio. Durante l'ascolto il livello può essere diverso da -60 dB. Quando il pannello è in attesa, il controllo richiede il mute. [Manuale systemd.timer](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html).
 
-Timer e collegamento del menu installati il 7 dicembre 2026. Il 9 dicembre il timer ha eseguito il controllo automatico alle 00:00:54 CET. Dopo la sincronizzazione del rapporto, il controllo delle 10:37 CET ha restituito zero avvisi e prossima revisione l'8 gennaio 2027. La prova della notifica nella sessione desktop si fa al prossimo accesso locale.
+Timer e collegamento del menu installati il 7 dicembre 2026. Il 9 dicembre il timer ha eseguito il controllo automatico alle 00:00:54 CET. Dopo la sincronizzazione del rapporto, la prossima revisione è fissata all'8 gennaio 2027. Alle 15:56 CET il controllo ordinario ha notificato la scadenza della copia esterna, dopo il ripristino della shell Plasma. La comparsa del banner a un nuovo accesso grafico si osserva dalla postazione. [Riscontro della notifica](../OPERATIONS-LOG.md#ms-384---2026-12-09---ripristino-delle-notifiche-di-agenda-studio).
 
 | Quando | Controllo o intervento | Criterio di completamento |
 |---|---|---|
@@ -89,7 +89,9 @@ systemctl --user list-timers diy-studio-maintenance.timer
 python3 -B "$HOME/.local/lib/diy-studio-maintenance/manutenzione_studio.py" --agenda
 ```
 
-I codici del controllo sono 0 per esito regolare, 1 per problemi rilevati e 2 per lettura fallita. **Agenda Studio** apre una vista locale nel browser. `--agenda` mostra lo stesso stato dal terminale. Il JSON è in `${XDG_STATE_HOME:-$HOME/.local/state}/diy-studio-maintenance/ultimo.json`. Prima prova in esercizio: aprire il menu, verificare che arrivi un avviso in presenza di una scadenza e controllare che l'ultimo rilevamento aggiorni l'orario. Gli interventi si registrano dopo averli eseguiti. Per esempio, il riscontro già archiviato del 7 dicembre si può importare direttamente nel rapporto del progetto:
+I codici del controllo sono 0 per esito regolare, 1 per problemi rilevati e 2 per lettura fallita. **Agenda Studio** apre una vista locale nel browser. `--agenda` mostra le scadenze dal terminale. Con la correzione MS-385 entrambe le viste ricalcolano le date all'apertura usando i riscontri locali appena registrati. La data e gli avvisi del rilevamento della macchina restano quelli di `${XDG_STATE_HOME:-$HOME/.local/state}/diy-studio-maintenance/ultimo.json`. Il catalogo Veeam si aggiorna durante il prossimo controllo del servizio. Dopo l'aggiornamento della libreria su Studio, la prova consiste nel riaprire l'agenda dopo una registrazione verificata e leggere la nuova scadenza prima di rilanciare il servizio. [Prova di regressione](../OPERATIONS-LOG.md#ms-385---2026-12-09---scadenze-di-agenda-aggiornate-alla-riapertura).
+
+Gli interventi si registrano dopo averli eseguiti. Per esempio, il riscontro già archiviato del 7 dicembre si può importare direttamente nel rapporto del progetto:
 
 ```bash
 cd "$HOME/diy-2way-monitors-home"

@@ -5,16 +5,18 @@ generated-date: 2026-09-30
 covers-paths:
   - .claude/context/deployment.md
   - docs/10-ambiente/veeam-agent-linux.md
-last-verified-commit: b4a9d54b71585179847bc51fc158d2b763b67122
+last-verified-commit: 3536a169771d53cd6c7ff615044cc9a9b9b4afe2
 ---
 
 # Deployment
 
 ## Studio al 9 dicembre 2026
 
-Il pannello di laboratorio e Agenda Studio partono nella sessione utente. MS-381 ha verificato l'esecuzione del timer. L'anteprima MS-383 vede il servizio attivo, l'unità attesa e il DSP in mute a -60 dB. Il nuovo kit v4 è pronto per il rilascio manuale con riconoscimento del manifesto installato e possibilità di ritorno alla versione precedente. [Procedura di rilascio e manutenzione](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+Il pannello di laboratorio e Agenda Studio partono nella sessione utente. In MS-383 il proprietario ha applicato il kit v4 e conservato la versione precedente per il ritorno. Il clone coincide con il bundle offline. Verificati i 29 file installati, il timer attivo e il pannello in mute a -60 dB. MS-384 ha riavviato l'unità della sola shell Plasma e verificato l'esito della notifica durante il controllo ordinario nella sessione Wayland. [Procedura di rilascio e manutenzione](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
 
 La prova del 7 dicembre ha ricostruito e avviato in QEMU un sistema separato, con 35 file riletti e i servizi audio attivi. Il Full Veeam è una copia a livello di file. Un SSD sostitutivo richiede una base Ubuntu compatibile. La destinazione esterna definitiva deve essere collaudata quando scelta. [Prova di recupero](../../docs/10-ambiente/backup-finale-setup-2026-11.md#ricostruzione-da-copia-esterna).
+
+MS-385 corregge il calcolo delle scadenze alla riapertura di Agenda Studio. Il collaudo parte dagli entry point del repository. L'aggiornamento delle copie installate di `manutenzione_studio.py` e `agenda_studio.py` farà parte del prossimo rilascio manuale su Studio.
 
 ## Riscontri storici
 
