@@ -212,7 +212,7 @@ voci:
     dove: "macchina Ubuntu e rete di casa"
     titolo: "Traguardo intermedio: macchina pronta da portare a casa"
     stato: "CPU, CAD e DSP collaudati dopo riavvio, MIDI corretto. Cinque Full locali. Il Full del 7 dicembre include il pannello aggiornato e le due impronte su J coincidono con le sorgenti. CamillaDSP interrogabile, in attesa silenziata."
-    passo: "MS-379 verifica l'agenda Ubuntu con recupero delle scadenze e copia associata al punto Veeam. MS-380 collauda il comando comune e il rapporto automatico. Attivare timer e voce di menu su Studio, verificare la prossima copia sul suo disco USB."
+    passo: "Agenda installata su Studio, timer verificato e revisione APT collaudata in MS-381. Sincronizzare il rapporto nel clone Ubuntu, verificare la notifica al login grafico e rileggere la coppia Veeam sul disco USB collegato a Studio."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35
     livello: 4

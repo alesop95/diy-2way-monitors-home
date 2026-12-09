@@ -5,10 +5,12 @@ from contextlib import redirect_stdout
 from datetime import date, timedelta
 from io import StringIO
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
 import sys
+import time
 import unittest
 from unittest.mock import patch
 from uuid import uuid4
@@ -185,12 +187,66 @@ class InterventiStudio(unittest.TestCase):
         output = ["pipewire:\n  Installed: 1.0\n", "0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.\n"]
         with redirect_stdout(StringIO()) as result, patch.object(studio, "su_studio"), patch.object(
             studio, "freschezza_indici_apt", return_value=False
-        ), patch("subprocess.check_output", side_effect=output):
+        ), patch("subprocess.check_output", side_effect=output) as comandi:
             self.assertEqual(studio.main(args, radice=self.root), 1)
+        self.assertEqual(comandi.call_args.args[0], ["apt-get", "--simulate", "--no-remove", "upgrade"])
         self.assertEqual(json.loads(result.getvalue())["esito"], "in_attesa")
         _, state = self.cli("stato")
         self.assertTrue(state["scadenze"]["revisione_software"]["da_fare"])
         self.assertTrue((self.state / "revisione-software-ultima.json").is_file())
+        self.assertFalse((self.root / REPORT).exists())
+
+    def test_indici_apt_data_dell_ultimo_aggiornamento_locale(self):
+        import interventi_studio as studio
+
+        apt_dir = self.root / "apt"
+        lists = apt_dir / "lists"
+        lists.mkdir(parents=True)
+        marker = apt_dir / "periodic/update-success-stamp"
+        marker.parent.mkdir()
+        release = lists / "archive_ubuntu_dists_release_InRelease"
+        release.touch()
+        old = time.time() - 230 * 86400
+        os.utime(release, (old, old))
+        self.assertFalse(studio.freschezza_indici_apt(apt_dir))
+        marker.touch()
+        self.assertTrue(studio.freschezza_indici_apt(apt_dir))
+        os.utime(marker, (old, old))
+        self.assertFalse(studio.freschezza_indici_apt(apt_dir))
+        marker.touch()
+        release.unlink()
+        self.assertFalse(studio.freschezza_indici_apt(apt_dir))
+
+    def test_revisione_apt_registra_il_piano_una_volta(self):
+        import interventi_studio as studio
+
+        args = ["--stato", str(self.state), "esegui", "revisione_software"]
+        output = ["pipewire:\n  Installed: 1.0\n", "191 upgraded, 0 newly installed, 0 to remove and 15 not upgraded.\n"]
+        with redirect_stdout(StringIO()) as result, patch.object(studio, "su_studio"), patch.object(
+            studio, "freschezza_indici_apt", return_value=True
+        ), patch("subprocess.check_output", side_effect=output) as comandi:
+            self.assertEqual(studio.main(args, radice=self.root), 0)
+            self.assertEqual(studio.main(args, radice=self.root), 0)
+        primo, secondo = map(json.loads, result.getvalue().splitlines())
+        self.assertFalse(primo["gia_registrato"])
+        self.assertTrue(secondo["gia_registrato"])
+        self.assertIn("191 aggiornabili", secondo["prova"])
+        self.assertEqual(comandi.call_count, 2)
+
+    def test_errore_apt_salva_diagnosi_privata_e_lascia_scadenza_aperta(self):
+        import interventi_studio as studio
+
+        args = ["--stato", str(self.state), "esegui", "revisione_software"]
+        error = subprocess.CalledProcessError(100, ["apt-get"], stderr="Diagnosi locale APT")
+        with redirect_stdout(StringIO()) as result, patch.object(studio, "su_studio"), patch(
+            "subprocess.check_output", side_effect=["versioni dei pacchetti", error]
+        ):
+            self.assertEqual(studio.main(args, radice=self.root), 2)
+        risposta = json.loads(result.getvalue())
+        self.assertIn("uscita 100", risposta["motivo"])
+        self.assertNotIn(error.stderr, risposta["motivo"])
+        ricevuta = json.loads((self.state / "revisione-software-ultima.json").read_text(encoding="utf-8"))
+        self.assertEqual(ricevuta["stderr"], error.stderr)
         self.assertFalse((self.root / REPORT).exists())
 
     def test_full_at_retention_does_not_offer_start_or_mark_complete(self):

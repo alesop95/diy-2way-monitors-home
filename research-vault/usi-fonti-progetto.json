@@ -1,6 +1,6 @@
 {
   "schema": "fonti-usi-audio-1",
-  "data": "2026-12-07",
+  "data": "2026-12-09",
   "perimetro": {
     "file": 162,
     "radici": [
@@ -5225,6 +5225,34 @@
           "riga": 166,
           "sezione": "Provenienza, backup e riferimenti",
           "contesto": "- SRC-ALSAUTILS-AMIXER-1-2-14: [amixer.1](https://github.com/alsa-project/alsa-utils/blob/v1.2.14/amixer/amixer.1), cget e selezione della card, senza scritture ai controlli."
+        }
+      ]
+    },
+    {
+      "id": "SRC-APT-GET-TRIXIE",
+      "url": "https://manpages.debian.org/trixie/apt/apt-get.8.en.html",
+      "aliases": [],
+      "titolo": "apt-get(8)",
+      "ente": "Debian, pacchetto apt",
+      "tipo": "documentazione_ufficiale",
+      "versione": "Debian trixie",
+      "spiegazione": "Modalità di simulazione, vincolo sulle rimozioni e uso degli archivi già scaricati.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-09",
+        "nota": "Opzioni confrontate con due simulazioni su Ubuntu Studio in MS-381."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Opzioni --simulate, --no-download e --no-remove."
+      },
+      "usi_progettuali": "MS-381, revisione software in sola lettura.",
+      "usi": [
+        {
+          "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
+          "riga": 147,
+          "sezione": "Dalla sessione Claude o Codex su Studio",
+          "contesto": "La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento "
         }
       ]
     },

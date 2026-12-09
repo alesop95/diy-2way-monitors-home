@@ -6483,6 +6483,14 @@ Il confronto con il catalogo del template ha portato a riusare i comandi locali 
 
 Su Studio, il comando comune ha eseguito il banco CamillaDSP in RAM a 44,1 e 48 kHz e i test PCM e routing DAW. Il servizio principale è rimasto nello stesso stato. Il secondo comando ha riusato l'esito senza ripetere il banco. La ricevuta del ripristino MS-377 è stata validata e registrata da due stati locali distinti, con identica impronta del Markdown al secondo passaggio. [Rapporto degli interventi](10-ambiente/rapporto-interventi-studio.md).
 
+## MS-381 - 2026-12-09 - Timer in esercizio e revisione software APT
+
+L'operatore ha attivato il timer utente e creato la voce Agenda Studio il 7 dicembre. Su Studio il timer era attivo e in attesa il 9 dicembre. Ultima corsa alle 00:00:54 CET con esito positivo, successiva pianificata per il 10 dicembre alle 00:00. La notifica grafica va ancora verificata nella sessione desktop.
+
+La simulazione con `--no-download` usciva con codice 100 su Studio. Gli stessi indici hanno prodotto un piano con `--simulate --no-remove upgrade`. Il Release della distribuzione base aveva circa 230 giorni, mentre il marcatore post-aggiornamento di APT risaliva alla mattina della prova. Il comando usa questo marcatore e verifica che gli indici siano presenti. L'errore APT conserva una diagnostica locale.
+
+La CLI corretta, eseguita in RAM sulla macchina, ha contato 191 aggiornabili e 15 trattenuti, con zero installazioni nuove e zero rimozioni. Risultato riusato alla seconda chiamata e rapporto identico. Il sistema richiede un riavvio. La prova ha eseguito la sola simulazione. La ricevuta aggregata è nel rapporto versionato, da sincronizzare sul clone Ubuntu. [Rapporto degli interventi](10-ambiente/rapporto-interventi-studio.md).
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

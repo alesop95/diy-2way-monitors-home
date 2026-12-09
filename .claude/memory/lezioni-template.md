@@ -45,3 +45,7 @@ In un lotto automatico tutte le risposte erano decodificabili, mentre quattro av
 ## L-010 - 2026-12-03 - Un decimale divergente dalla formula richiede una verifica indipendente
 
 Il facsimile di un articolo riportava insieme una formula esatta e un decimale incompatibile. L'OCR riproduceva fedelmente il valore stampato. Il riscontro indipendente usa un'identità o un risultato fisico noto e misura l'effetto delle due interpretazioni. La scheda conserva pagina, forma stampata, correzione motivata e copertura. Una prova inietta il valore divergente e verifica che il confronto lo respinga. Evidenza: riscontro al modello e mutazione del coefficiente in MS-346.
+
+## L-011 - 2026-12-09 - La data del contenuto e quella del controllo rispondono a domande diverse
+
+Un indice statico conservava la data di pubblicazione anche dopo l'aggiornamento della cache. Per calcolare una prossima scadenza, usare il riscontro prodotto dal controllo riuscito e verificare la presenza dei dati che gli servono. La prova tiene fermo un contenuto vecchio e varia il riscontro fra recente, scaduto e assente. Evidenza in MS-381 e tools/test_interventi_studio.py.

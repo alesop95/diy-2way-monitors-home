@@ -15,7 +15,7 @@ Realizzare una postazione per registrazione multitraccia, formazione al mixing, 
 
 MS-374 aggiorna il pannello su Studio e abilita l'avvio al login. MS-375 consegna un Full esterno verificato. MS-377 prova recupero e avvio in QEMU. MS-378 prepara su Studio il timer utente, la copia esterna locale e le scadenze consultabili al login, indipendenti dalla rete. [Piano e controlli periodici](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
 
-MS-379 aggiunge il menu Agenda Studio e il calendario persistente. MS-380 registra automaticamente il banco audio e il ripristino verificato nel rapporto condiviso. L'attivazione si fa nell'account Linux.
+MS-379 aggiunge il menu Agenda Studio e il calendario persistente. MS-380 registra il banco audio e il ripristino verificato nel rapporto condiviso. Con MS-381 risultano verificati timer in esercizio e revisione APT, da sincronizzare nel clone Ubuntu. Restano la notifica al login grafico e la rilettura della coppia Veeam dall'USB su Studio.
 
 MS-341 consegna il metodo PA-021 per il gain staging multitraccia. La scelta degli apparecchi e le misure seguono PA-012. Per le letture di produzione vale PA-033. SoundCraft per la formazione e il Pico da banco hanno criteri e decisioni propri, PA-034 e PA-043.
 

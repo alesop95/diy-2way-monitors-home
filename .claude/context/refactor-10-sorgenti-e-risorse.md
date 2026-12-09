@@ -58,3 +58,7 @@ Il controllo del 30 novembre trovava quattro Full. Il più recente precedeva l'i
 ```
 
 [manutenzione_studio.py](../../tools/manutenzione_studio.py) usa la data dell'ultima copia esterna verificata e apre una scadenza quando il catalogo locale vede un nuovo Full. MS-378 porta questo controllo sulla stessa macchina di esercizio, anche quando il disco USB è scollegato. La prova di recupero richiede una base separata, un campione di file identificato prima dell'estrazione e una prova del comportamento all'avvio senza le risorse della macchina originale. I limiti dei riscontri stanno nel [blocco ambiente](../../docs/10-ambiente/backup-finale-setup-2026-11.md).
+
+## La data del Release nella revisione APT
+
+Il Release base di Ubuntu conservava la data di aprile anche dopo un aggiornamento degli indici a dicembre. Per decidere se la simulazione è abbastanza recente per chiudere la scadenza, [interventi_studio.py](../../tools/interventi_studio.py) legge il marcatore scritto dall'hook post-aggiornamento di APT e riscontra la presenza degli indici. La prova automatica conserva un Release vecchio e varia il marcatore. Su Studio, la CLI corretta ha prodotto due risposte con lo stesso riscontro e una sola riga nel [rapporto](../../docs/10-ambiente/rapporto-interventi-studio.md).

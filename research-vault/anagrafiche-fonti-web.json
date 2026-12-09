@@ -3544,6 +3544,26 @@
         "copertura": "Estratto consultato con attenuazione centrale di -3 dB e riscontro indipendente sul binario 9.0.0 installato."
       },
       "usi_progettuali": "MS-369/371: coefficiente 10^(-3/20) nel confronto PCM del master."
+    },
+    {
+      "id": "SRC-APT-GET-TRIXIE",
+      "url": "https://manpages.debian.org/trixie/apt/apt-get.8.en.html",
+      "aliases": [],
+      "titolo": "apt-get(8)",
+      "ente": "Debian, pacchetto apt",
+      "tipo": "documentazione_ufficiale",
+      "versione": "Debian trixie",
+      "spiegazione": "Modalità di simulazione, vincolo sulle rimozioni e uso degli archivi già scaricati.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-09",
+        "nota": "Opzioni confrontate con due simulazioni su Ubuntu Studio in MS-381."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Opzioni --simulate, --no-download e --no-remove."
+      },
+      "usi_progettuali": "MS-381, revisione software in sola lettura."
     }
   ]
 }

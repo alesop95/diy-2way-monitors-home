@@ -2,9 +2,9 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-07. La mappa contiene 337 identità e 568 punti d’uso nei 162 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-09. La mappa contiene 338 identità e 569 punti d’uso nei 162 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
-Letture documentate: 147 (1 a copertura integrale, 146 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
+Letture documentate: 148 (1 a copertura integrale, 147 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -196,6 +196,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-AFMG-SPEAKERLAB-20261126](#src-afmg-speakerlab-20261126) | EASE SpeakerLab | documentazione_tecnica_primaria | verificata | 2 |
 | [SRC-ALLEN-BERKLEY-1979](#src-allen-berkley-1979) | Image Method for Efficiently Simulating Small-Room Acoustics | articolo_scientifico | verificata | 0 |
 | [SRC-ALSAUTILS-AMIXER-1-2-14](#src-alsautils-amixer-1-2-14) | amixer manual | documentazione_software_primaria | verificata | 2 |
+| [SRC-APT-GET-TRIXIE](#src-apt-get-trixie) | apt-get(8) | documentazione_ufficiale | verificata | 1 |
 | [SRC-ARDOUR-MANUALE-LUA](#src-ardour-manuale-lua) | The Ardour Manual, Lua Scripting | documentazione_software | verificata | 1 |
 | [SRC-ARDOUR-MANUALE-MONO-PANNER](#src-ardour-manuale-mono-panner) | The Ardour Manual, Mono Panner | documentazione_software | verificata | 3 |
 | [SRC-ARDOUR-SESSION-UTILITIES](#src-ardour-session-utilities) | Ardour Session Utilities | documentazione_software | verificata | 2 |
@@ -4086,6 +4087,29 @@ Uso in [tools/ascolto_alsa.py](../../tools/ascolto_alsa.py), sezione «def read_
 Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 166.
 
 Contesto locale: - SRC-ALSAUTILS-AMIXER-1-2-14: amixer.1, cget e selezione della card, senza scritture ai controlli.
+
+
+## SRC-APT-GET-TRIXIE
+
+apt-get(8)
+
+Modalità di simulazione, vincolo sulle rimozioni e uso degli archivi già scaricati.
+
+Fonte canonica: [https://manpages.debian.org/trixie/apt/apt-get.8.en.html](https://manpages.debian.org/trixie/apt/apt-get.8.en.html).
+
+Responsabile: Debian, pacchetto apt.
+
+Versione: Debian trixie.
+
+Verifica: verificata, data 2026-12-09. Opzioni confrontate con due simulazioni su Ubuntu Studio in MS-381.
+
+Lettura: parziale. Opzioni --simulate, --no-download e --no-remove.
+
+Usi progettuali dichiarati: MS-381, revisione software in sola lettura.
+
+Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Dalla sessione Claude o Codex su Studio», riga 147.
+
+Contesto locale: La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento
 
 
 ## SRC-ARDOUR-MANUALE-LUA

@@ -229,26 +229,42 @@ def banco_audio(radice):
     return "CamillaDSP su file a 44,1 e 48 kHz, test automatici PCM e routing DAW riusciti."
 
 
-def freschezza_indici_apt():
-    cartella = Path("/var/lib/apt/lists")
-    if not cartella.is_dir():
+def freschezza_indici_apt(apt_dir=Path("/var/lib/apt")):
+    lists = apt_dir / "lists"
+    marker = apt_dir / "periodic/update-success-stamp"
+    if not lists.is_dir() or not marker.is_file():
         return False
-    indici = [p for p in cartella.iterdir() if p.name.endswith(("_InRelease", "_Release")) and p.is_file()]
-    adesso = time.time()
+    # La data di un Release può risalire alla pubblicazione della distribuzione.
+    # Su Ubuntu è il marcatore APT a datare l'ultimo aggiornamento locale riuscito.
+    try:
+        eta = time.time() - marker.stat().st_mtime
+        indici_presenti = any(p.is_file() for p in lists.iterdir() if p.name.endswith(("_InRelease", "_Release")))
+    except FileNotFoundError:
+        return False
     limite = CADENZE["revisione_software"] * 86400
-    return bool(indici) and all(0 <= adesso - p.stat().st_mtime <= limite for p in indici)
+    return indici_presenti and 0 <= eta <= limite
 
 
 def revisione_software(state, giorno):
     su_studio()
     env = dict(os.environ, LC_ALL="C")
-    policy = subprocess.check_output(["apt-cache", "policy", *PACCHETTI], env=env, text=True, timeout=20,
-                                     stderr=subprocess.PIPE, errors="replace")
-    piano = subprocess.check_output(["apt-get", "--simulate", "--no-download", "--no-remove", "upgrade"],
-                                    env=env, text=True, timeout=60, stderr=subprocess.PIPE, errors="replace")
+    ricevuta = state / "revisione-software-ultima.json"
+    opzioni = dict(env=env, text=True, stderr=subprocess.PIPE, errors="replace")
+    fase = "lettura versioni"
+    try:
+        policy = subprocess.check_output(["apt-cache", "policy", *PACCHETTI], timeout=20, **opzioni)
+        fase = "simulazione"
+        # --simulate basta per una prova in sola lettura. --no-download
+        # può farla fallire se nella cache mancano gli archivi .deb.
+        piano = subprocess.check_output(["apt-get", "--simulate", "--no-remove", "upgrade"], timeout=60, **opzioni)
+    except subprocess.CalledProcessError as error:
+        scrivi_json(ricevuta, {"data": giorno, "fase": fase, "uscita": error.returncode,
+                              "stderr": (error.stderr or "")[-4000:]})
+        raise Problema(f"APT, {fase} fallita (uscita {error.returncode}). "
+                       f"Dettagli locali in {ricevuta.name}.") from None
     riepilogo = re.search(r"^(\d+) upgraded, (\d+) newly installed, (\d+) to remove and (\d+) not upgraded\.$", piano, re.M)
     indici_recenti = freschezza_indici_apt()
-    scrivi_json(state / "revisione-software-ultima.json",
+    scrivi_json(ricevuta,
                 {"data": giorno, "indici_locali_recenti": indici_recenti, "policy": policy, "simulazione": piano})
     if not indici_recenti:
         raise InAttesa("Ricognizione salvata nello stato locale. Gli indici APT non attestano una cache recente.")

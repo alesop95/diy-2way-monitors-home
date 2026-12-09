@@ -48,6 +48,8 @@ Dal 7 dicembre ci sono cinque Full sul deposito locale. Sul disco esterno sono v
 
 Ubuntu Studio esegue il proprio controllo attraverso il gestore systemd dell'utente, due minuti dopo il suo avvio e poi a calendario giornaliero. Il timer recupera le corse saltate durante spegnimento o sospensione. Ogni esecuzione ricalcola le date a partire dall'ultimo intervento verificato. Aprire **Agenda Studio** dal menu delle applicazioni per rivedere scadenze e avvisi. L'agenda mostra l'ora dell'ultima lettura e segnala uno stato vecchio. Durante l'ascolto il livello può essere diverso da -60 dB. Quando il pannello è in attesa, il controllo richiede il mute. [Manuale systemd.timer](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html).
 
+Timer e collegamento del menu installati il 7 dicembre 2026. Il controllo automatico del 9 dicembre è riuscito alle 00:00:54 CET. Durante la verifica via SSH la notifica grafica era indisponibile. La prova della notifica nella sessione desktop si fa al prossimo accesso locale.
+
 | Quando | Controllo o intervento | Criterio di completamento |
 |---|---|---|
 | Dopo il login e ogni giorno | Consultare il controllo locale di Studio. Il servizio tenta la notifica nel desktop quando c'è un errore o una scadenza. | Servizi attivi e abilitati, pannello allineato, stato leggibile, almeno 10 GiB liberi sulla radice e 60 GB su home. Un guasto Veeam lascia consultabili le scadenze indipendenti. |
@@ -135,9 +137,11 @@ python3 -B tools/interventi_studio.py stato
 | Intervento | Azione ammessa | Riscontro scritto nel rapporto |
 |---|---|---|
 | Banco audio | `esegui banco_audio` | CamillaDSP su file a 44,1 e 48 kHz, controlli automatici su campioni e routing. |
-| Revisione software | `esegui revisione_software` | Simulazione APT con indici locali recenti. Se gli indici sono vecchi, aggiornali quando la rete è disponibile e ripeti. |
+| Revisione software | `esegui revisione_software` | Simulazione APT con indici presenti e ultimo aggiornamento locale registrato entro 30 giorni. |
 | Full Veeam | `esegui full_veeam` per leggere i prerequisiti. L'operatore avvia il lavoro. `registra full_veeam --sessione ID` verifica il risultato. | Sessione Success e punto Full nel catalogo. |
 | Copia esterna | `esegui copia_esterna --sessione ID --deposito-esterno PERCORSO` | Archivio e descrittore riletti integralmente sul disco montato. |
 | Ripristino | `esegui prova_recupero` per vedere il passo richiesto. `registra prova_recupero --ricevuta ZIP --data AAAA-MM-GG` valida la prova. | Secondo avvio autonomo, rilettura per impronta e API in attesa silenziata. |
 
 Il [rapporto degli interventi](rapporto-interventi-studio.md) è generato soltanto a fronte di una prova riuscita e si aggiorna in modo atomico. La stessa prova registrata da Claude o Codex conserva una sola voce. Le verifiche ripetute della stessa coppia sul disco possono rileggere i byte. Il blocco impedisce due scritture concorrenti nello stesso albero di lavoro. I file grezzi, i percorsi privati e gli identificativi della macchina restano nel livello locale. Gli esiti 0, 1 e 2 indicano rispettivamente disponibilità o successo, intervento in attesa, errore. L'operatore usa la procedura di chiusura del progetto per versionare il rapporto.
+
+La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento resta aperto. Su errore APT, la ricevuta locale indica anche fase, codice di uscita e diagnostica. Per rinnovare gli indici l'operatore può eseguire `sudo apt-get update -o APT::Update::Error-Mode=any` con rete disponibile e ripetere la revisione. Installazione e riavvio hanno una propria finestra di manutenzione. [Manuale apt-get](https://manpages.debian.org/trixie/apt/apt-get.8.en.html).

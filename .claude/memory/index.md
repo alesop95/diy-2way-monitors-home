@@ -1,8 +1,8 @@
 # Snapshot di sincronizzazione
 
-## Studio, Full esterno e manutenzione, MS-373 a MS-380
+## Studio, Full esterno e manutenzione, MS-373 a MS-381
 
-Pannello aggiornato e abilitato al login su Studio. Full del 7 dicembre pubblicato e riletto su J, cinque punti locali conservati. In QEMU recuperati 35 file e verificato l'avvio silenziato senza sorgente. Agenda Studio e CLI locale condivisa tengono scadenze e prove. Il rapporto contiene due interventi reali, recupero e nuovo banco audio. Attivazione del menu e del timer nell'account Ubuntu. [Piano e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+Pannello aggiornato e abilitato al login su Studio. Full del 7 dicembre pubblicato e riletto su J, cinque punti locali conservati. In QEMU recuperati 35 file e verificato l'avvio silenziato senza sorgente. Agenda Studio installata e timer verificato il 9 dicembre. Il rapporto contiene recupero, banco audio e revisione APT, da sincronizzare nel clone Linux. [Piano e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
 
 ## Master Ardour e rigenerazione, da MS-368 a MS-371
 

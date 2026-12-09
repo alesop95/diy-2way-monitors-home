@@ -1897,3 +1897,13 @@ Il controllo ha ora un timer persistente a calendario oltre al login. Guasto Vee
 CLI comune con azioni a contratto, prove e report atomico versionabile. Ricevuta reale QEMU importata due volte da due stati locali, stesso SHA del rapporto. Banco CamillaDSP su Studio riuscito a 44,1 e 48 kHz con test PCM e routing. La ripetizione ha riusato la riga. Avvio Full e modifiche di sistema restano gesti dell'operatore. Prove degli interventi consolidate in docs/10-ambiente/rapporto-interventi-studio.md.
 
 File toccati: tools/agenda_studio.py, tools/interventi_studio.py, tools/test_interventi_studio.py, tools/manutenzione_studio.py, tools/consegna_full_studio.py, tools/test_backup_ubuntu.py, timer, regola di progetto, guide, rapporto Markdown, catalogo, timeline, registro, temi dell'agenda e memoria.
+
+## 2026-12-09 - Timer Studio in esercizio e revisione software, MS-381
+
+**Template:** usata la prova con caso alterato. L-011 conserva la distinzione fra data del dato e data del controllo.
+
+L'installazione utente del 7 dicembre ha abilitato timer e menu. Lettura da Studio del 9 dicembre, ultima corsa automatica riuscita alle 00:00:54 CET. Notifica desktop da provare al login grafico.
+
+APT usciva 100 con il vincolo sugli archivi già scaricati. La data del Release base rendeva inoltre scaduta la cache a ogni prova. La correzione usa la sola simulazione con divieto di rimozioni e data la cache dal marcatore APT di Ubuntu. La CLI in RAM ha generato un esito reale, riusato alla seconda chiamata. La revisione conta 191 aggiornabili e 15 trattenuti. La riga è nel rapporto di progetto. Il clone Studio deve ricevere la modifica e sincronizzare il calendario.
+
+File toccati: tools/interventi_studio.py, tools/test_interventi_studio.py, tools/roadmap-items.yml, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/10-ambiente/rapporto-interventi-studio.md, docs/PENDING-ACTIONS.md, docs/OPERATIONS-LOG.md, docs/TIMELINE.html, research-vault/anagrafiche-fonti-web.json, research-vault/usi-fonti-progetto.json, docs/90-riferimenti/fonti-progetto.md, .claude/context/current-work.md, .claude/context/roadmap.md, .claude/context/refactor-10-sorgenti-e-risorse.md, .claude/memory/index.md, .claude/memory/lezioni-template.md, .claude/memory/progress.md.
