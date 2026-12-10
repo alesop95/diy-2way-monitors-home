@@ -11,6 +11,14 @@ last-verified-commit: e9f8cada85f4c4d59bde44946492a103b5b2386c
 
 # Lavoro corrente
 
+## Misure e controprove DAW, MS-393
+
+Il report identifica marcatori candidati, criteri per traccia e numeri per i due lati del master. Nella ricevuta DAW, la sezione `ms393` conserva la rilettura di 20 WAV, l'esito della sessione, il residuo del master già esportato e 22 casi automatici. Al picco il master usa il 27,5084899% della soglia senza campioni fuori limite. Due passi al frame 100 destro raggiungono il limite e passano. Tre passi lo superano. Guida, registro, timeline, mappa delle prove e roadmap aggiornati.
+
+## Collaudo Ardour prima della consegna, MS-392
+
+Il render seleziona le playlist attive per ID e rifiuta ambiguità negli ID. Il comando `--require-pass` scrive il master soltanto dopo il confronto numerico e riporta le impronte dei cinque WAV, della sessione e del master. L'esportatore che dichiara successo con un file illeggibile restituisce errore. Riletto il master prodotto su Studio con residuo di picco 6,56 × 10⁻⁸ del fondo scala. Guida, roadmap e dossier aggiornati. Registrazione e prestazioni della catena fisica seguono PA-012 e PA-021.
+
 ## Pannello, Full esterno e manutenzione, MS-373 a MS-390
 
 Il pannello aggiornato su Studio risponde in laboratorio a -60 dB con mute attivo. Unità attiva e presente nel target di login. Veeam ha cinque Full. Il più recente, del 7 dicembre, è su J con entrambe le SHA-256 verificate e il precedente conservato. Le modalità di recupero e manutenzione sono nel blocco ambiente.

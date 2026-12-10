@@ -923,7 +923,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 866,
+          "riga": 868,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -3442,7 +3442,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 657,
+          "riga": 659,
           "sezione": "PA-025 - Scaricare i PDF delle fonti selezionate per la tesi",
           "contesto": "Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato "
         },
@@ -5278,7 +5278,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 43,
+          "riga": 56,
           "sezione": "Sessione Ardour A24",
           "contesto": "La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua"
         }
@@ -5306,7 +5306,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 73,
+          "riga": 88,
           "sezione": "Dal banco a cinque WAV al master stereo",
           "contesto": "Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La "
         },
@@ -5380,7 +5380,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 43,
+          "riga": 56,
           "sezione": "Sessione Ardour A24",
           "contesto": "La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua"
         },
@@ -5420,7 +5420,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 43,
+          "riga": 56,
           "sezione": "Sessione Ardour A24",
           "contesto": "La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua"
         },
@@ -5460,7 +5460,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 73,
+          "riga": 88,
           "sezione": "Dal banco a cinque WAV al master stereo",
           "contesto": "Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La "
         },
@@ -7250,7 +7250,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 866,
+          "riga": 868,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -9569,7 +9569,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 128,
+          "riga": 176,
           "sezione": "Verifica incrociata con Ubuntu Studio",
           "contesto": "Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://gi"
         }
@@ -9597,7 +9597,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 99,
+          "riga": 147,
           "sezione": "Bounce didattico ripetibile",
           "contesto": "Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. [SoundCraft 0.21.0, For agents and scripts](https://github.com/storytold/soundcraft/blob/v0.21.0/README.md#for-agents-and-scripts)."
         }
@@ -9625,7 +9625,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 107,
+          "riga": 155,
           "sezione": "Esercizio su fader ed EQ",
           "contesto": "Il [banco su file](../../tools/esercizio_mixing.py) usa SoundCraft CLI 0.21.0 e la stessa finestra di quattro secondi. Prepara base, solo fader, solo EQ e interventi combinati. In tutti i casi inserisce l'EQ nello stesso slot libero del Bass e fissa centro a 110 Hz e Q a 1. Nella variante EQ cambia il guadagno della ba"
         }

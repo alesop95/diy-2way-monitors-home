@@ -1,10 +1,22 @@
 #!/usr/bin/env python3
 """Verifica le condizioni che rendono portabile la sessione Ardour A24."""
 
+from contextlib import redirect_stderr, redirect_stdout
+import hashlib
+import io
+import json
+from pathlib import Path
+import tempfile
+from types import SimpleNamespace
 import unittest
+from unittest.mock import Mock, patch
+import wave
 import xml.etree.ElementTree as ET
+import zipfile
 
-from sessione_ardour import NAME, validate_state
+from collaudo_ingressi_daw import reference_files
+import sessione_ardour
+from sessione_ardour import NAME, render_state, validate_state
 
 
 TRACKS = ("Batteria L", "Batteria R", "Chitarra DI", "Basso DI", "Voce")
@@ -42,12 +54,55 @@ def new_session():
 class RoutingTest(unittest.TestCase):
     def setUp(self):
         self.root = new_session()
+        self.observations = {"validations": []}
 
     def check(self, **kwargs):
-        validate_state(ET.tostring(self.root), **kwargs)
+        outcome = {"dummy_monitor": kwargs.get("allow_dummy_monitor", False)}
+        self.observations["validations"].append(outcome)
+        try:
+            validate_state(ET.tostring(self.root), **kwargs)
+        except ValueError as error:
+            outcome.update(passed=False, error=str(error))
+            raise
+        outcome["passed"] = True
 
     def test_accetta_sessione_portabile(self):
         self.check()
+
+    def test_rifiuta_id_playlist_duplicati(self):
+        ET.SubElement(self.root.find("Playlists"), "Playlist", {
+            "id": "playlist-5", "type": "audio", "orig-track-id": "5",
+        })
+        with self.assertRaisesRegex(ValueError, "ID di playlist"):
+            self.check()
+
+    def test_rifiuta_due_tracce_con_lo_stesso_id(self):
+        voice = self.root.find("./Routes/Route[@name='Voce']")
+        bass = self.root.find("./Routes/Route[@name='Basso DI']")
+        bass.set("id", voice.get("id"))
+        bass.set("audio-playlist", voice.get("audio-playlist"))
+        with self.assertRaisesRegex(ValueError, "ID di traccia"):
+            self.check()
+
+    def test_usa_la_playlist_attiva_anche_con_una_playlist_alternativa(self):
+        ET.SubElement(self.root.find("Playlists"), "Playlist", {
+            "id": "playlist-alternativa", "type": "audio", "orig-track-id": "5",
+        })
+        for tag in ("Sources", "Regions", "Locations"):
+            ET.SubElement(self.root, tag)
+        ET.SubElement(self.root, "TempoMap", {"superclocks-per-second": "282240000"})
+        self.root.set("id-counter", "1000")
+        self.check()
+        with tempfile.TemporaryDirectory() as directory:
+            folder = Path(directory) / NAME
+            render_state(ET.tostring(self.root), reference_files(48000), folder)
+            rendered = ET.parse(folder / f"{NAME}.ardour")
+            active = rendered.find("./Playlists/Playlist[@id='playlist-5']")
+            alternative = rendered.find("./Playlists/Playlist[@id='playlist-alternativa']")
+            active_regions = [region.get("name") for region in active]
+            self.assertEqual(active_regions, ["voce"])
+            self.assertEqual(len(alternative), 0)
+            self.observations.update(active_regions=active_regions, alternative_regions=len(alternative))
 
     def test_rifiuta_uscite_invertite_anche_se_entrambi_i_canali_sono_presenti(self):
         ports = self.root.findall("./Routes/Route[@name='Voce']/IO[@direction='Output']/Port")
@@ -107,6 +162,64 @@ class RoutingTest(unittest.TestCase):
             port.remove(port.find("Connection"))
         with self.assertRaisesRegex(ValueError, "collegamenti fuori"):
             self.check()
+
+
+class RenderTest(unittest.TestCase):
+    def setUp(self):
+        self.observations = {}
+
+    def render(self, audio, output, *options):
+        session, references = (output.parent / name for name in ("session.zip", "references.zip"))
+        raw = ET.tostring(new_session())
+        with zipfile.ZipFile(session, "w") as archive:
+            archive.writestr(sessione_ardour.SESSION, raw)
+            archive.writestr(sessione_ardour.RECEIPT, json.dumps(sessione_ardour.receipt(raw)))
+        with zipfile.ZipFile(references, "w") as archive:
+            for name, wav in reference_files(48000).items():
+                archive.writestr(name, wav)
+        arguments = ["sessione_ardour.py", "--render", str(session), "--references", str(references),
+                     "--out", str(output), *options]
+        stdout = io.StringIO()
+        with (patch("sys.argv", arguments), patch.dict("sys.modules", resource=Mock()), redirect_stdout(stdout),
+              patch.multiple(sessione_ardour, os=SimpleNamespace(name="posix"),
+                             export_master=Mock(return_value=audio))):
+            status = sessione_ardour.main()
+        return status, json.loads(stdout.getvalue())
+
+    def test_rifiuta_master_invalido_anche_se_ardour_restituisce_successo(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "master.wav"
+            stderr = io.StringIO()
+            with redirect_stderr(stderr), self.assertRaises(SystemExit) as failure:
+                self.render(b"", output)
+            self.assertEqual(failure.exception.code, 2)
+            self.assertIn("Intestazione WAV del master illeggibile", stderr.getvalue())
+            self.assertFalse(output.exists())
+            self.observations = {"returncode": failure.exception.code, "error": stderr.getvalue().strip(),
+                                 "written": output.exists()}
+
+    def test_il_collaudo_non_scrive_un_master_silenzioso_fuori_soglia(self):
+        silence = io.BytesIO()
+        with wave.open(silence, "wb") as writer:
+            writer.setparams((2, 3, 48000, 0, "NONE", "not compressed"))
+            writer.writeframes(bytes(48000 * 2 * 3))
+        audio = silence.getvalue()
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "master.wav"
+            status, report = self.render(audio, output, "--require-pass")
+            self.assertEqual(status, 1)
+            self.assertFalse(report["master"]["passed"])
+            self.assertEqual(report["sha256"], hashlib.sha256(audio).hexdigest())
+            references = json.loads(reference_files(48000)["protocollo.json"])
+            self.assertEqual(report["references_sha256"], references["sha256"])
+            self.assertFalse(output.exists())
+            self.observations["strict"] = {"returncode": status, "written": output.exists(), "report": report}
+            status, report = self.render(audio, output)
+            self.assertEqual(status, 0)
+            self.assertFalse(report["master"]["passed"])
+            self.assertEqual(output.read_bytes(), audio)
+            self.observations["diagnostic"] = {"returncode": status, "written": output.exists(),
+                                               "master_passed": report["master"]["passed"], "sha256": report["sha256"]}
 
 
 if __name__ == "__main__":

@@ -26,7 +26,7 @@ h1{font-family:Georgia,serif;font-size:1.6rem;margin:0 0 .3rem}
 <h1>diy-2way-monitors-home</h1>
 <p class="sub">Linea temporale del progetto, un microstep per voce, con la ragione tecnologica adottata per quel passo. Documento generato dal work-log e dal registro delle decisioni: non si scrive a mano e non si corregge a mano, si rigenera. Vive nel repository del progetto e da nessun'altra parte.</p>
 <div class="legenda">
-<span class="tag"><span class="pallino" style="background:#868E96"></span>altro (300)</span>
+<span class="tag"><span class="pallino" style="background:#868E96"></span>altro (302)</span>
 </div>
 <div class="step">
 <span class="dot" style="background:#868E96"></span>
@@ -2126,5 +2126,19 @@ h1{font-family:Georgia,serif;font-size:1.6rem;margin:0 0 .3rem}
 <div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
 <div class="meta">motivo: Fase di collaudo acustico su file. All'inizio dell'audit, le due risposte dirette della coppia potevano essere valutate con riferimenti indipendenti. Nella prova sintetica, cinque curve destre alzate di 6 dB rientravano entro ±2 dB perché il bersaglio destro era stato alzato della stessa quantità. Il codice restituiva 0 anche per due unità diverse e verificava un archivio con rapporti diretti incompatibili a impronte coerenti. La [procedura di collaudo](70-realizzazione/70-realizzazione-e-verifica.md#rapporto-acustico-e-archivio-di-un-profilo) richiede un riferimento comune prima di valutare le direzioni.</div>
 </div>
-<p class="nota">300 microstep, di cui 225 senza una ragione dichiarata. L'area di ciascuno si dichiara con un campo <code>Area:</code> nella voce del work-log; senza, il passo resta classificato come altro. Il colore non porta mai l'informazione da solo: accanto c'è sempre l'etichetta.</p>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-10 &middot; altro</div>
+<div class="tit">MS-392 - Collaudo del master Ardour prima della scrittura</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Fase di registrazione e mixing su file. Aggiunta al pacchetto di banco una seconda playlist vuota con lo stesso `orig-track-id` della voce. Il vecchio render caricava il marcatore nella playlist alternativa, lasciando vuota quella selezionata dalla traccia. Riprodotti anche l'accettazione di ID duplicati e il successo con WAV vuoto quando l'esportatore restituiva 0.</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-10 &middot; altro</div>
+<div class="tit">MS-393 - Ricevuta numerica ripetibile del collaudo DAW</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Fase di registrazione e mixing su file. Il proprietario chiede di conservare input, risultati numerici, rapporti, soglie e controprove. In apertura la ricevuta riportava il verdetto sul master e i valori principali. Per risalire al peggior frame o al marcatore che causava la diafonia occorreva analizzare di nuovo i WAV. Il rapporto include ora i cinque candidati per traccia, gli esiti dei singoli criteri, la matrice attesa del master e per lato picco, indice del frame, passi PCM24, rapporto con la soglia e numero di campioni oltre soglia. Restano leggibili i campi usati nei rapporti precedenti.</div>
+</div>
+<p class="nota">302 microstep, di cui 227 senza una ragione dichiarata. L'area di ciascuno si dichiara con un campo <code>Area:</code> nella voce del work-log; senza, il passo resta classificato come altro. Il colore non porta mai l'informazione da solo: accanto c'è sempre l'etichetta.</p>
 </div></body></html>

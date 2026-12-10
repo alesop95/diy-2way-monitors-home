@@ -49,6 +49,10 @@ MS-361/362 consegnano il collaudo dei cinque ingressi su WAV. MS-363/366 complet
 
 MS-371 aggiunge il master PCM24 verificato direttamente da Ardour. Rigenerazione e metronomo Dummy sono coperti dalla prova. Il comando delle azioni differite vede anche la parità SoundCraft già documentata. Rimangono da misurare gli ingressi fisici, la taratura e le prestazioni dal vivo.
 
+MS-392 verifica la playlist attiva di ciascuna traccia e lega il confronto del master a sessione e WAV mediante SHA-256. Il comando di banco può scrivere il master soltanto dopo l'esito entro soglia.
+
+MS-393 conserva nella ricevuta DAW le misure e le soglie per PCM16 e PCM24 a 44,1 e 48 kHz, il rapporto tra residuo e limite sul master e le 22 prove con osservazioni ripetibili. La qualifica degli ingressi rimane nella prova fisica PA-021.
+
 ## Stato del percorso
 
 Controllo API/ALSA/PipeWire e pannello sviluppati e collaudati su file; installazione verificata in MS-317, enable al login manuale. Modelli HP35/LT, reflex/direttività e cabinet con frontali/rinforzo consegnati in MS-319. Ricostruzione da sorgenti e risorse esplicite verificata in MS-320, commit19e56b3. Nessuna qualifica fisica dedotta e nessuna ripetizione del setup richiesta.

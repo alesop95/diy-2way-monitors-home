@@ -600,6 +600,8 @@ Il metodo copre impedenze, livelli, headroom, taratura della scala digitale, rum
 
 Il banco WAV verifica identità, polarità e scarto temporale delle esportazioni. La [sessione Ardour a cinque tracce](home-recording/README.md#sessione-ardour-a24) è stata generata e riaperta con backend virtuale. Il [confronto del master](home-recording/README.md#dal-banco-a-cinque-wav-al-master-stereo) verifica sul PCM l'instradamento delle playlist, il panorama e i livelli di riferimento. Per chiudere PA-021 servono i collegamenti verificati, la taratura e le misure sui singoli ingressi della catena scelta.
 
+MS-392 rende disponibile il collaudo prima della scrittura del master di banco. La ricevuta include le impronte delle tracce, della sessione e del WAV finale.
+
 Perché esiste. La scelta dell'interfaccia e del mixer non si fa su una tabella comparativa ma su un calcolo, e il calcolo va scritto perché è la parte che si dimentica e che serve di nuovo a ogni cambio di apparecchio. Il gain staging in particolare è la sequenza dei guadagni che determina dove il rumore entra e dove il segnale satura, e si sbaglia in silenzio.
 
 ADR-022 documenta l’adozione del pacchetto LaTeX il 21 settembre 2026. ADR-064 trasferisce il report sul gain staging nell’impianto LaTeX unificato. Il paragrafo seguente conserva la proposta originaria.

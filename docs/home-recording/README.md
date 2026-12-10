@@ -30,9 +30,22 @@ python -B tools/collaudo_ingressi_daw.py --reference "build/collaudo-ingressi-da
 python -B tools/collaudo_ingressi_daw.py --check "build/collaudo-ingressi-daw.zip" --max-skew-samples 0
 ```
 
-Il comando accetta anche una cartella con le cinque esportazioni, denominate come i WAV di riferimento. Le tracce devono avere lo stesso punto di partenza, durare un secondo ed essere WAV PCM mono a 44,1 o 48 kHz. Il rapporto JSON conserva scarti, livelli, identità, polarità e saturazione. Esito 0 entro soglia, 1 per una prova fuori soglia, 2 per input illeggibili o incompatibili.
+Il comando accetta anche una cartella con le cinque esportazioni, denominate come i WAV di riferimento. Le tracce devono avere lo stesso punto di partenza, durare un secondo ed essere WAV PCM mono a 44,1 o 48 kHz. Il rapporto JSON conserva scarti, livelli, identità, polarità, saturazione e SHA-256 dei WAV effettivamente letti. Esito 0 entro soglia, 1 per una prova fuori soglia, 2 per input illeggibili o incompatibili.
 
 Il banco ha verificato il kit PCM24 e le cinque conversioni FFmpeg a PCM16 per ciascuno dei due campionamenti. Scarto temporale fra le tracce zero campioni. Correlazione minima 0,999999947. I test negativi scambiano tracce, invertono la polarità, contaminano un marcatore, spostano una sola traccia e saturano un campione. [Ricevuta delle prove](../../research-vault/collaudo-ingressi-daw-20261204.json).
+
+### Come leggere il rapporto degli ingressi
+
+Per ciascuno dei cinque marcatori candidati il rapporto riporta l'offset, il guadagno con segno e la correlazione. Con `x` pari al marcatore e `y` alla finestra ricevuta, il guadagno è `dot(x,y) / dot(x,x)`. Il rapporto fra marcatori è il massimo del valore assoluto dei guadagni degli altri quattro, diviso per il valore assoluto del guadagno del candidato riconosciuto. La soglia `0,01` è l'1% in ampiezza, pari a -40 dB secondo `20 × log10(0,01)`. Il campo `checks` espone l'esito di ogni criterio. Il valore `null` indica che manca un marcatore riconosciuto per valutare il criterio. Lo scarto fra tracce è la differenza tra l'offset massimo e quello minimo.
+
+MS-393 rilegge 20 WAV, cinque per riga. I due gruppi PCM16 si ottengono dai rispettivi riferimenti PCM24 con FFmpeg e `-c:a pcm_s16le`, senza ricampionare. Nella ricevuta sono conservati tutti i candidati, i controlli, le cinque SHA-256 per gruppo e le impronte dei due ZIP di riferimento.
+
+| Campionamento | Risoluzione | Correlazione minima | Scarto massimo fra tracce | Esito |
+|---|---|---:|---:|---|
+| 44.100 Hz | PCM24 | 1 | 0 campioni | Entro soglia |
+| 44.100 Hz | PCM16 | 0,9999999473742283 | 0 campioni | Entro soglia |
+| 48.000 Hz | PCM24 | 1 | 0 campioni | Entro soglia |
+| 48.000 Hz | PCM16 | 0,999999949357926 | 0 campioni | Entro soglia |
 
 ## Sessione Ardour A24
 
@@ -57,13 +70,15 @@ python -B tools/sessione_ardour.py --verify "build/sessione-ardour-a24.zip"
 
 ### Dal banco a cinque WAV al master stereo
 
-Dalla radice del progetto su Ubuntu, con i due ZIP già generati e l'esportatore Ardour installato. Il comando usa una copia temporanea e mette ciascun riferimento sul proprio canale. Il file di destinazione deve essere nuovo.
+Dalla radice del progetto su Ubuntu, con i due ZIP già generati, l'esportatore Ardour e NumPy installati. Il comando usa una copia temporanea e carica ciascun WAV nella playlist attiva della traccia corrispondente. Il file di destinazione deve essere nuovo.
 
 ```bash
-python3 -B tools/sessione_ardour.py --render "build/sessione-ardour-a24.zip" --references "build/collaudo-ingressi-daw.zip" --out "build/collaudo-ardour-a24.wav"
+python3 -B tools/sessione_ardour.py --render "build/sessione-ardour-a24.zip" --references "build/collaudo-ingressi-daw.zip" --out "build/collaudo-ardour-a24.wav" --require-pass
 ```
 
-Dalla postazione Windows si analizza il WAV esportato. Il verificatore ricostruisce il master atteso dai cinque riferimenti quantizzati e dal panorama iniziale.
+La ricevuta JSON lega l'esito alle SHA-256 di sessione, riferimenti e master. Con `--require-pass` l'esito 0 conferma la scrittura di un master entro soglia. L'esito 1 produce il rapporto e lascia libera la destinazione. L'esito 2 indica un errore, come un master illeggibile o una destinazione già occupata. Per conservare un master leggibile durante una controprova si può omettere `--require-pass` e consultare `master.passed` nel rapporto.
+
+Dalla postazione Windows si può ripetere il confronto sul solo WAV già esportato. Il verificatore ricostruisce il master atteso dai cinque riferimenti quantizzati e dal panorama iniziale.
 
 ```powershell
 cd "E:/diy-2way-monitors-home"
@@ -73,6 +88,39 @@ python -B tools/collaudo_ingressi_daw.py --check-master "build/collaudo-ardour-a
 Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La soglia di picco è due passi del PCM24, pari a 2,38 × 10⁻⁷ del fondo scala. [Panner mono di Ardour](https://manual.ardour.org/mixing/panning/mono_panner/) · [Legge nel sorgente del panner](https://fossies.org/linux/Ardour/libs/panners/1in2out/panner_1in2out.cc).
 
 Su Studio il residuo massimo misurato è 6,56 × 10⁻⁸. Rigenerando la sessione il WAV mantiene la stessa impronta. Scambiando i riferimenti della batteria, Ardour esporta ancora un WAV valido, ma il residuo sale a 0,12589 del fondo scala e il verificatore restituisce 1. Il percorso misurato va dalle playlist di Ardour al master digitale. [Risultati e impronte](../../research-vault/collaudo-ingressi-daw-20261204.json).
+
+### Numeri del collaudo e controprove
+
+Il rapporto misura `e[n] = y[n] − y_atteso[n]` per lato. L'RMS è la radice della media dei quadrati di `e[n]`. Per esprimere il picco in passi PCM24 si moltiplica `max(|e[n]|)` per `2^23`. Per esprimerlo come frazione del limite si divide per `2 / 2^23`. Lo zero dei frame è all'inizio del WAV. Il contatore `samples_above_limit` include i soli campioni con errore strettamente maggiore della soglia.
+
+| Rilettura del master Ardour | Sinistra | Destra |
+|---|---:|---:|
+| Picco del residuo sul fondo scala | 6,5585350775 × 10⁻⁸ | 6,5585350775 × 10⁻⁸ |
+| RMS del residuo sul fondo scala | 1,1443100305 × 10⁻⁸ | 1,1443100305 × 10⁻⁸ |
+| Indice del primo frame al picco | 20.879 | 20.879 |
+| Picco in passi PCM24 | 0,5501698 | 0,5501698 |
+| Picco diviso per il limite | 0,2750849 | 0,2750849 |
+| Campioni oltre il limite | 0 | 0 |
+
+Le controprove sotto modificano un master sintetico con la matrice di guadagno attesa. Il master della tabella precedente proviene dall'esportazione già eseguita da Ardour. La ricevuta conserva per entrambe le origini i guadagni attesi e misurati, l'RMS, le impronte e i conteggi per lato.
+
+| Controprova sintetica | Picco diviso per il limite | Campioni oltre il limite L/R | Esito |
+|---|---:|---:|---|
+| Lati scambiati | 528.031,5 | 3.446 / 3.446 | Respinto |
+| Ritardo di un frame | 146.199 | 6.892 / 6.892 | Respinto |
+| Guadagno globale 0,99 | 5.280,5 | 6.806 / 6.806 | Respinto |
+| Errore di due passi al frame 100 destro | 1 | 0 / 0 | Accettato |
+| Errore di tre passi al frame 100 destro | 1,5 | 0 / 1 | Respinto |
+| Errore di quattro passi al frame 100 destro | 2 | 0 / 1 | Respinto |
+
+Per ripetere le prove di mutazione e quelle sulla sessione Ardour dalla postazione Windows.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/test_collaudo_ingressi_daw.py --report
+```
+
+Il comando restituisce 22 esiti con le osservazioni dei casi superati. L'elenco include ritardo comune, scarto relativo, scambio di ingressi, inversione, contaminazione, silenzio, guadagno dimezzato, saturazione, intestazione o dati troncati, playlist e comportamento di esportazione. Per quest'ultimo gruppo l'uscita dell'esportatore è iniettata nel test. Il comando produce solo testo sul terminale e le prove gestiscono le loro cartelle temporanee. La sezione `ms393` conserva la rilettura dei file e la ripetizione delle prove. [Ricevuta DAW completa](../../research-vault/collaudo-ingressi-daw-20261204.json).
 
 | Sintomo osservato | Causa riscontrata | Rimedio |
 |---|---|---|

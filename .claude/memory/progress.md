@@ -1972,6 +1972,24 @@ Il proprietario conferma TrueNAS come deposito previsto e chiede di sospendere l
 
 File toccati: .claude/memory/decisions.md, .claude/memory/index.md, .claude/memory/progress.md, .claude/context/current-work.md, docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, docs/90-riferimenti/fonti-progetto.md, research-vault/usi-fonti-progetto.json, tools/roadmap-items.yml.
 
+## 2026-12-10 - Numeri e ricevuta ripetibile del collaudo DAW, MS-393
+
+**Template:** applicata la prova del valore a destinazione, verificando che il rapporto esponga candidato, guadagno, soglia ed esito del singolo criterio. Le prove sui nuovi campi erano rosse prima della correzione.
+
+Il comando `--report` raccoglie 22 prove. Due esecuzioni producono lo stesso JSON. Rilette le 20 tracce dei quattro banchi, con scarto zero. La rilettura del master ritrova il picco di 6,558535077527683 × 10⁻⁸ al frame 20.879 dei due lati e il rapporto col limite 0,2750848990981467. Zero campioni oltre soglia. La ricevuta esistente conserva tutte le osservazioni, incluse la prova di due e tre passi PCM e la misura di diafonia 0,020000014712377095. Guida, registro, timeline e mappa delle prove aggiornati. Collaudi fisici e deposito domestico restano alle condizioni registrate.
+
+Controlli ordinari verdi al secondo giro, dopo la correzione del segno meno nella guida. Verificata la coincidenza di `main` locale e remoto in sola lettura. Pronta la chiusura cumulativa MS-392/393.
+
+File toccati: tools/collaudo_ingressi_daw.py, tools/test_collaudo_ingressi_daw.py, tools/test_sessione_ardour.py, tools/roadmap-items.yml, research-vault/collaudo-ingressi-daw-20261204.json, research-vault/usi-fonti-progetto.json, docs/home-recording/README.md, docs/90-riferimenti/artefatti-e-prove.md, docs/90-riferimenti/fonti-progetto.md, docs/OPERATIONS-LOG.md, docs/TIMELINE.html, .claude/context/STACK.md, .claude/context/current-work.md, .claude/context/roadmap.md, .claude/memory/index.md, .claude/memory/progress.md.
+
+## 2026-12-10 - Master Ardour verificato prima della scrittura, MS-392
+
+**Template:** usata la verifica di non vacuità sul caricamento in una playlist alternativa e sulla pubblicazione di un WAV illeggibile. La CLI ha ricevuto un master silenzioso e ha conservato il rapporto con uscita 1 e destinazione assente quando richiesto.
+
+Verificati 22 casi Ardour e PCM, i cinque WAV di riferimento e il master già esportato da Studio. Il master conserva impronta e residuo di picco di 6,56 × 10⁻⁸ del fondo scala. La ricevuta include le impronte di tracce, sessione e master. Guida, stato, timeline e PDF di recap aggiornati. La suite completa di `chiudi-sessione.ps1 -SoloControlli -NoWipe` è verde. Interventi TrueNAS e collaudi fisici restano sospesi secondo le condizioni già registrate.
+
+File toccati: tools/sessione_ardour.py, tools/test_sessione_ardour.py, tools/collaudo_ingressi_daw.py, tools/test_collaudo_ingressi_daw.py, tools/roadmap-items.yml, docs/home-recording/README.md, docs/STATO-PROGETTO.md, docs/PENDING-ACTIONS.md, docs/OPERATIONS-LOG.md, docs/TIMELINE.html, docs/90-riferimenti/fonti-progetto.md, docs/latex/pdf/manifest.json, docs/latex/pdf/recap-progetto.pdf, research-vault/usi-fonti-progetto.json, .claude/context/current-work.md, .claude/context/roadmap.md, .claude/context/STACK.md, .claude/memory/index.md, .claude/memory/progress.md.
+
 ## 2026-12-10 - Riferimento comune A24 e conteggio bibliografico, MS-391
 
 **Template:** usate le prove di non vacuità su esito acustico e archivi, con una misura corrente in roadmap.

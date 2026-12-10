@@ -994,7 +994,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 866.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 868.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -2801,7 +2801,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 657.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 659.
 
 Contesto locale: Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato
 
@@ -4132,7 +4132,7 @@ Lettura: parziale. Distinzione fra Editor e modalità Lua dalla riga di comando.
 
 Usi progettuali dichiarati: MS-360: perimetro del caricamento headless e competenze dell’Editor.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Sessione Ardour A24», riga 43.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Sessione Ardour A24», riga 56.
 
 Contesto locale: La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua
 
@@ -4155,7 +4155,7 @@ Lettura: parziale. Sezione Mono Panner e comportamento agli estremi e al centro.
 
 Usi progettuali dichiarati: MS-369: interpretazione dei collegamenti e del panorama al master.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Dal banco a cinque WAV al master stereo», riga 73.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Dal banco a cinque WAV al master stereo», riga 88.
 
 Contesto locale: Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La
 
@@ -4213,7 +4213,7 @@ Lettura: parziale. Implementazione della creazione, inclusi input_auto_connect e
 
 Usi progettuali dichiarati: MS-365/366: firma con argomenti espliciti del generatore Ardour.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Sessione Ardour A24», riga 43.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Sessione Ardour A24», riga 56.
 
 Contesto locale: La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua
 
@@ -4244,7 +4244,7 @@ Lettura: parziale. Firma, vincoli e valori di ritorno di save_state.
 
 Usi progettuali dichiarati: MS-365/366: salvataggio della sessione a cinque ingressi e verifica di riapertura.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Sessione Ardour A24», riga 43.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Sessione Ardour A24», riga 56.
 
 Contesto locale: La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua
 
@@ -4275,7 +4275,7 @@ Lettura: parziale. Estratto consultato con attenuazione centrale di -3 dB e risc
 
 Usi progettuali dichiarati: MS-369/371: coefficiente 10^(-3/20) nel confronto PCM del master.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Dal banco a cinque WAV al master stereo», riga 73.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Dal banco a cinque WAV al master stereo», riga 88.
 
 Contesto locale: Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La
 
@@ -5569,7 +5569,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 866.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 868.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -7307,7 +7307,7 @@ Lettura: parziale. Voce del tarball Linux x86-64, con nome, architettura e impro
 
 Usi progettuali dichiarati: MS-358, provenienza del binario Linux per il confronto dei bounce con Windows.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Verifica incrociata con Ubuntu Studio», riga 128.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Verifica incrociata con Ubuntu Studio», riga 176.
 
 Contesto locale: Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://gi
 
@@ -7330,7 +7330,7 @@ Lettura: parziale. For agents and scripts, avvio demo, modifica del mixer, bounc
 
 Usi progettuali dichiarati: PA-034, esercizio offline con differenza rispetto alla base e ripetibilità a pari impostazioni.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 99.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 147.
 
 Contesto locale: Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. SoundCraft 0.21.0, For agents and scripts.
 
@@ -7353,7 +7353,7 @@ Lettura: parziale. Command-line tool, sottocomandi, Output and exit codes. Param
 
 Usi progettuali dichiarati: PA-034, banco ripetibile che separa fader ed EQ, controlla il mixer e misura il PCM di ciascun bounce.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Esercizio su fader ed EQ», riga 107.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Esercizio su fader ed EQ», riga 155.
 
 Contesto locale: Il banco su file usa SoundCraft CLI 0.21.0 e la stessa finestra di quattro secondi. Prepara base, solo fader, solo EQ e interventi combinati. In tutti i casi inserisce l'EQ nello stesso slot libero del Bass e fissa centro a 110 Hz e Q a 1. Nella variante EQ cambia il guadagno della ba
 

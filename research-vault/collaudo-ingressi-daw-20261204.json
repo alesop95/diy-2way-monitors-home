@@ -199,20 +199,40 @@
     "recording_session_template_verified": false
   },
   "ardour_session_verification": {
-    "microsteps": [363, 364, 365, 366],
+    "microsteps": [
+      363,
+      364,
+      365,
+      366
+    ],
     "ardour_version": "1:9.0.0+ds-1ubuntu2",
     "backend": "Dummy",
     "sample_rate_hz": 48000,
     "code_sha256": "418e6c0024dff6b4e351d4ad9c2c105c9380606815e9ce14129bd49451ee5260",
     "archive_sha256": "392fedb82a0e20f3000f1c01d0585a1829de2f07d47b527a8c827f9f364f5251",
     "session_sha256": "e175d1142ab96ca0c0b46856cb6577c37529c9597a2a9bec9205d00ad95dd4e6",
-    "mono_tracks_in_order": ["Batteria L", "Batteria R", "Chitarra DI", "Basso DI", "Voce"],
-    "pan": [0.0, 1.0, 0.5, 0.5, 0.5],
+    "mono_tracks_in_order": [
+      "Batteria L",
+      "Batteria R",
+      "Chitarra DI",
+      "Basso DI",
+      "Voce"
+    ],
+    "pan": [
+      0.0,
+      1.0,
+      0.5,
+      0.5,
+      0.5
+    ],
     "internal_connections": 10,
     "archived_external_connections": 0,
     "archived_engine_hints": false,
     "fresh_process_reopen_and_save": true,
-    "dummy_monitor_after_reopen": ["system:playback_1", "system:playback_2"],
+    "dummy_monitor_after_reopen": [
+      "system:playback_1",
+      "system:playback_2"
+    ],
     "physical_audio_qualified": false,
     "local_tests": 7
   },
@@ -317,5 +337,2107 @@
       "passed_after": 8
     }
   },
-  "numpy_version": "2.2.2"
+  "numpy_version": "2.2.2",
+  "ms393": {
+    "verification_date": "2026-12-10",
+    "scope": "digital_file_replay_and_synthetic_fixtures",
+    "hardware_qualified": false,
+    "python_version": "3.13.14",
+    "ffmpeg_version": "ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "tool_sha256": {
+      "tools/collaudo_ingressi_daw.py": "7925ebc1624d8745f7793141fe3e5ec73887a86add1d2bbc473cdf46ff6766ee",
+      "tools/sessione_ardour.py": "a5941e833e879d5b0af488deb74f4d35814760fc285d7a088717d03cb3b5a36f",
+      "tools/test_collaudo_ingressi_daw.py": "43862de75f8a853a4fbbfc129ac5b63d3ca967fd73a08c3f54c02ec93b89dc45",
+      "tools/test_sessione_ardour.py": "c1f4ec26da25043657f4c2f86a13261ad75ba878c8cbff8857b43d2de61fab24"
+    },
+    "session_archive_sha256": "392fedb82a0e20f3000f1c01d0585a1829de2f07d47b527a8c827f9f364f5251",
+    "session_verification": {
+      "sample_rate_hz": 48000,
+      "mono_tracks": [
+        "Batteria L",
+        "Batteria R",
+        "Chitarra DI",
+        "Basso DI",
+        "Voce"
+      ],
+      "pan": [
+        0.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "master_channels": 2,
+      "external_connections": 0,
+      "sha256": "e175d1142ab96ca0c0b46856cb6577c37529c9597a2a9bec9205d00ad95dd4e6"
+    },
+    "ardour_master_recheck": {
+      "samplerate_hz": 48000,
+      "frames": 48000,
+      "bitdepth": 24,
+      "sha256": "c2d1b0bd6c87609cc31af856472f61e3917a33d001ad73370e81c5587c197c4f",
+      "gains": {
+        "batteria-l": [
+          1.0,
+          0.0
+        ],
+        "batteria-r": [
+          0.0,
+          1.0
+        ],
+        "chitarra-di": [
+          0.7079457503175955,
+          0.7079457503175955
+        ],
+        "basso-di": [
+          0.7079457503175955,
+          0.7079457503175955
+        ],
+        "voce": [
+          0.7079457503175955,
+          0.7079457503175955
+        ]
+      },
+      "expected_gains": {
+        "batteria-l": [
+          1.0,
+          0.0
+        ],
+        "batteria-r": [
+          0.0,
+          1.0
+        ],
+        "chitarra-di": [
+          0.7079457843841379,
+          0.7079457843841379
+        ],
+        "basso-di": [
+          0.7079457843841379,
+          0.7079457843841379
+        ],
+        "voce": [
+          0.7079457843841379,
+          0.7079457843841379
+        ]
+      },
+      "max_peak_error": 6.558535077527683e-08,
+      "peak_error_to_limit_ratio": 0.2750848990981467,
+      "error_by_channel": {
+        "left": {
+          "peak": 6.558535077527683e-08,
+          "peak_pcm_steps": 0.5501697981962934,
+          "peak_frame_index": 20879,
+          "peak_to_limit_ratio": 0.2750848990981467,
+          "samples_above_limit": 0
+        },
+        "right": {
+          "peak": 6.558535077527683e-08,
+          "peak_pcm_steps": 0.5501697981962934,
+          "peak_frame_index": 20879,
+          "peak_to_limit_ratio": 0.2750848990981467,
+          "samples_above_limit": 0
+        }
+      },
+      "rms_error_by_channel": [
+        1.1443100304676256e-08,
+        1.1443100304676256e-08
+      ],
+      "peak_by_channel": [
+        0.1258925199508667,
+        0.1258925199508667
+      ],
+      "peak_error_limit": 2.384185791015625e-07,
+      "passed": true
+    },
+    "replayed_references": {
+      "44100": {
+        "archive_sha256": "e40c81dcf0bf2f498d2092626182632aef4a3048be2c4239acbfa1f520a3d7ab",
+        "pcm24": {
+          "samplerate_hz": 44100,
+          "frames_per_track": 44100,
+          "tracks": {
+            "batteria-l": {
+              "sha256": "4b889463935b3f3187b5e110e148bd4ba81bec1b4c8bc1d10a6ef5f3e7a77df1",
+              "detected_marker": "batteria-l",
+              "offset_samples": 0,
+              "relative_gain_db": 0.0,
+              "inverted": false,
+              "correlation": 1.0,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": 0,
+                  "gain": 1.0,
+                  "correlation": 1.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "batteria-r": {
+              "sha256": "717497cb4bc5453198a8c9cca639c2c4113bb6272fcd39c34948f4484373612d",
+              "detected_marker": "batteria-r",
+              "offset_samples": 0,
+              "relative_gain_db": 0.0,
+              "inverted": false,
+              "correlation": 1.0,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": 0,
+                  "gain": 1.0,
+                  "correlation": 1.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "chitarra-di": {
+              "sha256": "7026f4e21ac10cd18c63ae1836d791b4c8d1e194df90b63a5242bd65639053de",
+              "detected_marker": "chitarra-di",
+              "offset_samples": 0,
+              "relative_gain_db": 0.0,
+              "inverted": false,
+              "correlation": 1.0,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": 0,
+                  "gain": 1.0,
+                  "correlation": 1.0
+                },
+                "basso-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "basso-di": {
+              "sha256": "ad6ff96ae98719926d5e1825fc0dd82afbbcf2f024cd82452b3d386013c1c03f",
+              "detected_marker": "basso-di",
+              "offset_samples": 0,
+              "relative_gain_db": 0.0,
+              "inverted": false,
+              "correlation": 1.0,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": 0,
+                  "gain": 1.0,
+                  "correlation": 1.0
+                },
+                "voce": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "voce": {
+              "sha256": "b25d958ef4f08e49bfdd8bd898482ee5eeb860d1819758be8260eca96f7bbfba",
+              "detected_marker": "voce",
+              "offset_samples": 0,
+              "relative_gain_db": 0.0,
+              "inverted": false,
+              "correlation": 1.0,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": 0,
+                  "gain": 1.0,
+                  "correlation": 1.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            }
+          },
+          "maximum_offset_difference_samples": 0,
+          "skew_within_limit": true,
+          "skew_limit_samples": 0,
+          "search_margin_ms": 35,
+          "minimum_correlation": 0.98,
+          "maximum_other_marker_ratio": 0.01,
+          "passed": true
+        },
+        "pcm16": {
+          "samplerate_hz": 44100,
+          "frames_per_track": 44100,
+          "tracks": {
+            "batteria-l": {
+              "sha256": "11cef63cc4eb7f8b069f53591ca39b508c6612046029a92c96610df9e80bb320",
+              "detected_marker": "batteria-l",
+              "offset_samples": 0,
+              "relative_gain_db": -2.0215324041548736e-05,
+              "inverted": false,
+              "correlation": 0.9999999473742283,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": 0,
+                  "gain": 0.9999976726275189,
+                  "correlation": 0.9999999473742283
+                },
+                "batteria-r": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "batteria-r": {
+              "sha256": "c4e5777a6e6c7271b6c63a016362f58fb1220e1d6b6a273f4edd738b44181130",
+              "detected_marker": "batteria-r",
+              "offset_samples": 0,
+              "relative_gain_db": -2.0215324041548736e-05,
+              "inverted": false,
+              "correlation": 0.9999999473742283,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": 0,
+                  "gain": 0.9999976726275189,
+                  "correlation": 0.9999999473742283
+                },
+                "chitarra-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "chitarra-di": {
+              "sha256": "d713d21ec560493aa66daf23cfcaf84aab077785afa6f3e959b8722aace555b0",
+              "detected_marker": "chitarra-di",
+              "offset_samples": 0,
+              "relative_gain_db": -2.0215324041548736e-05,
+              "inverted": false,
+              "correlation": 0.9999999473742283,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": 0,
+                  "gain": 0.9999976726275189,
+                  "correlation": 0.9999999473742283
+                },
+                "basso-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "basso-di": {
+              "sha256": "deec5920f9ef2ba3af535ed2ec8fb53b4a8d1b349e7787616078ae483b18cd57",
+              "detected_marker": "basso-di",
+              "offset_samples": 0,
+              "relative_gain_db": -2.0215324041548736e-05,
+              "inverted": false,
+              "correlation": 0.9999999473742283,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": 0,
+                  "gain": 0.9999976726275189,
+                  "correlation": 0.9999999473742283
+                },
+                "voce": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "voce": {
+              "sha256": "b12b924012262db068e39a8c042588333e98b808cb5c9bc705a23e53260669f3",
+              "detected_marker": "voce",
+              "offset_samples": 0,
+              "relative_gain_db": -2.0215324041548736e-05,
+              "inverted": false,
+              "correlation": 0.9999999473742283,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1544,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": 0,
+                  "gain": 0.9999976726275189,
+                  "correlation": 0.9999999473742283
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            }
+          },
+          "maximum_offset_difference_samples": 0,
+          "skew_within_limit": true,
+          "skew_limit_samples": 0,
+          "search_margin_ms": 35,
+          "minimum_correlation": 0.98,
+          "maximum_other_marker_ratio": 0.01,
+          "passed": true
+        }
+      },
+      "48000": {
+        "archive_sha256": "17389cafe4bae7f4b39e91bc68025ccd505d36acb5c7b096c1fcaa9610cf7455",
+        "pcm24": {
+          "samplerate_hz": 48000,
+          "frames_per_track": 48000,
+          "tracks": {
+            "batteria-l": {
+              "sha256": "b82c3e360580d7768244c045bbc3fa511880533a68bef1f46fe5f4a79143a954",
+              "detected_marker": "batteria-l",
+              "offset_samples": 0,
+              "relative_gain_db": 0.0,
+              "inverted": false,
+              "correlation": 1.0,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": 0,
+                  "gain": 1.0,
+                  "correlation": 1.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "batteria-r": {
+              "sha256": "8ece2df3ea4ad8d23b09d714190fa08b4545cf34b21388c0f2494f6b7adc43ff",
+              "detected_marker": "batteria-r",
+              "offset_samples": 0,
+              "relative_gain_db": 0.0,
+              "inverted": false,
+              "correlation": 1.0,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": 0,
+                  "gain": 1.0,
+                  "correlation": 1.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "chitarra-di": {
+              "sha256": "01e217fe4c24fd74a4c004a7fb001e040520aedb88a4be38c0a0afd976d27333",
+              "detected_marker": "chitarra-di",
+              "offset_samples": 0,
+              "relative_gain_db": 0.0,
+              "inverted": false,
+              "correlation": 1.0,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": 0,
+                  "gain": 1.0,
+                  "correlation": 1.0
+                },
+                "basso-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "basso-di": {
+              "sha256": "b31962a482548181bff41f27a452f7591f24cf6b9203674a58f0912b5e42bfa0",
+              "detected_marker": "basso-di",
+              "offset_samples": 0,
+              "relative_gain_db": 0.0,
+              "inverted": false,
+              "correlation": 1.0,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": 0,
+                  "gain": 1.0,
+                  "correlation": 1.0
+                },
+                "voce": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "voce": {
+              "sha256": "915a9ebc1846c642b8586e8b2632bcc609d5fa78a870b5c11030e059eeba8d37",
+              "detected_marker": "voce",
+              "offset_samples": 0,
+              "relative_gain_db": 0.0,
+              "inverted": false,
+              "correlation": 1.0,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": 0,
+                  "gain": 1.0,
+                  "correlation": 1.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            }
+          },
+          "maximum_offset_difference_samples": 0,
+          "skew_within_limit": true,
+          "skew_limit_samples": 0,
+          "search_margin_ms": 35,
+          "minimum_correlation": 0.98,
+          "maximum_other_marker_ratio": 0.01,
+          "passed": true
+        },
+        "pcm16": {
+          "samplerate_hz": 48000,
+          "frames_per_track": 48000,
+          "tracks": {
+            "batteria-l": {
+              "sha256": "b02da0af36bb263b9f2e8456900124c1541caebc356bf93ab90bd4b6e9f941ba",
+              "detected_marker": "batteria-l",
+              "offset_samples": 0,
+              "relative_gain_db": -6.539097378701185e-05,
+              "inverted": false,
+              "correlation": 0.999999949357926,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": 0,
+                  "gain": 0.9999924716142655,
+                  "correlation": 0.999999949357926
+                },
+                "batteria-r": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "batteria-r": {
+              "sha256": "85ab4f3f87bad53f6c44496dd52503871215c450d54825419b1c6a7de7f4c8ce",
+              "detected_marker": "batteria-r",
+              "offset_samples": 0,
+              "relative_gain_db": -6.539097378701185e-05,
+              "inverted": false,
+              "correlation": 0.999999949357926,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": 0,
+                  "gain": 0.9999924716142655,
+                  "correlation": 0.999999949357926
+                },
+                "chitarra-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "chitarra-di": {
+              "sha256": "a706426fd5374694d0fabce40ca524d779bc529238f571015e264c6ccd0c983d",
+              "detected_marker": "chitarra-di",
+              "offset_samples": 0,
+              "relative_gain_db": -6.539097378701185e-05,
+              "inverted": false,
+              "correlation": 0.999999949357926,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": 0,
+                  "gain": 0.9999924716142655,
+                  "correlation": 0.999999949357926
+                },
+                "basso-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "basso-di": {
+              "sha256": "58ff86fc91138ae5285ad80c6cde16d280f18aeda9197f2a85c4c0a5c566e7a1",
+              "detected_marker": "basso-di",
+              "offset_samples": 0,
+              "relative_gain_db": -6.539097378701185e-05,
+              "inverted": false,
+              "correlation": 0.999999949357926,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": 0,
+                  "gain": 0.9999924716142655,
+                  "correlation": 0.999999949357926
+                },
+                "voce": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            },
+            "voce": {
+              "sha256": "7de5ec3b2fda714ce9f660cc23f1ffa3b664b2a8b4fc5c31d65d330c746b817c",
+              "detected_marker": "voce",
+              "offset_samples": 0,
+              "relative_gain_db": -6.539097378701185e-05,
+              "inverted": false,
+              "correlation": 0.999999949357926,
+              "other_marker_ratio": 0.0,
+              "full_scale_samples": 0,
+              "candidate_markers": {
+                "batteria-l": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "batteria-r": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "chitarra-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "basso-di": {
+                  "offset_samples": -1680,
+                  "gain": 0.0,
+                  "correlation": 0.0
+                },
+                "voce": {
+                  "offset_samples": 0,
+                  "gain": 0.9999924716142655,
+                  "correlation": 0.999999949357926
+                }
+              },
+              "checks": {
+                "correlation_within_limit": true,
+                "expected_marker": true,
+                "positive_polarity": true,
+                "other_markers_within_limit": true,
+                "zero_full_scale_samples": true
+              },
+              "within_tolerance": true
+            }
+          },
+          "maximum_offset_difference_samples": 0,
+          "skew_within_limit": true,
+          "skew_limit_samples": 0,
+          "search_margin_ms": 35,
+          "minimum_correlation": 0.98,
+          "maximum_other_marker_ratio": 0.01,
+          "passed": true
+        }
+      }
+    },
+    "fixture_report": {
+      "complete": true,
+      "test_methods": 22,
+      "numpy_version": "2.2.2",
+      "cases": {
+        "IngressiDaw.test_common_delay_is_allowed_and_relative_skew_is_detected": {
+          "common_delay": {
+            "batteria-l": 37,
+            "batteria-r": 37,
+            "chitarra-di": 37,
+            "basso-di": 37,
+            "voce": 37
+          },
+          "relative_delay": {
+            "maximum_offset_difference_samples": 3,
+            "skew_limit_samples": 1,
+            "passed": false
+          }
+        },
+        "IngressiDaw.test_gain_is_reported_and_full_scale_counted": {
+          "half_amplitude": {
+            "sha256": "e09ad1279053a88c85f96ff28beefc09c771cb7d1ba3ba569b08d4066c6c3404",
+            "detected_marker": "voce",
+            "offset_samples": 0,
+            "relative_gain_db": -6.020600398207872,
+            "inverted": false,
+            "correlation": 0.9999999999988239,
+            "other_marker_ratio": 0.0,
+            "full_scale_samples": 0,
+            "candidate_markers": {
+              "batteria-l": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "batteria-r": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "chitarra-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "basso-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "voce": {
+                "offset_samples": 0,
+                "gain": 0.4999999720852869,
+                "correlation": 0.9999999999988239
+              }
+            },
+            "checks": {
+              "correlation_within_limit": true,
+              "expected_marker": true,
+              "positive_polarity": true,
+              "other_markers_within_limit": true,
+              "zero_full_scale_samples": true
+            },
+            "within_tolerance": true
+          },
+          "saturation": {
+            "sha256": "4e9ddd69dc2581ae3ee1f0f0cfdebc2a7d30214990450410c09ddac27551160c",
+            "detected_marker": "voce",
+            "offset_samples": 0,
+            "relative_gain_db": 0.0,
+            "inverted": false,
+            "correlation": 1.0,
+            "other_marker_ratio": 0.0,
+            "full_scale_samples": 1,
+            "candidate_markers": {
+              "batteria-l": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "batteria-r": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "chitarra-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "basso-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "voce": {
+                "offset_samples": 0,
+                "gain": 1.0,
+                "correlation": 1.0
+              }
+            },
+            "checks": {
+              "correlation_within_limit": true,
+              "expected_marker": true,
+              "positive_polarity": true,
+              "other_markers_within_limit": true,
+              "zero_full_scale_samples": false
+            },
+            "within_tolerance": false
+          }
+        },
+        "IngressiDaw.test_inversion_leakage_and_silence_are_rejected": {
+          "inverted": {
+            "sha256": "8a78f88126d9bddcd46e8db1e2c43df0f6a31e42e2a95969d20d1a419d171220",
+            "detected_marker": "voce",
+            "offset_samples": 0,
+            "relative_gain_db": 0.0,
+            "inverted": true,
+            "correlation": 1.0,
+            "other_marker_ratio": 0.0,
+            "full_scale_samples": 0,
+            "candidate_markers": {
+              "batteria-l": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "batteria-r": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "chitarra-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "basso-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "voce": {
+                "offset_samples": 0,
+                "gain": -1.0,
+                "correlation": 1.0
+              }
+            },
+            "checks": {
+              "correlation_within_limit": true,
+              "expected_marker": true,
+              "positive_polarity": false,
+              "other_markers_within_limit": true,
+              "zero_full_scale_samples": true
+            },
+            "within_tolerance": false
+          },
+          "other_marker_ratio": {
+            "sha256": "76c144abe84e886becddf70744f53edc23eaf1e33957bed8e82f301f051e370b",
+            "detected_marker": "voce",
+            "offset_samples": 0,
+            "relative_gain_db": 0.0,
+            "inverted": false,
+            "correlation": 1.0,
+            "other_marker_ratio": 0.020000014712377095,
+            "full_scale_samples": 0,
+            "candidate_markers": {
+              "batteria-l": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "batteria-r": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "chitarra-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "basso-di": {
+                "offset_samples": 0,
+                "gain": 0.020000014712377095,
+                "correlation": 0.9999999995032209
+              },
+              "voce": {
+                "offset_samples": 0,
+                "gain": 1.0,
+                "correlation": 1.0
+              }
+            },
+            "checks": {
+              "correlation_within_limit": true,
+              "expected_marker": true,
+              "positive_polarity": true,
+              "other_markers_within_limit": false,
+              "zero_full_scale_samples": true
+            },
+            "within_tolerance": false
+          },
+          "detected_marker": {
+            "sha256": "2c43af5358390950b8fd532fe24173800155df4553ad174ed3512c3cf002ab36",
+            "detected_marker": null,
+            "offset_samples": null,
+            "relative_gain_db": null,
+            "inverted": null,
+            "correlation": 0.0,
+            "other_marker_ratio": null,
+            "full_scale_samples": 0,
+            "candidate_markers": {
+              "batteria-l": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "batteria-r": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "chitarra-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "basso-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "voce": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              }
+            },
+            "checks": {
+              "correlation_within_limit": false,
+              "expected_marker": null,
+              "positive_polarity": null,
+              "other_markers_within_limit": null,
+              "zero_full_scale_samples": true
+            },
+            "within_tolerance": false
+          }
+        },
+        "IngressiDaw.test_reference_passes_at_both_rates": {
+          "44100": {
+            "passed": true,
+            "skew_samples": 0,
+            "min_correlation": 1.0,
+            "source_sha256": {
+              "batteria-l": "4b889463935b3f3187b5e110e148bd4ba81bec1b4c8bc1d10a6ef5f3e7a77df1",
+              "batteria-r": "717497cb4bc5453198a8c9cca639c2c4113bb6272fcd39c34948f4484373612d",
+              "chitarra-di": "7026f4e21ac10cd18c63ae1836d791b4c8d1e194df90b63a5242bd65639053de",
+              "basso-di": "ad6ff96ae98719926d5e1825fc0dd82afbbcf2f024cd82452b3d386013c1c03f",
+              "voce": "b25d958ef4f08e49bfdd8bd898482ee5eeb860d1819758be8260eca96f7bbfba"
+            }
+          },
+          "48000": {
+            "passed": true,
+            "skew_samples": 0,
+            "min_correlation": 1.0,
+            "source_sha256": {
+              "batteria-l": "b82c3e360580d7768244c045bbc3fa511880533a68bef1f46fe5f4a79143a954",
+              "batteria-r": "8ece2df3ea4ad8d23b09d714190fa08b4545cf34b21388c0f2494f6b7adc43ff",
+              "chitarra-di": "01e217fe4c24fd74a4c004a7fb001e040520aedb88a4be38c0a0afd976d27333",
+              "basso-di": "b31962a482548181bff41f27a452f7591f24cf6b9203674a58f0912b5e42bfa0",
+              "voce": "915a9ebc1846c642b8586e8b2632bcc609d5fa78a870b5c11030e059eeba8d37"
+            }
+          }
+        },
+        "IngressiDaw.test_swapped_tracks_are_identified_by_the_signal": {
+          "batteria-l": {
+            "sha256": "8ece2df3ea4ad8d23b09d714190fa08b4545cf34b21388c0f2494f6b7adc43ff",
+            "detected_marker": "batteria-r",
+            "offset_samples": 0,
+            "relative_gain_db": 0.0,
+            "inverted": false,
+            "correlation": 1.0,
+            "other_marker_ratio": 0.0,
+            "full_scale_samples": 0,
+            "candidate_markers": {
+              "batteria-l": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "batteria-r": {
+                "offset_samples": 0,
+                "gain": 1.0,
+                "correlation": 1.0
+              },
+              "chitarra-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "basso-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "voce": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              }
+            },
+            "checks": {
+              "correlation_within_limit": true,
+              "expected_marker": false,
+              "positive_polarity": true,
+              "other_markers_within_limit": true,
+              "zero_full_scale_samples": true
+            },
+            "within_tolerance": false
+          },
+          "batteria-r": {
+            "sha256": "b82c3e360580d7768244c045bbc3fa511880533a68bef1f46fe5f4a79143a954",
+            "detected_marker": "batteria-l",
+            "offset_samples": 0,
+            "relative_gain_db": 0.0,
+            "inverted": false,
+            "correlation": 1.0,
+            "other_marker_ratio": 0.0,
+            "full_scale_samples": 0,
+            "candidate_markers": {
+              "batteria-l": {
+                "offset_samples": 0,
+                "gain": 1.0,
+                "correlation": 1.0
+              },
+              "batteria-r": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "chitarra-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "basso-di": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              },
+              "voce": {
+                "offset_samples": -1680,
+                "gain": 0.0,
+                "correlation": 0.0
+              }
+            },
+            "checks": {
+              "correlation_within_limit": true,
+              "expected_marker": false,
+              "positive_polarity": true,
+              "other_markers_within_limit": true,
+              "zero_full_scale_samples": true
+            },
+            "within_tolerance": false
+          }
+        },
+        "MasterArdour.test_accetta_legge_pan_esatta_e_quantizzata": {
+          "samplerate_hz": 48000,
+          "frames": 48000,
+          "bitdepth": 24,
+          "sha256": "81a587c45e8fc1fbc9e95cb18b9c82259b7b94db2ba55d9e82291e5bb1cf0bb1",
+          "gains": {
+            "batteria-l": [
+              1.0,
+              0.0
+            ],
+            "batteria-r": [
+              0.0,
+              1.0
+            ],
+            "chitarra-di": [
+              0.7079457727867029,
+              0.7079457727867029
+            ],
+            "basso-di": [
+              0.7079457727867029,
+              0.7079457727867029
+            ],
+            "voce": [
+              0.7079457727867029,
+              0.7079457727867029
+            ]
+          },
+          "expected_gains": {
+            "batteria-l": [
+              1.0,
+              0.0
+            ],
+            "batteria-r": [
+              0.0,
+              1.0
+            ],
+            "chitarra-di": [
+              0.7079457843841379,
+              0.7079457843841379
+            ],
+            "basso-di": [
+              0.7079457843841379,
+              0.7079457843841379
+            ],
+            "voce": [
+              0.7079457843841379,
+              0.7079457843841379
+            ]
+          },
+          "max_peak_error": 5.958758515084428e-08,
+          "peak_error_to_limit_ratio": 0.24992844674852677,
+          "error_by_channel": {
+            "left": {
+              "peak": 5.958758515084428e-08,
+              "peak_pcm_steps": 0.49985689349705353,
+              "peak_frame_index": 20536,
+              "peak_to_limit_ratio": 0.24992844674852677,
+              "samples_above_limit": 0
+            },
+            "right": {
+              "peak": 5.958758515084428e-08,
+              "peak_pcm_steps": 0.49985689349705353,
+              "peak_frame_index": 20536,
+              "peak_to_limit_ratio": 0.24992844674852677,
+              "samples_above_limit": 0
+            }
+          },
+          "rms_error_by_channel": [
+            1.1419262194062642e-08,
+            1.1419262194062642e-08
+          ],
+          "peak_by_channel": [
+            0.1258925199508667,
+            0.1258925199508667
+          ],
+          "peak_error_limit": 2.384185791015625e-07,
+          "passed": true
+        },
+        "MasterArdour.test_rifiuta_contaminazione_anche_fuori_dai_marcatori": {
+          "2": {
+            "passed": true,
+            "peak_to_limit_ratio": 1.0,
+            "sha256": "4fd1b0930eca9ac349001f076a9f4efbc793ded56f4237a601c152586008274d",
+            "by_channel": {
+              "left": {
+                "peak": 5.958758515084428e-08,
+                "peak_pcm_steps": 0.49985689349705353,
+                "peak_frame_index": 20536,
+                "peak_to_limit_ratio": 0.24992844674852677,
+                "samples_above_limit": 0
+              },
+              "right": {
+                "peak": 2.384185791015625e-07,
+                "peak_pcm_steps": 2.0,
+                "peak_frame_index": 100,
+                "peak_to_limit_ratio": 1.0,
+                "samples_above_limit": 0
+              }
+            }
+          },
+          "3": {
+            "passed": false,
+            "peak_to_limit_ratio": 1.5,
+            "sha256": "4d3e6d52e011dad0ba1f405dd453ca9591ac41478d3694f2f06b4a0f3af7998a",
+            "by_channel": {
+              "left": {
+                "peak": 5.958758515084428e-08,
+                "peak_pcm_steps": 0.49985689349705353,
+                "peak_frame_index": 20536,
+                "peak_to_limit_ratio": 0.24992844674852677,
+                "samples_above_limit": 0
+              },
+              "right": {
+                "peak": 3.5762786865234375e-07,
+                "peak_pcm_steps": 3.0,
+                "peak_frame_index": 100,
+                "peak_to_limit_ratio": 1.5,
+                "samples_above_limit": 1
+              }
+            }
+          },
+          "4": {
+            "passed": false,
+            "peak_to_limit_ratio": 2.0,
+            "sha256": "34e9ad7f4a89989d1353309d61f34940014a9bfb60e30aa86c45288a78e0433e",
+            "by_channel": {
+              "left": {
+                "peak": 5.958758515084428e-08,
+                "peak_pcm_steps": 0.49985689349705353,
+                "peak_frame_index": 20536,
+                "peak_to_limit_ratio": 0.24992844674852677,
+                "samples_above_limit": 0
+              },
+              "right": {
+                "peak": 4.76837158203125e-07,
+                "peak_pcm_steps": 4.0,
+                "peak_frame_index": 100,
+                "peak_to_limit_ratio": 2.0,
+                "samples_above_limit": 1
+              }
+            }
+          }
+        },
+        "MasterArdour.test_rifiuta_lati_scambiati_ritardo_e_abbassamento_del_master": {
+          "swapped_stereo": {
+            "samplerate_hz": 48000,
+            "frames": 48000,
+            "bitdepth": 24,
+            "sha256": "ccd901790e1fa59ca6a13ab76887a949559e6cd21097391f27524683d0e69867",
+            "gains": {
+              "batteria-l": [
+                0.0,
+                1.0
+              ],
+              "batteria-r": [
+                1.0,
+                0.0
+              ],
+              "chitarra-di": [
+                0.7079457727867029,
+                0.7079457727867029
+              ],
+              "basso-di": [
+                0.7079457727867029,
+                0.7079457727867029
+              ],
+              "voce": [
+                0.7079457727867029,
+                0.7079457727867029
+              ]
+            },
+            "expected_gains": {
+              "batteria-l": [
+                1.0,
+                0.0
+              ],
+              "batteria-r": [
+                0.0,
+                1.0
+              ],
+              "chitarra-di": [
+                0.7079457843841379,
+                0.7079457843841379
+              ],
+              "basso-di": [
+                0.7079457843841379,
+                0.7079457843841379
+              ],
+              "voce": [
+                0.7079457843841379,
+                0.7079457843841379
+              ]
+            },
+            "max_peak_error": 0.1258925199508667,
+            "peak_error_to_limit_ratio": 528031.5,
+            "error_by_channel": {
+              "left": {
+                "peak": 0.1258925199508667,
+                "peak_pcm_steps": 1056063.0,
+                "peak_frame_index": 6891,
+                "peak_to_limit_ratio": 528031.5,
+                "samples_above_limit": 3446
+              },
+              "right": {
+                "peak": 0.1258925199508667,
+                "peak_pcm_steps": 1056063.0,
+                "peak_frame_index": 6891,
+                "peak_to_limit_ratio": 528031.5,
+                "samples_above_limit": 3446
+              }
+            },
+            "rms_error_by_channel": [
+              0.014661054884822196,
+              0.014661054884822196
+            ],
+            "peak_by_channel": [
+              0.1258925199508667,
+              0.1258925199508667
+            ],
+            "peak_error_limit": 2.384185791015625e-07,
+            "passed": false
+          },
+          "delay_one_frame": {
+            "samplerate_hz": 48000,
+            "frames": 48000,
+            "bitdepth": 24,
+            "sha256": "39dc7639f1d126220d5862df4d0fe6e7819f7779cbe7247e5b0d6c45dbbab339",
+            "gains": {
+              "batteria-l": [
+                0.9642295456689266,
+                0.0
+              ],
+              "batteria-r": [
+                0.0,
+                0.9642295456689266
+              ],
+              "chitarra-di": [
+                0.6826222232315007,
+                0.6826222232315007
+              ],
+              "basso-di": [
+                0.6826222232315007,
+                0.6826222232315007
+              ],
+              "voce": [
+                0.6826222232315007,
+                0.6826222232315007
+              ]
+            },
+            "expected_gains": {
+              "batteria-l": [
+                1.0,
+                0.0
+              ],
+              "batteria-r": [
+                0.0,
+                1.0
+              ],
+              "chitarra-di": [
+                0.7079457843841379,
+                0.7079457843841379
+              ],
+              "basso-di": [
+                0.7079457843841379,
+                0.7079457843841379
+              ],
+              "voce": [
+                0.7079457843841379,
+                0.7079457843841379
+              ]
+            },
+            "max_peak_error": 0.034856557846069336,
+            "peak_error_to_limit_ratio": 146199.0,
+            "error_by_channel": {
+              "left": {
+                "peak": 0.034856557846069336,
+                "peak_pcm_steps": 292398.0,
+                "peak_frame_index": 6987,
+                "peak_to_limit_ratio": 146199.0,
+                "samples_above_limit": 6892
+              },
+              "right": {
+                "peak": 0.034856557846069336,
+                "peak_pcm_steps": 292398.0,
+                "peak_frame_index": 13947,
+                "peak_to_limit_ratio": 146199.0,
+                "samples_above_limit": 6892
+              }
+            },
+            "rms_error_by_channel": [
+              0.004387393973834549,
+              0.004387393973834549
+            ],
+            "peak_by_channel": [
+              0.1258925199508667,
+              0.1258925199508667
+            ],
+            "peak_error_limit": 2.384185791015625e-07,
+            "passed": false
+          },
+          "gain_0_99": {
+            "samplerate_hz": 48000,
+            "frames": 48000,
+            "bitdepth": 24,
+            "sha256": "2533d3d90678dff036497a5a4b965fa3360ae2e7105a7ef70419cfc50d8d7ed9",
+            "gains": {
+              "batteria-l": [
+                0.9899999931824472,
+                0.0
+              ],
+              "batteria-r": [
+                0.0,
+                0.9899999931824472
+              ],
+              "chitarra-di": [
+                0.7008663458677645,
+                0.7008663458677645
+              ],
+              "basso-di": [
+                0.7008663458677645,
+                0.7008663458677645
+              ],
+              "voce": [
+                0.7008663458677645,
+                0.7008663458677645
+              ]
+            },
+            "expected_gains": {
+              "batteria-l": [
+                1.0,
+                0.0
+              ],
+              "batteria-r": [
+                0.0,
+                1.0
+              ],
+              "chitarra-di": [
+                0.7079457843841379,
+                0.7079457843841379
+              ],
+              "basso-di": [
+                0.7079457843841379,
+                0.7079457843841379
+              ],
+              "voce": [
+                0.7079457843841379,
+                0.7079457843841379
+              ]
+            },
+            "max_peak_error": 0.0012589693069458008,
+            "peak_error_to_limit_ratio": 5280.5,
+            "error_by_channel": {
+              "left": {
+                "peak": 0.0012589693069458008,
+                "peak_pcm_steps": 10561.0,
+                "peak_frame_index": 6891,
+                "peak_to_limit_ratio": 5280.5,
+                "samples_above_limit": 6806
+              },
+              "right": {
+                "peak": 0.0012589693069458008,
+                "peak_pcm_steps": 10561.0,
+                "peak_frame_index": 13851,
+                "peak_to_limit_ratio": 5280.5,
+                "samples_above_limit": 6806
+              }
+            },
+            "rms_error_by_channel": [
+              0.00016403207506015963,
+              0.00016403207506015963
+            ],
+            "peak_by_channel": [
+              0.1246335506439209,
+              0.1246335506439209
+            ],
+            "peak_error_limit": 2.384185791015625e-07,
+            "passed": false
+          }
+        },
+        "MasterArdour.test_rifiuta_un_master_troncato": {
+          "short_header": "Atteso master stereo PCM24 a 48 kHz di 48000 frame",
+          "short_payload": "Master WAV troncato"
+        },
+        "RenderTest.test_il_collaudo_non_scrive_un_master_silenzioso_fuori_soglia": {
+          "strict": {
+            "returncode": 1,
+            "written": false,
+            "report": {
+              "sha256": "d7264d809422869548bde66158cec79e7010b01423a4f5fb94826b5bbd3c7749",
+              "session_sha256": "cc47aee7df5892120adcfd9c4dcda9452135d8566170820e6697a5bd9baa7c89",
+              "references_sha256": {
+                "batteria-l.wav": "b82c3e360580d7768244c045bbc3fa511880533a68bef1f46fe5f4a79143a954",
+                "batteria-r.wav": "8ece2df3ea4ad8d23b09d714190fa08b4545cf34b21388c0f2494f6b7adc43ff",
+                "chitarra-di.wav": "01e217fe4c24fd74a4c004a7fb001e040520aedb88a4be38c0a0afd976d27333",
+                "basso-di.wav": "b31962a482548181bff41f27a452f7591f24cf6b9203674a58f0912b5e42bfa0",
+                "voce.wav": "915a9ebc1846c642b8586e8b2632bcc609d5fa78a870b5c11030e059eeba8d37"
+              },
+              "master": {
+                "samplerate_hz": 48000,
+                "frames": 48000,
+                "bitdepth": 24,
+                "sha256": "d7264d809422869548bde66158cec79e7010b01423a4f5fb94826b5bbd3c7749",
+                "gains": {
+                  "batteria-l": [
+                    0.0,
+                    0.0
+                  ],
+                  "batteria-r": [
+                    0.0,
+                    0.0
+                  ],
+                  "chitarra-di": [
+                    0.0,
+                    0.0
+                  ],
+                  "basso-di": [
+                    0.0,
+                    0.0
+                  ],
+                  "voce": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "expected_gains": {
+                  "batteria-l": [
+                    1.0,
+                    0.0
+                  ],
+                  "batteria-r": [
+                    0.0,
+                    1.0
+                  ],
+                  "chitarra-di": [
+                    0.7079457843841379,
+                    0.7079457843841379
+                  ],
+                  "basso-di": [
+                    0.7079457843841379,
+                    0.7079457843841379
+                  ],
+                  "voce": [
+                    0.7079457843841379,
+                    0.7079457843841379
+                  ]
+                },
+                "max_peak_error": 0.1258925199508667,
+                "peak_error_to_limit_ratio": 528031.5,
+                "error_by_channel": {
+                  "left": {
+                    "peak": 0.1258925199508667,
+                    "peak_pcm_steps": 1056063.0,
+                    "peak_frame_index": 6891,
+                    "peak_to_limit_ratio": 528031.5,
+                    "samples_above_limit": 6892
+                  },
+                  "right": {
+                    "peak": 0.1258925199508667,
+                    "peak_pcm_steps": 1056063.0,
+                    "peak_frame_index": 13851,
+                    "peak_to_limit_ratio": 528031.5,
+                    "samples_above_limit": 6892
+                  }
+                },
+                "rms_error_by_channel": [
+                  0.01640322988142504,
+                  0.01640322988142504
+                ],
+                "peak_by_channel": [
+                  0.0,
+                  0.0
+                ],
+                "peak_error_limit": 2.384185791015625e-07,
+                "passed": false
+              }
+            }
+          },
+          "diagnostic": {
+            "returncode": 0,
+            "written": true,
+            "master_passed": false,
+            "sha256": "d7264d809422869548bde66158cec79e7010b01423a4f5fb94826b5bbd3c7749"
+          }
+        },
+        "RenderTest.test_rifiuta_master_invalido_anche_se_ardour_restituisce_successo": {
+          "returncode": 2,
+          "error": "Sessione Ardour A24: Intestazione WAV del master illeggibile",
+          "written": false
+        },
+        "RoutingTest.test_accetta_le_sole_uscite_virtuali_durante_il_secondo_salvataggio": {
+          "validations": [
+            {
+              "dummy_monitor": true,
+              "passed": true
+            },
+            {
+              "dummy_monitor": false,
+              "passed": false,
+              "error": "Routing imprevisto per Master/audio_out 1"
+            },
+            {
+              "dummy_monitor": true,
+              "passed": false,
+              "error": "Il nuovo salvataggio deve usare il backend virtuale Dummy"
+            }
+          ]
+        },
+        "RoutingTest.test_accetta_sessione_portabile": {
+          "validations": [
+            {
+              "dummy_monitor": false,
+              "passed": true
+            }
+          ]
+        },
+        "RoutingTest.test_il_click_del_banco_puo_collegarsi_solo_all_uscita_dummy_corrispondente": {
+          "validations": [
+            {
+              "dummy_monitor": true,
+              "passed": true
+            },
+            {
+              "dummy_monitor": true,
+              "passed": false,
+              "error": "La sessione contiene collegamenti fuori dal routing previsto"
+            },
+            {
+              "dummy_monitor": false,
+              "passed": false,
+              "error": "La sessione contiene collegamenti fuori dal routing previsto"
+            }
+          ]
+        },
+        "RoutingTest.test_rifiuta_bus_che_si_spaccia_per_traccia": {
+          "validations": [
+            {
+              "dummy_monitor": false,
+              "passed": false,
+              "error": "Voce deve essere una traccia con playlist audio dedicata"
+            }
+          ]
+        },
+        "RoutingTest.test_rifiuta_due_tracce_con_lo_stesso_id": {
+          "validations": [
+            {
+              "dummy_monitor": false,
+              "passed": false,
+              "error": "ID di traccia assenti o duplicati"
+            }
+          ]
+        },
+        "RoutingTest.test_rifiuta_id_playlist_duplicati": {
+          "validations": [
+            {
+              "dummy_monitor": false,
+              "passed": false,
+              "error": "ID di playlist assenti o duplicati"
+            }
+          ]
+        },
+        "RoutingTest.test_rifiuta_ingresso_fisico_da_un_altro_backend": {
+          "validations": [
+            {
+              "dummy_monitor": false,
+              "passed": false,
+              "error": "La sessione contiene collegamenti fuori dal routing previsto"
+            }
+          ]
+        },
+        "RoutingTest.test_rifiuta_panorama_destro_al_centro": {
+          "validations": [
+            {
+              "dummy_monitor": false,
+              "passed": false,
+              "error": "Panorama imprevisto per Batteria R"
+            }
+          ]
+        },
+        "RoutingTest.test_rifiuta_tracce_presentate_in_ordine_diverso_dal_banco": {
+          "validations": [
+            {
+              "dummy_monitor": false,
+              "passed": false,
+              "error": "Ordine imprevisto per Chitarra DI"
+            }
+          ]
+        },
+        "RoutingTest.test_rifiuta_uscite_invertite_anche_se_entrambi_i_canali_sono_presenti": {
+          "validations": [
+            {
+              "dummy_monitor": false,
+              "passed": false,
+              "error": "Routing imprevisto per Voce/audio_out 1"
+            }
+          ]
+        },
+        "RoutingTest.test_usa_la_playlist_attiva_anche_con_una_playlist_alternativa": {
+          "validations": [
+            {
+              "dummy_monitor": false,
+              "passed": true
+            }
+          ],
+          "active_regions": [
+            "voce"
+          ],
+          "alternative_regions": 0
+        }
+      }
+    },
+    "fixture_repeat_stdout_identical": true,
+    "commands": {
+      "generate_44100": [
+        "python",
+        "-B",
+        "tools/collaudo_ingressi_daw.py",
+        "--reference",
+        "<riferimenti-44100.zip>",
+        "--rate",
+        "44100"
+      ],
+      "pcm16_conversion": [
+        "ffmpeg",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-n",
+        "-i",
+        "<sorgente.wav>",
+        "-c:a",
+        "pcm_s16le",
+        "<uscita.wav>"
+      ],
+      "mono_check": [
+        "python",
+        "-B",
+        "tools/collaudo_ingressi_daw.py",
+        "--check",
+        "<zip-o-cartella>",
+        "--max-skew-samples",
+        "0"
+      ],
+      "session_check": [
+        "python",
+        "-B",
+        "tools/sessione_ardour.py",
+        "--verify",
+        "build/sessione-ardour-a24.zip"
+      ],
+      "master_check": [
+        "python",
+        "-B",
+        "tools/collaudo_ingressi_daw.py",
+        "--check-master",
+        "build/collaudo-ardour-a24.wav"
+      ],
+      "automatic_reporting": [
+        "python",
+        "-B",
+        "tools/test_collaudo_ingressi_daw.py",
+        "--report"
+      ]
+    }
+  }
 }

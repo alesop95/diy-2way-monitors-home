@@ -6565,6 +6565,28 @@ Rigenerato `build/fascicolo-a24.zip` con la procedura aggiornata. `python -B too
 
 La roadmap ora legge il conteggio della mappa bibliografica da `mappa_fonti_progetto.py --check`. Alla data del controllo il registro conta 340 fonti web e 574 usi. La nota storica della relazione MS-350 conserva il proprio esito e il conteggio generale si legge dal controllo corrente. [Mappa delle fonti](90-riferimenti/fonti-progetto.md).
 
+## MS-392 - 2026-12-10 - Collaudo del master Ardour prima della scrittura
+
+Fase di registrazione e mixing su file. Aggiunta al pacchetto di banco una seconda playlist vuota con lo stesso `orig-track-id` della voce. Il vecchio render caricava il marcatore nella playlist alternativa, lasciando vuota quella selezionata dalla traccia. Riprodotti anche l'accettazione di ID duplicati e il successo con WAV vuoto quando l'esportatore restituiva 0.
+
+Il render collega ogni traccia alla propria `audio-playlist` e la validazione richiede ID univoci per tracce e playlist. Prima di scrivere il master il programma ne legge formato e campioni e confronta il residuo con la soglia del banco. `--require-pass` restituisce 1 per un master fuori soglia e restituisce il JSON senza creare il WAV. Il comando ammette l'esportazione leggibile fuori soglia per le controprove quando l'opzione è omessa. Le impronte SHA-256 nel rapporto identificano template, cinque WAV effettivamente usati e master. La verifica indipendente dei cinque WAV indica l'impronta di ciascuna traccia.
+
+Superati 13 casi Ardour e 9 casi del verificatore PCM. La prova passa per la CLI e gli ZIP di sessione e riferimenti. Inietta l'uscita dell'esportatore per osservare destinazione e codice di uscita con WAV vuoto e master silenzioso. La rilettura del master già esportato da Ardour su Studio ha ritrovato la SHA-256 `c2d1b0bd6c87609cc31af856472f61e3917a33d001ad73370e81c5587c197c4f` e un residuo di picco di 6,56 × 10⁻⁸ con limite di 2,38 × 10⁻⁷ del fondo scala. Riletti anche i cinque riferimenti con scarto zero. La prova corrente riguarda i file. [Guida e risultati del banco](home-recording/README.md#dal-banco-a-cinque-wav-al-master-stereo).
+
+Aggiornati dossier, roadmap e mappa delle fonti. WordCraft 0.20.0 ha rigenerato il recap con lo stile personale. PdfCraft 0.23.2 ha riletto e reso le pagine 1 e 9, controllate a video. Il recap riporta la sospensione del collaudo TrueNAS e la prova numerica del master.
+
+## MS-393 - 2026-12-10 - Ricevuta numerica ripetibile del collaudo DAW
+
+Fase di registrazione e mixing su file. Il proprietario chiede di conservare input, risultati numerici, rapporti, soglie e controprove. In apertura la ricevuta riportava il verdetto sul master e i valori principali. Per risalire al peggior frame o al marcatore che causava la diafonia occorreva analizzare di nuovo i WAV. Il rapporto include ora i cinque candidati per traccia, gli esiti dei singoli criteri, la matrice attesa del master e per lato picco, indice del frame, passi PCM24, rapporto con la soglia e numero di campioni oltre soglia. Restano leggibili i campi usati nei rapporti precedenti.
+
+`python -B tools/test_collaudo_ingressi_daw.py` prima della modifica dava quattro errori sui campi numerici mancanti con diafonia e contaminazione controllata. Dopo la modifica sono passate le prove. `python -B tools/test_collaudo_ingressi_daw.py --report` riunisce i nove test PCM e i tredici test Ardour. Due esecuzioni hanno restituito gli stessi byte nel JSON su questa postazione. La ricevuta include il caso con intestazione valida e dati WAV fisicamente troncati e l'esito della pubblicazione con e senza soglia richiesta.
+
+Riletti il kit PCM24 a 48 kHz, la sessione ZIP e il master Ardour già esportato. Rigenerato il kit PCM24 a 44,1 kHz in una cartella temporanea. Dieci conversioni con FFmpeg 9.0.1 e `-c:a pcm_s16le`, cinque per campionamento, portano a 20 WAV verificati con `--check --max-skew-samples 0`. Per tutti i gruppi lo scarto fra tracce è zero. Le correlazioni minime in PCM16 sono 0,9999999473742283 a 44,1 kHz e 0,999999949357926 a 48 kHz. In PCM24 sono 1. La cartella temporanea delle conversioni è stata rimossa.
+
+Master Ardour riletto con `--check-master`. Su ciascun lato il residuo di picco al frame 20.879 è 6,558535077527683 × 10⁻⁸ del fondo scala, pari a 0,5501697981962934 passi PCM24 e a 0,2750848990981467 volte il limite. RMS 1,1443100304676256 × 10⁻⁸ per lato, zero campioni oltre soglia. Nelle mutazioni al frame 100 destro, due passi danno rapporto 1 e passano, tre passi danno rapporto 1,5 e vengono respinti. Quattro passi danno rapporto 2 e vengono respinti. La prova d'ingresso con diafonia restituisce 0,020000014712377095 contro il limite 0,01.
+
+La sezione `ms393` nella [ricevuta numerica](../research-vault/collaudo-ingressi-daw-20261204.json) conserva i referti, le impronte e le versioni degli strumenti. I risultati storici Ardour e le letture precedenti restano nella stessa ricevuta. I [comandi e le formule](home-recording/README.md#numeri-del-collaudo-e-controprove) distinguono la rilettura del master già esportato dalle controprove sintetiche. Rimosso il temporaneo vuoto lasciato dallo script di parità dopo il blocco del sandbox Windows. Il controllo tipografico ha richiesto il segno breve per -40 dB nella prosa. La qualifica acustica e la registrazione fisica seguono le pendenze esistenti.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

@@ -1,8 +1,14 @@
 # Snapshot di sincronizzazione
 
+## Ricevuta delle prove Ardour, MS-392 e MS-393
+
+Il render usa la playlist attiva, verifica formato e contenuto del master e registra le impronte. L'opzione `--require-pass` vincola la scrittura all'esito. Riletti il master Ardour di Studio e i cinque riferimenti già disponibili. [Banco e comandi](../../docs/home-recording/README.md#dal-banco-a-cinque-wav-al-master-stereo).
+
+La ricevuta comune contiene 20 analisi WAV a 44,1 e 48 kHz, 22 casi automatici e i valori per lato del master. Rapporto picco su limite pari a 0,275084899, zero campioni oltre soglia. [Formule, tabelle e comando per ripetere le prove](../../docs/home-recording/README.md#numeri-del-collaudo-e-controprove).
+
 ## Studio, Full esterno e manutenzione, MS-373 a MS-390
 
-Pannello aggiornato e abilitato al login su Studio. Full del 7 dicembre pubblicato e riletto su J da Windows, cinque punti locali conservati. In QEMU recuperati 35 file e verificato l'avvio silenziato senza sorgente. Agenda Studio installata, timer verificato e rapporto sincronizzato il 9 dicembre. Il deposito esterno definitivo resta da scegliere e collaudare. [Piano e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
+Pannello aggiornato e abilitato al login su Studio. Full del 7 dicembre pubblicato e riletto su J da Windows, cinque punti locali conservati. In QEMU recuperati 35 file e verificato l'avvio silenziato senza sorgente. Agenda Studio installata, timer verificato e rapporto sincronizzato il 9 dicembre. Il deposito definitivo scelto è TrueNAS domestico. Il suo collaudo attende la rete di casa. [Piano e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
 
 Dopo la riscrittura Git sono stati ricostruiti il kit v4, i documenti pubblicati e la consegna nominale. Banco DSP ripetuto e tesi locale ricompilata. Il kit v4 è installato e verificato su Studio, con Agenda operativa e notifica accettata da Plasma dopo il riavvio della shell. Il deposito definitivo e la qualifica della catena con interfaccia e Pi restano da collaudare.
 

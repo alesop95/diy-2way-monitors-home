@@ -70,11 +70,14 @@ def decode_pcm(pcm, width):
 
 
 def check_stereo_master(raw):
-    with wave.open(io.BytesIO(raw), "rb") as source:
-        if (source.getframerate(), source.getnchannels(),
-                source.getsampwidth(), source.getnframes()) != (MASTER_RATE, 2, 3, MASTER_RATE):
-            raise ValueError("Atteso master stereo PCM24 a 48 kHz di 48000 frame")
-        pcm = source.readframes(MASTER_RATE)
+    try:
+        with wave.open(io.BytesIO(raw), "rb") as source:
+            if (source.getframerate(), source.getnchannels(),
+                    source.getsampwidth(), source.getnframes()) != (MASTER_RATE, 2, 3, MASTER_RATE):
+                raise ValueError("Atteso master stereo PCM24 a 48 kHz di 48000 frame")
+            pcm = source.readframes(MASTER_RATE)
+    except (EOFError, wave.Error) as error:
+        raise ValueError("Intestazione WAV del master illeggibile") from error
     if len(pcm) != MASTER_RATE * 2 * 3:
         raise ValueError("Master WAV troncato")
     values = decode_pcm(pcm, 3)
@@ -82,11 +85,26 @@ def check_stereo_master(raw):
     files = reference_files(MASTER_RATE)
     sources = np.column_stack([read_wav(files[f"{track}.wav"])[1] for track in TRACKS])
     residual = samples - sources @ MASTER_GAIN
-    max_error = float(np.max(np.abs(residual)))
+    absolute_error = np.abs(residual)
+    max_error = float(np.max(absolute_error))
+    error_by_channel = {}
+    for channel, errors in zip(("left", "right"), absolute_error.T):
+        peak_frame = int(np.argmax(errors))
+        peak = float(errors[peak_frame])
+        error_by_channel[channel] = {
+            "peak": peak,
+            "peak_pcm_steps": peak * FULL_SCALE,
+            "peak_frame_index": peak_frame if peak else None,
+            "peak_to_limit_ratio": peak / MASTER_ERROR_LIMIT,
+            "samples_above_limit": int(np.count_nonzero(errors > MASTER_ERROR_LIMIT)),
+        }
     gains = (sources.T @ samples) / np.sum(sources ** 2, axis=0).reshape(-1, 1)
     return {
         "samplerate_hz": MASTER_RATE, "frames": MASTER_RATE, "bitdepth": 24,
-        "gains": dict(zip(TRACKS, gains.tolist())), "max_peak_error": max_error,
+        "sha256": hashlib.sha256(raw).hexdigest(),
+        "gains": dict(zip(TRACKS, gains.tolist())), "expected_gains": dict(zip(TRACKS, MASTER_GAIN.tolist())),
+        "max_peak_error": max_error, "peak_error_to_limit_ratio": max_error / MASTER_ERROR_LIMIT,
+        "error_by_channel": error_by_channel,
         "rms_error_by_channel": np.sqrt(np.mean(residual ** 2, axis=0)).tolist(),
         "peak_by_channel": np.max(np.abs(samples), axis=0).tolist(),
         "peak_error_limit": MASTER_ERROR_LIMIT, "passed": max_error <= MASTER_ERROR_LIMIT,
@@ -135,28 +153,37 @@ def check_tracks(files, max_skew):
         candidates = {label: locate_pulse(samples, pulse, round(rate * ms / 1000), margin)
                       for label, ms in zip(TRACKS, SLOTS_MS)}
         strongest = max(candidates, key=lambda label: abs(candidates[label]["gain"]))
-        best = candidates.pop(strongest)
+        best = candidates[strongest]
         recognized = best["correlation"] >= MIN_CORRELATION
-        leakage = (max(abs(result["gain"]) for result in candidates.values()) / abs(best["gain"])
-                   if recognized else None)
+        leakage = (max(abs(result["gain"]) for label, result in candidates.items() if label != strongest)
+                   / abs(best["gain"]) if recognized else None)
+        checks = {
+            "correlation_within_limit": recognized,
+            "expected_marker": strongest == name if recognized else None,
+            "positive_polarity": best["gain"] > 0 if recognized else None,
+            "other_markers_within_limit": leakage <= MAX_LEAKAGE_RATIO if recognized else None,
+            "zero_full_scale_samples": saturated == 0,
+        }
         tracks[name] = {
+            "sha256": hashlib.sha256(files[f"{name}.wav"]).hexdigest(),
             "detected_marker": strongest if recognized else None,
             "offset_samples": best["offset_samples"] if recognized else None,
             "relative_gain_db": 20 * math.log10(abs(best["gain"])) if recognized else None,
             "inverted": best["gain"] < 0 if recognized else None,
             "correlation": best["correlation"], "other_marker_ratio": leakage,
             "full_scale_samples": saturated,
-            "within_tolerance": (recognized and strongest == name and best["gain"] > 0
-                                 and leakage <= MAX_LEAKAGE_RATIO and saturated == 0),
+            "candidate_markers": candidates, "checks": checks,
+            "within_tolerance": all(checks.values()),
         }
     offsets = [result["offset_samples"] for result in tracks.values() if result["offset_samples"] is not None]
     skew = max(offsets) - min(offsets) if len(offsets) == len(TRACKS) else None
+    skew_within_limit = skew <= max_skew if skew is not None else None
     return {
-        "samplerate_hz": rate, "tracks": tracks, "maximum_offset_difference_samples": skew,
+        "samplerate_hz": rate, "frames_per_track": rate, "tracks": tracks,
+        "maximum_offset_difference_samples": skew, "skew_within_limit": skew_within_limit,
         "skew_limit_samples": max_skew, "search_margin_ms": SEARCH_MS,
         "minimum_correlation": MIN_CORRELATION, "maximum_other_marker_ratio": MAX_LEAKAGE_RATIO,
-        "passed": (all(track["within_tolerance"] for track in tracks.values())
-                   and skew is not None and skew <= max_skew),
+        "passed": skew_within_limit is True and all(track["within_tolerance"] for track in tracks.values()),
     }
 
 

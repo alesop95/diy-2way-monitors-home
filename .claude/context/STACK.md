@@ -12,6 +12,10 @@ last-verified-commit: b4a9d54b71585179847bc51fc158d2b763b67122
 
 Da MS-371 `tools/sessione_ardour.py --render` usa `ardour9-export` su Linux per produrre il master stereo dal kit WAV sintetico. `tools/collaudo_ingressi_daw.py --check-master` confronta il PCM24 a 48 kHz con la matrice di panorama, con due passi di quantizzazione di tolleranza. Il controllo della riapertura riconosce le eventuali connessioni del metronomo virtuale. `tools/check-pending-actions.py` legge le ricevute DAW e SoundCraft per PA-021 e PA-034.
 
+Da MS-392 anche `--render` usa NumPy per misurare il master prima della scrittura. `--require-pass` richiede il superamento della soglia. `--build` e `--verify` mantengono le dipendenze precedenti.
+
+MS-393 aggiunge i candidati e i singoli criteri al JSON degli ingressi, la matrice attesa e le misure di residuo per lato al JSON del master. `tools/test_collaudo_ingressi_daw.py --report` esegue entrambe le suite DAW e restituisce le osservazioni delle prove superate.
+
 MS-366 aggiunge `tools/sessione_ardour.py` e `tools/test_sessione_ardour.py`. Il generatore usa `ardour9-lua` su Linux con backend Dummy. La verifica della struttura XML e della ricevuta SHA-256 si esegue anche su Windows. La prova reale riapre e salva la sessione in una seconda directory XDG. I test locali esercitano il rifiuto di tracce e routing incompatibili.
 
 MS-361 aggiunge `tools/collaudo_ingressi_daw.py` e `tools/test_collaudo_ingressi_daw.py`. Il banco NumPy usa WAV PCM mono e misura la correlazione di cinque marcatori. MS-362 verifica la conversione PCM24→PCM16 con FFmpeg. MS-360 registra separatamente il guasto riprodotto nell'utility Lua Ardour 9.0 su Ubuntu.

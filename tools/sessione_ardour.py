@@ -86,8 +86,14 @@ def validate_state(raw, allow_dummy_monitor=False):
     routes = root.findall("./Routes/Route")
     if sorted(route.get("name", "") for route in routes) != sorted(expected):
         raise ValueError("Attesi cinque ingressi distinti e il master")
+    route_ids = {route.get("id") for route in routes}
+    if not all(route_ids) or len(route_ids) != len(routes):
+        raise ValueError("ID di traccia assenti o duplicati")
     route_ports = set()
-    playlists = {playlist.get("id"): playlist for playlist in root.findall("./Playlists/Playlist")}
+    playlist_nodes = root.findall("./Playlists/Playlist")
+    playlists = {playlist.get("id"): playlist for playlist in playlist_nodes}
+    if not all(playlists) or len(playlists) != len(playlist_nodes):
+        raise ValueError("ID di playlist assenti o duplicati")
     for route in routes:
         name = route.get("name")
         presentation = route.find("PresentationInfo")
@@ -254,8 +260,9 @@ def render_state(raw, references, folder):
     document = ET.fromstring(raw)
     audio = folder / "interchange" / NAME / "audiofiles"
     audio.mkdir(parents=True)
-    playlists = {playlist.get("orig-track-id"): playlist for playlist in document.findall("./Playlists/Playlist")}
-    route_ids = {route.get("name"): route.get("id") for route in document.findall("./Routes/Route")}
+    playlists = {playlist.get("id"): playlist for playlist in document.findall("./Playlists/Playlist")}
+    active_playlists = {route.get("name"): route.get("audio-playlist")
+                        for route in document.findall("./Routes/Route")}
     sources = document.find("Sources")
     regions = document.find("Regions")
     locations = document.find("Locations")
@@ -278,7 +285,8 @@ def render_state(raw, references, folder):
                  "channels": "1", "type": "audio", "start": "a0", "length": f"{end}@a0",
                  "position": "a0", "scale-amplitude": "1"}
         ET.SubElement(regions, "Region", attrs, id=str(source_id + 1), **{"whole-file": "1"})
-        ET.SubElement(playlists[route_ids[name]], "Region", attrs, id=str(source_id + 2), **{"whole-file": "0"})
+        ET.SubElement(playlists[active_playlists[name]], "Region", attrs, id=str(source_id + 2),
+                      **{"whole-file": "0"})
     document.set("id-counter", str(base_id + 1 + 3 * len(TRACKS)))
     ET.ElementTree(document).write(folder / f"{NAME}.ardour", encoding="utf-8", xml_declaration=True)
 
@@ -297,7 +305,11 @@ def export_master(raw, references):
             lines = (result.stdout + result.stderr).splitlines()
             detail = "\n".join(lines[-8:])
             raise ValueError(f"Esportazione Ardour fallita (codice {result.returncode})\n{detail}")
-        return output.read_bytes()
+        with output.open("rb") as stream:
+            audio = stream.read(LIMIT + 1)
+        if len(audio) > LIMIT:
+            raise ValueError("Master WAV oltre il limite di un secondo più intestazione")
+        return audio
 
 
 def main():
@@ -308,11 +320,12 @@ def main():
     mode.add_argument("--render", type=Path, help="ZIP della sessione da esportare con ardour9-export su Linux")
     parser.add_argument("--references", type=Path, help="ZIP dei cinque WAV richiesto da --render")
     parser.add_argument("--out", type=Path, help="Nuovo WAV stereo richiesto da --render")
+    parser.add_argument("--require-pass", action="store_true", help="Scrive il WAV solo se passa il collaudo")
     args = parser.parse_args()
     if args.render and (args.references is None or args.out is None):
         parser.error("--render richiede --references e --out")
-    if not args.render and (args.references is not None or args.out is not None):
-        parser.error("--references e --out si usano con --render")
+    if not args.render and (args.references is not None or args.out is not None or args.require_pass):
+        parser.error("--references, --out e --require-pass si usano con --render")
     try:
         if args.build or args.render:
             if os.name != "posix":
@@ -327,15 +340,26 @@ def main():
                 archive.writestr(SESSION, raw)
                 archive.writestr(RECEIPT, json.dumps(receipt(raw), indent=2) + "\n")
         if args.render:
+            from collaudo_ingressi_daw import check_stereo_master
+
             raw, session = read_package(args.render)
-            audio = export_master(raw, read_references(args.references))
+            references = read_references(args.references)
+            audio = export_master(raw, references)
+            master = check_stereo_master(audio)
+            result = {
+                "sha256": master["sha256"], "session_sha256": session["sha256"],
+                "references_sha256": {name: hashlib.sha256(wav).hexdigest() for name, wav in references.items()},
+                "master": master,
+            }
+            if args.require_pass and not master["passed"]:
+                print(json.dumps(result, indent=2, allow_nan=False))
+                return 1
             args.out.parent.mkdir(parents=True, exist_ok=True)
             with args.out.open("xb") as target:
                 target.write(audio)
-            result = {"sha256": hashlib.sha256(audio).hexdigest(), "session_sha256": session["sha256"]}
         else:
             result = verify_package(args.build or args.verify)
-        print(json.dumps(result, indent=2))
+        print(json.dumps(result, indent=2, allow_nan=False))
         return 0
     except (OSError, EOFError, ValueError, ET.ParseError, subprocess.TimeoutExpired, wave.Error, zipfile.BadZipFile) as error:
         parser.exit(2, f"Sessione Ardour A24: {error}\n")
