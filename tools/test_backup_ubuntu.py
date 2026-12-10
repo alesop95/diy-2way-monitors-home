@@ -1,17 +1,22 @@
 """La ricevuta lega il Full e il suo descrittore alla copia effettiva."""
 
 import hashlib
+from contextlib import nullcontext, redirect_stderr, redirect_stdout
+from io import StringIO
 import json
+import os
 from pathlib import Path
 from runpy import run_path
 import shutil
 import sys
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 from uuid import uuid4
 from datetime import date, datetime, timezone
 
 from agenda_studio import render
+import consegna_full_studio as consegna
 from manutenzione_studio import INTERVENTI, calendario, controlla, valuta
 from consegna_full_studio import blocco_consegna, publish
 
@@ -149,6 +154,63 @@ class CopiaVeeam(unittest.TestCase):
         (self.root / 'backup.vbm').write_bytes(b'x')
         with self.assertRaisesRegex(ValueError, 'Dimensione.*backup.vbm'):
             verifica(self.receipt, impronte=True)
+
+    def test_rilettura_confronta_la_ricevuta_con_il_full_sorgente(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-07T100235", "files": [dict(row) for row in self.rows]}
+        session = "sessione di prova"
+        destination = self.root / record["stamp"]
+        destination.mkdir()
+        self.addCleanup(shutil.rmtree, destination)
+        for row in self.rows:
+            shutil.copyfile(self.root / row["file"], destination / row["file"])
+        proof = {"date": record["date"], "session_id": session, "files": record["files"]}
+        (destination / "provenienza.json").write_text(json.dumps(proof), encoding="utf-8")
+        receipt = destination / "verifica-copia.json"
+        receipt.write_text(json.dumps(list(reversed(self.rows))), encoding="utf-8")
+        self.assertEqual(publish(record, session, self.root, local=True), destination)
+
+        altro_descrittore = b"secondo!"
+        (destination / "backup.vbm").write_bytes(altro_descrittore)
+        impronta = hashlib.sha256(altro_descrittore).hexdigest()
+        unrelated = [dict(row, sha256=impronta) if row["file"] == "backup.vbm" else row for row in self.rows]
+        receipt.write_text(json.dumps(unrelated), encoding="utf-8")
+        self.assertEqual(len(verifica(receipt, impronte=True)), 2)
+        with self.assertRaisesRegex(ValueError, "ricevuta.*Full sorgente"):
+            publish(record, session, self.root, local=True)
+
+    def test_il_deposito_scollegato_dopo_la_lettura_sorgente_blocca_la_copia(self):
+        mountpoints = ["/mnt/deposito-di-prova\n", "/\n"]
+        stato = self.root / "stato"
+        device = self.root.stat().st_dev
+        stat = Path.stat
+
+        def stat_con_deposito_esterno(path, *args, **kwargs):
+            if path in (Path("/"), Path("/home")):
+                return SimpleNamespace(st_dev=device + 1)
+            return stat(path, *args, **kwargs)
+
+        with (
+            patch.object(sys, "argv", ["consegna", "--sessione", "sessione", "--deposito-esterno", str(self.root)]),
+            patch.object(sys, "platform", "linux"),
+            patch.object(Path, "stat", stat_con_deposito_esterno),
+            patch.dict(os.environ, {"XDG_STATE_HOME": str(stato)}),
+            patch.object(consegna.subprocess, "check_output", side_effect=mountpoints),
+            patch.object(consegna.subprocess, "run"),
+            patch.object(consegna, "inspect", return_value=({"state": "Success", "stamp": "2026-12-07T100235",
+                                                             "date": "2026-12-07", "points": 5,
+                                                             "point_id": "punto"}, "sessione")),
+            patch.object(consegna, "blocco_consegna", return_value=nullcontext()),
+            patch.object(consegna, "publish", return_value=self.root / "destinazione") as publish_copy,
+            patch.object(consegna, "scrivi_json") as write_receipt,
+            redirect_stderr(StringIO()) as stderr,
+            redirect_stdout(StringIO()),
+        ):
+            with self.assertRaises(SystemExit) as failure:
+                consegna.main()
+            self.assertEqual(failure.exception.code, 2)
+            self.assertIn("deposito esterno", stderr.getvalue())
+            publish_copy.assert_not_called()
+            write_receipt.assert_not_called()
 
     @unittest.skipUnless(sys.platform == "linux", "Consegna locale su Ubuntu")
     def test_consegna_linux_rilegge_e_rifiuta_una_copia_alterata(self):

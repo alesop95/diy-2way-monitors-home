@@ -212,7 +212,7 @@ voci:
     dove: "macchina Ubuntu e rete di casa"
     titolo: "Traguardo intermedio: macchina pronta da portare a casa"
     stato: "CPU, CAD e DSP collaudati dopo riavvio, MIDI corretto. Cinque Full locali. Il Full del 7 dicembre include il pannello aggiornato e le due impronte su J coincidono con le sorgenti. CamillaDSP interrogabile, in attesa silenziata."
-    passo: "Agenda e kit v4 in esercizio. MS-384 verifica la notifica nella sessione Wayland. Includere MS-385 nel prossimo rilascio su Studio e riaprire l'agenda dopo una registrazione. Riscontrare il banner al login e collaudare la coppia Veeam sul deposito definitivo."
+    passo: "MS-386 verifica Agenda aggiornata su Studio. Rilasciare MS-387, con confronto della ricevuta e del mount collaudato su Linux. Verificare la coppia Veeam sul deposito definitivo dopo la scelta del proprietario e riscontrare il banner al login."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35
     livello: 4

@@ -11,7 +11,7 @@ last-verified-commit: e9f8cada85f4c4d59bde44946492a103b5b2386c
 
 # Lavoro corrente
 
-## Pannello, Full esterno e manutenzione, MS-373 a MS-385
+## Pannello, Full esterno e manutenzione, MS-373 a MS-387
 
 Il pannello aggiornato su Studio risponde in laboratorio a -60 dB con mute attivo. Unità attiva e presente nel target di login. Veeam ha cinque Full. Il più recente, del 7 dicembre, è su J con entrambe le SHA-256 verificate e il precedente conservato. Le modalità di recupero e manutenzione sono nel blocco ambiente.
 
@@ -25,7 +25,9 @@ MS-383 ripristina le consegne invalidate dalla riscrittura Git e installa il kit
 
 MS-384 ripristina la risposta del servizio notifiche di Plasma. Il controllo ordinario delle 15:56 CET ha notificato la scadenza della copia esterna. KWin e servizi audio hanno conservato i loro processi. La comparsa del banner al prossimo login si verifica dalla postazione.
 
-MS-385 corregge la scadenza rimasta vecchia nelle viste subito dopo una registrazione. Il collaudo dalla postazione esercita la registrazione e le due viste. La libreria in esercizio si aggiorna al prossimo rilascio manuale su Studio.
+MS-385 corregge la scadenza rimasta vecchia nelle viste subito dopo una registrazione. Il 10 dicembre il proprietario applica MS-386 su Studio. Clone, bundle e file installati verificati. La pagina e il terminale segnalano solo la prima verifica della copia Veeam sul deposito definitivo. Pannello in attesa silenziata e timer attivo. Il riscontro visivo del banner resta da fare dalla postazione.
+
+MS-387 confronta le impronte della ricevuta esterna con il Full sorgente e ricontrolla l'identità del mount prima della pubblicazione e prima della registrazione in Agenda. Verifiche su Windows e su un mount Linux di banco. Il clone Studio riceverà il codice dopo la chiusura del blocco. Il deposito di casa resta da scegliere.
 
 ## Master Ardour e rigenerazione, da MS-368 a MS-371
 

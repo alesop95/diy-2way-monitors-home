@@ -89,7 +89,7 @@ systemctl --user list-timers diy-studio-maintenance.timer
 python3 -B "$HOME/.local/lib/diy-studio-maintenance/manutenzione_studio.py" --agenda
 ```
 
-I codici del controllo sono 0 per esito regolare, 1 per problemi rilevati e 2 per lettura fallita. **Agenda Studio** apre una vista locale nel browser. `--agenda` mostra le scadenze dal terminale. Con la correzione MS-385 entrambe le viste ricalcolano le date all'apertura usando i riscontri locali appena registrati. La data e gli avvisi del rilevamento della macchina restano quelli di `${XDG_STATE_HOME:-$HOME/.local/state}/diy-studio-maintenance/ultimo.json`. Il catalogo Veeam si aggiorna durante il prossimo controllo del servizio. Dopo l'aggiornamento della libreria su Studio, la prova consiste nel riaprire l'agenda dopo una registrazione verificata e leggere la nuova scadenza prima di rilanciare il servizio. [Prova di regressione](../OPERATIONS-LOG.md#ms-385---2026-12-09---scadenze-di-agenda-aggiornate-alla-riapertura).
+I codici del controllo sono 0 per esito regolare, 1 per problemi rilevati e 2 per lettura fallita. **Agenda Studio** apre una vista locale nel browser. `--agenda` mostra le scadenze dal terminale. Entrambe le viste ricalcolano le date all'apertura usando i riscontri locali appena registrati. La data e gli avvisi del rilevamento della macchina provengono da `${XDG_STATE_HOME:-$HOME/.local/state}/diy-studio-maintenance/ultimo.json`. Il catalogo Veeam si aggiorna durante il prossimo controllo del servizio. La regressione MS-385 si verifica riaprendo l'agenda dopo una registrazione verificata e leggendo la nuova scadenza prima di rilanciare il servizio. Il rilascio del 10 dicembre ha aggiornato i due moduli su Studio e confrontato HTML e terminale con le scadenze esistenti. [Prova di regressione](../OPERATIONS-LOG.md#ms-385---2026-12-09---scadenze-di-agenda-aggiornate-alla-riapertura) e [verifica del rilascio](../OPERATIONS-LOG.md#ms-386---2026-12-10---rilascio-e-verifica-di-agenda-studio).
 
 Gli interventi si registrano dopo averli eseguiti. Per esempio, il riscontro già archiviato del 7 dicembre si può importare direttamente nel rapporto del progetto:
 
@@ -119,7 +119,7 @@ Dopo aver verificato i risultati e deciso la conservazione, l'operatore avvia il
 veeamconfig job start --name backup-file-sistema --activeFull
 ```
 
-Dopo Success, rendere disponibile il deposito scelto in `/media` o `/mnt` su un filesystem distinto da radice e home. Indicare il percorso del deposito e l'ID restituito dal comando di avvio. Lo strumento controlla lavoro, intervallo orario e identità del punto. Pubblica VBK e VBM con la ricevuta dopo aver verificato le impronte. Un nuovo Full nello stesso giorno ha una cartella con l'orario e una nuova scadenza di copia. Una ripetizione rilegge la coppia già pubblicata.
+Dopo Success, rendere disponibile il deposito scelto in `/media` o `/mnt` su un filesystem distinto da radice e home. Indicare il percorso del deposito e l'ID restituito dal comando di avvio. Lo strumento controlla lavoro, intervallo orario e identità del punto. Pubblica VBK e VBM con la ricevuta dopo aver verificato le impronte. Un nuovo Full nello stesso giorno ha una cartella con l'orario e una nuova scadenza di copia. Una ripetizione rilegge la coppia già pubblicata e confronta nomi, dimensioni e SHA-256 con quelli del Full sorgente. Studio ricontrolla lo stesso mount prima di iniziare la copia e prima di aggiornare la ricevuta di Agenda. [Prove MS-387](../OPERATIONS-LOG.md#ms-387---2026-12-10---vincolo-della-copia-esterna-al-full-sorgente-e-al-deposito).
 
 ```bash
 cd "$HOME/diy-2way-monitors-home"
@@ -127,6 +127,8 @@ read -r -p "ID della sessione Full Veeam: " sessione
 read -r -p "Percorso del deposito esterno montato: " deposito
 python3 -B tools/consegna_full_studio.py --sessione "$sessione" --deposito-esterno "$deposito"
 ```
+
+Se il deposito risulta cambiato, verificare che sia rimontato il volume previsto e ripetere il comando. Se la ricevuta della cartella pubblicata diverge dal Full sorgente, conservare la cartella e controllare ID e provenienza della coppia prima di ripetere la verifica. Entrambi i casi sono stati riprodotti in MS-387.
 
 ### Dalla sessione Claude o Codex su Studio
 

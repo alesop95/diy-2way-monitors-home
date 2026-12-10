@@ -59,7 +59,8 @@ def esito_documentato(nome: str, *campi: str) -> bool:
     return dato is True
 
 
-def verifica_copia_veeam(ricevuta: Path, *, impronte: bool = False) -> list[str]:
+def verifica_copia_veeam(ricevuta: Path, *, impronte: bool = False,
+                        attesi: dict[str, tuple[int, str]] | None = None) -> list[str]:
     """Verifica i due file accanto alla ricevuta, senza aprire Veeam."""
     righe = json.loads(ricevuta.read_text(encoding='utf-8-sig'))
     if not isinstance(righe, list) or len(righe) != 2 or not all(isinstance(r, dict) for r in righe):
@@ -82,6 +83,8 @@ def verifica_copia_veeam(ricevuta: Path, *, impronte: bool = False) -> list[str]
         file_attesi[percorso] = (dimensione, impronta.lower())
     if sorted(p.suffix.lower() for p in file_attesi) != ['.vbk', '.vbm']:
         raise ValueError('La ricevuta deve contenere un archivio e un descrittore')
+    if attesi is not None and {percorso.name: dati for percorso, dati in file_attesi.items()} != attesi:
+        raise ValueError('La ricevuta non coincide con i file del Full sorgente')
 
     for percorso, (dimensione, impronta) in file_attesi.items():
         if not percorso.is_file():

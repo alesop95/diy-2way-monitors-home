@@ -1940,6 +1940,14 @@ Nel bus utente rispondevano il daemon e KWin. La richiesta di sola lettura al se
 
 File toccati: docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, tools/roadmap-items.yml, .claude/context/deployment.md, .claude/context/current-work.md, .claude/memory/index.md, .claude/memory/progress.md.
 
+## 2026-12-10 - Rilettura del Full esterno e continuità del deposito, MS-387
+
+**Template:** usate le prove di non vacuità sul confronto col Full sorgente e sulla condizione di montaggio prima di scrivere.
+
+Riprodotti due esiti errati. Una coppia diversa con ricevuta internamente coerente veniva accettata alla rilettura. Il comando tentava la pubblicazione se il mount scompariva dopo l'ispezione del Full. Le regressioni hanno fallito prima della correzione e sono passate dopo. Le due suite hanno eseguito 26 casi per piattaforma. In Linux isolato, pubblicazione e rilettura su un mount distinto con una coppia di banco e ricevuta locale verificata. La prova temporanea è stata rimossa. L'aggiornamento di Studio si prepara dopo la chiusura. Resta la prova sul deposito domestico effettivo.
+
+File toccati: tools/check-pending-actions.py, tools/consegna_full_studio.py, tools/test_backup_ubuntu.py, tools/roadmap-items.yml, docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, docs/90-riferimenti/fonti-progetto.md, research-vault/usi-fonti-progetto.json, .claude/context/STACK.md, .claude/context/current-work.md, .claude/memory/index.md, .claude/memory/progress.md.
+
 ## 2026-12-09 - Ricalcolo delle scadenze alla riapertura, MS-385
 
 **Template:** usata la prova di non vacuità sui due punti d'ingresso e sul rapporto dell'ultima rilevazione.
@@ -1947,3 +1955,11 @@ File toccati: docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabi
 Dopo la registrazione del recupero la CLI indicava il 9 marzo 2027. Nelle due viste il recupero risultava dovuto il 9 dicembre. La prova è caduta in entrambe, poi è passata con il calcolo condiviso. La stessa prova verifica che `ultimo.json` mantenga i suoi byte. Il nuovo codice è pronto sulla postazione per il rilascio manuale su Studio.
 
 File toccati: tools/manutenzione_studio.py, tools/agenda_studio.py, tools/interventi_studio.py, tools/test_interventi_studio.py, tools/roadmap-items.yml, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/OPERATIONS-LOG.md, docs/TIMELINE.html, docs/90-riferimenti/fonti-progetto.md, research-vault/usi-fonti-progetto.json, .claude/context/STACK.md, .claude/context/current-work.md, .claude/context/deployment.md, .claude/memory/index.md, .claude/memory/progress.md.
+
+## 2026-12-10 - Agenda aggiornata e verificata su Studio, MS-386
+
+**Template:** usata la verifica di rilascio in sola lettura con riferimento esatto, impronte dei file installati e stato del servizio utente.
+
+Chiusura MS-385 su `f066389`, confermata su GitHub. Preparato il bundle completo e provato su clone Linux isolato. Il proprietario ha applicato il fast-forward su Studio. Verificate le due impronte installate, timer attivo e abilitato, stato utente e pagina HTML. Ultimo controllo precedente all'installazione alle 00:00:54 CET con esito 0 e zero avvisi. Unica scadenza aperta per la copia Veeam. Prossima corsa l'11 dicembre alle 00:00 CET. Pannello in attesa silenziata a -60 dB. Dettaglio delle scadenze e perimetro di verifica nel registro operativo.
+
+File toccati: docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, tools/roadmap-items.yml, .claude/context/deployment.md, .claude/context/current-work.md, .claude/memory/index.md, .claude/memory/progress.md.

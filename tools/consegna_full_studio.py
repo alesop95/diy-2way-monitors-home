@@ -11,6 +11,7 @@ from pathlib import Path, PurePosixPath
 import re
 import runpy
 import shutil
+from stat import S_ISDIR
 import subprocess
 import sys
 
@@ -168,6 +169,7 @@ def publish(record, session, deposit, local=False):
     target = deposit / date
     proof = {"date":date, "session_id":session, "files":[{k:r[k] for k in ("file","byte","sha256")}
                                                        for r in record["files"]]}
+    expected = {row["file"]: (row["byte"], row["sha256"].lower()) for row in proof["files"]}
     if local and record.get("stamp"):
         stamp = datetime.strptime(record["stamp"], "%Y-%m-%dT%H%M%S").strftime("%Y-%m-%dT%H%M%S")
         previous = target / ORIGIN
@@ -182,7 +184,7 @@ def publish(record, session, deposit, local=False):
     if target.exists():
         if target.is_symlink() or json.loads((target / ORIGIN).read_text(encoding="utf-8")) != proof:
             raise ValueError("Cartella finale già presente per un'altra copia")
-        verify(target / RECEIPT, impronte=True)
+        verify(target / RECEIPT, impronte=True, attesi=expected)
         return target
     if staged.exists():
         if staged.is_symlink() or json.loads((staged / ORIGIN).read_text(encoding="utf-8")) != proof:
@@ -195,9 +197,24 @@ def publish(record, session, deposit, local=False):
     for row in record["files"]:
         copy_file(row, staged, local)
     (staged / RECEIPT).write_text(json.dumps(proof["files"], indent=2) + "\n", encoding="utf-8")
-    verify(staged / RECEIPT, impronte=True)
+    verify(staged / RECEIPT, impronte=True, attesi=expected)
     staged.rename(target)
     return target
+
+
+def identita_deposito(deposit):
+    mounted = subprocess.check_output(["findmnt", "-n", "-o", "TARGET", "--target", str(deposit)],
+                                      text=True, timeout=8).strip()
+    directory = deposit.stat()
+    if (not mounted.startswith(("/media/", "/mnt/")) or not S_ISDIR(directory.st_mode)
+            or directory.st_dev in {Path("/").stat().st_dev, Path("/home").stat().st_dev}):
+        raise ValueError("Indicare un deposito esterno montato in /media o /mnt, distinto da radice e home")
+    return mounted, directory.st_dev, directory.st_ino
+
+
+def conferma_deposito(deposit, expected):
+    if identita_deposito(deposit) != expected:
+        raise ValueError("Il deposito esterno è cambiato durante la consegna")
 
 
 def main():
@@ -212,21 +229,19 @@ def main():
         if local and sys.platform != "linux":
             raise ValueError("--sessione va eseguito su Ubuntu Studio")
         deposit = args.deposito_esterno.resolve(strict=True) if args.deposito_esterno else None
-        if local and deposit is not None:
-            mounted = subprocess.check_output(["findmnt", "-n", "-o", "TARGET", "--target", str(deposit)],
-                                              text=True, timeout=8).strip()
-            if (not mounted.startswith(("/media/", "/mnt/"))
-                    or deposit.stat().st_dev in {Path("/").stat().st_dev, Path("/home").stat().st_dev}):
-                raise ValueError("Indicare un deposito su un filesystem esterno montato in /media o /mnt")
+        expected_deposit = identita_deposito(deposit) if local and deposit is not None else None
         record, session = inspect(args.avvio, args.sessione)
         if record["state"] != "Success":
             print(json.dumps(record))
             return 1
         if deposit is not None:
             with blocco_consegna(deposit if local else None):
+                if local:
+                    conferma_deposito(deposit, expected_deposit)
                 target = publish(record, session, deposit, local)
                 if local:
                     subprocess.run(["sync", "-f", str(target)], check=True, timeout=120)
+                    conferma_deposito(deposit, expected_deposit)
                     state = Path(os.environ.get("XDG_STATE_HOME") or Path.home() / ".local/state")
                     receipt = state / "diy-studio-maintenance/copia-esterna.json"
                     previous = leggi_stato(receipt)

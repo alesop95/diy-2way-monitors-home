@@ -1,12 +1,14 @@
 # Snapshot di sincronizzazione
 
-## Studio, Full esterno e manutenzione, MS-373 a MS-385
+## Studio, Full esterno e manutenzione, MS-373 a MS-387
 
 Pannello aggiornato e abilitato al login su Studio. Full del 7 dicembre pubblicato e riletto su J da Windows, cinque punti locali conservati. In QEMU recuperati 35 file e verificato l'avvio silenziato senza sorgente. Agenda Studio installata, timer verificato e rapporto sincronizzato il 9 dicembre. Il deposito esterno definitivo resta da scegliere e collaudare. [Piano e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
 
 Dopo la riscrittura Git sono stati ricostruiti il kit v4, i documenti pubblicati e la consegna nominale. Banco DSP ripetuto e tesi locale ricompilata. Il kit v4 è installato e verificato su Studio, con Agenda operativa e notifica accettata da Plasma dopo il riavvio della shell. Il deposito definitivo e la qualifica della catena con interfaccia e Pi restano da collaudare.
 
-La correzione MS-385 aggiorna le scadenze dell'agenda alla riapertura dopo una registrazione. Provata dalla postazione con le due viste e il contratto CLI. Aggiornamento su Studio da eseguire dal prossimo rilascio.
+La correzione MS-385 aggiorna le scadenze dell'agenda alla riapertura dopo una registrazione. MS-386 verifica il rilascio su Studio al commit `f066389`, le due impronte, il timer e la coerenza tra HTML e terminale. La prima verifica della copia Veeam sul deposito definitivo è l'unico intervento scaduto indicato da Agenda.
+
+MS-387 verifica che i due file riletti e la loro ricevuta corrispondano al Full sorgente. Studio ricontrolla mount, dispositivo e directory prima di scrivere e prima di registrare. Isolata e verificata la pubblicazione in Linux con un deposito di prova. Il NAS domestico resta da collaudare quando disponibile.
 
 ## Master Ardour e rigenerazione, da MS-368 a MS-371
 

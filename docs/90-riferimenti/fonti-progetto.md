@@ -4107,7 +4107,7 @@ Lettura: parziale. Opzioni --simulate, --no-download e --no-remove.
 
 Usi progettuali dichiarati: MS-381, revisione software in sola lettura.
 
-Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Dalla sessione Claude o Codex su Studio», riga 151.
+Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Dalla sessione Claude o Codex su Studio», riga 153.
 
 Contesto locale: La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento
 
