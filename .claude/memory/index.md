@@ -1,6 +1,6 @@
 # Snapshot di sincronizzazione
 
-## Studio, Full esterno e manutenzione, MS-373 a MS-387
+## Studio, Full esterno e manutenzione, MS-373 a MS-390
 
 Pannello aggiornato e abilitato al login su Studio. Full del 7 dicembre pubblicato e riletto su J da Windows, cinque punti locali conservati. In QEMU recuperati 35 file e verificato l'avvio silenziato senza sorgente. Agenda Studio installata, timer verificato e rapporto sincronizzato il 9 dicembre. Il deposito esterno definitivo resta da scegliere e collaudare. [Piano e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
 
@@ -8,7 +8,7 @@ Dopo la riscrittura Git sono stati ricostruiti il kit v4, i documenti pubblicati
 
 La correzione MS-385 aggiorna le scadenze dell'agenda alla riapertura dopo una registrazione. MS-386 verifica il rilascio su Studio al commit `f066389`, le due impronte, il timer e la coerenza tra HTML e terminale. La prima verifica della copia Veeam sul deposito definitivo è l'unico intervento scaduto indicato da Agenda.
 
-MS-387 verifica che i due file riletti e la loro ricevuta corrispondano al Full sorgente. Studio ricontrolla mount, dispositivo e directory prima di scrivere e prima di registrare. Isolata e verificata la pubblicazione in Linux con un deposito di prova. Il NAS domestico resta da collaudare quando disponibile.
+MS-387 verifica che i due file riletti e la loro ricevuta corrispondano al Full sorgente. Studio ricontrolla mount, dispositivo e directory prima di scrivere e prima di registrare. Isolata e verificata la pubblicazione in Linux con un deposito di prova. MS-388 verifica il rilascio sul clone Studio a `0225995`. ADR-065 sceglie il deposito SMB su TrueNAS domestico. MS-389 collauda nel banco Linux il blocco locale da rilasciare. Con MS-390 configurazione e prove su TrueNAS sono sospese fino alla rete di casa.
 
 ## Master Ardour e rigenerazione, da MS-368 a MS-371
 
@@ -38,9 +38,11 @@ Il piano seleziona sei gruppi di ricerca privata. La prova con J scollegato recu
 
 Il banco controlla SoundCraft 0.21.0 e distingue -15 dB RMS del fader sul Kick da -9,06 dB nella banda bassa del Bass isolato con EQ. La base pareggiata in RMS è disponibile insieme a quattro bounce e alla guida A/B. Due esecuzioni complete hanno prodotto lo stesso ZIP.
 
-## Collaudo acustico e recupero delle evidenze, MS-353
+## Collaudo acustico e recupero delle evidenze, MS-353 e MS-391
 
 Il nuovo comando analizza i due dataset direzionali, il bersaglio in ambiente e gli sweep alla scrivania. Controlla copertura, ripetizioni e scostamenti. Costruisce lo ZIP del profilo e permette di verificare le impronte e rieseguire l'analisi senza gli originali fuori dall'archivio. Procedura, scheda, fascicolo e recap collegano lo stesso flusso.
+
+MS-391 rende obbligatorio il riferimento comune dichiarato fra le due casse e lo espone nel rapporto. Le tre regressioni coprono generazione e lettura dello ZIP. La roadmap verifica la mappa corrente delle fonti.
 
 ## Campagna direzionale su file, MS-352
 

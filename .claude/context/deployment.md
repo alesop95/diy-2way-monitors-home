@@ -18,6 +18,8 @@ La prova del 7 dicembre ha ricostruito e avviato in QEMU un sistema separato, co
 
 MS-385 corregge il calcolo delle scadenze alla riapertura di Agenda Studio. Il 10 dicembre MS-386 allinea il clone a `f066389` con bundle offline e verifica le impronte delle copie installate di `manutenzione_studio.py` e `agenda_studio.py`. La pagina generata e il terminale mostrano soltanto la copia esterna Veeam fra le scadenze aperte. Timer attivo e abilitato, prossima corsa rilevata l'11 dicembre alle 00:00 CET. [Verifica del rilascio](../../docs/OPERATIONS-LOG.md#ms-386---2026-12-10---rilascio-e-verifica-di-agenda-studio).
 
+MS-388 aggiorna il clone e il bundle offline a `0225995` per i controlli Veeam. Riscontrati albero pulito, corrispondenza dei due script col commit e avvio della CLI. La prima verifica del Full sul deposito definitivo resta aperta in Agenda. [Riscontro MS-388](../../docs/OPERATIONS-LOG.md#ms-388---2026-12-10---strumenti-di-verifica-del-full-rilasciati-su-studio).
+
 ## Riscontri storici
 
 Il 2026-11-23, ADR-057 e MS-317, il proprietario ha installato e avviato il pannello. La verifica SSH ha rilevato 24 file integri, unità coincidente, servizio attivo da 103,4 s senza riavvii e HTTP 200 su pagina, API e font. Il DSP era in attesa silenziata a -60 dB. L'avvio al login era ancora disabilitato. Il rapporto anonimizzato è nel vault del sistema.

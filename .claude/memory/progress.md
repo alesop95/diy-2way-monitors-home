@@ -1948,6 +1948,38 @@ Riprodotti due esiti errati. Una coppia diversa con ricevuta internamente coeren
 
 File toccati: tools/check-pending-actions.py, tools/consegna_full_studio.py, tools/test_backup_ubuntu.py, tools/roadmap-items.yml, docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, docs/90-riferimenti/fonti-progetto.md, research-vault/usi-fonti-progetto.json, .claude/context/STACK.md, .claude/context/current-work.md, .claude/memory/index.md, .claude/memory/progress.md.
 
+## 2026-12-10 - Consegna degli strumenti Veeam su Studio, MS-388
+
+**Template:** usata la verifica in sola lettura dei riferimenti di rilascio e dei file di esercizio dopo l'applicazione dell'operatore.
+
+Chiusura cumulativa verificata a `0225995`. Preparato e provato il bundle completo in Linux isolato. L'operatore ha applicato un fast-forward da `f066389` su Studio. Confermati HEAD, upstream, origine bundle, albero pulito, due script coincidenti col commit e avvio della CLI. Agenda disponibile con zero avvisi e una sola voce aperta, la copia Veeam sul deposito definitivo. Il timer è attivo e abilitato. Per la prossima chiusura cumulativa aggiornati registro, guida, pendenze, timeline e roadmap.
+
+File toccati: docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, tools/roadmap-items.yml, .claude/context/current-work.md, .claude/context/deployment.md, .claude/memory/index.md, .claude/memory/progress.md.
+
+## 2026-12-10 - Deposito domestico scelto e blocco locale collaudato, MS-389
+
+**Template:** usata la verifica di non vacuità sul blocco della consegna e registrate le fonti primarie per la scelta del deposito.
+
+Ricognizione in sola lettura su Studio. Catalogo con cinque punti, zero segnalati e ultimo Full del 7 dicembre. Nessun filesystem esterno montato nel perimetro del comando di copia. Il proprietario ha delegato la scelta. ADR-065 individua una share SMB su dataset cifrato di TrueNAS domestico, ancora da predisporre. Spostato il blocco nello stato locale di Studio, comune alle consegne e alla ricevuta. La regressione Linux ha rilevato la mancanza del file sul codice precedente. Durante il passaggio, una fixture lasciava il nuovo file nello stesso percorso dei dati di prova. La suite ora usa e rimuove una cartella di stato di prova dedicata. Le due suite hanno superato 27 casi Linux e 26 Windows. Restano rilascio, predisposizione del deposito e collaudo dal Full reale.
+
+File toccati: tools/consegna_full_studio.py, tools/test_backup_ubuntu.py, tools/roadmap-items.yml, docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, docs/90-riferimenti/fonti-progetto.md, research-vault/anagrafiche-fonti-web.json, research-vault/usi-fonti-progetto.json, .claude/context/current-work.md, .claude/memory/decisions.md, .claude/memory/index.md, .claude/memory/progress.md.
+
+## 2026-12-10 - Sospensione del collaudo TrueNAS fino alla rete domestica, MS-390
+
+**Template:** aggiornati ADR, scheda corrente, pendenze e roadmap quando il proprietario ha precisato la condizione esterna.
+
+Il proprietario conferma TrueNAS come deposito previsto e chiede di sospendere le prove. Studio e TrueNAS devono essere sulla rete domestica prima di configurare e collaudare la condivisione reale. Il giro aggiorna la documentazione locale.
+
+File toccati: .claude/memory/decisions.md, .claude/memory/index.md, .claude/memory/progress.md, .claude/context/current-work.md, docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, docs/90-riferimenti/fonti-progetto.md, research-vault/usi-fonti-progetto.json, tools/roadmap-items.yml.
+
+## 2026-12-10 - Riferimento comune A24 e conteggio bibliografico, MS-391
+
+**Template:** usate le prove di non vacuità su esito acustico e archivi, con una misura corrente in roadmap.
+
+L'audit ha riprodotto esito 0 per due diffusori valutati a riferimenti differenti, unità diverse e archivio con rapporti incompatibili. Ora generazione e verifica confrontano unità e valore fra sinistra e destra e il rapporto mostra il riferimento comune. Ripetute 61 prove audio. Rigenerati il fascicolo nominale da 31 file e il demo acustico da 52 file nei percorsi esistenti di `build`. La roadmap esegue il controllo della mappa e legge il conteggio corrente, 340 fonti e 574 usi al momento della verifica. Registrata la lezione L-013.
+
+File toccati: tools/collaudo_a24.py, tools/test_collaudo_a24.py, tools/roadmap-items.yml, docs/70-realizzazione/70-realizzazione-e-verifica.md, docs/OPERATIONS-LOG.md, docs/TIMELINE.html, .claude/context/current-work.md, .claude/memory/index.md, .claude/memory/progress.md, .claude/memory/lezioni-template.md.
+
 ## 2026-12-09 - Ricalcolo delle scadenze alla riapertura, MS-385
 
 **Template:** usata la prova di non vacuità sui due punti d'ingresso e sul rapporto dell'ultima rilevazione.

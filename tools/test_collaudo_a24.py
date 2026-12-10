@@ -1,5 +1,6 @@
 """Prove della consegna di collaudo con risposte sintetiche controllate."""
 
+import hashlib
 import io
 import json
 import os
@@ -115,6 +116,7 @@ class CollaudoA24Tests(unittest.TestCase):
     def test_complete_portable_bundle_distinguishes_spatial_variation_from_repeats(self):
         report = self.build()
         self.assertEqual(report["status"], "within_bounds")
+        self.assertEqual(report["direct_reference"], {"level_unit": "dB_relative", "reference_db": 0.0})
         self.assertEqual(report["room"]["status"], "within_bounds")
         self.assertAlmostEqual(report["room"]["channels"]["left"]["bass_spatial_spread"]["db"], 7)
         center = report["room"]["channels"]["left"]["positions"]["center"]
@@ -125,6 +127,7 @@ class CollaudoA24Tests(unittest.TestCase):
             self.assertEqual(archive.read("inputs/sessione.txt"), b"synthetic measurement notes\n")
             self.assertEqual(archive.read("inputs/profilo.json"), b'{"profile": "test-profile"}\n')
             self.assertIn(b"7.00 dB", archive.read("report.md"))
+            self.assertIn(b"0.00 dB_relative", archive.read("report.md"))
         self.inputs.rename(self.work / "originali-spostati")
         verified = self.run_tool(CLI, "--verify", self.output)
         self.assertEqual(verified.returncode, 0, verified.stderr)
@@ -198,6 +201,56 @@ class CollaudoA24Tests(unittest.TestCase):
         self.assertEqual(run.returncode, 2, run.stderr)
         self.assertIn("60-20000 Hz", run.stderr)
         self.assertFalse(self.output.exists())
+
+    def test_le_due_casse_non_possono_avere_riferimenti_di_livello_indipendenti(self):
+        data = json.loads((self.inputs / "right/dataset.json").read_bytes())
+        data["target"]["reference_db"] = 6
+        for curve in data["curves"]:
+            name = f"right/{curve['path']}"
+            grid = np.loadtxt(self.inputs / name)[:, 0]
+            self.curve(name, grid, 6, phase=0)
+        self.write_json("right/dataset.json", data)
+
+        run = self.run_cli()
+        self.assertEqual(run.returncode, 2, run.stderr)
+        self.assertIn("riferimento di livello comune", run.stderr)
+        self.assertFalse(self.output.exists())
+
+    def test_le_due_casse_devono_usare_la_stessa_unita(self):
+        data = json.loads((self.inputs / "right/dataset.json").read_bytes())
+        data["level_unit"] = "dB_SPL"
+        self.write_json("right/dataset.json", data)
+
+        run = self.run_cli()
+        self.assertEqual(run.returncode, 2, run.stderr)
+        self.assertIn("riferimento di livello comune", run.stderr)
+        self.assertFalse(self.output.exists())
+
+    def test_verifica_controlla_i_riferimenti_dei_rapporti_archiviati(self):
+        self.build()
+        name = "direct/right/report.json"
+        with zipfile.ZipFile(self.output) as archive:
+            files = {path: archive.read(path) for path in archive.namelist()}
+        summary = json.loads(files["report.json"])
+        del summary["direct_reference"]  # Formato dei rapporti precedenti.
+        files["report.json"] = json.dumps(summary).encode()
+        manifest = json.loads(files["manifest.json"])
+        manifest["files"]["report.json"] = hashlib.sha256(files["report.json"]).hexdigest()
+        direct = json.loads(files[name])
+        for value, exit_code in ((0, 0), (6, 2)):
+            with self.subTest(reference_db=value):
+                direct["target"]["reference_db"] = value
+                files[name] = json.dumps(direct).encode()
+                manifest["files"][name] = hashlib.sha256(files[name]).hexdigest()
+                files["manifest.json"] = json.dumps(manifest).encode()
+                with zipfile.ZipFile(self.output, "w") as archive:
+                    for path, data in files.items():
+                        archive.writestr(path, data)
+
+                run = self.run_tool(CLI, "--verify", self.output)
+                self.assertEqual(run.returncode, exit_code, run.stderr)
+                if exit_code:
+                    self.assertIn("riferimento di livello comune", run.stderr)
 
     def test_replay_rejects_an_unsafe_member_before_writing_any_input(self):
         self.build()

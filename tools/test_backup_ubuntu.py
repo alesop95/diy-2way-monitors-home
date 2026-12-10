@@ -134,6 +134,22 @@ class CopiaVeeam(unittest.TestCase):
             with blocco_consegna():
                 self.assertTrue((self.root / ".consegna-full-studio.lock").exists())
 
+    @unittest.skipUnless(sys.platform == "linux", "Blocco della consegna sulla macchina Ubuntu")
+    def test_il_blocco_ubuntu_vive_nello_stato_locale_e_serializza_le_consegne(self):
+        state = self.root / "stato-locale"
+        state.mkdir(mode=0o700)
+        self.addCleanup(shutil.rmtree, state)
+        lockfile = state / ".consegna-full-studio.lock"
+        with blocco_consegna(state):
+            self.assertTrue(lockfile.is_file())
+            self.assertEqual(lockfile.stat().st_mode & 0o777, 0o600)
+            inode = lockfile.stat().st_ino
+            with self.assertRaisesRegex(ValueError, "consegna Full è in corso"):
+                with blocco_consegna(state):
+                    self.fail("Una seconda consegna deve attendere la prima")
+        with blocco_consegna(state):
+            self.assertEqual(lockfile.stat().st_ino, inode)
+
     def test_alterazione_a_pari_dimensione(self):
         (self.root / 'punto nuovo.vbk').write_bytes(b'fals')
         self.assertEqual(len(verifica(self.receipt)), 2)
@@ -199,7 +215,7 @@ class CopiaVeeam(unittest.TestCase):
             patch.object(consegna, "inspect", return_value=({"state": "Success", "stamp": "2026-12-07T100235",
                                                              "date": "2026-12-07", "points": 5,
                                                              "point_id": "punto"}, "sessione")),
-            patch.object(consegna, "blocco_consegna", return_value=nullcontext()),
+            patch.object(consegna, "blocco_consegna", return_value=nullcontext()) as copy_lock,
             patch.object(consegna, "publish", return_value=self.root / "destinazione") as publish_copy,
             patch.object(consegna, "scrivi_json") as write_receipt,
             redirect_stderr(StringIO()) as stderr,
@@ -209,6 +225,7 @@ class CopiaVeeam(unittest.TestCase):
                 consegna.main()
             self.assertEqual(failure.exception.code, 2)
             self.assertIn("deposito esterno", stderr.getvalue())
+            copy_lock.assert_called_once_with(stato / "diy-studio-maintenance")
             publish_copy.assert_not_called()
             write_receipt.assert_not_called()
 
@@ -218,12 +235,14 @@ class CopiaVeeam(unittest.TestCase):
                   "files": [dict(row, path="/home/veeam-repo/" + row["file"]) for row in self.rows]}
         second = dict(record, stamp="2026-12-07T120200")
         destination = self.root / record["stamp"]
+        state = self.root / "stato-locale"
         self.addCleanup(shutil.rmtree, destination, ignore_errors=True)
         self.addCleanup(shutil.rmtree, self.root / second["stamp"], ignore_errors=True)
+        self.addCleanup(shutil.rmtree, state, ignore_errors=True)
         original_copy = shutil.copyfile
         with patch("consegna_full_studio.shutil.copyfile",
                    side_effect=lambda src, dst: original_copy(self.root / src.name, dst)):
-            with blocco_consegna(self.root):
+            with blocco_consegna(state):
                 result = publish(record, "sessione di prova", self.root, local=True)
                 another = publish(second, "altra sessione", self.root, local=True)
         self.assertEqual(result, destination)

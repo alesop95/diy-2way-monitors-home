@@ -3564,6 +3564,46 @@
         "copertura": "Opzioni --simulate, --no-download e --no-remove."
       },
       "usi_progettuali": "MS-381, revisione software in sola lettura."
+    },
+    {
+      "id": "SRC-LINUX-FLOCK",
+      "url": "https://man7.org/linux/man-pages/man2/flock.2.html",
+      "aliases": [],
+      "titolo": "flock(2) - Linux manual page",
+      "ente": "Linux man-pages project",
+      "tipo": "documentazione_ufficiale",
+      "versione": "Pagina corrente consultata il 2026-12-10",
+      "spiegazione": "Semantica dei blocchi sui descrittori e differenze di applicazione per SMB e NFS.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-10",
+        "nota": "Confrontati i requisiti documentati con il precedente blocco sul mount e con la prova locale Linux."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Sezioni DESCRIPTION, VERSIONS e HISTORY per vita del blocco e semantica dei filesystem di rete."
+      },
+      "usi_progettuali": "MS-389, posizione locale del blocco delle consegne avviate da Studio."
+    },
+    {
+      "id": "SRC-TRUENAS-2510-SHARING",
+      "url": "https://www.truenas.com/docs/scale/25.10/gettingstarted/configure/setupsharing/",
+      "aliases": [],
+      "titolo": "Setting Up Data Sharing",
+      "ente": "TrueNAS Documentation Hub",
+      "tipo": "documentazione_ufficiale",
+      "versione": "TrueNAS 25.10",
+      "spiegazione": "Configurazione di dataset, condivisioni SMB e permessi ad accesso limitato.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-10",
+        "nota": "Usata per il progetto della share. L'esercizio del deposito domestico resta da collaudare."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Creazione della condivisione SMB, utente Samba e ACL di share e filesystem."
+      },
+      "usi_progettuali": "ADR-065 e MS-389, deposito domestico dedicato per la copia Veeam."
     }
   ]
 }

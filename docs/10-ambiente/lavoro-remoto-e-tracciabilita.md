@@ -42,7 +42,7 @@ Ottimizzare non significa imporre sempre il profilo di massima prestazione. Per 
 
 Il pieno del 18 novembre è stato verificato nel deposito locale `/home/veeam-repo`, che si trova sullo stesso SSD della macchina. Il solo elenco del deposito non prova che esista una copia sulla postazione. Prima del trasferimento fisico va completata la copia fuori macchina di archivio e descrittore, confrontando entrambe le impronte. Nome della cartella, nomi esatti dei file e comandi compilati sono nelle prove private. Lo stato resta quello della [procedura del backup](backup-ottimizzazione-2026-11.md).
 
-Dal 7 dicembre ci sono cinque Full sul deposito locale. Sul supporto usato dalla postazione Windows sono verificati i Full del 19 novembre e del 7 dicembre. Il deposito esterno definitivo resta da scegliere. Prima di una nuova corsa si rivalutano conservazione, spazio e destinazione. Il nuovo indirizzo di casa e i futuri collaudi hardware si verificano quando diventano disponibili.
+Dal 7 dicembre ci sono cinque Full sul deposito locale. Sul supporto usato dalla postazione Windows sono verificati i Full del 19 novembre e del 7 dicembre. Il deposito esterno definitivo scelto è TrueNAS domestico, da configurare e collaudare sulla rete di casa. Prima di una nuova corsa si rivalutano conservazione, spazio e destinazione. Il nuovo indirizzo di casa e i futuri collaudi hardware si verificano quando diventano disponibili.
 
 ## Piano di manutenzione
 
@@ -103,7 +103,9 @@ Il timer si disattiva con `systemctl --user disable --now diy-studio-maintenance
 
 ### Full e copia esterna dalla stessa macchina
 
-Il Full locale e il recupero del campione del 7 dicembre sono già stati provati. Per completare la consegna periodica serve un deposito esterno definitivo, raggiungibile da Ubuntu Studio sulla rete di casa o tramite un volume dedicato. Il supporto usato dalla postazione Windows resta la copia esterna verificata di quel punto. La prova sul deposito definitivo può essere fatta anche con un Full successivo.
+Il Full locale e il recupero del campione del 7 dicembre sono già stati provati. Il clone Studio contiene gli strumenti aggiornati a `0225995` dal 10 dicembre. Per la consegna periodica è scelto il TrueNAS domestico, con dataset cifrato, condivisione SMB dedicata e account con accesso limitato alla condivisione. Il punto di mount previsto su Studio è `/mnt/studio-backup`. La ricognizione del 10 dicembre ha trovato il Full locale e il deposito di rete ancora da predisporre. La copia verificata dalla postazione Windows resta la copia di cautela. [Riscontro del rilascio](../OPERATIONS-LOG.md#ms-388---2026-12-10---strumenti-di-verifica-del-full-rilasciati-su-studio), [scelta e prova del blocco MS-389](../OPERATIONS-LOG.md#ms-389---2026-12-10---scelta-del-deposito-truenas-e-blocco-locale-della-consegna) e [condivisioni TrueNAS](https://www.truenas.com/docs/scale/25.10/gettingstarted/configure/setupsharing/).
+
+Il proprietario sospende in MS-390 la predisposizione e le prove sul deposito reale fino a quando Studio e TrueNAS saranno sulla rete di casa. Riprendere allora la configurazione della condivisione, il mount, la copia del Full corrente e il recupero da quel deposito.
 
 Veeam conserva il lavoro e il repository su Studio. Dopo spazio, conservazione e assenza di corse concorrenti si può avviare il Full. Il limite corrente è cinque punti. Con cinque punti già presenti, prima del prossimo avvio si decide quali preservare. [Procedura Veeam](veeam-agent-linux.md).
 
@@ -129,6 +131,8 @@ python3 -B tools/consegna_full_studio.py --sessione "$sessione" --deposito-ester
 ```
 
 Se il deposito risulta cambiato, verificare che sia rimontato il volume previsto e ripetere il comando. Se la ricevuta della cartella pubblicata diverge dal Full sorgente, conservare la cartella e controllare ID e provenienza della coppia prima di ripetere la verifica. Entrambi i casi sono stati riprodotti in MS-387.
+
+MS-389 serializza le consegne avviate da Studio tramite un file di blocco nella cartella locale dello stato di Agenda. Il blocco si libera quando il processo chiude il descrittore. La prova della condivisione SMB comprende la pubblicazione dei due file, la rilettura delle impronte, il controllo dei permessi di accesso e una prova di recupero su sistema separato. [Manuale Linux flock(2)](https://man7.org/linux/man-pages/man2/flock.2.html).
 
 ### Dalla sessione Claude o Codex su Studio
 

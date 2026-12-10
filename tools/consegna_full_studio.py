@@ -121,17 +121,18 @@ def file_hash(path):
 
 
 @contextmanager
-def blocco_consegna(deposit=None):
-    if deposit is None:
+def blocco_consegna(stato_locale=None):
+    if stato_locale is None:
         import msvcrt
         flags = os.O_CREAT | os.O_RDWR | os.O_BINARY | os.O_TEMPORARY
         lock = os.open(NOTES / ".consegna-full-studio.lock", flags)
     else:
         import fcntl
-        lock = os.open(deposit, os.O_RDONLY | os.O_DIRECTORY)
+        stato_locale.mkdir(parents=True, exist_ok=True, mode=0o700)
+        lock = os.open(stato_locale / ".consegna-full-studio.lock", os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW, 0o600)
     try:
         try:
-            if deposit is None:
+            if stato_locale is None:
                 msvcrt.locking(lock, msvcrt.LK_NBLCK, 1)
             else:
                 fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -235,15 +236,18 @@ def main():
             print(json.dumps(record))
             return 1
         if deposit is not None:
-            with blocco_consegna(deposit if local else None):
+            stato_locale = None
+            if local:
+                state_base = Path(os.environ.get("XDG_STATE_HOME") or Path.home() / ".local/state")
+                stato_locale = state_base / "diy-studio-maintenance"
+            with blocco_consegna(stato_locale):
                 if local:
                     conferma_deposito(deposit, expected_deposit)
                 target = publish(record, session, deposit, local)
                 if local:
                     subprocess.run(["sync", "-f", str(target)], check=True, timeout=120)
                     conferma_deposito(deposit, expected_deposit)
-                    state = Path(os.environ.get("XDG_STATE_HOME") or Path.home() / ".local/state")
-                    receipt = state / "diy-studio-maintenance/copia-esterna.json"
+                    receipt = stato_locale / "copia-esterna.json"
                     previous = leggi_stato(receipt)
                     if record["stamp"] >= previous.get("timestamp_full", previous.get("data_full", "")):
                         scrivi_json(receipt, {"data_full": record["date"], "timestamp_full": record["stamp"],

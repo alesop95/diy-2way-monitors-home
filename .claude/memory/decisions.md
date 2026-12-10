@@ -759,3 +759,11 @@ Data: 2026-12-01. Stato: adottata su richiesta del proprietario, MS-339.
 Il perimetro del repository comprende i monitor, la misura, l’ascolto autonomo, la registrazione e la formazione al mixing. I documenti di home recording e la ricerca sulla catena di ingresso sono gestiti da questo progetto. Il gain staging usa il LaTeX comune. Questa collocazione supersede la separazione decisa in ADR-005 e ADR-022 e la giunzione esterna introdotta in ADR-063.
 
 Lo storico del precedente repository è conservato con file Git, appunti locali e modifiche in corso in un archivio privato con ripristino verificato. Dopo la pubblicazione di 664e819, il proprietario ha autorizzato il ritiro delle copie precedenti, verificato in MS-340.
+
+## ADR-065 - Deposito dedicato su TrueNAS per il Full di Studio
+
+Data: 2026-12-10. Stato: deposito scelto, configurazione e prove su TrueNAS sospese fino al trasferimento sulla rete domestica.
+
+Il deposito definitivo è una condivisione SMB del TrueNAS domestico. Si prevede un dataset cifrato dedicato, un account con accesso limitato alla condivisione e il mount su Studio in `/mnt/studio-backup`. Nomi del server e credenziali si definiscono quando il NAS è operativo. Il Full si produce nel deposito Veeam locale e si copia su TrueNAS con verifica di VBK e VBM. La copia verificata sulla postazione resta la copia di cautela fino alla prima copia e prova di recupero dal deposito domestico. [Piano e verifica MS-389](../../docs/OPERATIONS-LOG.md#ms-389---2026-12-10---scelta-del-deposito-truenas-e-blocco-locale-della-consegna).
+
+Il proprietario stabilisce in MS-390 che si predispone e si collauda la condivisione reale quando Studio e TrueNAS saranno sulla rete di casa. La copia del Full e la prova di recupero dal NAS dipendono da quella condizione.

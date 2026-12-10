@@ -53,3 +53,7 @@ Un indice statico conservava la data di pubblicazione anche dopo l'aggiornamento
 ## L-012 - 2026-12-09 - Dopo la riscrittura rileggere il codice e rifare le consegne
 
 Una sostituzione con un trattino ha reso invalidi sette import Python. Altri file cambiati dalla stessa riscrittura avevano ancora impronte riferite alle versioni precedenti. Prima di pubblicare una storia riscritta, analizzare la sintassi, eseguire i test di ricostruzione e rigenerare gli artefatti che dipendono dai sorgenti cambiati. Passare le prove complete tanto sul lavoro locale quanto sulla versione candidata alla pubblicazione. Evidenza in MS-383.
+
+## L-013 - 2026-12-10 - Il confronto richiede la stessa unità e lo stesso riferimento
+
+Due risposte dirette rientravano entrambe in tolleranza pur essendo traslate di 6 dB, perché ogni cassa usava il proprio livello come riferimento. Prima di unire gli esiti, confrontare unità e riferimenti dichiarati e conservarli nel rapporto aggregato. Ripetere il confronto anche quando si verifica un archivio già prodotto. Un caso di prova deve lasciare entrambi i risultati individuali entro soglia e cambiare soltanto il riferimento della coppia. Evidenza in MS-391.

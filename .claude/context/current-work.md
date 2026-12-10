@@ -11,7 +11,7 @@ last-verified-commit: e9f8cada85f4c4d59bde44946492a103b5b2386c
 
 # Lavoro corrente
 
-## Pannello, Full esterno e manutenzione, MS-373 a MS-387
+## Pannello, Full esterno e manutenzione, MS-373 a MS-390
 
 Il pannello aggiornato su Studio risponde in laboratorio a -60 dB con mute attivo. Unità attiva e presente nel target di login. Veeam ha cinque Full. Il più recente, del 7 dicembre, è su J con entrambe le SHA-256 verificate e il precedente conservato. Le modalità di recupero e manutenzione sono nel blocco ambiente.
 
@@ -27,7 +27,7 @@ MS-384 ripristina la risposta del servizio notifiche di Plasma. Il controllo ord
 
 MS-385 corregge la scadenza rimasta vecchia nelle viste subito dopo una registrazione. Il 10 dicembre il proprietario applica MS-386 su Studio. Clone, bundle e file installati verificati. La pagina e il terminale segnalano solo la prima verifica della copia Veeam sul deposito definitivo. Pannello in attesa silenziata e timer attivo. Il riscontro visivo del banner resta da fare dalla postazione.
 
-MS-387 confronta le impronte della ricevuta esterna con il Full sorgente e ricontrolla l'identità del mount prima della pubblicazione e prima della registrazione in Agenda. Verifiche su Windows e su un mount Linux di banco. Il clone Studio riceverà il codice dopo la chiusura del blocco. Il deposito di casa resta da scegliere.
+MS-387 confronta le impronte della ricevuta esterna con il Full sorgente e ricontrolla l'identità del mount prima della pubblicazione e prima della registrazione in Agenda. Verifiche su Windows e su un mount Linux di banco. MS-388 rilascia e verifica i due strumenti nel clone Studio al commit `0225995`. ADR-065 sceglie TrueNAS domestico. MS-389 prova il blocco locale, da rilasciare. MS-390 sospende la predisposizione e il collaudo del NAS fino alla rete di casa.
 
 ## Master Ardour e rigenerazione, da MS-368 a MS-371
 
@@ -57,9 +57,11 @@ Provata la copia di 4.979 file con J scollegato. Sono stati riaperti 23 facsimil
 
 SoundCraft 0.21.0 produce i quattro mix e la base pareggiata in RMS. Le misure su Kick e Bass isolati attribuiscono separatamente i cambi di fader ed EQ. Due esecuzioni complete producono lo stesso ZIP. Il progetto conserva la ricevuta e la guida all'ascolto.
 
-## Collaudo acustico e recupero delle evidenze, MS-353
+## Collaudo acustico e recupero delle evidenze, MS-353 e MS-391
 
 Un manifesto per profilo raccoglie i dataset diretti di entrambi gli A24 e gli sweep alla scrivania. Il rapporto distingue scostamenti dal bersaglio, ripetizioni nello stesso punto e variazione fra posizioni. Il file ZIP conserva input, rapporti, profilo e allegati. Le prove sintetiche verificano il passaggio dal raccordo al collaudo e ripetono il calcolo dal solo archivio quando gli originali sono stati spostati.
+
+MS-391 verifica che i due rapporti diretti A24 usino lo stesso riferimento numerico e la stessa unità. Il valore comune compare nel rapporto. Tre regressioni verificano lo scarto di 6 dB nascosto da due riferimenti, le unità incompatibili e la verifica degli archivi precedenti. La roadmap legge il conteggio attuale delle fonti dal controllo della mappa.
 
 ## Campagna direzionale su file, MS-352
 

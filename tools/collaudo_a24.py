@@ -43,12 +43,23 @@ def read_input(root, name, files):
     return path, store_input(files, PurePosixPath(name).as_posix(), path.read_bytes())
 
 
+def common_direct_reference(reports):
+    references = {(report["level_unit"], misure._target(report["target"])["reference_db"]) for report in reports}
+    if len(references) != 1:
+        raise ValueError("I due A24 devono usare un riferimento di livello comune, con la stessa unità e lo stesso valore")
+    unit, value = references.pop()
+    if unit not in ("dB_relative", "dB_SPL"):
+        raise ValueError("Unità del riferimento di livello comune non supportata")
+    return {"level_unit": unit, "reference_db": value}
+
+
 def check_direct(root, datasets, kind, files):
     raccordo.fields(datasets, set(SIDES), "Risposte dirette")
     paths = [misure._inside(root, datasets[side]) for side in SIDES]
     if paths[0] == paths[1]:
         raise ValueError("I due A24 devono avere manifesti diretti distinti")
     result = {}
+    reports = []
     for side, path in zip(SIDES, paths):
         report, exports = misure.analyse_dataset(path)
         if report["data_kind"] != kind:
@@ -56,6 +67,7 @@ def check_direct(root, datasets, kind, files):
         target = report["target"]
         if (target["minimum_hz"], target["maximum_hz"], target["tolerance_db"]) != (60, 20000, 2):
             raise ValueError(f"{side}: il bersaglio del diffusore richiede 60-20000 Hz e 2 dB")
+        reports.append(report)
         by_direction = {misure._direction(row): row for row in report["curves"]}
         missing, invalid, statuses = [], [], []
         for plane, angle in DIRECTIONS:
@@ -83,7 +95,7 @@ def check_direct(root, datasets, kind, files):
             "status": status, "missing_directions": missing, "invalid_directions": invalid,
             "report": f"{prefix}/report.json",
         }
-    return result
+    return result, common_direct_reference(reports)
 
 
 def band_nodes(curves, low, high):
@@ -233,10 +245,12 @@ def render(report):
         db = f'{point["signed_db"]:+.2f}' if "signed_db" in point else f'{point["db"]:.2f}'
         return f'{db} dB a {point["frequency_hz"]:.2f} Hz'
 
+    reference = report["direct_reference"]
     text = [
         "# Collaudo acustico A24", "",
         f'Profilo **{report["profile"]["id"]}** · Dati **{report["data_kind"]}** · Esito **{report["status"]}**',
         "", "## Diffusori montati", "",
+        f'Riferimento di livello comune **{reference["reference_db"]:.2f} {reference["level_unit"]}**.', "",
     ]
     for side in SIDES:
         direct = report["direct"][side]
@@ -274,13 +288,13 @@ def build_archive(manifest):
         raise ValueError("Gli allegati devono essere una lista")
     for name in data["evidence"]:
         read_input(path.parent, name, files)
-    direct = check_direct(path.parent, data["direct"], data["data_kind"], files)
+    direct, direct_reference = check_direct(path.parent, data["direct"], data["data_kind"], files)
     with np.errstate(over="raise", invalid="raise"):
         room = check_room(path.parent, data["room"], files)
     report = {
         "schema": REPORT_SCHEMA, "data_kind": data["data_kind"], "hardware_qualified": False,
         "profile": {"id": profile["id"], "source": profile_member, "sha256": misure.sha(files[profile_member])},
-        "direct": direct, "room": room,
+        "direct": direct, "direct_reference": direct_reference, "room": room,
         "source_manifest": source_manifest,
         "status": overall_status([room["status"], *(item["status"] for item in direct.values())]),
         "generator_sha256": {p.name: misure.sha(p.read_bytes()) for p in map(
@@ -326,6 +340,9 @@ def verify_members(archive):
         if misure.sha(archive.read(name)) != digest:
             raise ValueError(f"Impronta non coincidente: {name}")
     report = json.loads(archive.read("report.json"))
+    reference = common_direct_reference(json.loads(archive.read(f"direct/{side}/report.json")) for side in SIDES)
+    if report.get("direct_reference", reference) != reference:
+        raise ValueError("Riferimento di livello comune incoerente con i rapporti delle direzioni")
     profile = report["profile"]
     source = PurePosixPath(report["source_manifest"])
     if (report["schema"] != REPORT_SCHEMA or report["hardware_qualified"] is not False

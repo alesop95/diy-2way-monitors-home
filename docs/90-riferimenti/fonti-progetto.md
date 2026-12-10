@@ -2,9 +2,9 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-09. La mappa contiene 338 identità e 569 punti d’uso nei 162 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-10. La mappa contiene 340 identità e 574 punti d’uso nei 162 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
-Letture documentate: 148 (1 a copertura integrale, 147 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
+Letture documentate: 150 (1 a copertura integrale, 149 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -291,6 +291,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-KERNEL-ALSA-PROC](#src-kernel-alsa-proc) | Proc Files of ALSA Drivers | documentazione_software_primaria | verificata | 2 |
 | [SRC-KERNEL-USB-ABI-7](#src-kernel-usb-abi-7) | USB stable sysfs ABI | documentazione_software_primaria | verificata | 2 |
 | [SRC-KERNEL-USB-SYSFS-7](#src-kernel-usb-sysfs-7) | USB sysfs attributes | documentazione_software_primaria | verificata | 2 |
+| [SRC-LINUX-FLOCK](#src-linux-flock) | flock(2) - Linux manual page | documentazione_ufficiale | verificata | 2 |
 | [SRC-MARSHALL-MG10MG15-USER-PDF](#src-marshall-mg10mg15-user-pdf) | MG10 & MG15 Owners Manual | manuale_locale_fornito | verificata | 2 |
 | [SRC-MATAA-README-5FD77C0](#src-mataa-readme-5fd77c0) | MATAA README | documentazione_tecnica_primaria | verificata | 0 |
 | [SRC-MUELLER-MASSARANI-SWEEPS](#src-mueller-massarani-sweeps) | Transfer-Function Measurement with Sweeps | articolo_scientifico | verificata | 2 |
@@ -346,6 +347,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-TOOLE-2006-REVIEW](#src-toole-2006-review) | Loudspeakers and Rooms for Sound Reproduction: A Scientific Review | articolo_scientifico | verificata | 2 |
 | [SRC-TOOLE-2008-SOUND-REPRODUCTION](#src-toole-2008-sound-reproduction) | Sound Reproduction: The Acoustics and Psychoacoustics of Loudspeakers and Rooms | monografia | verificata | 1 |
 | [SRC-TOOLE-2015-CALIBRAZIONE](#src-toole-2015-calibrazione) | The Measurement and Calibration of Sound Reproducing Systems | articolo_scientifico | verificata | 7 |
+| [SRC-TRUENAS-2510-SHARING](#src-truenas-2510-sharing) | Setting Up Data Sharing | documentazione_ufficiale | verificata | 3 |
 | [SRC-UBUNTU-DEBUGINFOD](#src-ubuntu-debuginfod) | Ubuntu Server, About Debuginfod | documentazione_software | verificata | 2 |
 | [SRC-UMC1820-PRODUCT](#src-umc1820-product) | UMC1820, pagina e specifiche del produttore | scheda_prodotto | verificata | 6 |
 | [SRC-UMC1820-QSG](#src-umc1820-qsg) | UMC1820 Quick Start Guide multilingue | manuale_produttore | verificata | 8 |
@@ -4107,7 +4109,7 @@ Lettura: parziale. Opzioni --simulate, --no-download e --no-remove.
 
 Usi progettuali dichiarati: MS-381, revisione software in sola lettura.
 
-Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Dalla sessione Claude o Codex su Studio», riga 153.
+Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Dalla sessione Claude o Codex su Studio», riga 157.
 
 Contesto locale: La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento
 
@@ -6140,6 +6142,33 @@ Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camil
 Contesto locale: - SRC-KERNEL-USB-SYSFS-7: sorgente sysfs USB, attributi VID/PID/seriale e assenza del seriale se non fornito. La pagina ABI stabile, SRC-KERNEL-USB-ABI-7, è stata
 
 
+## SRC-LINUX-FLOCK
+
+flock(2) - Linux manual page
+
+Semantica dei blocchi sui descrittori e differenze di applicazione per SMB e NFS.
+
+Fonte canonica: [https://man7.org/linux/man-pages/man2/flock.2.html](https://man7.org/linux/man-pages/man2/flock.2.html).
+
+Responsabile: Linux man-pages project.
+
+Versione: Pagina corrente consultata il 2026-12-10.
+
+Verifica: verificata, data 2026-12-10. Confrontati i requisiti documentati con il precedente blocco sul mount e con la prova locale Linux.
+
+Lettura: parziale. Sezioni DESCRIPTION, VERSIONS e HISTORY per vita del blocco e semantica dei filesystem di rete.
+
+Usi progettuali dichiarati: MS-389, posizione locale del blocco delle consegne avviate da Studio.
+
+Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Full e copia esterna dalla stessa macchina», riga 135.
+
+Contesto locale: MS-389 serializza le consegne avviate da Studio tramite un file di blocco nella cartella locale dello stato di Agenda. Il blocco si libera quando il processo chiude il descrittore. La prova della condivisione SMB comprende la pubblicazione dei due file, la rilettura delle impronte, il controllo dei permessi di accesso
+
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-389 - 2026-12-10 - Scelta del deposito TrueNAS e blocco locale della consegna», riga 6552.
+
+Contesto locale: Il blocco esclusivo della consegna si sposta dal descrittore della directory esterna a un file nello stato locale di Studio. Il comando usa lo stesso blocco per tutte le copie avviate da Studio e serializza la registrazione della ricevuta. La vecchia prova su tmpfs ammetteva il blocco su una directory aperta in sola le
+
+
 ## SRC-MARSHALL-MG10MG15-USER-PDF
 
 MG10 & MG15 Owners Manual
@@ -7665,6 +7694,37 @@ Contesto locale: Per la verifica alla scrivania, conservare le misure di sinistr
 Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Componenti, mobile e schermo: che cosa è una proposta», riga 142.
 
 Contesto locale: L'obiettivo storico del diffusore montato è 60 Hz-20 kHz entro ±2 dB, con verifica in asse e a ±10° nei due piani. Il confronto alla scrivania usa misure per canale e un bersaglio in ambiente dichiarato. I risultati restano da misurare sul prototipo. [Criterio di collaudo](70-realizzazione/70-realizzazione-e-verifica.m
+
+
+## SRC-TRUENAS-2510-SHARING
+
+Setting Up Data Sharing
+
+Configurazione di dataset, condivisioni SMB e permessi ad accesso limitato.
+
+Fonte canonica: [https://www.truenas.com/docs/scale/25.10/gettingstarted/configure/setupsharing/](https://www.truenas.com/docs/scale/25.10/gettingstarted/configure/setupsharing/).
+
+Responsabile: TrueNAS Documentation Hub.
+
+Versione: TrueNAS 25.10.
+
+Verifica: verificata, data 2026-12-10. Usata per il progetto della share. L'esercizio del deposito domestico resta da collaudare.
+
+Lettura: parziale. Creazione della condivisione SMB, utente Samba e ACL di share e filesystem.
+
+Usi progettuali dichiarati: ADR-065 e MS-389, deposito domestico dedicato per la copia Veeam.
+
+Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Full e copia esterna dalla stessa macchina», riga 106.
+
+Contesto locale: Il Full locale e il recupero del campione del 7 dicembre sono già stati provati. Il clone Studio contiene gli strumenti aggiornati a `0225995` dal 10 dicembre. Per la consegna periodica è scelto il TrueNAS domestico, con dataset cifrato, condivisione SMB dedicata e account con accesso limitato alla condivisione. Il pun
+
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-389 - 2026-12-10 - Scelta del deposito TrueNAS e blocco locale della consegna», riga 6550.
+
+Contesto locale: Fase di manutenzione Ubuntu Studio. Il proprietario ha delegato la scelta del deposito. Il catalogo interrogato su Studio riporta cinque punti su cinque, zero punti segnalati e ultimo Full del 7 dicembre. `findmnt` non rileva filesystem esterni in `/mnt` o `/media`. L'home lab documenta TrueNAS installato al banco e le
+
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 2113.
+
+Contesto locale: <div class="meta">motivo: Fase di manutenzione Ubuntu Studio. Il proprietario ha delegato la scelta del deposito. Il catalogo interrogato su Studio riporta cinque punti su cinque, zero punti segnalati e ultimo Full del 7 dicembre. `findmnt` non rileva filesystem esterni in `/mnt` o `/media`. L'home lab documenta TrueNA
 
 
 ## SRC-UBUNTU-DEBUGINFOD

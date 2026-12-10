@@ -1,6 +1,6 @@
 {
   "schema": "fonti-usi-audio-1",
-  "data": "2026-12-09",
+  "data": "2026-12-10",
   "perimetro": {
     "file": 162,
     "radici": [
@@ -5250,7 +5250,7 @@
       "usi": [
         {
           "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
-          "riga": 153,
+          "riga": 157,
           "sezione": "Dalla sessione Claude o Codex su Studio",
           "contesto": "La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento "
         }
@@ -8066,6 +8066,40 @@
       ]
     },
     {
+      "id": "SRC-LINUX-FLOCK",
+      "url": "https://man7.org/linux/man-pages/man2/flock.2.html",
+      "aliases": [],
+      "titolo": "flock(2) - Linux manual page",
+      "ente": "Linux man-pages project",
+      "tipo": "documentazione_ufficiale",
+      "versione": "Pagina corrente consultata il 2026-12-10",
+      "spiegazione": "Semantica dei blocchi sui descrittori e differenze di applicazione per SMB e NFS.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-10",
+        "nota": "Confrontati i requisiti documentati con il precedente blocco sul mount e con la prova locale Linux."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Sezioni DESCRIPTION, VERSIONS e HISTORY per vita del blocco e semantica dei filesystem di rete."
+      },
+      "usi_progettuali": "MS-389, posizione locale del blocco delle consegne avviate da Studio.",
+      "usi": [
+        {
+          "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
+          "riga": 135,
+          "sezione": "Full e copia esterna dalla stessa macchina",
+          "contesto": "MS-389 serializza le consegne avviate da Studio tramite un file di blocco nella cartella locale dello stato di Agenda. Il blocco si libera quando il processo chiude il descrittore. La prova della condivisione SMB comprende la pubblicazione dei due file, la rilettura delle impronte, il controllo dei permessi di accesso "
+        },
+        {
+          "file": "docs/OPERATIONS-LOG.md",
+          "riga": 6552,
+          "sezione": "MS-389 - 2026-12-10 - Scelta del deposito TrueNAS e blocco locale della consegna",
+          "contesto": "Il blocco esclusivo della consegna si sposta dal descrittore della directory esterna a un file nello stato locale di Studio. Il comando usa lo stesso blocco per tutte le copie avviate da Studio e serializza la registrazione della ricevuta. La vecchia prova su tmpfs ammetteva il blocco su una directory aperta in sola le"
+        }
+      ]
+    },
+    {
       "id": "SRC-MARSHALL-MG10MG15-USER-PDF",
       "url": null,
       "aliases": [],
@@ -10012,6 +10046,46 @@
           "riga": 142,
           "sezione": "Componenti, mobile e schermo: che cosa è una proposta",
           "contesto": "L'obiettivo storico del diffusore montato è 60 Hz-20 kHz entro ±2 dB, con verifica in asse e a ±10° nei due piani. Il confronto alla scrivania usa misure per canale e un bersaglio in ambiente dichiarato. I risultati restano da misurare sul prototipo. [Criterio di collaudo](70-realizzazione/70-realizzazione-e-verifica.m"
+        }
+      ]
+    },
+    {
+      "id": "SRC-TRUENAS-2510-SHARING",
+      "url": "https://www.truenas.com/docs/scale/25.10/gettingstarted/configure/setupsharing/",
+      "aliases": [],
+      "titolo": "Setting Up Data Sharing",
+      "ente": "TrueNAS Documentation Hub",
+      "tipo": "documentazione_ufficiale",
+      "versione": "TrueNAS 25.10",
+      "spiegazione": "Configurazione di dataset, condivisioni SMB e permessi ad accesso limitato.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-10",
+        "nota": "Usata per il progetto della share. L'esercizio del deposito domestico resta da collaudare."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Creazione della condivisione SMB, utente Samba e ACL di share e filesystem."
+      },
+      "usi_progettuali": "ADR-065 e MS-389, deposito domestico dedicato per la copia Veeam.",
+      "usi": [
+        {
+          "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
+          "riga": 106,
+          "sezione": "Full e copia esterna dalla stessa macchina",
+          "contesto": "Il Full locale e il recupero del campione del 7 dicembre sono già stati provati. Il clone Studio contiene gli strumenti aggiornati a `0225995` dal 10 dicembre. Per la consegna periodica è scelto il TrueNAS domestico, con dataset cifrato, condivisione SMB dedicata e account con accesso limitato alla condivisione. Il pun"
+        },
+        {
+          "file": "docs/OPERATIONS-LOG.md",
+          "riga": 6550,
+          "sezione": "MS-389 - 2026-12-10 - Scelta del deposito TrueNAS e blocco locale della consegna",
+          "contesto": "Fase di manutenzione Ubuntu Studio. Il proprietario ha delegato la scelta del deposito. Il catalogo interrogato su Studio riporta cinque punti su cinque, zero punti segnalati e ultimo Full del 7 dicembre. `findmnt` non rileva filesystem esterni in `/mnt` o `/media`. L'home lab documenta TrueNAS installato al banco e le"
+        },
+        {
+          "file": "docs/TIMELINE.html",
+          "riga": 2113,
+          "sezione": "Documento",
+          "contesto": "<div class=\"meta\">motivo: Fase di manutenzione Ubuntu Studio. Il proprietario ha delegato la scelta del deposito. Il catalogo interrogato su Studio riporta cinque punti su cinque, zero punti segnalati e ultimo Full del 7 dicembre. `findmnt` non rileva filesystem esterni in `/mnt` o `/media`. L'home lab documenta TrueNA"
         }
       ]
     },

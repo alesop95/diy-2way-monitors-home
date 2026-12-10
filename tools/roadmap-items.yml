@@ -53,6 +53,9 @@ controlli:
   - nome: affermazioni che invecchiano
     chiave: allineamento
     comando: python tools/Test-Allineamento.py --silenzioso
+  - nome: mappa delle fonti e punti d'uso
+    chiave: mappa_fonti
+    comando: python tools/mappa_fonti_progetto.py --check
   - nome: niente dall'SSD privato nei file tracciati
     chiave: privato
     comando: python tools/check-privato.py
@@ -77,7 +80,7 @@ voci:
     livello: 2
     dove: questo repository
     titolo: PA-014, dati di caratterizzazione aperti e via GLL
-    stato: "Caratterizzazione, somma, raccordo e campagna FRD/OSM sviluppati. MS-353 integra il collaudo coppia e scrivania. MS-359 confronta la somma prevista con i quattro canali PCM CamillaDSP su tre casi."
+    stato: "Caratterizzazione, somma e raccordo FRD/OSM provati. MS-353 integra il collaudo della coppia e della scrivania. MS-359 verifica la somma con CamillaDSP e MS-391 il riferimento di livello comune alle due casse."
     passo: "Dati aperti già elaborabili e verificabili; scegliere e qualificare l’acquisizione sul prototipo soltanto alla riapertura delle verifiche. Nessun acquisto o installazione adesso."
     fonte: "docs/PENDING-ACTIONS.md"
 
@@ -133,7 +136,7 @@ voci:
     livello: 2
     dove: questo repository
     titolo: Bibliografia della tesi, PDF da scaricare e lettura dei paper
-    stato: "MS-350 consegna la relazione di 18 pagine con 26 voci citate. La mappa contiene 323 fonti e 542 usi. Quattro edizioni esatte recuperate, oltre all'Olson del 1951."
+    stato: "MS-350 consegna la relazione di 18 pagine con 26 voci citate. Conteggio corrente nel controllo Mappa delle fonti e punti d'uso. Quattro edizioni esatte recuperate, oltre all'Olson del 1951."
     passo: "Acquisire gli otto PDF ancora in elenco se richiesti dalle revisioni. Il collaudo nominale usa fonti e prove già collegate."
     fonte: "research-vault/00-START.md"
   - id: 22
@@ -212,7 +215,7 @@ voci:
     dove: "macchina Ubuntu e rete di casa"
     titolo: "Traguardo intermedio: macchina pronta da portare a casa"
     stato: "CPU, CAD e DSP collaudati dopo riavvio, MIDI corretto. Cinque Full locali. Il Full del 7 dicembre include il pannello aggiornato e le due impronte su J coincidono con le sorgenti. CamillaDSP interrogabile, in attesa silenziata."
-    passo: "MS-386 verifica Agenda aggiornata su Studio. Rilasciare MS-387, con confronto della ricevuta e del mount collaudato su Linux. Verificare la coppia Veeam sul deposito definitivo dopo la scelta del proprietario e riscontrare il banner al login."
+    passo: "MS-388 verifica i controlli Veeam rilasciati. MS-390 sospende configurazione e prove di copia e recupero su TrueNAS fino alla rete di casa. Restano il rilascio del blocco locale MS-389 e il riscontro del banner al login."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35
     livello: 4

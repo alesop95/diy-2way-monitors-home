@@ -26,7 +26,7 @@ h1{font-family:Georgia,serif;font-size:1.6rem;margin:0 0 .3rem}
 <h1>diy-2way-monitors-home</h1>
 <p class="sub">Linea temporale del progetto, un microstep per voce, con la ragione tecnologica adottata per quel passo. Documento generato dal work-log e dal registro delle decisioni: non si scrive a mano e non si corregge a mano, si rigenera. Vive nel repository del progetto e da nessun'altra parte.</p>
 <div class="legenda">
-<span class="tag"><span class="pallino" style="background:#868E96"></span>altro (296)</span>
+<span class="tag"><span class="pallino" style="background:#868E96"></span>altro (300)</span>
 </div>
 <div class="step">
 <span class="dot" style="background:#868E96"></span>
@@ -2098,5 +2098,33 @@ h1{font-family:Georgia,serif;font-size:1.6rem;margin:0 0 .3rem}
 <div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
 <div class="meta">motivo: Fase di manutenzione Ubuntu Studio. Al riuso di una cartella già pubblicata, la provenienza veniva confrontata col Full sorgente e i file con la ricevuta locale. Mancava il confronto fra la ricevuta e il Full. Il caso di banco in `tools/test_backup_ubuntu.py` ha sostituito il descrittore con uno di pari dimensione e aggiornato la sola ricevuta della copia. La rilettura dava esito positivo. La verifica ora confronta nomi, dimensioni e SHA-256 attesi con la ricevuta, poi rilegge entrambi i file. L'ordine delle due righe è libero.</div>
 </div>
-<p class="nota">296 microstep, di cui 221 senza una ragione dichiarata. L'area di ciascuno si dichiara con un campo <code>Area:</code> nella voce del work-log; senza, il passo resta classificato come altro. Il colore non porta mai l'informazione da solo: accanto c'è sempre l'etichetta.</p>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-10 &middot; altro</div>
+<div class="tit">MS-388 - Strumenti di verifica del Full rilasciati su Studio</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Fase di manutenzione Ubuntu Studio. Il proprietario ha trasferito il bundle completo e ha eseguito `bash &quot;$HOME/rilascio-studio-ms387/aggiorna-clone.sh&quot; --applica` dal terminale Linux. Il manifesto SHA-256 è risultato valido e il clone è avanzato da `f066389` a `0225995`. Il passaggio era stato provato su un clone Linux isolato, con rifiuto delle modifiche locali e seconda applicazione riuscita. Il primo giro di prova confrontava abbreviazioni diverse dello stesso hash, perciò la verifica è stata ripetuta con gli hash completi.</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-10 &middot; altro</div>
+<div class="tit">MS-389 - Scelta del deposito TrueNAS e blocco locale della consegna</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Fase di manutenzione Ubuntu Studio. Il proprietario ha delegato la scelta del deposito. Il catalogo interrogato su Studio riporta cinque punti su cinque, zero punti segnalati e ultimo Full del 7 dicembre. `findmnt` non rileva filesystem esterni in `/mnt` o `/media`. L'home lab documenta TrueNAS installato al banco e le condivisioni da completare. ADR-065 sceglie una condivisione SMB su dataset cifrato dedicato e propone `/mnt/studio-backup` come punto di mount su Studio. [Configurazione condivisioni TrueNAS](https://www.truenas.com/docs/scale/25.10/gettingstarted/configure/setupsharing/).</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-10 &middot; altro</div>
+<div class="tit">MS-390 - Collaudo TrueNAS rinviato alla rete di casa</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Fase di manutenzione Ubuntu Studio. Il proprietario conferma TrueNAS come deposito definitivo per ADR-065 e precisa che Studio si trova ancora fuori dalla rete di casa. Configurazione e mount del deposito reale, trasferimento della coppia VBK/VBM e recupero dal NAS sono sospesi fino a quando entrambe le macchine saranno sulla rete domestica. Aggiornati il piano operativo e lo stato della pendenza. [Condizione per riprendere il collaudo](10-ambiente/lavoro-remoto-e-tracciabilita.md#full-e-copia-esterna-dalla-stessa-macchina).</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-10 &middot; altro</div>
+<div class="tit">MS-391 - Riferimento di livello comune nel collaudo A24</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Fase di collaudo acustico su file. All'inizio dell'audit, le due risposte dirette della coppia potevano essere valutate con riferimenti indipendenti. Nella prova sintetica, cinque curve destre alzate di 6 dB rientravano entro ±2 dB perché il bersaglio destro era stato alzato della stessa quantità. Il codice restituiva 0 anche per due unità diverse e verificava un archivio con rapporti diretti incompatibili a impronte coerenti. La [procedura di collaudo](70-realizzazione/70-realizzazione-e-verifica.md#rapporto-acustico-e-archivio-di-un-profilo) richiede un riferimento comune prima di valutare le direzioni.</div>
+</div>
+<p class="nota">300 microstep, di cui 225 senza una ragione dichiarata. L'area di ciascuno si dichiara con un campo <code>Area:</code> nella voce del work-log; senza, il passo resta classificato come altro. Il colore non porta mai l'informazione da solo: accanto c'è sempre l'etichetta.</p>
 </div></body></html>
