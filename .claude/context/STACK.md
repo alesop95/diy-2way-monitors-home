@@ -10,6 +10,10 @@ last-verified-commit: b4a9d54b71585179847bc51fc158d2b763b67122
 
 # Stack del progetto
 
+Da MS-395 `manutenzione_studio.py` espone l'aggiornamento serializzato di `scadenze.json` nella cartella di stato locale. Lo usano la registrazione manuale e `interventi_studio.py`, con `flock` Linux e `msvcrt` Windows. I lettori usano il calendario pubblicato con sostituzione atomica.
+
+MS-394 estende `tools/esercizio_mixing.py` allo schema 2 con cinque WAV di prova e ricalcolo delle misure dal PCM. Il verificatore legge anche lo schema 1. La parità di due archivi indica l'origine delle misure isolate e i rapporti con le soglie.
+
 Da MS-371 `tools/sessione_ardour.py --render` usa `ardour9-export` su Linux per produrre il master stereo dal kit WAV sintetico. `tools/collaudo_ingressi_daw.py --check-master` confronta il PCM24 a 48 kHz con la matrice di panorama, con due passi di quantizzazione di tolleranza. Il controllo della riapertura riconosce le eventuali connessioni del metronomo virtuale. `tools/check-pending-actions.py` legge le ricevute DAW e SoundCraft per PA-021 e PA-034.
 
 Da MS-392 anche `--render` usa NumPy per misurare il master prima della scrittura. `--require-pass` richiede il superamento della soglia. `--build` e `--verify` mantengono le dipendenze precedenti.

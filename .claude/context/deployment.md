@@ -20,6 +20,8 @@ MS-385 corregge il calcolo delle scadenze alla riapertura di Agenda Studio. Il 1
 
 MS-388 aggiorna il clone e il bundle offline a `0225995` per i controlli Veeam. Riscontrati albero pulito, corrispondenza dei due script col commit e avvio della CLI. La prima verifica del Full sul deposito definitivo resta aperta in Agenda. [Riscontro MS-388](../../docs/OPERATIONS-LOG.md#ms-388---2026-12-10---strumenti-di-verifica-del-full-rilasciati-su-studio).
 
+MS-395 introduce il blocco condiviso per le scadenze. Prove verdi su Windows e su Linux isolato. Il prossimo rilascio allinea `interventi_studio.py` e `manutenzione_studio.py` nel clone e la copia installata del secondo modulo nella libreria di Agenda. Il collaudo del deposito TrueNAS è sospeso fino alla rete domestica.
+
 ## Riscontri storici
 
 Il 2026-11-23, ADR-057 e MS-317, il proprietario ha installato e avviato il pannello. La verifica SSH ha rilevato 24 file integri, unità coincidente, servizio attivo da 103,4 s senza riavvii e HTTP 200 su pagina, API e font. Il DSP era in attesa silenziata a -60 dB. L'avvio al login era ancora disabilitato. Il rapporto anonimizzato è nel vault del sistema.

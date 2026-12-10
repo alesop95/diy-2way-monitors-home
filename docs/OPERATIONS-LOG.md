@@ -6587,6 +6587,30 @@ Master Ardour riletto con `--check-master`. Su ciascun lato il residuo di picco 
 
 La sezione `ms393` nella [ricevuta numerica](../research-vault/collaudo-ingressi-daw-20261204.json) conserva i referti, le impronte e le versioni degli strumenti. I risultati storici Ardour e le letture precedenti restano nella stessa ricevuta. I [comandi e le formule](home-recording/README.md#numeri-del-collaudo-e-controprove) distinguono la rilettura del master già esportato dalle controprove sintetiche. Rimosso il temporaneo vuoto lasciato dallo script di parità dopo il blocco del sandbox Windows. Il controllo tipografico ha richiesto il segno breve per -40 dB nella prosa. La qualifica acustica e la registrazione fisica seguono le pendenze esistenti.
 
+## MS-394 - 2026-12-10 - Misure di mixing ricalcolate dai WAV dell'archivio
+
+Fase di formazione al mixing su file. Una fixture riportava il picco di `solo-eq` abbassato di 3 dB con tutti gli SHA-256 coerenti. La prova cadeva perché il vecchio `--verify` accettava il valore. La verifica ora ricalcola picchi, RMS, margini, variazioni rispetto alla base e pareggio A/B. Conserva la lettura dello schema 1. Lo schema 2 include anche quattro WAV isolati e la seconda esportazione del mix combinato, così ripete le misure isolate e verifica l'identità delle due esportazioni.
+
+Eseguito `python -B tools/esercizio_mixing.py --out "build/esercizio-mixing-verificabile.zip"` con SoundCraft 0.21.0 per Windows. La seconda generazione, in una cartella temporanea, ha prodotto gli stessi byte. L'archivio contiene 13 file, di cui dieci WAV stereo PCM24 da 192.000 frame a 48 kHz. Dimensione 8.917.623 byte e SHA-256 `92f1a60c517e7d2154e1651d39dd4ecb54f4f97d3a469b98a0aa56fccf208fef`. I cinque PCM pubblici coincidono con l'archivio storico Windows. `--compare` riporta zero campioni diversi, scarti e rapporti zero. Lo schema 2 ha ricalcolato anche le misure isolate. Il confronto Windows/Ubuntu del 4 dicembre resta registrato nella stessa ricevuta.
+
+Kick -14,9999992 dB, rapporto di ampiezza 0,17782796. Bass -9,0577011 dB in 75-165 Hz e -0,9149371 dB in 350-700 Hz, rapporti 0,35246415 e 0,90002204. Selettività 8,1427640 dB. Pareggio A/B con scarto 1,4026277 × 10⁻⁷ dB e rapporto con il limite 0,0000140263. Le misure in virgola mobile concordano entro una differenza assoluta di 10⁻⁹ fra ricalcolo e ricevuta.
+
+Passati nove test automatici. Tre controprove sulla CLI con nuove impronte coerenti hanno restituito codice 2. Il picco dichiarato a -8,2384867 dBFS è stato ricalcolato a -5,2384867 dBFS. Il Kick dichiarato a -14,8999992 dB è stato ricalcolato a -14,9999992 dB. La ripetizione sostituita dal bounce di base ha avuto una SHA-256 PCM diversa dal mix combinato. Rimossi la seconda generazione e gli ZIP di controprova temporanei. Metodi, valori completi, esiti e impronte sono in `ms394` della [ricevuta di mixing](../research-vault/esercizio-mixing-20261204.json) e nella [guida operativa](home-recording/README.md#esercizio-su-fader-ed-eq).
+
+Il tentativo di rileggerlo nell'Ubuntu WSL locale si è fermato prima dell'apertura dello ZIP con `ModuleNotFoundError` per NumPy. La verifica del nuovo archivio è riuscita sulla postazione Windows con la dipendenza installata.
+
+## MS-395 - 2026-12-10 - Blocco condiviso e aggiornamenti idempotenti in Agenda Studio
+
+Fase di manutenzione Ubuntu Studio. Due regressioni prima della correzione. Nella prima, `sincronizza` legge un calendario vuoto e si ferma. `manutenzione_studio.py --registra banco_audio` salva la propria data. Alla ripresa, la sincronizzazione salva `prova_recupero` e perde `banco_audio`. Nella seconda, ripetere la stessa registrazione riscrive il calendario anche a parità di data.
+
+I due ingressi leggono, conciliano e aggiornano le date sotto `.scadenze.lock`, nella cartella dello stato locale comune. La scrittura continua a usare sostituzione atomica. Il blocco usa `flock` su Linux e il blocco di un byte su Windows, attende fino a 5 secondi e si rilascia alla chiusura. La conciliazione conserva la data più recente e salta la scrittura se i dati coincidono. Il rapporto Markdown mantiene il proprio blocco per copia di lavoro.
+
+Passati 17 test con `python -B tools/test_interventi_studio.py` su Windows e con la stessa suite in un container Linux `python:3.13-bookworm`, senza rete e con il repository in sola lettura. La concorrenza verifica la presenza delle due date dopo l'aggiornamento. Nella controprova con orologio di attesa controllato, la CLI restituisce 2 a blocco occupato. La prova rimane nel rapporto, `scadenze.json` manca e il nuovo tentativo restituisce `gia_registrato: true`, salva la data e conserva i byte del rapporto.
+
+Riletto anche il rapporto operativo esistente con `tools/interventi_studio.py sincronizza` in uno stato temporaneo vuoto. Tre date importate, banco audio e prova di recupero al 7 dicembre, revisione software al 9 dicembre. Primo esito `modificato: true`, secondo `modificato: false`. Il calendario di 106 byte mantiene SHA-256 `ebf0f6ae12d54988619ca41339342ea172cf70cd73657d47e8dea23a015bfcd9` e lo stesso tempo di modifica. `stato` mostra tre registrazioni. Rimossi lo stato di prova e il relativo blocco. [Procedura e recupero](10-ambiente/lavoro-remoto-e-tracciabilita.md#dalla-sessione-claude-o-codex-su-studio). Il rilascio dei due strumenti resta manuale. Il banco ha usato stato simulato e il rapporto storico di Studio.
+
+La prima rigenerazione della mappa delle fonti si è fermata sulla riscrittura del JSON in Windows. La copia precedente è stata riletta e il secondo tentativo ha aggiornato JSON e Markdown. Il conteggio resta 340 fonti web e 574 usi.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

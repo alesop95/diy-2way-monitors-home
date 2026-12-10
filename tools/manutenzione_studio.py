@@ -2,7 +2,9 @@
 """Controlli ricorrenti di sola lettura per l'ambiente Ubuntu Studio."""
 
 import argparse
+from contextlib import contextmanager
 from datetime import date, datetime, timedelta, timezone
+import errno
 import hashlib
 import json
 import math
@@ -12,6 +14,7 @@ import re
 import shutil
 import subprocess
 from tempfile import NamedTemporaryFile
+import time
 from urllib.request import build_opener, ProxyHandler
 
 
@@ -25,6 +28,10 @@ INTERVENTI = {
     "banco_audio": "Ripetere il banco audio su file",
     "prova_recupero": "Provare il recupero su un sistema separato",
 }
+
+
+class ScadenzeOccupate(TimeoutError):
+    pass
 
 
 def command(*args):
@@ -167,6 +174,58 @@ def scrivi_json(destination, data):
     scrivi_testo(destination, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
 
+@contextmanager
+def blocco_scadenze(stato_dir):
+    stato_dir.mkdir(parents=True, exist_ok=True, mode=0o777 if os.name == "nt" else 0o700)
+    flags = os.O_CREAT | os.O_RDWR | getattr(os, "O_BINARY", 0) | getattr(os, "O_NOFOLLOW", 0)
+    handle = os.open(stato_dir / ".scadenze.lock", flags, 0o600)
+    if os.name == "nt":
+        import msvcrt
+
+        def acquisisci():
+            msvcrt.locking(handle, msvcrt.LK_NBLCK, 1)
+    else:
+        import fcntl
+
+        def acquisisci():
+            fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+
+    try:
+        termine = time.monotonic() + 5
+        while True:
+            try:
+                acquisisci()
+                break
+            except OSError as error:
+                if error.errno not in (errno.EACCES, errno.EAGAIN):
+                    raise
+                if time.monotonic() >= termine:
+                    raise ScadenzeOccupate("Aggiornamento del calendario locale già in corso") from None
+                time.sleep(0.05)
+        yield
+    finally:
+        os.close(handle)
+
+
+def aggiorna_registro_scadenze(stato_dir, date_verificate, *, rifiuta_arretramenti=False):
+    path = stato_dir / "scadenze.json"
+    if not date_verificate:
+        leggi_stato(path)
+        return False
+    with blocco_scadenze(stato_dir):
+        precedenti = leggi_stato(path)
+        aggiornamenti = {}
+        for nome, data in date_verificate.items():
+            precedente = precedenti.get(nome, "")
+            if rifiuta_arretramenti and data < precedente:
+                raise ValueError("Esiste una prova già registrata con data più recente")
+            if data > precedente:
+                aggiornamenti[nome] = data
+        if aggiornamenti:
+            scrivi_json(path, {**precedenti, **aggiornamenti})
+    return bool(aggiornamenti)
+
+
 def controlla(stato_dir, sha256, oggi):
     report = {"utc": datetime.now(timezone.utc).isoformat(), "copertura": "studio_locale",
               "avvisi": [], "studio": {}}
@@ -207,7 +266,6 @@ def main():
     oggi = date.today()
     if args.data and (not args.registra or args.data > oggi):
         parser.error("--data richiede un intervento già concluso")
-    registro = args.stato / "scadenze.json"
     if args.agenda:
         try:
             report = leggi_agenda(args.stato, oggi)
@@ -228,13 +286,11 @@ def main():
                 print(f"  {row['nota']}")
         return report["esito"]
     if args.registra:
-        records = leggi_stato(registro)
-        previous = records.get(args.registra, "")
         recorded = (args.data or oggi).isoformat()
-        if recorded < previous:
-            parser.error("Esiste una prova già registrata con data più recente")
-        records[args.registra] = recorded
-        scrivi_json(registro, records)
+        try:
+            aggiorna_registro_scadenze(args.stato, {args.registra: recorded}, rifiuta_arretramenti=True)
+        except (OSError, ValueError, TypeError) as error:
+            parser.exit(2, f"Calendario: {error}\n")
         print(f"{args.registra}: {recorded}")
         return 0
 

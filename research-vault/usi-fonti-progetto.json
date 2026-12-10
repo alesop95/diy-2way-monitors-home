@@ -5250,7 +5250,7 @@
       "usi": [
         {
           "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
-          "riga": 157,
+          "riga": 164,
           "sezione": "Dalla sessione Claude o Codex su Studio",
           "contesto": "La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento "
         }
@@ -9569,7 +9569,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 176,
+          "riga": 182,
           "sezione": "Verifica incrociata con Ubuntu Studio",
           "contesto": "Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://gi"
         }

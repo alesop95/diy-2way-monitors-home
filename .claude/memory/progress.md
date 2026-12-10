@@ -1972,6 +1972,26 @@ Il proprietario conferma TrueNAS come deposito previsto e chiede di sospendere l
 
 File toccati: .claude/memory/decisions.md, .claude/memory/index.md, .claude/memory/progress.md, .claude/context/current-work.md, docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, docs/90-riferimenti/fonti-progetto.md, research-vault/usi-fonti-progetto.json, tools/roadmap-items.yml.
 
+## 2026-12-10 - Concorrenza e ripresa del calendario Studio, MS-395
+
+**Template:** usata la verifica di non vacuità sui due punti d'ingresso. Prima della modifica scompariva `banco_audio` durante la conciliazione e una registrazione identica riscriveva il file. Un blocco condiviso garantisce la sequenza di lettura, conciliazione e scrittura del calendario. La prova del timeout recupera la data dopo il salvataggio del rapporto e mantiene gli stessi byte.
+
+17 prove verdi su Windows e Linux nel container isolato. Due sincronizzazioni del rapporto corrente restituiscono rispettivamente `modificato: true` e `modificato: false`. Il JSON di 106 byte conserva SHA-256 e tempo di modifica. I tre interventi storici sono visibili nella CLI. Guida, registro, timeline, stack e roadmap aggiornati. Rilascio su Studio manuale e deposito TrueNAS in attesa della rete domestica.
+
+Controlli ordinari verdi per il blocco cumulativo MS-394/395. Confermati autore locale e remoto personale prima della chiusura manuale.
+
+File toccati: tools/interventi_studio.py, tools/manutenzione_studio.py, tools/test_interventi_studio.py, tools/roadmap-items.yml, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/OPERATIONS-LOG.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, research-vault/usi-fonti-progetto.json, docs/90-riferimenti/fonti-progetto.md, .claude/context/current-work.md, .claude/context/STACK.md, .claude/context/deployment.md, .claude/memory/index.md, .claude/memory/progress.md.
+
+## 2026-12-10 - Archivio di mixing verificabile dai WAV, MS-394
+
+**Template:** usata la verifica di non vacuità sul rapporto numerico con impronte coerenti. Il verificatore ora ricalcola dai PCM pubblici le misure di mix. Lo schema 2 contiene anche i PCM isolati e la ripetizione. La regressione cadeva prima della correzione.
+
+Due generazioni SoundCraft 0.21.0 Windows hanno prodotto lo stesso ZIP di 13 file e 8.917.623 byte. Il PCM dei cinque WAV pubblici coincide col riferimento Windows storico. Passati nove test e tre controprove CLI con codice 2 atteso. In `ms394` si conservano impronte, rapporti, diagnostica della CLI e misure. Kick -14,9999992 dB, selettività Bass 8,1427640 dB, scarto A/B 1,4026277 × 10⁻⁷ dB. Guida, registro, timeline, mappa delle prove e roadmap aggiornati.
+
+Controlli ordinari verdi. Ubuntu WSL non aveva NumPy e si è fermato prima della verifica dello ZIP. Le misure del nuovo archivio sono verificate sulla postazione Windows.
+
+File toccati: tools/esercizio_mixing.py, tools/test_esercizio_mixing.py, tools/roadmap-items.yml, research-vault/esercizio-mixing-20261204.json, research-vault/usi-fonti-progetto.json, docs/home-recording/README.md, docs/90-riferimenti/artefatti-e-prove.md, docs/90-riferimenti/fonti-progetto.md, docs/OPERATIONS-LOG.md, docs/TIMELINE.html, .claude/context/STACK.md, .claude/context/current-work.md, .claude/context/roadmap.md, .claude/memory/index.md, .claude/memory/progress.md.
+
 ## 2026-12-10 - Numeri e ricevuta ripetibile del collaudo DAW, MS-393
 
 **Template:** applicata la prova del valore a destinazione, verificando che il rapporto esponga candidato, guadagno, soglia ed esito del singolo criterio. Le prove sui nuovi campi erano rosse prima della correzione.

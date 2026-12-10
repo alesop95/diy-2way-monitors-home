@@ -601,5 +601,193 @@
     "ubuntu_numpy": "2.3.5",
     "elapsed_bench_seconds": 5.48,
     "temporary_directory_removed": true
+  },
+  "ms394": {
+    "verification_date": "2026-12-10",
+    "scope": "windows_offline_bounces_and_archive_verification",
+    "engine_sha256": "7efbe963d964cb23e1ab8c3eaa4dc42ee205afcc4158cd4b7ad14a5408e695e4",
+    "generator_sha256": "c4b74b6efedd11387674c7bafb32b329b6918e90b4b1ef7330ef4394fdab6a28",
+    "test_tool_sha256": "6cf9e638133f601e3e40bee17876bb9e4ca2bb952fd2b14dd6e5280733416325",
+    "archive_sha256": "92f1a60c517e7d2154e1651d39dd4ecb54f4f97d3a469b98a0aa56fccf208fef",
+    "archive_bytes": 8917623,
+    "frames_per_wav": 192000,
+    "window_seconds": [
+      10,
+      14
+    ],
+    "reference_archive_preserved_sha256": "5c1b12f766c9f7e1faf0165d01e83b2967f2e521155596af036d98083afb228f",
+    "second_generation_byte_identical": true,
+    "verification_absolute_roundoff_allowance": 1e-09,
+    "member_sha256": {
+      "audio/base.wav": "734e2cc8c0cf9516f79669f2bd87f7a582e5128d9bfd38291387ba6b5e8a251f",
+      "audio/solo-fader.wav": "2f275b1731f92d9108e181080329b70634c16cd7ff62643dd7e8d19113fe9937",
+      "audio/solo-eq.wav": "2b88d6b3bca1a6f841cbe00ebbb6e2a74fee241f2060ae399c5341be9dc2974c",
+      "audio/fader-eq.wav": "10fef3c053a01124d63368d198073682d068a4960007ffb28be17a2433e8e33d",
+      "prove/ripetizione.wav": "10fef3c053a01124d63368d198073682d068a4960007ffb28be17a2433e8e33d",
+      "prove/kick-base.wav": "664857120849c0962345837ae018ba3a1dd5bb67db88870f58042ce789b966a1",
+      "prove/kick-fader.wav": "c18b96729674ae41e90cf50bc7f2d5960e94559ebb5cc8aafa689a6049e2ef3d",
+      "prove/bass-base.wav": "923191dce37bb4867beb55a44d16c6588652e9021765be86285d38069f41daec",
+      "prove/bass-eq.wav": "27ec904aa5d5b012630c1709800cffb21b25e90f62340b8a84fd4357f01752c2",
+      "audio/base-rms.wav": "a13750bcfb31f51d04169212411c4b2a39e5c83721e485527c2675fab9642e55",
+      "report.json": "74ed9fb31b29e89fe5716ad7d940fc7cfebbc1bbf584bc6bf0e4ed16272cebfc",
+      "README.md": "a357aaac17a0e3036ba73a199aa08b505d8858c66edcd70f98059d2c0f86b331"
+    },
+    "pcm_sha256": {
+      "base": "0db2e61352849696d155a1addc20a61df039c08637726a89a76d50748728eca4",
+      "solo-fader": "26d37eecfd6369d64d8ef7dcd0c95b11562f808887e15ebc733dd71e16970eab",
+      "solo-eq": "39dcfffce5fbddf81ffbc949dced2032a006d071961a010e04ae6f8ee0b795b2",
+      "fader-eq": "c31a72a20458879dff1b1cddd8907378372debff75c6c3c4551acc17eec74788",
+      "ripetizione": "c31a72a20458879dff1b1cddd8907378372debff75c6c3c4551acc17eec74788",
+      "kick-base": "870051753c85edfb58a5427c0dfe6d86910789fa622ca903f2d476e9181507a0",
+      "kick-fader": "b44891d2900918676acd28ca52b1668ada039a06c66683be4dd32492bb23758f",
+      "bass-base": "8dfd7b77f079a9d34baf1be509df78ca1a999422d515876199894e5896f8c38f",
+      "bass-eq": "9de8e2503746e667ee4ad59314a37235199b3215f48633cd18ae123df5f03852",
+      "base-rms": "2d76e3abc3949905bfd6920f0566cce64982dae24d39ba89cc0be9b5310671a3"
+    },
+    "measurements": {
+      "public_against_base": {
+        "solo-fader": {
+          "rms_change_db": -0.49162473876430823,
+          "different_channel_samples": 199768,
+          "maximum_sample_difference": 0.2998487949371338
+        },
+        "solo-eq": {
+          "rms_change_db": -2.6250944133560736,
+          "different_channel_samples": 332718,
+          "maximum_sample_difference": 0.21464872360229492
+        },
+        "fader-eq": {
+          "rms_change_db": -3.73344114433365,
+          "different_channel_samples": 332722,
+          "maximum_sample_difference": 0.2957463264465332
+        }
+      },
+      "isolated": {
+        "kick_rms_change_db": -14.99999920564315,
+        "bass_low_band_change_db": -9.05770107527401,
+        "bass_reference_band_change_db": -0.914937058807034,
+        "bass_low_band_hz": [
+          75,
+          165
+        ],
+        "bass_reference_band_hz": [
+          350,
+          700
+        ]
+      },
+      "matched_ab": {
+        "base_master_attenuation_db": -2.6250944133560736,
+        "rms_difference_db": 1.4026277028733602e-07
+      },
+      "isolated_linear_amplitude_ratios": {
+        "kick_rms_change_db": 0.17782795726691836,
+        "bass_low_band_change_db": 0.35246414661401143,
+        "bass_reference_band_change_db": 0.9000220448933665
+      },
+      "eq_selectivity_db": 8.142764016466977,
+      "matched_ab_to_limit_ratio": 1.4026277028733602e-05
+    },
+    "new_vs_historical_windows": {
+      "reference_engine": "soundcraft-cli 0.21.0 (windows x86_64)",
+      "candidate_engine": "soundcraft-cli 0.21.0 (windows x86_64)",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "bits_per_sample": 24,
+      "frames": 192000,
+      "window_seconds": [
+        10,
+        14
+      ],
+      "limits": {
+        "maximum_sample_difference": 0.0001,
+        "residual_rms": 1e-05,
+        "isolated_delta_db": 0.01
+      },
+      "audio": {
+        "base": {
+          "different_channel_samples": 0,
+          "maximum_sample_difference": 0.0,
+          "residual_rms": 0.0,
+          "peak_to_limit_ratio": 0.0,
+          "rms_to_limit_ratio": 0.0,
+          "within_tolerance": true
+        },
+        "solo-fader": {
+          "different_channel_samples": 0,
+          "maximum_sample_difference": 0.0,
+          "residual_rms": 0.0,
+          "peak_to_limit_ratio": 0.0,
+          "rms_to_limit_ratio": 0.0,
+          "within_tolerance": true
+        },
+        "solo-eq": {
+          "different_channel_samples": 0,
+          "maximum_sample_difference": 0.0,
+          "residual_rms": 0.0,
+          "peak_to_limit_ratio": 0.0,
+          "rms_to_limit_ratio": 0.0,
+          "within_tolerance": true
+        },
+        "fader-eq": {
+          "different_channel_samples": 0,
+          "maximum_sample_difference": 0.0,
+          "residual_rms": 0.0,
+          "peak_to_limit_ratio": 0.0,
+          "rms_to_limit_ratio": 0.0,
+          "within_tolerance": true
+        },
+        "base-rms": {
+          "different_channel_samples": 0,
+          "maximum_sample_difference": 0.0,
+          "residual_rms": 0.0,
+          "peak_to_limit_ratio": 0.0,
+          "rms_to_limit_ratio": 0.0,
+          "within_tolerance": true
+        }
+      },
+      "isolated_delta_db": {
+        "kick_rms_change_db": 0.0,
+        "bass_low_band_change_db": 0.0,
+        "bass_reference_band_change_db": 0.0
+      },
+      "isolated_delta_to_limit_ratio": {
+        "kick_rms_change_db": 0.0,
+        "bass_low_band_change_db": 0.0,
+        "bass_reference_band_change_db": 0.0
+      },
+      "isolated_recomputed_from_wav": {
+        "reference": false,
+        "candidate": true
+      },
+      "within_tolerance": true
+    },
+    "negative_archive_checks": {
+      "public_peak_minus_3_db": {
+        "exit_code": 2,
+        "message": "Errore: Misura incoerente solo-eq.sample_peak_dbfs: dichiarata -8.238486736453446, ricalcolata -5.238486736453445",
+        "archive_sha256": "30127d373d3fa06dfdeab9fde65e3a47056b058aaffb8e2d0f51956ed1c348ba"
+      },
+      "isolated_kick_plus_0_1_db": {
+        "exit_code": 2,
+        "message": "Errore: Misura incoerente tracce isolate.kick_rms_change_db: dichiarata -14.89999920564315, ricalcolata -14.99999920564315",
+        "archive_sha256": "0630fd50de8ac5b925509858bc94d1a7f436d49bed99553b80ca714e57714fc8"
+      },
+      "repeat_replaced_by_base": {
+        "exit_code": 2,
+        "message": "Errore: Le due ripetizioni del mix hanno PCM diverso",
+        "archive_sha256": "69f556991184564af2f45d70e5035d62d5195990a13113e0fbe790b3d0660026"
+      }
+    },
+    "passing_unit_test_methods": [
+      "test_archive_rejects_a_wave_inconsistent_with_the_measurement_receipt",
+      "test_band_comparison_discriminates_eq_from_broadband_attenuation",
+      "test_comparison_detects_mismatched_window_and_isolated_gain",
+      "test_comparison_measures_sample_differences_in_two_valid_archives",
+      "test_decodes_signed_24_bit_without_wraparound",
+      "test_decodes_the_expected_number_of_frames",
+      "test_hashes_matching_a_wrong_peak_do_not_validate_the_measurement",
+      "test_isolated_measurement_requires_consistency_with_the_included_pcm",
+      "test_rms_peak_headroom_and_sample_change_on_analytic_signal"
+    ]
   }
 }

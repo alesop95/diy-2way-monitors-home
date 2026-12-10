@@ -1,6 +1,6 @@
 """Prove del punto d'ingresso condiviso e del rapporto persistente."""
 
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, TimeoutError as FutureTimeout
 from contextlib import redirect_stdout
 from datetime import date, datetime, timedelta, timezone
 from io import StringIO
@@ -10,11 +10,16 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
+from threading import Event
 import time
+from types import SimpleNamespace
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 from uuid import uuid4
 from zipfile import ZipFile
+
+import interventi_studio
+import manutenzione_studio
 
 
 TOOLS = Path(__file__).resolve().parent
@@ -137,6 +142,73 @@ class InterventiStudio(unittest.TestCase):
         self.assertEqual((code, result["modificato"]), (0, False))
         self.assertEqual(json.loads(local.read_text(encoding="utf-8"))["prova_recupero"], TODAY)
         self.assertEqual(local.stat().st_mtime_ns, mtime)
+
+    def test_calendar_writers_sharing_state_preserve_both_dates(self):
+        self.state.mkdir()
+        calendar = self.state / "scadenze.json"
+        rows = {f"prova_recupero:{TODAY}": {"data": TODAY, "prova": "Secondo avvio verificato."}}
+        first_read, second_started, release_first = Event(), Event(), Event()
+        original_read = manutenzione_studio.leggi_stato
+
+        def pause_first_read(path):
+            value = original_read(path)
+            if path == calendar and not first_read.is_set():
+                first_read.set()
+                if not release_first.wait(5):
+                    raise TimeoutError("La prova non ha ripreso il primo aggiornamento")
+            return value
+
+        def manual_registration():
+            second_started.set()
+            return manutenzione_studio.main()
+
+        arguments = ["manutenzione_studio.py", "--stato", str(self.state), "--registra", "banco_audio"]
+        with (patch.object(interventi_studio, "leggi_stato", pause_first_read),
+              patch.object(manutenzione_studio, "leggi_stato", pause_first_read),
+              patch("sys.argv", arguments), redirect_stdout(StringIO()), ThreadPoolExecutor(max_workers=2) as pool):
+            first = pool.submit(interventi_studio.aggiorna_scadenze, self.state, rows)
+            try:
+                self.assertTrue(first_read.wait(3))
+                second = pool.submit(manual_registration)
+                self.assertTrue(second_started.wait(3))
+                try:
+                    second.result(timeout=0.4)
+                except FutureTimeout:
+                    pass
+            finally:
+                release_first.set()
+            self.assertTrue(first.result(timeout=5))
+            self.assertEqual(second.result(timeout=5), 0)
+        self.assertEqual(original_read(calendar), {"banco_audio": TODAY, "prova_recupero": TODAY})
+
+    def test_manual_registration_does_not_rewrite_the_same_date(self):
+        calendar = self.state / "scadenze.json"
+        args = ["manutenzione_studio.py", "--stato", str(self.state), "--registra", "banco_audio"]
+        with patch("sys.argv", args), redirect_stdout(StringIO()):
+            self.assertEqual(manutenzione_studio.main(), 0)
+            os.utime(calendar, ns=(1_000_000_000, 1_000_000_000))
+            earlier_mtime = calendar.stat().st_mtime_ns
+            self.assertEqual(manutenzione_studio.main(), 0)
+        self.assertEqual(calendar.stat().st_mtime_ns, earlier_mtime)
+
+    def test_calendar_timeout_preserves_report_and_retry_recovers_the_date(self):
+        receipt = self.receipt()
+        calendar = self.state / "scadenze.json"
+        reports = self.root / REPORT
+        arguments = ["--stato", str(self.state), "registra", "prova_recupero", "--ricevuta", str(receipt),
+                     "--data", TODAY]
+        clock = SimpleNamespace(monotonic=Mock(side_effect=(0, 5)), sleep=Mock())
+        output = StringIO()
+        with (manutenzione_studio.blocco_scadenze(self.state), patch.object(manutenzione_studio, "time", clock),
+              redirect_stdout(output)):
+            self.assertEqual(interventi_studio.main(arguments, radice=self.root), 2)
+        self.assertIn("Aggiornamento del calendario locale già in corso", json.loads(output.getvalue())["motivo"])
+        self.assertFalse(calendar.exists())
+        first_report = reports.read_bytes()
+        code, result = self.record(receipt)
+        self.assertEqual((code, result["gia_registrato"]), (0, True))
+        self.assertEqual(reports.read_bytes(), first_report)
+        self.assertEqual(manutenzione_studio.leggi_stato(calendar), {"prova_recupero": TODAY})
 
     def test_invalid_evidence_does_not_close_calendar_or_report(self):
         code, result = self.record(self.receipt(wrong_console=True))

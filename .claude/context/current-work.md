@@ -11,6 +11,14 @@ last-verified-commit: e9f8cada85f4c4d59bde44946492a103b5b2386c
 
 # Lavoro corrente
 
+## Calendario Studio condiviso, MS-395
+
+Gli aggiornamenti di `scadenze.json` usano un blocco nella cartella di stato locale condivisa. La conciliazione conserva la data più recente e la ripetizione lascia i byte intatti. In caso di blocco occupato il rapporto conserva la prova e il nuovo tentativo ripristina la data. Passati 17 test su Windows e Linux. Rilascio su Studio da applicare con procedura manuale. TrueNAS attende la rete di casa.
+
+## Banco di mixing verificabile, MS-394
+
+`esercizio_mixing.py` ricalcola le misure dai WAV archiviati. Lo schema 2 conserva quattro bounce isolati e la ripetizione del mix oltre ai cinque file d'ascolto. Due generazioni SoundCraft 0.21.0 su Windows hanno prodotto lo stesso ZIP. Cinque PCM pubblici identici al riferimento Windows storico. Tre controprove con impronte coerenti vengono respinte. La ricevuta MS-394 conserva misure esatte e rapporti. Le prove hardware restano sospese.
+
 ## Misure e controprove DAW, MS-393
 
 Il report identifica marcatori candidati, criteri per traccia e numeri per i due lati del master. Nella ricevuta DAW, la sezione `ms393` conserva la rilettura di 20 WAV, l'esito della sessione, il residuo del master già esportato e 22 casi automatici. Al picco il master usa il 27,5084899% della soglia senza campioni fuori limite. Due passi al frame 100 destro raggiungono il limite e passano. Tre passi lo superano. Guida, registro, timeline, mappa delle prove e roadmap aggiornati.

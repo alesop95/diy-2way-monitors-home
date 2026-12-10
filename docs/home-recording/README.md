@@ -165,19 +165,34 @@ Il confronto spettrale usa una finestra di Hann. Somma la potenza dei bin di ent
 
 ```powershell
 cd "E:/diy-2way-monitors-home"
-python -B tools/esercizio_mixing.py --out "build/esercizio-mixing.zip"
-python -B tools/esercizio_mixing.py --verify "build/esercizio-mixing.zip"
+python -B tools/esercizio_mixing.py --out "build/esercizio-mixing-verificabile.zip"
+python -B tools/esercizio_mixing.py --verify "build/esercizio-mixing-verificabile.zip"
 ```
 
-Lo ZIP contiene cinque WAV, una guida breve e il rapporto. Una nuova esecuzione richiede un nome di destinazione disponibile. Le due esecuzioni complete sul binario Windows x86-64 hanno prodotto lo stesso ZIP. I cinque test usano segnali analitici e un archivio alterato per verificare lettura PCM24, livelli, selettività e coerenza delle impronte.
+Una nuova esecuzione richiede un nome di destinazione disponibile. Lo schema 2 raccoglie cinque bounce per l'ascolto in `audio/`. In `prove/` contiene i quattro bounce isolati e la seconda esportazione del mix combinato. `--verify` controlla impronte, formato e durata, poi ricalcola picchi, RMS, margini, variazioni rispetto alla base, pareggio A/B e misure isolate. I valori in virgola mobile devono corrispondere al ricalcolo entro una differenza assoluta di 10⁻⁹. I conteggi e le impronte devono coincidere esattamente. Le due copie del mix combinato devono avere lo stesso PCM.
+
+La verifica legge anche gli ZIP storici di schema 1. I cinque bounce pubblici sostengono il ricalcolo delle misure di mix e del pareggio A/B. Il campo `isolated_recomputed_from_wav` indica se le misure isolate sono state ricalcolate dai WAV presenti. Nello schema 1 si leggono i valori isolati conservati nel rapporto del banco originale.
+
+MS-394 ha rigenerato due ZIP di schema 2 identici usando SoundCraft 0.21.0 su Windows. La [ricevuta](../../research-vault/esercizio-mixing-20261204.json) conserva i dieci SHA-256 del PCM, i rapporti lineari, le nove prove automatiche e tre controprove passate per la CLI. Queste ultime modificano il picco dichiarato, una misura isolata o la ripetizione del mix e aggiornano le impronte del manifesto. Il verificatore respinge tutte e tre.
+
+Il guadagno RMS del Kick isolato è -14,9999992 dB, pari a un rapporto di ampiezza `10^(dB/20)` di 0,17782796. Il Bass conserva 0,35246415 dell'ampiezza spettrale nella banda 75-165 Hz e 0,90002204 nella banda 350-700 Hz. La differenza fra gli interventi sulle due bande è 8,14276402 dB. Il residuo del pareggio A/B è 1,4026277 × 10⁻⁷ dB, pari a 0,0000140263 volte il limite di 0,01 dB.
 
 ### Verifica incrociata con Ubuntu Studio
 
 Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://github.com/storytold/soundcraft/releases/expanded_assets/v0.21.0).
 
-`--compare` rilegge i cinque WAV di ciascun archivio dopo il controllo delle impronte. Confronta i canali allineati per indice di campione, con soglie di 0,0001 per il picco del residuo e 0,00001 per l'RMS, espressi in unità di fondo scala. Confronta inoltre le tre misure isolate entro 0,01 dB. Queste soglie appartengono al collaudo numerico del progetto.
+`--compare` rilegge i cinque WAV di ciascun archivio dopo il controllo delle impronte e delle misure. Confronta i canali allineati per indice di campione, con soglie di 0,0001 per il picco del residuo e 0,00001 per l'RMS, espressi in unità di fondo scala. Confronta inoltre le tre misure isolate entro 0,01 dB. Il JSON riporta, per ciascuna misura, valore osservato diviso per la sua soglia. Il valore 1 raggiunge il limite. `isolated_recomputed_from_wav` indica per ciascun archivio l'origine delle tre misure isolate.
 
 I cinque confronti passano. Il picco massimo del residuo è 1,54 × 10⁻⁵ e l'RMS massimo è 2,04 × 10⁻⁶. Lo scarto più alto tra le misure isolate è 9,64 × 10⁻⁶ dB. Le due ripetizioni del mix combinato all'interno del banco Ubuntu hanno PCM identico. Il confronto riguarda il bounce offline. [Risultati e impronte](../../research-vault/esercizio-mixing-20261204.json).
+
+Per il confronto locale fra le due versioni dell'archivio Windows.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/esercizio_mixing.py --compare "build/esercizio-mixing.zip" "build/esercizio-mixing-verificabile.zip"
+```
+
+Il confronto locale trova zero campioni diversi per ciascuno dei cinque bounce pubblici. I rapporti con le soglie di parità sono zero. Il collaudo di questo giro ha usato il binario Windows già installato.
 
 Per ripetere il confronto, eseguire il banco su Ubuntu indicando il binario della release con `--soundcraft` e usare i due ZIP dalla postazione:
 

@@ -18,7 +18,10 @@ import time
 from uuid import UUID
 from zipfile import BadZipFile, ZipFile
 
-from manutenzione_studio import CADENZE, INTERVENTI, command, leggi_stato, scadenze_studio, scrivi_json, stato_veeam
+from manutenzione_studio import (
+    CADENZE, INTERVENTI, ScadenzeOccupate, aggiorna_registro_scadenze, command, leggi_stato, scadenze_studio,
+    scrivi_json, stato_veeam,
+)
 
 
 RADICE = Path(__file__).resolve().parents[1]
@@ -171,13 +174,7 @@ def date_periodiche(recorded, rows):
 
 
 def aggiorna_scadenze(state, rows):
-    path = state / "scadenze.json"
-    precedenti = leggi_stato(path)
-    recorded = date_periodiche(precedenti, rows)
-    changed = recorded != precedenti
-    if changed:
-        scrivi_json(path, recorded)
-    return changed
+    return aggiorna_registro_scadenze(state, date_periodiche({}, rows))
 
 
 def stato(state, rows, oggi):
@@ -438,7 +435,7 @@ def main(argv=None, *, radice=RADICE):
             code, result = opera(args, radice, oggi)
     except InAttesa as error:
         code, result = 1, {"esito": "in_attesa", "intervento": args.intervento, "motivo": str(error)}
-    except Problema as error:
+    except (Problema, ScadenzeOccupate) as error:
         code, result = 2, {"esito": "errore", "motivo": str(error)}
     except (OSError, ValueError, TypeError, KeyError, AttributeError, BadZipFile, subprocess.SubprocessError) as error:
         code, result = 2, {"esito": "errore", "motivo": f"Intervento o lettura incompleta ({type(error).__name__})"}

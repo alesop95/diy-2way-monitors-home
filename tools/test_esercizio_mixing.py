@@ -8,8 +8,9 @@ import zipfile
 import numpy as np
 
 from esercizio_mixing import (
-    FRAMES, PUBLIC_AUDIO, RATE, SCHEMA, band_change, compare, json_bytes, read_pcm, sha, summarize,
-    compare_archives, validate_isolated, verify_archive,
+    BASS_BAND, FRAMES, ISOLATED_AUDIO, LEGACY_SCHEMA, PUBLIC_AUDIO, RATE, REFERENCE_BAND, SCHEMA,
+    band_change, compare, compare_archives, json_bytes, read_pcm, sha, summarize, validate_isolated,
+    verify_archive, wav_path,
 )
 
 
@@ -22,23 +23,40 @@ def wav24(samples):
     return stream.getvalue()
 
 
-def fixture_archive(samples, changed=None, window=(10, 14), kick_db=-15):
+def fixture_archive(samples, changed=None, window=(10, 14), kick_db=None, wrong_public_peak=False,
+                    isolated_audio=None):
     base = wav24(samples)
     entries = {f"audio/{name}.wav": base for name in PUBLIC_AUDIO}
     if changed is not None:
         entries["audio/solo-eq.wav"] = wav24(changed)
+    if isolated_audio is not None:
+        entries.update({wav_path(name): wav24(signal) for name, signal in isolated_audio.items()})
+        entries[wav_path("ripetizione")] = entries[wav_path("fader-eq")]
+    decoded = {path.rsplit("/", 1)[-1][:-4]: read_pcm(raw) for path, raw in entries.items()}
+    comparisons = {name: compare(decoded["base"][1], decoded[name][1]) for name in PUBLIC_AUDIO[1:4]}
     report = {
-        "schema": SCHEMA, "engine": "soundcraft-cli 0.21.0", "data_kind": "synthetic",
+        "schema": SCHEMA if isolated_audio is not None else LEGACY_SCHEMA,
+        "engine": "soundcraft-cli 0.21.0", "data_kind": "synthetic",
         "window_seconds": list(window), "sample_rate_hz": RATE, "channels": 2,
         "bits_per_sample": 24, "frames": FRAMES,
-        "isolated": {"kick_rms_change_db": kick_db, "bass_low_band_change_db": -9,
+        "isolated": {"kick_rms_change_db": -15, "bass_low_band_change_db": -9,
                      "bass_reference_band_change_db": -1},
-        "cases": {name: {"pcm_sha256": sha(read_pcm(entries[f"audio/{name}.wav"])[0])}
-                  for name in PUBLIC_AUDIO},
+        "cases": {name: {"pcm_sha256": sha(pcm), **summarize(signal)} for name, (pcm, signal) in decoded.items()},
+        "comparisons_vs_base": comparisons,
+        "matched_ab": {"base_master_attenuation_db": comparisons["solo-eq"]["rms_change_db"],
+                       "rms_difference_db": compare(decoded["solo-eq"][1], decoded["base-rms"][1])["rms_change_db"]},
+        "repeated_pcm_identical": True,
     }
+    if isolated_audio is not None:
+        report["isolated"] = {**validate_isolated(*(decoded[name][1] for name in ISOLATED_AUDIO)),
+                              "bass_low_band_hz": BASS_BAND, "bass_reference_band_hz": REFERENCE_BAND}
+    if kick_db is not None:
+        report["isolated"]["kick_rms_change_db"] = kick_db
+    if wrong_public_peak:
+        report["cases"]["solo-eq"]["sample_peak_dbfs"] -= 3
     entries.update({"README.md": b"Fixture\n", "report.json": json_bytes(report)})
     entries["manifest.json"] = json_bytes({
-        "schema": SCHEMA, "files": {name: sha(raw) for name, raw in entries.items()},
+        "schema": report["schema"], "files": {name: sha(raw) for name, raw in entries.items()},
     })
     stream = io.BytesIO()
     with zipfile.ZipFile(stream, "w", compression=zipfile.ZIP_DEFLATED) as archive:
@@ -95,14 +113,14 @@ class EsercizioMixingTests(unittest.TestCase):
         original_pcm, _ = read_pcm(original)
         samples[0, 0] = 100
         edited = wav24(samples)
-        report = {"schema": SCHEMA, "cases": {
+        report = {"schema": LEGACY_SCHEMA, "cases": {
             name: {"pcm_sha256": sha(original_pcm)} for name in PUBLIC_AUDIO
         }}
         entries = {"README.md": b"Fixture\n", "report.json": json_bytes(report)}
         entries.update({f"audio/{name}.wav": original for name in PUBLIC_AUDIO})
         entries["audio/solo-eq.wav"] = edited
         entries["manifest.json"] = json_bytes({
-            "schema": SCHEMA, "files": {name: sha(raw) for name, raw in entries.items()},
+            "schema": LEGACY_SCHEMA, "files": {name: sha(raw) for name, raw in entries.items()},
         })
         stream = io.BytesIO()
         with zipfile.ZipFile(stream, "w", compression=zipfile.ZIP_DEFLATED) as archive:
@@ -121,7 +139,9 @@ class EsercizioMixingTests(unittest.TestCase):
             result = compare_archives(reference, candidate)
         self.assertTrue(result["within_tolerance"])
         self.assertEqual(result["audio"]["solo-eq"]["maximum_sample_difference"], 2**-23)
+        self.assertAlmostEqual(result["audio"]["solo-eq"]["peak_to_limit_ratio"], 2**-23 / 1e-4)
         self.assertEqual(result["audio"]["solo-eq"]["different_channel_samples"], 1)
+        self.assertEqual(result["isolated_recomputed_from_wav"], {"reference": False, "candidate": False})
 
         with fixture_archive(samples) as reference, fixture_archive(samples, changed=np.roll(samples, 1, axis=0)) as candidate:
             result = compare_archives(reference, candidate)
@@ -131,6 +151,7 @@ class EsercizioMixingTests(unittest.TestCase):
 
     def test_comparison_detects_mismatched_window_and_isolated_gain(self):
         samples = np.zeros((FRAMES, 2), dtype=np.int32)
+        samples[100:120, 0] = 1000000
         with fixture_archive(samples) as reference, fixture_archive(samples, window=(11, 15)) as candidate:
             with self.assertRaisesRegex(ValueError, "finestra"):
                 compare_archives(reference, candidate)
@@ -138,6 +159,26 @@ class EsercizioMixingTests(unittest.TestCase):
             result = compare_archives(reference, candidate)
         self.assertFalse(result["within_tolerance"])
         self.assertAlmostEqual(result["isolated_delta_db"]["kick_rms_change_db"], 0.1)
+
+    def test_hashes_matching_a_wrong_peak_do_not_validate_the_measurement(self):
+        samples = np.zeros((FRAMES, 2), dtype=np.int32)
+        samples[100:120, 0] = 1000000
+        with fixture_archive(samples, wrong_public_peak=True) as archive:
+            with self.assertRaisesRegex(ValueError, "solo-eq.*sample_peak_dbfs"):
+                verify_archive(archive)
+
+    def test_isolated_measurement_requires_consistency_with_the_included_pcm(self):
+        kick = np.tile(self.tone(80, 3e6), (4, 1))
+        low = np.tile(self.tone(110, 2e6), (4, 1))
+        high = np.tile(self.tone(450, 1e6), (4, 1))
+        proofs = {"kick-base": kick, "kick-fader": kick * 10**(-15 / 20),
+                  "bass-base": low + high, "bass-eq": low * 10**(-12 / 20) + high}
+        samples = np.rint(kick + high).astype(np.int32)
+        with fixture_archive(samples, isolated_audio=proofs) as archive:
+            self.assertEqual(verify_archive(archive)["schema"], SCHEMA)
+        with fixture_archive(samples, isolated_audio=proofs, kick_db=-14.9) as archive:
+            with self.assertRaisesRegex(ValueError, "tracce isolate.*kick_rms_change_db"):
+                verify_archive(archive)
 
 
 if __name__ == "__main__":

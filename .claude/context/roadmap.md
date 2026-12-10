@@ -53,6 +53,8 @@ MS-392 verifica la playlist attiva di ciascuna traccia e lega il confronto del m
 
 MS-393 conserva nella ricevuta DAW le misure e le soglie per PCM16 e PCM24 a 44,1 e 48 kHz, il rapporto tra residuo e limite sul master e le 22 prove con osservazioni ripetibili. La qualifica degli ingressi rimane nella prova fisica PA-021.
 
+MS-394 verifica l'archivio di mixing a partire dai WAV. Lo schema 2 conserva anche le tracce isolate e la ripetizione. I risultati MS-358 sulle due piattaforme restano disponibili. Il nuovo giro offline usa Windows.
+
 ## Stato del percorso
 
 Controllo API/ALSA/PipeWire e pannello sviluppati e collaudati su file; installazione verificata in MS-317, enable al login manuale. Modelli HP35/LT, reflex/direttività e cabinet con frontali/rinforzo consegnati in MS-319. Ricostruzione da sorgenti e risorse esplicite verificata in MS-320, commit19e56b3. Nessuna qualifica fisica dedotta e nessuna ripetizione del setup richiesta.

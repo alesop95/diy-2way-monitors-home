@@ -215,7 +215,7 @@ voci:
     dove: "macchina Ubuntu e rete di casa"
     titolo: "Traguardo intermedio: macchina pronta da portare a casa"
     stato: "CPU, CAD e DSP collaudati dopo riavvio, MIDI corretto. Cinque Full locali. Il Full del 7 dicembre include il pannello aggiornato e le due impronte su J coincidono con le sorgenti. CamillaDSP interrogabile, in attesa silenziata."
-    passo: "MS-388 verifica i controlli Veeam rilasciati. MS-390 sospende configurazione e prove di copia e recupero su TrueNAS fino alla rete di casa. Restano il rilascio del blocco locale MS-389 e il riscontro del banner al login."
+    passo: "MS-388 verifica i controlli Veeam rilasciati. MS-390 sospende configurazione e prove sul TrueNAS fino alla rete di casa. Restano il rilascio dei blocchi locali MS-389 e MS-395 e il riscontro del banner al login."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35
     livello: 4
@@ -263,7 +263,7 @@ voci:
     livello: 2
     dove: ambiente Ubuntu e formazione al mixing
     titolo: "PA-034, valutare SoundCraft per esercizi e bounce"
-    stato: "MS-354 verifica fader ed EQ e consegna cinque bounce con guida A/B. MS-358 verifica il rilascio ufficiale su Ubuntu Studio e confronta i cinque WAV con Windows."
+    stato: "MS-354 verifica fader ed EQ con guida A/B. MS-358 confronta i cinque WAV offline su Windows e Ubuntu. MS-394 ricalcola le misure dai WAV e include nello schema 2 le prove isolate e la ripetizione."
     passo: "Il bounce offline è verificato su entrambe le piattaforme e la sessione Ardour è pronta su file. Registrazione e prestazioni dal vivo seguono PA-012 e PA-021."
     fonte: "docs/PENDING-ACTIONS.md"
   - id: 43

@@ -26,9 +26,13 @@ BASS_BAND = (75, 165)
 REFERENCE_BAND = (350, 700)
 EQ_SLOT = 2
 EQ_PARAMS = {"low_mid_freq": 110, "low_mid_q": 1}
-SCHEMA = "esercizio-mixing-1"
+SCHEMA = "esercizio-mixing-2"
+LEGACY_SCHEMA = "esercizio-mixing-1"
 PUBLIC_AUDIO = ("base", "solo-fader", "solo-eq", "fader-eq", "base-rms")
+ISOLATED_AUDIO = ("kick-base", "kick-fader", "bass-base", "bass-eq")
+PROOF_AUDIO = (*ISOLATED_AUDIO, "ripetizione")
 PARITY_LIMITS = {"maximum_sample_difference": 1e-4, "residual_rms": 1e-5, "isolated_delta_db": 0.01}
+REPORT_FLOAT_TOLERANCE = 1e-9
 
 
 def json_bytes(data):
@@ -37,6 +41,11 @@ def json_bytes(data):
 
 def sha(raw):
     return hashlib.sha256(raw).hexdigest()
+
+
+def wav_path(name):
+    folder = "audio" if name in PUBLIC_AUDIO else "prove"
+    return f"{folder}/{name}.wav"
 
 
 def read_pcm(raw, frames=FRAMES):
@@ -187,7 +196,7 @@ La demo di SoundCraft 0.21.0 fornisce il materiale sintetico tra 10 e 14 secondi
 2. Ascolta [base a RMS pareggiato](audio/base-rms.wav) e [solo EQ](audio/solo-eq.wav). Annota che cosa cambia nel peso e nella definizione del basso. Sul Bass isolato l'EQ cambia di {result["bass_low_band_change_db"]:+.2f} dB la banda 75-165 Hz e di {result["bass_reference_band_change_db"]:+.2f} dB la banda 350-700 Hz. Il pareggio sul master usa RMS per l'esercizio.
 3. Usa [fader ed EQ](audio/fader-eq.wav) per riconoscere entrambi gli interventi nel contesto. In una registrazione propria comincia dal livello in ingresso e annota trim e fader separatamente.
 
-Il [rapporto JSON](report.json) conserva parametri, livelli e impronte del PCM. Nel progetto la guida Home recording collega metodo e riferimenti a Izhaki, Senior e Moylan.
+Il [rapporto JSON](report.json) conserva parametri, livelli e impronte del PCM. La cartella `prove/` contiene i quattro bounce isolati e la ripetizione del mix combinato che servono per ricalcolare le misure. Nel progetto la guida Home recording collega metodo e riferimenti a Izhaki, Senior e Moylan.
 """
 
 
@@ -212,7 +221,7 @@ def run_bench(cli, directory):
         raise ValueError("Il cambio del mix non è osservabile nella finestra")
     if evidence["fader-eq"]["pcm_sha256"] != evidence["ripetizione"]["pcm_sha256"]:
         raise ValueError("Le due ripetizioni del mix hanno PCM diverso")
-    isolated = validate_isolated(*(signals[name] for name in ("kick-base", "kick-fader", "bass-base", "bass-eq")))
+    isolated = validate_isolated(*(signals[name] for name in ISOLATED_AUDIO))
     master_adjustment = comparisons["solo-eq"]["rms_change_db"]
     if master_adjustment > 0:
         raise ValueError("La variante EQ ha superato il livello della base")
@@ -230,37 +239,83 @@ def run_bench(cli, directory):
         "matched_ab": {"base_master_attenuation_db": master_adjustment, "rms_difference_db": matching},
         "repeated_pcm_identical": True, "cases": evidence,
     }
-    files = {f"audio/{name}.wav": results[name][0] for name in PUBLIC_AUDIO[:-1]}
-    files["audio/base-rms.wav"] = matched
+    files = {wav_path(name): result[0] for name, result in results.items()}
+    files[wav_path(matched_case.name)] = matched
     files["report.json"] = json_bytes(report)
     files["README.md"] = instructions(report).encode("utf-8")
     files["manifest.json"] = json_bytes({"schema": SCHEMA, "files": {name: sha(raw) for name, raw in files.items()}})
     return files
 
 
+def verify_measurements(declared, calculated, label):
+    if not isinstance(declared, dict):
+        raise ValueError(f"Misure assenti o illeggibili: {label}")
+    for key, value in calculated.items():
+        measured = declared.get(key)
+        if type(value) is float:
+            matches = (type(measured) in (int, float)
+                       and math.isclose(measured, value, rel_tol=0, abs_tol=REPORT_FLOAT_TOLERANCE))
+        else:
+            matches = type(measured) is type(value) and measured == value
+        if not matches:
+            raise ValueError(f"Misura incoerente {label}.{key}: dichiarata {measured}, ricalcolata {value}")
+
+
 def verify_archive(archive):
-    expected = {"manifest.json", "report.json", "README.md", *(f"audio/{name}.wav" for name in PUBLIC_AUDIO)}
+    manifest = json.loads(archive.read("manifest.json"))
+    if not isinstance(manifest, dict):
+        raise ValueError("Manifesto dell'esercizio incoerente")
+    schema = manifest.get("schema")
+    if schema not in (SCHEMA, LEGACY_SCHEMA):
+        raise ValueError("Schema dell'esercizio non supportato")
+    audio_names = (*PUBLIC_AUDIO, *PROOF_AUDIO) if schema == SCHEMA else PUBLIC_AUDIO
+    audio_paths = {wav_path(name): name for name in audio_names}
+    expected = {"manifest.json", "report.json", "README.md", *audio_paths}
     names = archive.namelist()
     if len(names) != len(expected) or set(names) != expected:
         raise ValueError("File mancanti o inattesi nell'esercizio")
-    manifest = json.loads(archive.read("manifest.json"))
-    if manifest["schema"] != SCHEMA or set(manifest["files"]) != expected - {"manifest.json"}:
+    if set(manifest["files"]) != expected - {"manifest.json"}:
         raise ValueError("Manifesto dell'esercizio incoerente")
+    signals, pcm_hashes = {}, {}
     for name, digest in manifest["files"].items():
-        if sha(archive.read(name)) != digest:
+        raw = archive.read(name)
+        if sha(raw) != digest:
             raise ValueError(f"Impronta non coincidente: {name}")
+        if name in audio_paths:
+            pcm, signals[audio_paths[name]] = read_pcm(raw)
+            pcm_hashes[audio_paths[name]] = sha(pcm)
     report = json.loads(archive.read("report.json"))
-    for name in PUBLIC_AUDIO:
-        pcm, _ = read_pcm(archive.read(f"audio/{name}.wav"))
-        if sha(pcm) != report["cases"][name]["pcm_sha256"]:
+    if not isinstance(report, dict):
+        raise ValueError("Rapporto dell'esercizio incoerente")
+    for name in audio_names:
+        if pcm_hashes[name] != report["cases"][name]["pcm_sha256"]:
             raise ValueError(f"PCM diverso dal rapporto: {name}")
+    if report.get("schema") != schema:
+        raise ValueError("Schema del rapporto diverso dal manifesto")
+    verify_measurements(report, {"sample_rate_hz": RATE, "channels": 2, "bits_per_sample": 24,
+                                 "frames": FRAMES, "window_seconds": [START, END]}, "formato o finestra")
+    for name in audio_names:
+        verify_measurements(report["cases"][name], summarize(signals[name]), name)
+    comparisons = {name: compare(signals["base"], signals[name]) for name in PUBLIC_AUDIO[1:4]}
+    for name, values in comparisons.items():
+        verify_measurements(report["comparisons_vs_base"][name], values, f"base/{name}")
+    verify_measurements(report["matched_ab"], {
+        "base_master_attenuation_db": comparisons["solo-eq"]["rms_change_db"],
+        "rms_difference_db": compare(signals["solo-eq"], signals["base-rms"])["rms_change_db"],
+    }, "pareggio A/B")
+    if schema == SCHEMA:
+        isolated = validate_isolated(*(signals[name] for name in ISOLATED_AUDIO))
+        verify_measurements(report["isolated"], {**isolated, "bass_low_band_hz": list(BASS_BAND),
+                                                "bass_reference_band_hz": list(REFERENCE_BAND)}, "tracce isolate")
+        if report["repeated_pcm_identical"] is not True or pcm_hashes["fader-eq"] != pcm_hashes["ripetizione"]:
+            raise ValueError("Le due ripetizioni del mix hanno PCM diverso")
     return report
 
 
 def compare_archives(reference, candidate):
     reports = [verify_archive(archive) for archive in (reference, candidate)]
     for report in reports:
-        if (report.get("schema") != SCHEMA or report.get("data_kind") != "synthetic"
+        if (report.get("data_kind") != "synthetic"
                 or report.get("engine", "").split()[:2] != ["soundcraft-cli", "0.21.0"]
                 or report.get("window_seconds") != [START, END]):
             raise ValueError("Il confronto richiede stessa demo, release e finestra dell'esercizio")
@@ -277,6 +332,8 @@ def compare_archives(reference, candidate):
             "different_channel_samples": int(np.count_nonzero(residual)),
             "maximum_sample_difference": peak,
             "residual_rms": residual_rms,
+            "peak_to_limit_ratio": peak / PARITY_LIMITS["maximum_sample_difference"],
+            "rms_to_limit_ratio": residual_rms / PARITY_LIMITS["residual_rms"],
             "within_tolerance": (peak <= PARITY_LIMITS["maximum_sample_difference"]
                                  and residual_rms <= PARITY_LIMITS["residual_rms"]),
         }
@@ -292,6 +349,10 @@ def compare_archives(reference, candidate):
         "sample_rate_hz": RATE, "channels": 2, "bits_per_sample": 24, "frames": FRAMES,
         "window_seconds": [START, END], "limits": PARITY_LIMITS,
         "audio": audio, "isolated_delta_db": isolated_delta,
+        "isolated_delta_to_limit_ratio": {name: delta / PARITY_LIMITS["isolated_delta_db"]
+                                          for name, delta in isolated_delta.items()},
+        "isolated_recomputed_from_wav": {role: report["schema"] == SCHEMA
+                                         for role, report in zip(("reference", "candidate"), reports)},
         "within_tolerance": (all(case["within_tolerance"] for case in audio.values())
                              and max(isolated_delta.values()) <= PARITY_LIMITS["isolated_delta_db"]),
     }
@@ -335,9 +396,10 @@ def main():
             with args.out.open("xb") as destination:
                 destination.write(package.getvalue())
         print(json.dumps({"engine": report["engine"], **report["isolated"], **report["matched_ab"],
-                          "repeated_pcm_identical": report["repeated_pcm_identical"]}))
+                          "repeated_pcm_identical": report["repeated_pcm_identical"],
+                          "isolated_recomputed_from_wav": report["schema"] == SCHEMA}, allow_nan=False))
         return 0
-    except (OSError, ValueError, TypeError, KeyError, StopIteration, subprocess.TimeoutExpired,
+    except (OSError, EOFError, ValueError, TypeError, KeyError, StopIteration, subprocess.TimeoutExpired,
             wave.Error, zipfile.BadZipFile) as exc:
         print(f"Errore: {exc}", file=sys.stderr)
         return 2

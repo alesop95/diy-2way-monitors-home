@@ -1,5 +1,13 @@
 # Snapshot di sincronizzazione
 
+## Blocco del calendario Studio, MS-395
+
+Due scritture concorrenti sullo stesso stato conservano entrambe le date. Una registrazione identica lascia il file invariato. In caso di blocco occupato, la prova salvata nel rapporto permette di riprendere la sincronizzazione. Verifiche Windows e Linux in 17 casi. [Procedura e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#dalla-sessione-claude-o-codex-su-studio).
+
+## Archivio di mixing verificabile, MS-394
+
+Il verificatore ricalcola misure di mix e A/B dai WAV. Lo schema 2 include i file per verificare anche guadagni isolati e ripetizione. Su Windows due ZIP identici, cinque PCM come nel riferimento storico, tre incoerenze respinte dalla CLI. [Guida e ricevuta](../../docs/home-recording/README.md#esercizio-su-fader-ed-eq).
+
 ## Ricevuta delle prove Ardour, MS-392 e MS-393
 
 Il render usa la playlist attiva, verifica formato e contenuto del master e registra le impronte. L'opzione `--require-pass` vincola la scrittura all'esito. Riletti il master Ardour di Studio e i cinque riferimenti già disponibili. [Banco e comandi](../../docs/home-recording/README.md#dal-banco-a-cinque-wav-al-master-stereo).
