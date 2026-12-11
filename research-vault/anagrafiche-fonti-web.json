@@ -3,6 +3,86 @@
   "regola": "Dati autorati: una identità per fonte/versione, alias espliciti, lettura distinta dalla verifica. I riferimenti storici non ancora riconciliati restano tali.",
   "fonti": [
     {
+      "id": "SRC-LOC-2016039166",
+      "url": "https://lccn.loc.gov/2016039166/marcxml",
+      "aliases": [],
+      "titolo": "Library of Congress, record MARC 2016039166: Mixing audio: concepts, practices, and tools",
+      "ente": "Library of Congress",
+      "tipo": "metadati_bibliografici_istituzionali",
+      "versione": "Risposta MARCXML consultata il 2026-12-11",
+      "spiegazione": "Identificazione dell’edizione consultata nel lotto PA-033-01 tramite ISBN, autore, titolo e data catalografica.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-11",
+        "nota": "Corpo XML analizzato; ISBN e campi MARC confrontati con frontespizio e colophon del mirror locale verificato."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di catalogo, non contenuto del libro."
+      },
+      "usi_progettuali": "MS-404, dati bibliografici delle letture di mixing già autorizzate."
+    },
+    {
+      "id": "SRC-LOC-2010045009",
+      "url": "https://lccn.loc.gov/2010045009/marcxml",
+      "aliases": [],
+      "titolo": "Library of Congress, record MARC 2010045009: Mixing secrets for the small studio",
+      "ente": "Library of Congress",
+      "tipo": "metadati_bibliografici_istituzionali",
+      "versione": "Risposta MARCXML consultata il 2026-12-11",
+      "spiegazione": "Identificazione dell’edizione consultata nel lotto PA-033-01 tramite ISBN, autore, titolo e data catalografica.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-11",
+        "nota": "Corpo XML analizzato; ISBN e campi MARC confrontati con frontespizio e colophon del mirror locale verificato."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di catalogo, non contenuto del libro."
+      },
+      "usi_progettuali": "MS-404, dati bibliografici delle letture di mixing già autorizzate."
+    },
+    {
+      "id": "SRC-LOC-2006032818",
+      "url": "https://lccn.loc.gov/2006032818/marcxml",
+      "aliases": [],
+      "titolo": "Library of Congress, record MARC 2006032818: Understanding and crafting the mix: the art of recording",
+      "ente": "Library of Congress",
+      "tipo": "metadati_bibliografici_istituzionali",
+      "versione": "Risposta MARCXML consultata il 2026-12-11",
+      "spiegazione": "Identificazione dell’edizione consultata nel lotto PA-033-01 tramite ISBN, autore, titolo e data catalografica.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-11",
+        "nota": "Corpo XML analizzato; ISBN e campi MARC confrontati con frontespizio e colophon del mirror locale verificato."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di catalogo, non contenuto del libro."
+      },
+      "usi_progettuali": "MS-404, dati bibliografici delle letture di mixing già autorizzate."
+    },
+    {
+      "id": "SRC-CROSSREF-IZHAKI-9781315716947",
+      "url": "https://api.crossref.org/works/10.4324/9781315716947",
+      "aliases": [],
+      "titolo": "Crossref, metadati del libro Mixing Audio, DOI 10.4324/9781315716947",
+      "ente": "Crossref, metadati depositati da Routledge",
+      "tipo": "metadati_bibliografici_editore",
+      "versione": "Risposta API consultata il 2026-12-11",
+      "spiegazione": "Data online e ISBN dell’ebook della terza edizione, distinti dall’anno del colophon e del catalogo del volume.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-11",
+        "nota": "Tipo book, edizione 3, autore, titolo, DOI e ISBN ebook confrontati con il colophon locale. Nessun campo update-to nella risposta."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Campi di identificazione, edizione e published-online. I metadati dei capitoli elencati non attestano una lettura dei capitoli."
+      },
+      "usi_progettuali": "MS-404, distinzione fra anno del volume e data online dell’ebook."
+    },
+    {
       "id": "SRC-OPENAI-CODEX-TUI-0169-SESSION-LIFECYCLE",
       "url": "https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/app/session_lifecycle.rs",
       "aliases": [],

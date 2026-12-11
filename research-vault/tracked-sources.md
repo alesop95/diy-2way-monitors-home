@@ -2,6 +2,16 @@
 
 > Registro della skill `citation-tracker`, tracciato. Una riga per fonte, con i tre stati: verificata, da verificare, scartata. Solo le verificate passano a `bib-sync` ed entrano in `research-vault/bibliography.bib`. I PDF stanno in `research-vault/papers/`, ignorata da git, con il nome del file uguale alla chiave più `.pdf`.
 
+## Edizioni del lotto PA-033-01, 11 dicembre 2026, MS-404
+
+Stato riferito ai metadati del volume identificato per ISBN e impronta; lettura tecnica ancora parziale. Frontespizi e colophon sono letti dal mirror verificato e incrociati con il catalogo istituzionale. Nessun altro libro acquisito. I riscontri sono nella [guida](../docs/home-recording/README.md#edizioni-identificate-nel-lotto-pa-033-01) e nella [ricevuta](letture-mixing-pa033.json).
+
+| Fonte identificata | Stato | Data | Riscontro e copertura |
+|---|---|---|---|
+| Izhaki, *Mixing Audio*, 3ª edizione, colophon 2018, ISBN `9781138859784` | verificata | 2026-12-11 | PDF pp. 4-5 e record LoC 2016039166. DOI ebook e data online 2017-10-12 riscontrati in Crossref. La voce 2008 del registro riguarda un altro riferimento. |
+| Senior, *Mixing Secrets for the Small Studio*, 2011, ISBN `9780240815800` | verificata | 2026-12-11 | PDF pp. 2-3 e record LoC 2010045009. Numero di edizione non dedotto dall’anno; DOI del volume non verificato. |
+| Moylan, *Understanding and Crafting the Mix*, 2ª edizione, copyright 2007, ISBN `9780240807553` | verificata | 2026-12-11 | PDF pp. 4-5 e record LoC 2006032818. I DOI di capitoli trovati dalla ricerca non sono assegnati al volume. |
+
 ## Aggiornamento Small del 2 dicembre 2026, MS-345
 
 I quattro PDF di Small 1973 sono identificati nel manifesto locale. I passaggi verificati sui facsimili sostengono il circuito equivalente, il controllo dell’escursione, la sequenza di collaudo e la prova complessa B4. Le schede indicano la copertura di ciascun passaggio. [Parte I](paper/small1973vented1.md) · [Parte II](paper/small1973vented2.md) · [Parte III](paper/small1973vented3.md) · [Parte IV](paper/small1973vented4.md)

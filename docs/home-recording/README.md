@@ -129,7 +129,7 @@ Il comando restituisce 22 esiti con le osservazioni dei casi superati. L'elenco 
 
 ## Prime letture del lotto PA-033
 
-Il primo lotto comprende cinque documenti di studio e un campione di formato. Le pagine indicate sono quelle del file PDF. I riferimenti bibliografici completi si riscontrano sul frontespizio prima di citarli in LaTeX.
+Il primo lotto comprende cinque documenti di studio e un campione di formato. Le pagine indicate sono quelle del file PDF. MS-404 identifica le edizioni dei tre libri nella sezione seguente; i metadati delle altre due fonti restano da completare prima di citarle in LaTeX.
 
 | Fonte | Copertura consultata | Uso |
 |---|---|---|
@@ -143,6 +143,36 @@ Il primo lotto comprende cinque documenti di studio e un campione di formato. Le
 MS-403 riconcilia questi cinque documenti con il manifesto del lotto autorizzato PA-033-01. La [ricevuta delle letture](../../research-vault/letture-mixing-pa033.json) conserva per ciascuno impronta dell’originale e del testo, copertura già consultata e uso nel progetto. Sono dodici pagine PDF già documentate, più l’apertura degli appunti; il campione XPS resta una sola identificazione di formato. Il controllo offline verifica sei estratti per 1.097.301 byte. La lettura resta parziale e questo giro non apre altre pagine o fonti.
 
 Per il primo esercizio si parte dalla [sessione Ardour a cinque tracce](#sessione-ardour-a24) e si importa materiale audio autorizzato. Si controllano i picchi, poi si costruisce un bilanciamento iniziale senza processori. Si salva una seconda versione con gli interventi motivati. Al confronto si pareggia il livello di ascolto e si annotano i passaggi in cui cambia il giudizio su voce, basso o panorama.
+
+### Edizioni identificate nel lotto PA-033-01
+
+MS-404 riscontra frontespizi e colophon di tre libri già inclusi nel lotto autorizzato. Le pagine sono quelle del file PDF; il testo proviene dal mirror verificato per SHA-256. I metadati sono incrociati con i record MARCXML della Library of Congress. Le letture dei capitoli restano parziali.
+
+| Volume consultato | Edizione e anno del colophon | ISBN del volume riscontrato | Pagine PDF per i metadati | Riscontro esterno |
+|---|---|---|---|---|
+| Roey Izhaki, *Mixing Audio: Concepts, Practices, and Tools* | 3ª, 2018 | `9781138859784` | 4-5 | [LoC 2016039166](https://lccn.loc.gov/2016039166/marcxml) |
+| Mike Senior, *Mixing Secrets for the Small Studio* | 2011; numero di edizione non dichiarato nei passi esaminati | `9780240815800` | 2-3 | [LoC 2010045009](https://lccn.loc.gov/2010045009/marcxml) |
+| William Moylan, *Understanding and Crafting the Mix: The Art of Recording* | 2ª nel catalogo, copyright 2007 nel volume | `9780240807553` | 4-5 | [LoC 2006032818](https://lccn.loc.gov/2006032818/marcxml) |
+
+Per Izhaki, colophon e catalogo del volume riportano 2018. L’ebook identificato da ISBN `9781315716947` e DOI `10.4324/9781315716947` ha data online 12 ottobre 2017 nei [metadati Crossref](https://api.crossref.org/works/10.4324/9781315716947). La ricevuta conserva formato ed evento per entrambe le date. La chiave `izhaki2008mixing` del registro generale riguarda il riferimento del 2008 e non identifica questo esemplare. Per Moylan il 2006 presente nella classificazione del colophon non sostituisce il copyright 2007. La [ricevuta](../../research-vault/letture-mixing-pa033.json) lega ogni identificazione all’impronta dell’originale e alle pagine esaminate.
+
+Per ripetere il riscontro dei metadati dalla radice del progetto, conservare le risposte nel livello privato.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+New-Item -ItemType Directory -Force -Path "_notes/fonti/pa033-bibliografia-20261211" | Out-Null
+curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/loc-izhaki.xml" "https://lccn.loc.gov/2016039166/marcxml"
+curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/loc-senior.xml" "https://lccn.loc.gov/2010045009/marcxml"
+curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/loc-moylan.xml" "https://lccn.loc.gov/2006032818/marcxml"
+curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/crossref-izhaki.json" "https://api.crossref.org/works/10.4324/9781315716947"
+```
+
+Il controllo del corpo è un passo obbligatorio: nei record MARC riscontrare i campi 020, 100, 245, 250 quando presente, e 260 o 264. La data Crossref viene da `published-online`; per Izhaki sono verificati anche `type=book`, `edition-number=3` e l’ISBN ebook. Le impronte delle quattro risposte consultate sono nella ricevuta. La copia aggregata privata è stata riletta byte per byte e risulta inclusa nel gruppo biblioteca del [piano di copia della ricerca](../../config/backup-ricerca.json); questa verifica controlla la selezione del piano e non crea una nuova copia di backup. Questo riscontro non crea un nuovo file BibTeX e non trasferisce una chiave da un’altra edizione.
+
+| Sintomo osservato l’11 dicembre 2026 | Riscontro | Via usata |
+|---|---|---|
+| Le pagine commerciali provate per le vecchie edizioni non si aprono | Il client web non recupera le pagine e il percorso Routledge provato con curl restituisce 404. | Leggere i record MARCXML ufficiali e confrontarli con il colophon locale. |
+| Una ricerca Crossref per Senior restituisce 429 | Quella richiesta è respinta per limite di frequenza. | Conservare il rifiuto e usare il record LoC per ISBN e anno; nessun DOI ricavato per supposizione. |
 
 ## Bounce didattico ripetibile
 

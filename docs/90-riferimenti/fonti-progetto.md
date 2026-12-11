@@ -2,9 +2,9 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-11. La mappa contiene 341 identità e 576 punti d’uso nei 162 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-11. La mappa contiene 345 identità e 584 punti d’uso nei 162 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
-Letture documentate: 151 (1 a copertura integrale, 150 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
+Letture documentate: 155 (1 a copertura integrale, 154 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -233,6 +233,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-CC7401027E5D4E4E](#src-cc7401027e5d4e4e) | www.behringer.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-CC9468765819ECF1](#src-cc9468765819ecf1) | fonte Yamaha originale | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-CE06EB496CEDDADA](#src-ce06eb496ceddada) | ubuntustudio.org | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-CROSSREF-IZHAKI-9781315716947](#src-crossref-izhaki-9781315716947) | Crossref, metadati del libro Mixing Audio, DOI 10.4324/9781315716947 | metadati_bibliografici_editore | verificata | 2 |
 | [SRC-D19831452F6FB44B](#src-d19831452f6fb44b) | difetto del firmware 3.11 della 1824c | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-D20936F2417ED73B](#src-d20936f2417ed73b) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-D2D59820D89F0037](#src-d2d59820d89f0037) | forums.steinberg.net | riferimento_storico_da_classificare | da_verificare | 2 |
@@ -292,6 +293,9 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-KERNEL-USB-ABI-7](#src-kernel-usb-abi-7) | USB stable sysfs ABI | documentazione_software_primaria | verificata | 2 |
 | [SRC-KERNEL-USB-SYSFS-7](#src-kernel-usb-sysfs-7) | USB sysfs attributes | documentazione_software_primaria | verificata | 2 |
 | [SRC-LINUX-FLOCK](#src-linux-flock) | flock(2) - Linux manual page | documentazione_ufficiale | verificata | 2 |
+| [SRC-LOC-2006032818](#src-loc-2006032818) | Library of Congress, record MARC 2006032818: Understanding and crafting the mix: the art of recording | metadati_bibliografici_istituzionali | verificata | 2 |
+| [SRC-LOC-2010045009](#src-loc-2010045009) | Library of Congress, record MARC 2010045009: Mixing secrets for the small studio | metadati_bibliografici_istituzionali | verificata | 2 |
+| [SRC-LOC-2016039166](#src-loc-2016039166) | Library of Congress, record MARC 2016039166: Mixing audio: concepts, practices, and tools | metadati_bibliografici_istituzionali | verificata | 2 |
 | [SRC-MARSHALL-MG10MG15-USER-PDF](#src-marshall-mg10mg15-user-pdf) | MG10 & MG15 Owners Manual | manuale_locale_fornito | verificata | 2 |
 | [SRC-MATAA-README-5FD77C0](#src-mataa-readme-5fd77c0) | MATAA README | documentazione_tecnica_primaria | verificata | 0 |
 | [SRC-MUELLER-MASSARANI-SWEEPS](#src-mueller-massarani-sweeps) | Transfer-Function Measurement with Sweeps | articolo_scientifico | verificata | 2 |
@@ -4975,6 +4979,33 @@ Uso in [docs/home-recording/55-proposta-sistema-home-recording.md](../../docs/ho
 Contesto locale: PipeWire è forzato oggi a 48 kHz e quantum 1024, cioè 21,33 ms per quantum: il rapporto non è una misura della latenza completa. Per ascolto va confrontato con 512; per registrare si provano 256 e poi 128, rispettivamente 5,33 e 2,67 ms per quantum, mantenendo solo il valore stabile. Il [pannello ufficiale Ubuntu Studi
 
 
+## SRC-CROSSREF-IZHAKI-9781315716947
+
+Crossref, metadati del libro Mixing Audio, DOI 10.4324/9781315716947
+
+Data online e ISBN dell’ebook della terza edizione, distinti dall’anno del colophon e del catalogo del volume.
+
+Fonte canonica: [https://api.crossref.org/works/10.4324/9781315716947](https://api.crossref.org/works/10.4324/9781315716947).
+
+Responsabile: Crossref, metadati depositati da Routledge.
+
+Versione: Risposta API consultata il 2026-12-11.
+
+Verifica: verificata, data 2026-12-11. Tipo book, edizione 3, autore, titolo, DOI e ISBN ebook confrontati con il colophon locale. Nessun campo update-to nella risposta.
+
+Lettura: parziale. Campi di identificazione, edizione e published-online. I metadati dei capitoli elencati non attestano una lettura dei capitoli.
+
+Usi progettuali dichiarati: MS-404, distinzione fra anno del volume e data online dell’ebook.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 157.
+
+Contesto locale: Per Izhaki, colophon e catalogo del volume riportano 2018. L’ebook identificato da ISBN `9781315716947` e DOI `10.4324/9781315716947` ha data online 12 ottobre 2017 nei metadati Crossref. La ricevuta conserva formato ed evento per entrambe le date. La chiave `izha
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 167.
+
+Contesto locale: curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/crossref-izhaki.json" "https://api.crossref.org/works/10.4324/9781315716947"
+
+
 ## SRC-D19831452F6FB44B
 
 difetto del firmware 3.11 della 1824c
@@ -6170,6 +6201,87 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-389 
 Contesto locale: Il blocco esclusivo della consegna si sposta dal descrittore della directory esterna a un file nello stato locale di Studio. Il comando usa lo stesso blocco per tutte le copie avviate da Studio e serializza la registrazione della ricevuta. La vecchia prova su tmpfs ammetteva il blocco su una directory aperta in sola le
 
 
+## SRC-LOC-2006032818
+
+Library of Congress, record MARC 2006032818: Understanding and crafting the mix: the art of recording
+
+Identificazione dell’edizione consultata nel lotto PA-033-01 tramite ISBN, autore, titolo e data catalografica.
+
+Fonte canonica: [https://lccn.loc.gov/2006032818/marcxml](https://lccn.loc.gov/2006032818/marcxml).
+
+Responsabile: Library of Congress.
+
+Versione: Risposta MARCXML consultata il 2026-12-11.
+
+Verifica: verificata, data 2026-12-11. Corpo XML analizzato; ISBN e campi MARC confrontati con frontespizio e colophon del mirror locale verificato.
+
+Lettura: parziale. Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di catalogo, non contenuto del libro.
+
+Usi progettuali dichiarati: MS-404, dati bibliografici delle letture di mixing già autorizzate.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 155.
+
+Contesto locale: / William Moylan, *Understanding and Crafting the Mix: The Art of Recording* / 2ª nel catalogo, copyright 2007 nel volume / `9780240807553` / 4-5 / LoC 2006032818 /
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 166.
+
+Contesto locale: curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/loc-moylan.xml" "https://lccn.loc.gov/2006032818/marcxml"
+
+
+## SRC-LOC-2010045009
+
+Library of Congress, record MARC 2010045009: Mixing secrets for the small studio
+
+Identificazione dell’edizione consultata nel lotto PA-033-01 tramite ISBN, autore, titolo e data catalografica.
+
+Fonte canonica: [https://lccn.loc.gov/2010045009/marcxml](https://lccn.loc.gov/2010045009/marcxml).
+
+Responsabile: Library of Congress.
+
+Versione: Risposta MARCXML consultata il 2026-12-11.
+
+Verifica: verificata, data 2026-12-11. Corpo XML analizzato; ISBN e campi MARC confrontati con frontespizio e colophon del mirror locale verificato.
+
+Lettura: parziale. Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di catalogo, non contenuto del libro.
+
+Usi progettuali dichiarati: MS-404, dati bibliografici delle letture di mixing già autorizzate.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 154.
+
+Contesto locale: / Mike Senior, *Mixing Secrets for the Small Studio* / 2011; numero di edizione non dichiarato nei passi esaminati / `9780240815800` / 2-3 / LoC 2010045009 /
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 165.
+
+Contesto locale: curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/loc-senior.xml" "https://lccn.loc.gov/2010045009/marcxml"
+
+
+## SRC-LOC-2016039166
+
+Library of Congress, record MARC 2016039166: Mixing audio: concepts, practices, and tools
+
+Identificazione dell’edizione consultata nel lotto PA-033-01 tramite ISBN, autore, titolo e data catalografica.
+
+Fonte canonica: [https://lccn.loc.gov/2016039166/marcxml](https://lccn.loc.gov/2016039166/marcxml).
+
+Responsabile: Library of Congress.
+
+Versione: Risposta MARCXML consultata il 2026-12-11.
+
+Verifica: verificata, data 2026-12-11. Corpo XML analizzato; ISBN e campi MARC confrontati con frontespizio e colophon del mirror locale verificato.
+
+Lettura: parziale. Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di catalogo, non contenuto del libro.
+
+Usi progettuali dichiarati: MS-404, dati bibliografici delle letture di mixing già autorizzate.
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 153.
+
+Contesto locale: / Roey Izhaki, *Mixing Audio: Concepts, Practices, and Tools* / 3ª, 2018 / `9781138859784` / 4-5 / LoC 2016039166 /
+
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 164.
+
+Contesto locale: curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/loc-izhaki.xml" "https://lccn.loc.gov/2016039166/marcxml"
+
+
 ## SRC-MARSHALL-MG10MG15-USER-PDF
 
 MG10 & MG15 Owners Manual
@@ -7335,7 +7447,7 @@ Lettura: parziale. Voce del tarball Linux x86-64, con nome, architettura e impro
 
 Usi progettuali dichiarati: MS-358, provenienza del binario Linux per il confronto dei bounce con Windows.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Verifica incrociata con Ubuntu Studio», riga 184.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Verifica incrociata con Ubuntu Studio», riga 214.
 
 Contesto locale: Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://gi
 
@@ -7358,7 +7470,7 @@ Lettura: parziale. For agents and scripts, avvio demo, modifica del mixer, bounc
 
 Usi progettuali dichiarati: PA-034, esercizio offline con differenza rispetto alla base e ripetibilità a pari impostazioni.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 149.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 179.
 
 Contesto locale: Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. SoundCraft 0.21.0, For agents and scripts.
 
@@ -7381,7 +7493,7 @@ Lettura: parziale. Command-line tool, sottocomandi, Output and exit codes. Param
 
 Usi progettuali dichiarati: PA-034, banco ripetibile che separa fader ed EQ, controlla il mixer e misura il PCM di ciascun bounce.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Esercizio su fader ed EQ», riga 157.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Esercizio su fader ed EQ», riga 187.
 
 Contesto locale: Il banco su file usa SoundCraft CLI 0.21.0 e la stessa finestra di quattro secondi. Prepara base, solo fader, solo EQ e interventi combinati. In tutti i casi inserisce l'EQ nello stesso slot libero del Bass e fissa centro a 110 Hz e Q a 1. Nella variante EQ cambia il guadagno della ba
 

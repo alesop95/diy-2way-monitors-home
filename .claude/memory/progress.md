@@ -1982,6 +1982,16 @@ Controlli ordinari verdi. Il manifesto e il sorgente dello script coincidono con
 
 File toccati: tools/rilascia-agenda-studio.sh, tools/roadmap-items.yml, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/OPERATIONS-LOG.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, .claude/context/current-work.md, .claude/context/STACK.md, .claude/context/deployment.md, .claude/memory/index.md, .claude/memory/progress.md.
 
+## 2026-12-11 - Edizioni dei libri di mixing, MS-404
+
+**Template:** L-017. Chiusura MS-403 confermata in e864a1e: i 14 file coincidono con la prova hook, albero pulito e riferimento locale origin/main uguale. Prosecuzione sui tre libri dello stesso lotto PA-033-01 già autorizzato, senza altri documenti o acquisizioni. Letti per i metadati i frontespizi e colophon: Izhaki pp. 4-5, Senior pp. 2-3, Moylan pp. 4-5, dopo la ricognizione dei campi nelle prime dodici pagine.
+
+LoC conferma ISBN, autori, titoli e date. Izhaki è la terza edizione, anno del volume 2018; Crossref registra l’ebook online nel 2017. La chiave preesistente izhaki2008mixing non viene trasferita. Senior è identificato per ISBN e 2011, senza inventare un numero di edizione. Moylan è la seconda edizione con copyright 2007; i DOI di capitoli restituiti dalla ricerca non sono assegnati al libro. Le letture tecniche restano parziali. Nessun nuovo BibTeX o cambiamento al registro generato delle altre edizioni.
+
+Le pagine web provate non sono state qualificate come lette. Il recupero curl del percorso Routledge ha risposto 404. Il primo accesso Python a Crossref era negato dal sandbox e la riprova autorizzata è riuscita; una ricerca Senior ha risposto 429 ed è conservata come tale. Le API MARCXML hanno fornito i tre record. Risposte e impronte nel livello privato e nella ricevuta pubblica. I grezzi sotto _notes/fonti erano fuori dal piano di copia; la copia aggregata in _notes/biblioteca è inclusa nella selezione reale di backup_ricerca.scan e recupera le quattro risposte byte per byte. Nessun nuovo backup creato. Nessuna modifica al runtime o scelta architetturale, quindi nessuna nuova voce didattica.
+
+File toccati: ricevuta PA-033, fonti tracciate, anagrafiche e mappa delle fonti, guida home recording, pendenze, roadmap, registro operativo, timeline, schede di lavoro e roadmap, snapshot, progress, lezioni-template e file di ripresa. Zero subagenti.
+
 ## 2026-12-11 - Fonti di mixing e dipendenze operative, MS-403
 
 **Template:** nessuna. Dopo la chiusura a99ef87, il proprietario precisa che TrueNAS deve ancora essere preparato e chiede di proseguire con altro. La preparazione precede il collaudo alla rete di casa; il banner e le altre prove fisiche restano differiti. La precedente risposta li aveva riproposti come pendenze dell’utente senza nominare questa preparazione. Corrette le viste correnti.

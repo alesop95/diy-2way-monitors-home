@@ -11,6 +11,8 @@ last-verified-commit: f4d82731ab4027ed0fea349e0651b4e6e71de76b
 
 ## Direzione corrente
 
+MS-404 identifica le edizioni dei tre libri già autorizzati in PA-033-01. Izhaki: terza edizione, colophon e LoC 2018, ebook online 2017. Senior: esemplare 2011 identificato per ISBN senza dedurre il numero di edizione. Moylan: seconda edizione e copyright 2007. Risposte LoC e Crossref conservate per impronta; lettura tecnica ancora parziale. [Dati e riscontri](../../docs/home-recording/README.md#edizioni-identificate-nel-lotto-pa-033-01). TrueNAS resta da preparare prima del futuro collaudo; nessuna operazione fisica richiesta.
+
 MS-403 chiarisce che TrueNAS deve ancora essere preparato, prima del futuro collaudo sulla rete di casa. Nessuna operazione fisica richiesta adesso. Il giro sulle fonti di mixing riconcilia cinque letture parziali e un campione di preset, con sei estratti verificati offline. La decisione PA-034 è conclusa con il rilascio ufficiale; la catena dal vivo resta in PA-012 e PA-021. [Copertura e usi](../../docs/home-recording/README.md#prime-letture-del-lotto-pa-033).
 
 MS-402 completa il confronto del banco di mixing di schema 2 su Ubuntu Studio e Windows. Due generazioni Linux identiche, cinque confronti entro soglia e tre archivi incoerenti respinti dalla CLI. Il percorso didattico prosegue con PA-033, mentre la registrazione dal vivo dipende dalla catena prevista in PA-012 e PA-021. [Banco e risultati](../../docs/home-recording/README.md#schema-2-su-entrambe-le-piattaforme).

@@ -123,5 +123,133 @@
       "parole_estratte": 11
     }
   ],
-  "limiti": "La verifica delle impronte del testo attesta integrità della cache. Non attesta lettura integrale, frontespizi verificati o disponibilità degli originali sul disco scollegato."
+  "limiti": "La verifica delle impronte del testo attesta integrità della cache. Non attesta lettura integrale, frontespizi verificati o disponibilità degli originali sul disco scollegato.",
+  "verifica_bibliografica_ms404": {
+    "data": "2026-12-11",
+    "base_commit": "e864a1e2bd09db1c829ce0f4c94265b1db0a6bec",
+    "perimetro": "Prosecuzione delle tre fonti librarie dello stesso lotto PA-033-01 già autorizzato; nessun altro libro o documento del corpus acquisito.",
+    "metodo": "Ricognizione dei soli metadati nelle prime dodici pagine PDF e lettura puntuale di frontespizi e colophon nelle pagine dichiarate. Riscontro esterno su MARCXML LoC e Crossref.",
+    "totali_precedenti": "I totali storici sopra riguardano le letture tecniche riconciliate in MS-403. Questa sezione aggiunge la verifica dei metadati e non dichiara altre letture tecniche o integrali.",
+    "fonti": [
+      {
+        "sha256_originale": "87279fed227e8903a10980489277b8ce5919bd5bb55f665a9ec0e4bf25e88587",
+        "stato_verifica_metadati": "verificata",
+        "data_verifica": "2026-12-11",
+        "titolo_catalogo": "Mixing audio: concepts, practices, and tools",
+        "autore_catalogo": "Izhaki, Roey,",
+        "numero_edizione": 3,
+        "edizione_catalogo": "Third edition.",
+        "nota_edizione": "Numero riscontrato nel record MARC.",
+        "isbn_13_volume_riscontrato": "9781138859784",
+        "cifra_controllo_isbn_valida": true,
+        "anno_colophon": 2018,
+        "data_catalogo_marc": "2018.",
+        "pagine_pdf_frontespizio_colophon": [
+          4,
+          5
+        ],
+        "copertura": "Soli metadati bibliografici nelle pagine indicate; lettura tecnica ancora parziale.",
+        "doi_libro": "10.4324/9781315716947",
+        "stato_doi_libro": "verificato_per_ebook",
+        "fonte_esterna": {
+          "url": "https://lccn.loc.gov/2016039166/marcxml",
+          "sha256_risposta": "3b9e2f01b99b3760dd8bc19d30f7e16f9a1076277f1aafc02095386620f5e0ba",
+          "campi_consultati": [
+            "020",
+            "100",
+            "245",
+            "250",
+            "260",
+            "264"
+          ]
+        },
+        "ritiri": "Nessun avviso di ritiro nei metadati consultati. Questo riscontro identifica il volume e non certifica la copertura di errata editoriali.",
+        "isbn_ebook": "9781315716947",
+        "data_pubblicazione_online_crossref": "2017-10-12",
+        "fonte_crossref": {
+          "url": "https://api.crossref.org/works/10.4324/9781315716947",
+          "sha256_risposta": "2394134f9fdbde8c74925bcaaec25fee0819cac77d4a85a638c56a6305336fb4"
+        },
+        "chiave_precedente_da_non_trasferire": "izhaki2008mixing",
+        "nota_date": "Colophon e record LoC riportano 2018; la registrazione online dell’ebook in Crossref riporta 2017-10-12. Formato ed evento restano distinti."
+      },
+      {
+        "sha256_originale": "e6208a0be370fa7b936d44e8af7507c4b52a6fc37ad1cfda8cc0a97d195da977",
+        "stato_verifica_metadati": "verificata",
+        "data_verifica": "2026-12-11",
+        "titolo_catalogo": "Mixing secrets for the small studio",
+        "autore_catalogo": "Senior, Mike.",
+        "numero_edizione": null,
+        "edizione_catalogo": null,
+        "nota_edizione": "Il frontespizio e il record non dichiarano un numero di edizione; identificazione per ISBN e anno.",
+        "isbn_13_volume_riscontrato": "9780240815800",
+        "cifra_controllo_isbn_valida": true,
+        "anno_colophon": 2011,
+        "data_catalogo_marc": "c2011.",
+        "pagine_pdf_frontespizio_colophon": [
+          2,
+          3
+        ],
+        "copertura": "Soli metadati bibliografici nelle pagine indicate; lettura tecnica ancora parziale.",
+        "doi_libro": null,
+        "stato_doi_libro": "non_verificato",
+        "fonte_esterna": {
+          "url": "https://lccn.loc.gov/2010045009/marcxml",
+          "sha256_risposta": "ed5b60cac95ce752464b26fa61b5e440b243d4fccc8f7096fa1dee41c532d7bd",
+          "campi_consultati": [
+            "020",
+            "100",
+            "245",
+            "250",
+            "260",
+            "264"
+          ]
+        },
+        "ritiri": "Nessun avviso di ritiro nei metadati consultati. Questo riscontro identifica il volume e non certifica la copertura di errata editoriali."
+      },
+      {
+        "sha256_originale": "5925d3fef9ea9116fa04af274820ca99e5111645e013e010a26b332dd7ef4758",
+        "stato_verifica_metadati": "verificata",
+        "data_verifica": "2026-12-11",
+        "titolo_catalogo": "Understanding and crafting the mix: the art of recording",
+        "autore_catalogo": "Moylan, William.",
+        "numero_edizione": 2,
+        "edizione_catalogo": "2nd ed.",
+        "nota_edizione": "Numero riscontrato nel record MARC.",
+        "isbn_13_volume_riscontrato": "9780240807553",
+        "cifra_controllo_isbn_valida": true,
+        "anno_colophon": 2007,
+        "data_catalogo_marc": "c2007.",
+        "pagine_pdf_frontespizio_colophon": [
+          4,
+          5
+        ],
+        "copertura": "Soli metadati bibliografici nelle pagine indicate; lettura tecnica ancora parziale.",
+        "doi_libro": null,
+        "stato_doi_libro": "non_verificato",
+        "fonte_esterna": {
+          "url": "https://lccn.loc.gov/2006032818/marcxml",
+          "sha256_risposta": "d5034ca138d9b36950510e86a217df616ba748e06ce85c0f2eaf714c5553c6bf",
+          "campi_consultati": [
+            "020",
+            "100",
+            "245",
+            "250",
+            "260",
+            "264"
+          ]
+        },
+        "ritiri": "Nessun avviso di ritiro nei metadati consultati. Questo riscontro identifica il volume e non certifica la copertura di errata editoriali."
+      }
+    ],
+    "limiti": "Il riscontro dei metadati non sostituisce la lettura del contenuto. Per Senior non si deduce un numero di edizione dall’anno. Per Moylan i DOI di capitolo restituiti dalla ricerca Crossref non sono assegnati al volume.",
+    "conservazione": {
+      "copia_aggregata_privata": "_notes/biblioteca/pa033-metadati-ms404.json",
+      "gruppo_piano_backup": "biblioteca",
+      "sha256_copia_aggregata": "29f7050b8e5685937734e7011c54ead9c061addf73f890f2779bb35dab2870b3",
+      "inclusione_verificata_con": "backup_ricerca.scan sul piano corrente",
+      "risposte_recuperate_byte_per_byte": 4,
+      "nuovo_backup_creato": false
+    }
+  }
 }

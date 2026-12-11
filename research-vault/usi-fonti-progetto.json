@@ -6439,6 +6439,40 @@
       }
     },
     {
+      "id": "SRC-CROSSREF-IZHAKI-9781315716947",
+      "url": "https://api.crossref.org/works/10.4324/9781315716947",
+      "aliases": [],
+      "titolo": "Crossref, metadati del libro Mixing Audio, DOI 10.4324/9781315716947",
+      "ente": "Crossref, metadati depositati da Routledge",
+      "tipo": "metadati_bibliografici_editore",
+      "versione": "Risposta API consultata il 2026-12-11",
+      "spiegazione": "Data online e ISBN dell’ebook della terza edizione, distinti dall’anno del colophon e del catalogo del volume.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-11",
+        "nota": "Tipo book, edizione 3, autore, titolo, DOI e ISBN ebook confrontati con il colophon locale. Nessun campo update-to nella risposta."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Campi di identificazione, edizione e published-online. I metadati dei capitoli elencati non attestano una lettura dei capitoli."
+      },
+      "usi_progettuali": "MS-404, distinzione fra anno del volume e data online dell’ebook.",
+      "usi": [
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 157,
+          "sezione": "Edizioni identificate nel lotto PA-033-01",
+          "contesto": "Per Izhaki, colophon e catalogo del volume riportano 2018. L’ebook identificato da ISBN `9781315716947` e DOI `10.4324/9781315716947` ha data online 12 ottobre 2017 nei [metadati Crossref](https://api.crossref.org/works/10.4324/9781315716947). La ricevuta conserva formato ed evento per entrambe le date. La chiave `izha"
+        },
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 167,
+          "sezione": "Edizioni identificate nel lotto PA-033-01",
+          "contesto": "curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output \"_notes/fonti/pa033-bibliografia-20261211/crossref-izhaki.json\" \"https://api.crossref.org/works/10.4324/9781315716947\""
+        }
+      ]
+    },
+    {
       "id": "SRC-D19831452F6FB44B",
       "url": "https://lore-kernel.gnuweeb.org/linux-sound/87ecr27trj.wl-tiwai@suse.de/T/",
       "aliases": [],
@@ -8100,6 +8134,108 @@
       ]
     },
     {
+      "id": "SRC-LOC-2006032818",
+      "url": "https://lccn.loc.gov/2006032818/marcxml",
+      "aliases": [],
+      "titolo": "Library of Congress, record MARC 2006032818: Understanding and crafting the mix: the art of recording",
+      "ente": "Library of Congress",
+      "tipo": "metadati_bibliografici_istituzionali",
+      "versione": "Risposta MARCXML consultata il 2026-12-11",
+      "spiegazione": "Identificazione dell’edizione consultata nel lotto PA-033-01 tramite ISBN, autore, titolo e data catalografica.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-11",
+        "nota": "Corpo XML analizzato; ISBN e campi MARC confrontati con frontespizio e colophon del mirror locale verificato."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di catalogo, non contenuto del libro."
+      },
+      "usi_progettuali": "MS-404, dati bibliografici delle letture di mixing già autorizzate.",
+      "usi": [
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 155,
+          "sezione": "Edizioni identificate nel lotto PA-033-01",
+          "contesto": "| William Moylan, *Understanding and Crafting the Mix: The Art of Recording* | 2ª nel catalogo, copyright 2007 nel volume | `9780240807553` | 4-5 | [LoC 2006032818](https://lccn.loc.gov/2006032818/marcxml) |"
+        },
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 166,
+          "sezione": "Edizioni identificate nel lotto PA-033-01",
+          "contesto": "curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output \"_notes/fonti/pa033-bibliografia-20261211/loc-moylan.xml\" \"https://lccn.loc.gov/2006032818/marcxml\""
+        }
+      ]
+    },
+    {
+      "id": "SRC-LOC-2010045009",
+      "url": "https://lccn.loc.gov/2010045009/marcxml",
+      "aliases": [],
+      "titolo": "Library of Congress, record MARC 2010045009: Mixing secrets for the small studio",
+      "ente": "Library of Congress",
+      "tipo": "metadati_bibliografici_istituzionali",
+      "versione": "Risposta MARCXML consultata il 2026-12-11",
+      "spiegazione": "Identificazione dell’edizione consultata nel lotto PA-033-01 tramite ISBN, autore, titolo e data catalografica.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-11",
+        "nota": "Corpo XML analizzato; ISBN e campi MARC confrontati con frontespizio e colophon del mirror locale verificato."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di catalogo, non contenuto del libro."
+      },
+      "usi_progettuali": "MS-404, dati bibliografici delle letture di mixing già autorizzate.",
+      "usi": [
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 154,
+          "sezione": "Edizioni identificate nel lotto PA-033-01",
+          "contesto": "| Mike Senior, *Mixing Secrets for the Small Studio* | 2011; numero di edizione non dichiarato nei passi esaminati | `9780240815800` | 2-3 | [LoC 2010045009](https://lccn.loc.gov/2010045009/marcxml) |"
+        },
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 165,
+          "sezione": "Edizioni identificate nel lotto PA-033-01",
+          "contesto": "curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output \"_notes/fonti/pa033-bibliografia-20261211/loc-senior.xml\" \"https://lccn.loc.gov/2010045009/marcxml\""
+        }
+      ]
+    },
+    {
+      "id": "SRC-LOC-2016039166",
+      "url": "https://lccn.loc.gov/2016039166/marcxml",
+      "aliases": [],
+      "titolo": "Library of Congress, record MARC 2016039166: Mixing audio: concepts, practices, and tools",
+      "ente": "Library of Congress",
+      "tipo": "metadati_bibliografici_istituzionali",
+      "versione": "Risposta MARCXML consultata il 2026-12-11",
+      "spiegazione": "Identificazione dell’edizione consultata nel lotto PA-033-01 tramite ISBN, autore, titolo e data catalografica.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-11",
+        "nota": "Corpo XML analizzato; ISBN e campi MARC confrontati con frontespizio e colophon del mirror locale verificato."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di catalogo, non contenuto del libro."
+      },
+      "usi_progettuali": "MS-404, dati bibliografici delle letture di mixing già autorizzate.",
+      "usi": [
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 153,
+          "sezione": "Edizioni identificate nel lotto PA-033-01",
+          "contesto": "| Roey Izhaki, *Mixing Audio: Concepts, Practices, and Tools* | 3ª, 2018 | `9781138859784` | 4-5 | [LoC 2016039166](https://lccn.loc.gov/2016039166/marcxml) |"
+        },
+        {
+          "file": "docs/home-recording/README.md",
+          "riga": 164,
+          "sezione": "Edizioni identificate nel lotto PA-033-01",
+          "contesto": "curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output \"_notes/fonti/pa033-bibliografia-20261211/loc-izhaki.xml\" \"https://lccn.loc.gov/2016039166/marcxml\""
+        }
+      ]
+    },
+    {
       "id": "SRC-MARSHALL-MG10MG15-USER-PDF",
       "url": null,
       "aliases": [],
@@ -9603,7 +9739,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 184,
+          "riga": 214,
           "sezione": "Verifica incrociata con Ubuntu Studio",
           "contesto": "Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://gi"
         }
@@ -9631,7 +9767,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 149,
+          "riga": 179,
           "sezione": "Bounce didattico ripetibile",
           "contesto": "Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. [SoundCraft 0.21.0, For agents and scripts](https://github.com/storytold/soundcraft/blob/v0.21.0/README.md#for-agents-and-scripts)."
         }
@@ -9659,7 +9795,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 157,
+          "riga": 187,
           "sezione": "Esercizio su fader ed EQ",
           "contesto": "Il [banco su file](../../tools/esercizio_mixing.py) usa SoundCraft CLI 0.21.0 e la stessa finestra di quattro secondi. Prepara base, solo fader, solo EQ e interventi combinati. In tutti i casi inserisce l'EQ nello stesso slot libero del Bass e fissa centro a 110 Hz e Q a 1. Nella variante EQ cambia il guadagno della ba"
         }

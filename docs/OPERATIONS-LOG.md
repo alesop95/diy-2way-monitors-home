@@ -6681,6 +6681,14 @@ La riconciliazione usa solo il manifesto del lotto PA-033-01 e la copertura già
 
 PA-034 richiedeva una decisione fra rilascio ufficiale e fork. Gli esiti dal 3 dicembre e il confronto di schema 2 MS-402 soddisfano il requisito di bounce didattico con il rilascio ufficiale 0.21.0. La voce è marcata compiuta l’11 dicembre e rimossa dalla roadmap aperta. Registrazione, dispositivi e prestazioni effettive restano in PA-012 e PA-021. Il seguito documentale di PA-033 conserva l’autorizzazione del lotto come condizione per nuove letture.
 
+## MS-404 - 2026-12-11 - Edizioni identificate per le fonti di mixing
+
+Fase di formazione al mixing, PA-033. Dopo la chiusura MS-403 in `e864a1e`, prosegue l’identificazione bibliografica dei tre libri dello stesso lotto autorizzato. Frontespizi e colophon sono consultati dal mirror verificato per SHA-256 nelle pagine PDF 4-5 di Izhaki, 2-3 di Senior e 4-5 di Moylan. Il riscontro riguarda i metadati; le letture tecniche restano parziali.
+
+I tre record MARCXML della Library of Congress confermano gli ISBN dei volumi. Izhaki è la terza edizione con colophon e data di catalogo 2018; Crossref riporta 2017-10-12 per la pubblicazione online dell’ebook. La chiave `izhaki2008mixing` identifica un altro riferimento e non viene trasferita. Senior resta identificato per ISBN e 2011 senza dedurre un numero di edizione assente dai passi esaminati. Moylan è la seconda edizione, copyright 2007; il 2006 nella classificazione non sostituisce il campo data. I DOI di capitolo restituiti dalla ricerca Crossref non sono usati come DOI del volume.
+
+Conservate nel livello privato le quattro risposte ufficiali e le rispettive impronte. I file grezzi sotto _notes/fonti non rientravano nel piano di copia. La copia aggregata sotto _notes/biblioteca è inclusa nella selezione reale di `backup_ricerca.scan` e permette di recuperare le quattro risposte con gli stessi byte. Nessun nuovo backup creato. Le pagine commerciali provate non si sono aperte; curl ha restituito 404 sul percorso Routledge. Il sandbox ha bloccato il primo accesso Python a Crossref, poi riuscito nella riprova autorizzata. La query per Senior ha ricevuto 429 ed è rimasta non qualificata; il riscontro è arrivato dal catalogo LoC. La [guida](home-recording/README.md#edizioni-identificate-nel-lotto-pa-033-01) conserva comandi eseguiti, campi controllati e troubleshooting. La [ricevuta](../research-vault/letture-mixing-pa033.json) collega metadati, identità del testo e pagine consultate. L-017 raccoglie la distinzione fra opera, edizione e formato per il template.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

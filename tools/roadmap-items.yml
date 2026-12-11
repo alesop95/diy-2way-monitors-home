@@ -256,7 +256,7 @@ voci:
     livello: 2
     dove: biblioteca della produzione musicale e vault del progetto
     titolo: "PA-033, fonti di registrazione, produzione e mixing"
-    stato: "MS-342 verifica il primo lotto e la lettura da cache locale. MS-403 riconcilia cinque letture parziali e un campione di preset con impronte, copertura e usi. Sei estratti verificati offline; nessuna nuova lettura."
+    stato: "MS-403 riconcilia cinque letture parziali e un preset. MS-404 verifica frontespizi e colophon dei tre libri dello stesso lotto e riscontra ISBN ed edizioni con LoC. Dati del volume e data online distinti; lettura tecnica ancora parziale."
     passo: "Aprire le prossime selezioni autorizzate per tema. Riconciliare letture già fatte, classificare XPS per formato e conservare copertura e uso."
     fonte: "docs/PENDING-ACTIONS.md"
   - id: 43
