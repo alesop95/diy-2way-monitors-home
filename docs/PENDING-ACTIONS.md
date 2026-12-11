@@ -25,9 +25,11 @@ La sospensione non dichiara compiute le prove e non ferma il progetto. Confronti
 
 Il [fascicolo A24](70-realizzazione/70b-fascicolo-a24.md) chiude lo sviluppo nominale dei monitor e rende ripetibile la consegna. Le voci storiche sotto conservano apertura, dipendenze ed esiti. Le verifiche fisiche restano sospese.
 
+Precisazione del proprietario dell’11 dicembre 2026, MS-403: la preparazione di TrueNAS deve ancora essere completata. Il successivo collaudo richiede anche la rete di casa. Nessuna di queste due condizioni autorizza una richiesta di collegamento o verifica fisica adesso; il progetto prosegue sugli altri fronti eseguibili.
+
 | Fronte | Sviluppato e verificato | Residuo reale |
 |---|---|---|
-| Backup e ripristino | Cinque Full Veeam, ultimo del 7 dicembre. Recuperati 35 file in ambiente separato dalla coppia verificata su J. TrueNAS scelto in ADR-065. MS-396 verifica in laboratorio il bundle con i due blocchi locali. MS-397 acquisisce la ricevuta dell'applicazione su Studio a `7915d59`. | Rilevare il banner quando si accede alla sessione grafica. Condivisione SMB e collaudo del Full restano sospesi fino alla rete di casa. [Rilascio e verifiche](10-ambiente/lavoro-remoto-e-tracciabilita.md#rilascio-offline-di-agenda-studio). |
+| Backup e ripristino | Cinque Full Veeam, ultimo del 7 dicembre. Recuperati 35 file in ambiente separato dalla coppia verificata su J. TrueNAS scelto in ADR-065. MS-396 verifica in laboratorio il bundle con i due blocchi locali. MS-397 acquisisce la ricevuta dell'applicazione su Studio a `7915d59`. | Completare prima la preparazione di TrueNAS nel suo perimetro di lavoro; condivisione SMB e collaudo del Full seguono quando saranno disponibili server pronto e rete di casa. Il riscontro del banner segue un accesso grafico scelto dal proprietario. Nessuna operazione fisica richiesta adesso. [Rilascio e verifiche](10-ambiente/lavoro-remoto-e-tracciabilita.md#rilascio-offline-di-agenda-studio). |
 | Dati privati della ricerca | [Copia e recupero locale](90-riferimenti/biblioteca-e-vault-fonti.md#copia-e-recupero-dei-dati-della-ricerca) verificati con J scollegato. Riletti 4.979 file, due database e sorgenti della tesi ricompilati. | Destinazione della copia permanente su un supporto separato. |
 | Basso e driver | HP35/LT e banco file, più 108 casi reflex con fase/condotto, 27 scenari angolari ideali e 18 elettrici in docs/64; prove su casi analitici indipendenti. | Scelta esecutiva e qualifica dei modelli sui driver montati e nella stanza sospese. |
 | DSP e autonomia, PA-041 | API WebSocket reale, observer ALSA/clock, grafo PC attestato, pannello e watchdog; 46 test e banco reale. Pannello aggiornato in esercizio e abilitato al login il 7 dicembre. | Qualifica fisica di identità, jack, clock e volume PC/Pi sospesa. Procedura unificata nel [capitolo70](70-realizzazione/70-realizzazione-e-verifica.md). |
@@ -745,7 +747,7 @@ Criterio di completamento. I tre numeri scritti nella pagina della fase 4a, il p
 
 ## PA-033 - Le fonti di produzione musicale per il progetto
 
-Data di apertura: 2026-10-07, da MS-228. MS-342 consegna il primo lotto e il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato). I prossimi lotti seguono il protocollo di ricerca e gli schemi privati di esclusione. La cartella degli acquisti rimane esclusa.
+Data di apertura: 2026-10-07, da MS-228. MS-342 consegna il primo lotto e il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato). MS-403 riconcilia le cinque letture parziali e il campione di preset con impronte, copertura e usi nella [ricevuta](../research-vault/letture-mixing-pa033.json). La cache del lotto passa il controllo offline. I prossimi lotti seguono il protocollo di ricerca e gli schemi privati di esclusione. La cartella degli acquisti rimane esclusa.
 
 Che cosa va fatto. L'utente ha indicato come fonti locali del progetto gemello `home-recording-training-mixing-setup` la cartella `PRODUCTION AND TECHNOLOGIES` sotto `MUSIC` in `J:\MAIN`. Un censimento a soli nomi e dimensioni, fatto il 2026-10-07 senza aprire alcun file, conta 3074 file per 15,90 GB. Sono in gran parte audio: 2174 `.mp3`, 209 `.wav`, 74 `.peak` e 21 sessioni `.ptx`. I documenti sono 133 `.pdf`, 232 `.xps`, 19 `.docx` e 19 `.txt`. Le sottocartelle principali sono MIXING con 2212 file, i tutorial pratici di produzione con 625, il corso Music Production technologies di Milano del 2019 con 146, poi DAWs, un corso Berklee sul music business, i libri utili, una masterclass e una cartella `[ACQUISTI]`. Gli schemi di ADR-042 non riconoscono documenti personali, ma la cartella degli acquisti potrebbe contenere ricevute, e prima di indicizzarla va chiesto all'utente. Il lavoro è indicizzare e convertire i soli documenti con gli strumenti dei lotti, cioè non l'audio, portare le fonti nella biblioteca e nel vault comuni di ADR-039, e poi schedarle con il metodo di ADR-041 al passo dei capitoli del gemello.
 
@@ -757,7 +759,7 @@ Criterio di completamento. Documenti ammessi indicizzati nel vault comune e prim
 
 ## PA-034 - SoundCraft sulla macchina Ubuntu Studio: valutare, poi decidere se serve un fork
 
-Data di apertura: 2026-10-26, da una sessione aperta nel progetto `home-lab-cybersec-networking`, dove la macchina compare nel censimento come `linux-desktop-C`. Stato: aperta, in attesa di riallineamento con l'utente. La stessa voce è PA-003 nel progetto gemello `home-recording-training-mixing-setup` e una pendenza di `docs/pendenze-aperte.md` nel progetto della rete.
+Data di apertura: 2026-10-26, da una sessione aperta nel progetto `home-lab-cybersec-networking`, dove la macchina compare nel censimento come `linux-desktop-C`. Stato: compiuta l’11 dicembre 2026 per la decisione fra rilascio ufficiale e fork, MS-403. La stessa voce è PA-003 nel progetto gemello `home-recording-training-mixing-setup` e una pendenza di `docs/pendenze-aperte.md` nel progetto della rete.
 
 Che cosa va fatto. L'utente ha chiesto di fare un fork di SoundCraft, la DAW della suite ArtCraft installata sulla postazione Windows, e di personalizzarlo per Ubuntu Studio. Poi ha precisato che i progetti interessati sono questo e quello di home recording, e ha chiesto prima una spiegazione e solo dopo il dettaglio della personalizzazione. Se il lavoro procede, la valutazione nasce in docs/home-recording e il runbook della macchina sotto docs/10-ambiente.
 
@@ -774,6 +776,8 @@ Esito del 3 dicembre 2026. Per l'esercizio offline verificato si usa il rilascio
 MS-358 conferma anche il bounce su Ubuntu Studio. I cinque WAV ricadono nelle tolleranze del confronto con Windows. La verifica con dispositivi reali appartiene al collaudo hardware. [Riscontro di parità](home-recording/README.md#verifica-incrociata-con-ubuntu-studio).
 
 Esito del 4 dicembre 2026, MS-358. Il rilascio ufficiale ha prodotto i cinque bounce su Ubuntu Studio. Il confronto con Windows è entro le soglie su ogni WAV e sulle tre misure isolate. Il requisito di bounce offline è verificato su entrambe le piattaforme. La registrazione con dispositivi reali appartiene al collaudo della catena. [Confronto Ubuntu e Windows](home-recording/README.md#verifica-incrociata-con-ubuntu-studio).
+
+Chiusura dell’11 dicembre 2026, MS-403. Il criterio della voce è soddisfatto: il requisito di bounce didattico usa il rilascio ufficiale 0.21.0, verificato su Windows e Ubuntu fino allo schema 2 di MS-402. Un fork si riapre con un nuovo requisito concreto. Registrazione, dispositivi e prestazioni della catena restano nelle voci PA-012 e PA-021; questa chiusura non ne attesta il collaudo.
 
 ## PA-035 - Riallineare `tools/doc-ingest.py` alla versione del pacchetto
 

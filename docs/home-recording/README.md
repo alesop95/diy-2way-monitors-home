@@ -140,6 +140,8 @@ Il primo lotto comprende cinque documenti di studio e un campione di formato. Le
 | Appunti Music Production Technologies, 27 settembre 2019 | Apertura «DAW and Recording Chain» | Disegnare il percorso ingresso, traccia, processori, bus e ascolto prima di intervenire sul mix. <!-- fonte-j: 4ee4fdd630abe6857564ac2af03340e042c41baa49bc7b44d654f20eec86008d parziale --> |
 | Campione XPS del tutorial | Firma XML riconosciuta come preset audio | Censire tra gli esempi pratici. Il campione non fornisce pagine da schedare. |
 
+MS-403 riconcilia questi cinque documenti con il manifesto del lotto autorizzato PA-033-01. La [ricevuta delle letture](../../research-vault/letture-mixing-pa033.json) conserva per ciascuno impronta dell’originale e del testo, copertura già consultata e uso nel progetto. Sono dodici pagine PDF già documentate, più l’apertura degli appunti; il campione XPS resta una sola identificazione di formato. Il controllo offline verifica sei estratti per 1.097.301 byte. La lettura resta parziale e questo giro non apre altre pagine o fonti.
+
 Per il primo esercizio si parte dalla [sessione Ardour a cinque tracce](#sessione-ardour-a24) e si importa materiale audio autorizzato. Si controllano i picchi, poi si costruisce un bilanciamento iniziale senza processori. Si salva una seconda versione con gli interventi motivati. Al confronto si pareggia il livello di ascolto e si annotano i passaggi in cui cambia il giudizio su voce, basso o panorama.
 
 ## Bounce didattico ripetibile
@@ -235,7 +237,6 @@ Il banco temporaneo è stato rimosso. Il clone Studio risulta pulito a `7915d59`
 |---|---|
 | [PA-021 · Qualifica del gain staging](../PENDING-ACTIONS.md#pa-021---studio-della-catena-di-ingresso-e-report-sul-gain-staging-in-latex) | Applicare il metodo del report alle sorgenti scelte e registrare taratura, margine e rumore con la catena reale, dopo PA-012. |
 | [PA-033 · Fonti di produzione musicale](../PENDING-ACTIONS.md#pa-033---le-fonti-di-produzione-musicale-per-il-progetto) | Estendere i lotti verificati sulla base del [metodo offline](../90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato). Conservare sezione o pagine lette, copertura e uso. |
-| [PA-034 · SoundCraft su Ubuntu](../PENDING-ACTIONS.md#pa-034---soundcraft-sulla-macchina-ubuntu-studio-valutare-poi-decidere-se-serve-un-fork) | Il rilascio ufficiale è verificato per il bounce offline su Ubuntu e Windows. L'eventuale adozione per la registrazione dal vivo riguarda dispositivi e percorso audio della DAW. |
 | [PA-043 · Analizzatore con Raspberry Pi Pico](../PENDING-ACTIONS.md#pa-043---analizzatore-di-spettro-con-raspberry-pi-pico) | Decidere se aprire il filone didattico o da banco. Se si apre, verificare prima la licenza e il formato del software. |
 
 [Proposta per il sistema condiviso del 17 novembre](55-proposta-sistema-home-recording.md) · [Fonti della catena di ingresso](20-catena-di-ingresso.md#fonti).

@@ -6673,6 +6673,14 @@ I cinque confronti con Windows rientrano nelle soglie. Il massimo rapporto picco
 
 Windows rilegge lo ZIP Linux e conferma il confronto. Il clone Studio è pulito a `7915d59` prima e dopo il banco. La cartella temporanea remota è rimossa. Il primo elenco Docker e il primo riscontro Git remoto sono stati negati dal sandbox e ripetuti con autorizzazione. La verifica Linux è stata eseguita su Studio, dove NumPy era già disponibile. Tabelle e comandi nella [guida](home-recording/README.md#schema-2-su-entrambe-le-piattaforme), valori e prove nella sezione `ms402` della [ricevuta](../research-vault/esercizio-mixing-20261204.json).
 
+## MS-403 - 2026-12-11 - Letture di mixing riconciliate e dipendenze operative
+
+Fase di formazione al mixing, PA-033. Dopo la chiusura MS-402 in `a99ef87`, il proprietario chiarisce che TrueNAS deve ancora essere preparato e chiede un altro fronte. Il futuro collaudo richiede server preparato e rete di casa. Pendenze e roadmap registrano entrambe le condizioni; nessuna operazione fisica è richiesta adesso.
+
+La riconciliazione usa solo il manifesto del lotto PA-033-01 e la copertura già scritta nella guida. `python -B tools/fonti_offline.py "_notes/.tmp-doc-cache/fonti/pa-033/lotto-01.json" --check` verifica sei estratti per 1.097.301 byte senza accedere agli originali. Cinque sono letture parziali: dodici pagine PDF e apertura degli appunti. Il sesto è un campione identificato come preset XML. La [ricevuta](../research-vault/letture-mixing-pa033.json) collega le sei identità alle impronte del testo e ai rispettivi usi. Il controllo della cache conserva lo stato parziale e non amplia la lettura.
+
+PA-034 richiedeva una decisione fra rilascio ufficiale e fork. Gli esiti dal 3 dicembre e il confronto di schema 2 MS-402 soddisfano il requisito di bounce didattico con il rilascio ufficiale 0.21.0. La voce è marcata compiuta l’11 dicembre e rimossa dalla roadmap aperta. Registrazione, dispositivi e prestazioni effettive restano in PA-012 e PA-021. Il seguito documentale di PA-033 conserva l’autorizzazione del lotto come condizione per nuove letture.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

@@ -215,7 +215,7 @@ voci:
     dove: "macchina Ubuntu e rete di casa"
     titolo: "Traguardo intermedio: macchina pronta da portare a casa"
     stato: "CPU, CAD e DSP collaudati dopo riavvio, MIDI corretto. Cinque Full locali. Il Full del 7 dicembre include il pannello aggiornato e le due impronte su J coincidono con le sorgenti. CamillaDSP interrogabile, in attesa silenziata."
-    passo: "MS-397 registra l'applicazione manuale del bundle MS-396 su Studio a 7915d59. Restano il riscontro del banner al login e il collaudo TrueNAS alla rete di casa secondo MS-390."
+    passo: "MS-397 registra il rilascio su Studio a 7915d59. MS-403 chiarisce che TrueNAS deve ancora essere preparato; il collaudo richiede poi anche la rete di casa. Nessuna verifica fisica richiesta adesso. Il banner si riscontra quando il proprietario riprende la sessione grafica."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35
     livello: 4
@@ -256,15 +256,8 @@ voci:
     livello: 2
     dove: biblioteca della produzione musicale e vault del progetto
     titolo: "PA-033, fonti di registrazione, produzione e mixing"
-    stato: "MS-342 verifica il primo lotto e la lettura da cache locale. Cinque documenti di studio e un campione di preset."
+    stato: "MS-342 verifica il primo lotto e la lettura da cache locale. MS-403 riconcilia cinque letture parziali e un campione di preset con impronte, copertura e usi. Sei estratti verificati offline; nessuna nuova lettura."
     passo: "Aprire le prossime selezioni autorizzate per tema. Riconciliare letture già fatte, classificare XPS per formato e conservare copertura e uso."
-    fonte: "docs/PENDING-ACTIONS.md"
-  - id: 42
-    livello: 2
-    dove: ambiente Ubuntu e formazione al mixing
-    titolo: "PA-034, valutare SoundCraft per esercizi e bounce"
-    stato: "MS-354 verifica fader ed EQ con guida A/B. MS-394 include nello schema 2 isolate e ripetizione. MS-402 verifica due generazioni Linux identiche, confronto con Windows, ricalcolo delle isolate da entrambi gli ZIP e tre controprove CLI."
-    passo: "Il bounce offline è verificato su entrambe le piattaforme e la sessione Ardour è pronta su file. Registrazione e prestazioni dal vivo seguono PA-012 e PA-021."
     fonte: "docs/PENDING-ACTIONS.md"
   - id: 43
     livello: 2

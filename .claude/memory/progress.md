@@ -1982,6 +1982,14 @@ Controlli ordinari verdi. Il manifesto e il sorgente dello script coincidono con
 
 File toccati: tools/rilascia-agenda-studio.sh, tools/roadmap-items.yml, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/OPERATIONS-LOG.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, .claude/context/current-work.md, .claude/context/STACK.md, .claude/context/deployment.md, .claude/memory/index.md, .claude/memory/progress.md.
 
+## 2026-12-11 - Fonti di mixing e dipendenze operative, MS-403
+
+**Template:** nessuna. Dopo la chiusura a99ef87, il proprietario precisa che TrueNAS deve ancora essere preparato e chiede di proseguire con altro. La preparazione precede il collaudo alla rete di casa; il banner e le altre prove fisiche restano differiti. La precedente risposta li aveva riproposti come pendenze dell’utente senza nominare questa preparazione. Corrette le viste correnti.
+
+Per PA-033, riconciliate le letture già autorizzate: cinque documenti parziali, dodici pagine PDF già indicate e apertura degli appunti, più una identificazione di preset. Il controllo offline verifica sei estratti e 1.097.301 byte. Nessuna nuova lettura. La nuova ricevuta collega impronte, copertura e uso. PA-034 soddisfa il proprio criterio ufficiale/fork con il rilascio ufficiale 0.21.0 verificato su entrambe le piattaforme; chiusa l’11 dicembre e tolta dalle attività aperte, con catena reale ancora in PA-012 e PA-021. Nessuna scelta architetturale o modifica al runtime, quindi nessuna nuova voce didattica.
+
+File toccati: ricevuta delle letture PA-033, guida home recording, pendenze, roadmap, registro operativo, timeline, mappa delle fonti, catalogo documentale, schede di lavoro e roadmap, snapshot, progress e file di ripresa. Zero subagenti.
+
 ## 2026-12-11 - Schema 2 del mixing su Ubuntu Studio, MS-402
 
 **Template:** nessuna. Chiusura precedente pubblicata in `3f73fb5`, riscontrata su origin/main. Il banco esistente di PA-033 e PA-034 passa su Ubuntu Studio con Python 3.14.4, NumPy 2.3.5 e SoundCraft 0.21.0 portabile. Due ZIP identici. Le isolate sono ricalcolate dai WAV di entrambi gli archivi. Nove prove automatiche e tre controprove CLI riuscite. Windows rilegge lo ZIP Linux e conferma le soglie. Il rapporto massimo RMS su limite è `0.20434690710202902`.

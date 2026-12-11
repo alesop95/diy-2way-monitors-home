@@ -11,6 +11,10 @@ last-verified-commit: e9f8cada85f4c4d59bde44946492a103b5b2386c
 
 # Lavoro corrente
 
+## Fonti di mixing e dipendenze corrette, MS-403
+
+MS-403 chiarisce che TrueNAS deve ancora essere preparato, prima del futuro collaudo sulla rete di casa. Nessuna operazione fisica richiesta adesso. Il giro sulle fonti di mixing riconcilia cinque letture parziali e un campione di preset, con sei estratti verificati offline. La decisione PA-034 è conclusa con il rilascio ufficiale; la catena dal vivo resta in PA-012 e PA-021. [Copertura e usi](../../docs/home-recording/README.md#prime-letture-del-lotto-pa-033).
+
 ## Schema 2 su Ubuntu e Windows, MS-402
 
 SoundCraft 0.21.0 ha rigenerato due ZIP identici su Ubuntu Studio con Python 3.14.4 e NumPy 2.3.5. Le misure isolate sono ricalcolate dai WAV di entrambi gli archivi. Rapporto massimo picco su limite `0.1537799835205078`, RMS su limite `0.20434690710202902`. Nove prove automatiche e tre controprove CLI passano su Linux. Windows rilegge lo ZIP Linux e conferma il confronto. Il banco temporaneo è rimosso, clone Studio pulito a `7915d59` prima e dopo. Il capitolo home recording e la ricevuta `ms402` riportano le misure complete. La chiusura MS-396 a MS-401 è pubblicata in `3f73fb5`.

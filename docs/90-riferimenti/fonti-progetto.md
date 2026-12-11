@@ -995,7 +995,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 868.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 872.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -2802,7 +2802,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 659.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 661.
 
 Contesto locale: Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato
 
@@ -5570,7 +5570,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 868.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 872.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -7335,7 +7335,7 @@ Lettura: parziale. Voce del tarball Linux x86-64, con nome, architettura e impro
 
 Usi progettuali dichiarati: MS-358, provenienza del binario Linux per il confronto dei bounce con Windows.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Verifica incrociata con Ubuntu Studio», riga 182.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Verifica incrociata con Ubuntu Studio», riga 184.
 
 Contesto locale: Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://gi
 
@@ -7358,7 +7358,7 @@ Lettura: parziale. For agents and scripts, avvio demo, modifica del mixer, bounc
 
 Usi progettuali dichiarati: PA-034, esercizio offline con differenza rispetto alla base e ripetibilità a pari impostazioni.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 147.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 149.
 
 Contesto locale: Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. SoundCraft 0.21.0, For agents and scripts.
 
@@ -7381,7 +7381,7 @@ Lettura: parziale. Command-line tool, sottocomandi, Output and exit codes. Param
 
 Usi progettuali dichiarati: PA-034, banco ripetibile che separa fader ed EQ, controlla il mixer e misura il PCM di ciascun bounce.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Esercizio su fader ed EQ», riga 155.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Esercizio su fader ed EQ», riga 157.
 
 Contesto locale: Il banco su file usa SoundCraft CLI 0.21.0 e la stessa finestra di quattro secondi. Prepara base, solo fader, solo EQ e interventi combinati. In tutti i casi inserisce l'EQ nello stesso slot libero del Bass e fissa centro a 110 Hz e Q a 1. Nella variante EQ cambia il guadagno della ba
 

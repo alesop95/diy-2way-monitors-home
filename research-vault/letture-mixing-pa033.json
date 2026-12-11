@@ -1,0 +1,127 @@
+{
+  "schema": "diy-letture-mixing-pa033-1",
+  "data_riconciliazione": "2026-12-11",
+  "commit_di_partenza": "a99ef87a5390faa6dda28a258f067f53356c774b",
+  "lotto_autorizzato": "PA-033-01",
+  "data_letture_gia_documentate": "2026-12-02",
+  "perimetro": "Riconciliazione delle cinque letture parziali e della sola identificazione di un preset già documentate in MS-342. Nessun nuovo lotto o ampliamento di lettura.",
+  "origine_letture": "docs/home-recording/README.md#prime-letture-del-lotto-pa-033",
+  "verifica_offline": {
+    "comando": "python -B tools/fonti_offline.py \"_notes/.tmp-doc-cache/fonti/pa-033/lotto-01.json\" --check",
+    "esito": "Offline: 6 fonti, 6 estratti, 1097301 byte verificati",
+    "exit_code": 0,
+    "accesso_agli_originali": false,
+    "copertura_lettura_estesa": false
+  },
+  "totali": {
+    "fonti": 6,
+    "documenti_letti_parzialmente": 5,
+    "campioni_identificati_per_formato": 1,
+    "pagine_pdf_gia_consultate": 12,
+    "byte_originali_del_lotto": 51372904,
+    "byte_estratti_verificati": 1097301
+  },
+  "fonti": [
+    {
+      "titolo_nella_guida": "Roey Izhaki, *Mixing Audio*, 3ª edizione",
+      "stato_lettura": "parziale",
+      "copertura_gia_documentata": "PDF pp. 157-159, sezione sul guadagno",
+      "pagine_pdf_gia_consultate": [
+        157,
+        158,
+        159
+      ],
+      "uso_documentato": "Controllare i livelli a monte dei processori e distinguere il trim d’ingresso dal fader.",
+      "documento_uso": "docs/home-recording/README.md#prime-letture-del-lotto-pa-033",
+      "sha256_originale": "87279fed227e8903a10980489277b8ce5919bd5bb55f665a9ec0e4bf25e88587",
+      "sha256_testo": "4bc539d929aa0c85dec81a220218bf5a77af6b67002ce063021a914bb91f1ea0",
+      "byte_originale": 37742242,
+      "motore_estrazione": "PdfCraft 0.23.0",
+      "pagine_pdf_totali": 582,
+      "parole_estratte": 217019
+    },
+    {
+      "titolo_nella_guida": "Mike Senior, *Mixing Secrets for the Small Studio*, 2011",
+      "stato_lettura": "parziale",
+      "copertura_gia_documentata": "PDF pp. 140-142, costruzione del bilanciamento iniziale",
+      "pagine_pdf_gia_consultate": [
+        140,
+        141,
+        142
+      ],
+      "uso_documentato": "Partire da livelli e panorama. Annotare quando la dinamica rende instabile il bilanciamento.",
+      "documento_uso": "docs/home-recording/README.md#prime-letture-del-lotto-pa-033",
+      "sha256_originale": "e6208a0be370fa7b936d44e8af7507c4b52a6fc37ad1cfda8cc0a97d195da977",
+      "sha256_testo": "0def301e51abb92480d61e04c0ec1708f195fd9fa536fa4dcc3b8f1c288ad1db",
+      "byte_originale": 8147707,
+      "motore_estrazione": "PdfCraft 0.23.0",
+      "pagine_pdf_totali": 353,
+      "parole_estratte": 145838
+    },
+    {
+      "titolo_nella_guida": "William Moylan, *Understanding and Crafting the Mix*",
+      "stato_lettura": "parziale",
+      "copertura_gia_documentata": "PDF pp. 168, 187 e 191, dinamica e ascolto critico",
+      "pagine_pdf_gia_consultate": [
+        168,
+        187,
+        191
+      ],
+      "uso_documentato": "Distinguere le valutazioni sull’insieme dalle prove d’ascolto con le tracce isolate.",
+      "documento_uso": "docs/home-recording/README.md#prime-letture-del-lotto-pa-033",
+      "sha256_originale": "5925d3fef9ea9116fa04af274820ca99e5111645e013e010a26b332dd7ef4758",
+      "sha256_testo": "2e6fcca5123e095c38ee8c11c442ef3e0146ed8e1211917f3b7d6886f7c55bc9",
+      "byte_originale": 2415484,
+      "motore_estrazione": "PdfCraft 0.23.0",
+      "pagine_pdf_totali": 425,
+      "parole_estratte": 158668
+    },
+    {
+      "titolo_nella_guida": "Soundcraft, *The Soundcraft Guide to Mixing*",
+      "stato_lettura": "parziale",
+      "copertura_gia_documentata": "PDF pp. 10-12, microfono, gain ed EQ",
+      "pagine_pdf_gia_consultate": [
+        10,
+        11,
+        12
+      ],
+      "uso_documentato": "Confrontare ingresso e meter pre-fader. Le indicazioni specifiche del mixer analogico valgono per la sua scala.",
+      "documento_uso": "docs/home-recording/README.md#prime-letture-del-lotto-pa-033",
+      "sha256_originale": "a326a87b4db8db0f393590835099ec551467a715fd979c1e06ee3cba1f8de55b",
+      "sha256_testo": "702c1ab866ff4abd7b96918104c4d1095e6ba18d1dd10521c5ecbaa0e7f6badd",
+      "byte_originale": 2049567,
+      "motore_estrazione": "PdfCraft 0.23.0",
+      "pagine_pdf_totali": 40,
+      "parole_estratte": 17543
+    },
+    {
+      "titolo_nella_guida": "Appunti Music Production Technologies, 27 settembre 2019",
+      "stato_lettura": "parziale",
+      "copertura_gia_documentata": "Apertura «DAW and Recording Chain»",
+      "pagine_pdf_gia_consultate": null,
+      "uso_documentato": "Disegnare il percorso ingresso, traccia, processori, bus e ascolto prima di intervenire sul mix.",
+      "documento_uso": "docs/home-recording/README.md#prime-letture-del-lotto-pa-033",
+      "sha256_originale": "4ee4fdd630abe6857564ac2af03340e042c41baa49bc7b44d654f20eec86008d",
+      "sha256_testo": "d92f49943728c40cda6546d1180fa2400840f237f108932dbbb0286e349930a0",
+      "byte_originale": 1017351,
+      "motore_estrazione": "MarkItDown",
+      "pagine_pdf_totali": null,
+      "parole_estratte": 6432
+    },
+    {
+      "titolo_nella_guida": "Campione XPS del tutorial",
+      "stato_lettura": "identificazione_formato",
+      "copertura_gia_documentata": "Firma XML riconosciuta come preset audio",
+      "pagine_pdf_gia_consultate": null,
+      "uso_documentato": "Classificare il campione come preset; nessuna pagina da schedare.",
+      "documento_uso": "docs/home-recording/README.md#prime-letture-del-lotto-pa-033",
+      "sha256_originale": "b11fd34276da2ede0cb14fdbe42e43db79bbe4fda1e9a8314b3c7fd81a7f96e8",
+      "sha256_testo": "0a0a14fe0cd30ec5aef96f575b2c5c1b8a5f079f6bb323d3be3f20d20d699b95",
+      "byte_originale": 553,
+      "motore_estrazione": "identificazione XML",
+      "pagine_pdf_totali": null,
+      "parole_estratte": 11
+    }
+  ],
+  "limiti": "La verifica delle impronte del testo attesta integrità della cache. Non attesta lettura integrale, frontespizi verificati o disponibilità degli originali sul disco scollegato."
+}

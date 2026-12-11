@@ -1,5 +1,9 @@
 # Snapshot di sincronizzazione
 
+## Letture di mixing riconciliate e TrueNAS differito, MS-403
+
+MS-403 chiarisce che TrueNAS deve ancora essere preparato, prima del futuro collaudo sulla rete di casa. Nessuna operazione fisica richiesta adesso. Il giro sulle fonti di mixing riconcilia cinque letture parziali e un campione di preset, con sei estratti verificati offline. La decisione PA-034 è conclusa con il rilascio ufficiale; la catena dal vivo resta in PA-012 e PA-021. [Copertura e usi](../../docs/home-recording/README.md#prime-letture-del-lotto-pa-033).
+
 ## Mixing di schema 2 verificato anche su Ubuntu, MS-402
 
 La chiusura precedente è pubblicata in `3f73fb5`. Su Studio due generazioni con SoundCraft 0.21.0 producono lo stesso ZIP. I cinque confronti con Windows rientrano nelle soglie e le misure isolate sono ricalcolate dai WAV di entrambi gli archivi. Nove prove automatiche e tre controprove CLI riuscite. Clone Studio pulito prima e dopo il banco temporaneo. [Numeri e comandi](../../docs/home-recording/README.md#schema-2-su-entrambe-le-piattaforme).
