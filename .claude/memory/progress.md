@@ -1972,6 +1972,36 @@ Il proprietario conferma TrueNAS come deposito previsto e chiede di sospendere l
 
 File toccati: .claude/memory/decisions.md, .claude/memory/index.md, .claude/memory/progress.md, .claude/context/current-work.md, docs/OPERATIONS-LOG.md, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, docs/90-riferimenti/fonti-progetto.md, research-vault/usi-fonti-progetto.json, tools/roadmap-items.yml.
 
+## 2026-12-10 - Rilascio offline di Agenda preparato, MS-396
+
+**Template:** usata la procedura di rilascio su macchina separata con riscontro in lettura e prova del ritorno. `7915d59` contiene i due blocchi dell'ultima chiusura. Studio ha clone pulito a `0225995`, origin sul bundle MS-387, modulo anteriore e timer attivo.
+
+Preparato il bundle completo di 39.838.210 byte. Undici casi in Linux senza rete con timer simulato. Prima applicazione 2,408 s, ritorno del modulo 0,620 s. Impronte, tre file rimasti invariati, comandi e prove nel registro. Guida, pendenze, timeline e memoria aggiornate. Resta l'applicazione manuale su Studio con riscontro dello stato.
+
+Controlli ordinari verdi. Il manifesto e il sorgente dello script coincidono con i file trasferibili. La chiusura del blocco segue il riscontro dell'applicazione su Studio.
+
+File toccati: tools/rilascia-agenda-studio.sh, tools/roadmap-items.yml, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/OPERATIONS-LOG.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, .claude/context/current-work.md, .claude/context/STACK.md, .claude/context/deployment.md, .claude/memory/index.md, .claude/memory/progress.md.
+
+## 2026-12-11 - Falsi positivi del presidio dei segreti, MS-401
+
+**Template:** L-016. Il tentativo manuale supera le suite e la guardia del perimetro, poi l'hook rileva cinque impronte nel sorgente distribuito dello scanner. Quattro riscontri appartengono a commenti dimostrativi e uno a una stringa dell'autotest. Confermata l'identità della copia con la fonte. Registrate le cinque eccezioni motivate nel livello privato prescritto dal programma.
+
+La prova in uno scratchpad usa una copia dello stesso HEAD e dei 73 file proposti. Dieci casi verificano rifiuto iniziale, accettazione con le eccezioni, ritiro di ogni singola impronta, rifiuto di un valore diverso, ripristino e hook effettivo. L'indice del progetto resta intatto. Ricevuta in `_notes/sicurezza/prova-hook-ms401.json`. La precedente verifica di chiusura aveva coperto le suite e il perimetro, mentre questo hook usa un'ulteriore copia dello scanner. File toccati: snapshot, lavoro corrente, stack, registro operativo, guida del flusso remoto, lezione per il template, timeline, mappa delle fonti e file privati di eccezioni, prove e ripresa. Zero subagenti.
+
+## 2026-12-11 - Trascrizione recuperata e perimetro di chiusura, MS-400
+
+**Template:** L-015. La prima ricerca non aveva trovato la trascrizione nelle radici degli account e nella quarantena. La copia shadow del profilo creata il 10 dicembre alle 18:16 conserva la sessione fino alle 18:07:14. Il recupero ha verificato l'identità del progetto, tutte le 34.176 righe JSON e l'impronta SHA-256 della copia privata. Il finale coincide con lo screenshot e chiede il riscontro del rilascio, acquisito in MS-397. La precedente affermazione di aver recuperato tutto era prematura rispetto alla copertura di quella ricerca.
+
+Il controllo `verifica-milestone.py` ha riprodotto il blocco sui 55 file consegnati. `chiudi -SoloControlli` usciva prima di questa guardia. Il marcatore deriva dalla passata di questa stessa sessione, riscontrata nel suo verbale. La consegna è acquisita nella milestone locale con copia del marcatore e inventario privati, La stessa guardia supera poi il controllo sui 73 file previsti, con stage intatto. Prima di proporre nuovamente `chiudi` si ripetono i controlli prescritti. File toccati: snapshot, lavoro corrente, registro operativo, guida del flusso remoto, lezione per il template, timeline, mappa delle fonti e file privati di recupero, diagnosi, ripresa e chiusura. Zero subagenti.
+
+## 2026-12-11 - Template allineato e consegna ripresa, MS-398 e MS-399
+
+**Template:** L-014. I dieci pacchetti in uso sono completi, con 20 file censiti. La passata al commit `c0bd16e` risolve il conflitto nello script di allineamento e la seconda misura non propone scritture. Restano 97 opzioni da decidere. Lo screenshot mostra la vista in cache e l'invio sospeso, mentre il log specifica `thread not loaded`. Le tracce consultate non stabiliscono la causa a monte. Questa sessione ha ricostruito la preparazione e ha acquisito la ricevuta dell'operatore in MS-397. Il primo controllo di chiusura ha rilevato la mappa fonti da aggiornare dopo il collegamento al sorgente Codex. Registrata la lettura parziale della fonte e rigenerati mappa Markdown e usi JSON, con verifica successiva senza divergenze. File toccati: registro dei pacchetti, ricevuta e marcatore di allineamento, copie elencate nella ricevuta, registro operativo, timeline, anagrafiche e mappa delle fonti, lezione per il template e file privati di ripresa e diagnosi.
+
+## 2026-12-11 - Agenda Studio aggiornata in esercizio, MS-397
+
+**Template:** nessuna per il rilascio, che segue la procedura già verificata. La ricevuta dell'operatore attesta preflight, fast-forward a `7915d59`, impronta prevista del modulo e lettura del calendario con zero avvisi. Prima di questa acquisizione, il registro dichiarava il bundle pronto e l'applicazione in attesa. Il banner e la prova TrueNAS hanno riscontri distinti. File toccati: guida del rilascio, registro operativo, timeline, pendenze, roadmap, schede di lavoro e deployment, snapshot e file di ripresa.
+
 ## 2026-12-10 - Concorrenza e ripresa del calendario Studio, MS-395
 
 **Template:** usata la verifica di non vacuità sui due punti d'ingresso. Prima della modifica scompariva `banco_audio` durante la conciliazione e una registrazione identica riscriveva il file. Un blocco condiviso garantisce la sequenza di lettura, conciliazione e scrittura del calendario. La prova del timeout recupera la data dopo il salvataggio del rapporto e mantiene gli stessi byte.

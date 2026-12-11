@@ -10,7 +10,11 @@ last-verified-commit: b4a9d54b71585179847bc51fc158d2b763b67122
 
 # Stack del progetto
 
+MS-401 verifica l'hook `.githooks/pre-commit.d/segreti`, che usa `presidio-segreti.py` dalla copia sotto `.claude/templates/tools/`. In questo progetto `chiudi` cerca gli strumenti ordinari in `tools/` e `scripts/`, mentre l'hook considera anche quella copia. La prova sul contenuto del commit deve quindi includere l'hook. Cinque impronte dimostrative del sorgente sono motivate nel file privato di eccezioni previsto dal programma. [Riscontro](../../docs/OPERATIONS-LOG.md#ms-401---2026-12-11---falsi-positivi-negli-esempi-del-presidio-dei-segreti).
+
 Da MS-395 `manutenzione_studio.py` espone l'aggiornamento serializzato di `scadenze.json` nella cartella di stato locale. Lo usano la registrazione manuale e `interventi_studio.py`, con `flock` Linux e `msvcrt` Windows. I lettori usano il calendario pubblicato con sostituzione atomica.
+
+MS-396 aggiunge `tools/rilascia-agenda-studio.sh` per la consegna offline. Il programma usa Bash, Git, `flock`, `sha256sum` e Python 3 già presenti su Ubuntu Studio. Pubblica il modulo con sostituzione atomica e può ripristinarlo dal commit precedente.
 
 MS-394 estende `tools/esercizio_mixing.py` allo schema 2 con cinque WAV di prova e ricalcolo delle misure dal PCM. Il verificatore legge anche lo schema 1. La parità di due archivi indica l'origine delle misure isolate e i rapporti con le soglie.
 

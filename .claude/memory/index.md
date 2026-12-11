@@ -1,5 +1,21 @@
 # Snapshot di sincronizzazione
 
+## Hook dei segreti e chiusura, MS-401
+
+Il tentativo di commit ha rilevato cinque falsi positivi negli esempi del sorgente distribuito di `presidio-segreti.py`. Le cinque impronte sono riscontrate e motivate nel livello privato previsto dal programma. Dieci prove su una copia con lo stesso HEAD e i 73 file proposti verificano rifiuto iniziale, accettazione, ritiro delle singole eccezioni, valore diverso e hook effettivo. Il prossimo tentativo di chiusura usa queste eccezioni. L-016 registra il collaudo del sorgente dello scanner attraverso il proprio hook. [Riscontri](../../docs/OPERATIONS-LOG.md#ms-401---2026-12-11---falsi-positivi-negli-esempi-del-presidio-dei-segreti).
+
+## Trascrizione recuperata e chiusura locale, MS-400
+
+Recuperata dal backup shadow la trascrizione della sessione precedente fino alla consegna del 10 dicembre alle 18:07:14, coincidente con lo screenshot. La copia privata conserva 34.176 righe valide e la stessa impronta del sorgente. La ricevuta del successivo rilascio su Studio è acquisita in MS-397. Il blocco di chiusura proveniva dalla prenotazione dei file allineati da questa stessa sessione. La consegna è presa in carico nella milestone locale con elenco e impronta conservati. L-015 registra il controllo del perimetro da eseguire anche prima di dichiarare la chiusura pronta. [Riscontri](../../docs/OPERATIONS-LOG.md#ms-400---2026-12-11---recupero-della-trascrizione-e-presa-in-carico-dellallineamento).
+
+## Allineamento e ripresa, MS-398 e MS-399
+
+Il progetto ha ricevuto il template a `c0bd16e`. I dieci pacchetti già in uso sono censiti come completi e una seconda passata non propone scritture. Il registro del client prova il lookup fallito del thread. La trascrizione recuperata in MS-400 copre l'ultima consegna. La causa del lookup fallito resta indeterminata. La lezione L-014 descrive il passaggio di consegne. [Ricevuta dell'allineamento](../ultimo-allineamento.md).
+
+## Rilascio Agenda su Studio, MS-396 e MS-397
+
+Il bundle da `0225995` a `7915d59` ha superato 11 prove isolate. La ricevuta dell'operatore conferma applicazione su Studio con fast-forward, impronta prevista del modulo e calendario leggibile. Resta il riscontro del banner al login. Il deposito TrueNAS attende la rete di casa. [Guida e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#rilascio-offline-di-agenda-studio).
+
 ## Blocco del calendario Studio, MS-395
 
 Due scritture concorrenti sullo stesso stato conservano entrambe le date. Una registrazione identica lascia il file invariato. In caso di blocco occupato, la prova salvata nel rapporto permette di riprendere la sincronizzazione. Verifiche Windows e Linux in 17 casi. [Procedura e riscontri](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#dalla-sessione-claude-o-codex-su-studio).

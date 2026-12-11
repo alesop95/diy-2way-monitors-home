@@ -162,3 +162,68 @@ MS-395 aggiunge un secondo blocco per `scadenze.json`. Lo usano entrambi i coman
 | `Aggiornamento del calendario locale già in corso`, codice 2 dopo la registrazione | Il blocco condiviso è rimasto occupato oltre 5 secondi. Il rapporto può contenere già la prova conclusa. | Dopo che l'altra operazione è terminata, ripetere la registrazione della stessa prova oppure eseguire `python3 -B tools/interventi_studio.py sincronizza` dalla radice. |
 
 La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento resta aperto. Su errore APT, la ricevuta locale indica anche fase, codice di uscita e diagnostica. Per rinnovare gli indici l'operatore può eseguire `sudo apt-get update -o APT::Update::Error-Mode=any` con rete disponibile e ripetere la revisione. Installazione e riavvio hanno una propria finestra di manutenzione. [Manuale apt-get](https://manpages.debian.org/trixie/apt/apt-get.8.en.html).
+
+### Rilascio offline di Agenda Studio
+
+MS-396 prepara `build/rilascio-studio-ms396/` per il passaggio da `0225995` a `7915d59`. La cartella contiene `studio-agenda.bundle`, `rilascio.txt`, `SHA256SUMS` e una copia di `tools/rilascia-agenda-studio.sh`. Il bundle offre la storia completa di `main`. I metadati indicano nell'ordine il commit di partenza del clone, il commit da installare, il commit del modulo precedente, lo SHA-256 del nuovo modulo e il percorso relativo dell'origine precedente sotto la home di Studio.
+
+Da PowerShell sulla postazione, trasferire la cartella e aprire il terminale Ubuntu.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+scp -r "build/rilascio-studio-ms396" "studio:"
+if ($LASTEXITCODE -eq 0) { ssh studio }
+```
+
+Nel terminale Ubuntu, verificare base, impronte, clone pulito e timer. Applicare dopo l'esito positivo.
+
+```bash
+rilascio_agenda="$HOME/rilascio-studio-ms396/rilascia-agenda-studio.sh"
+bash "$rilascio_agenda" --verifica && bash "$rilascio_agenda" --applica
+```
+
+Attesi `7915d5942f79f374042a64ead6d763ecb0a14de6` e impronta del modulo `7d747fc4f7815d662dc1d2c3124a2e21ee57212513f89c5c76dc10b23abcd41d`. L'operazione fa avanzare il clone via bundle, aggiorna l'origine locale, pubblica il modulo installato con sostituzione atomica e legge sia il calendario sia il rapporto. Una ripetizione con le stesse versioni lascia invariato il modulo. Al prossimo controllo già previsto il timer legge il modulo installato.
+
+La ricevuta dell'operatore, acquisita l'11 dicembre in MS-397, conferma le tre impronte del manifesto, il fast-forward da `0225995` a `7915d59`, l'impronta prevista del modulo e il calendario leggibile. Il calendario riporta controllo `2026-12-10T23:00:54.749708+00:00`, zero avvisi e la sola verifica della copia Veeam sul deposito definitivo da fare. Questo timestamp appartiene al rapporto letto dopo il rilascio. Il banner al login attende il riscontro visivo. [Ricevuta operativa](../OPERATIONS-LOG.md#ms-397---2026-12-11---rilascio-offline-di-agenda-confermato-su-studio).
+
+Per tornare al modulo precedente dalla stessa cartella di rilascio.
+
+```bash
+bash "$HOME/rilascio-studio-ms396/rilascia-agenda-studio.sh" --ripristina
+```
+
+Il ritorno ristabilisce l'impronta `0e049f104a512937c6bdc40577a05f5daee5e0d0607048d6c8e28d900a6f4f70`. Il clone e l'origine conservano il commit nuovo, dal quale si può riapplicare il rilascio. Il collaudo del bundle in Linux isolato ha verificato che `ultimo.json`, `scadenze.json` e il rapporto Markdown conservino byte e tempo di modifica in tutte e due le direzioni. [Esiti del collaudo MS-396](../OPERATIONS-LOG.md#ms-396---2026-12-10---bundle-offline-e-ritorno-del-modulo-agenda).
+
+| Segnale osservato nel banco | Causa | Azione |
+|---|---|---|
+| `Il clone contiene lavoro locale` | Il controllo ha trovato modifiche nel clone. | Verificare e conservare il lavoro locale prima di ripetere. |
+| `Il modulo installato di Agenda contiene modifiche locali` | L'impronta installata è diversa dalle due versioni attese. | Rileggere la modifica locale e decidere se conservarla prima del rilascio. |
+| `rilascio.txt: FAILED` | I metadati ricevuti differiscono dalla copia verificata. | Ripetere il trasferimento della cartella dalla postazione. |
+| `inactive` o `Un altro aggiornamento di Agenda è in corso` | Il timer è inattivo oppure un'altra applicazione detiene il blocco della libreria. | Controllare il timer o attendere l'altro rilascio e ripetere la verifica. |
+
+
+### Chiusura locale dopo un allineamento
+
+Il caso dell'11 dicembre, MS-400, ha restituito controlli verdi con `SoloControlli` e ha fermato la chiusura sul marcatore di consegna dei file allineati. La verifica del perimetro si esegue dalla radice anche prima di proporre il commit.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B -X utf8 .claude/templates/tools/verifica-milestone.py --radice . --json
+```
+
+In MS-400 la passata era stata richiesta ed eseguita nella stessa sessione del progetto. Dopo il confronto con la ricevuta sono stati conservati nel livello privato marcatore, impronta e inventario, e la consegna è stata presa in carico nella milestone locale. Il perimetro esatto vive in `_notes/COMMIT-SCOPE.json`. Prima di proporre nuovamente `chiudi` si ripetono il controllo del perimetro e la suite prescritta. Per una consegna proveniente da un'altra sessione, verificare chi la deve chiudere prima di cambiarne la presa in carico.
+
+| Sintomo osservato | Causa riscontrata | Azione |
+|---|---|---|
+| `SoloControlli` verde e chiusura fermata su `allineamento-in-sospeso.json` | L'uscita anticipata precede la guardia del perimetro nel ramo di commit. | Eseguire anche `verifica-milestone.py` e risolvere la presa in carico della consegna prima di riproporre la chiusura. |
+
+
+### Falsi positivi negli esempi dello scanner
+
+Il caso dell'11 dicembre, MS-401, ha fermato il commit su cinque impronte nel sorgente distribuito di `presidio-segreti.py`. Il programma documenta il formato delle eccezioni nella propria docstring e nel README degli strumenti. Dopo il riscontro della riga, della regola e del valore, registrare l'impronta con la motivazione in `_notes/sicurezza/segreti-eccezioni.txt`. Il file appartiene al livello privato del progetto.
+
+La verifica di MS-401 ha usato una copia temporanea dello stesso HEAD, con il diff dei 73 file proposti. In quella copia lo scanner è stato eseguito prima senza eccezioni e poi con le cinque impronte. La prova ha ritirato ogni eccezione e introdotto un valore diverso, rilevando entrambi. Il ripristino è seguito dall'esecuzione dell'hook effettivo. La ricevuta `_notes/sicurezza/prova-hook-ms401.json` conserva le impronte dei file e gli esiti. La stessa prova va ripetuta sull'ultima versione dei file prima di proporre la chiusura.
+
+| Sintomo osservato | Causa riscontrata | Azione |
+|---|---|---|
+| Il pre-commit segnala cinque impronte nel sorgente dello scanner appena consegnato | Le regole per forma riconoscono gli esempi dei propri commenti e una stringa dell'autotest. | Riscontrare ciascuna occorrenza, registrare le impronte motivate nel livello privato e provare il diff attraverso l'hook, con il ritiro delle eccezioni e un valore diverso come controprove. |

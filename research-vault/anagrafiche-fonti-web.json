@@ -3,6 +3,26 @@
   "regola": "Dati autorati: una identità per fonte/versione, alias espliciti, lettura distinta dalla verifica. I riferimenti storici non ancora riconciliati restano tali.",
   "fonti": [
     {
+      "id": "SRC-OPENAI-CODEX-TUI-0169-SESSION-LIFECYCLE",
+      "url": "https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/app/session_lifecycle.rs",
+      "aliases": [],
+      "titolo": "Codex TUI session lifecycle",
+      "ente": "OpenAI",
+      "tipo": "codice_sorgente_ufficiale",
+      "versione": "rust-v0.169.0",
+      "spiegazione": "Percorsi di visualizzazione della cronologia e ripresa interattiva nel client terminale.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-11",
+        "nota": "Sorgente primario letto sul tag corrispondente alla versione mostrata nello screenshot."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Passi su disponibilità del thread, lettura dal server, replay e ripresa interattiva."
+      },
+      "usi_progettuali": "MS-399, riscontro di implementazione del comportamento del client."
+    },
+    {
       "id": "SRC-RUSSELL-BAFFLED-PISTON",
       "url": "https://www.acs.psu.edu/drussell/demos/baffledpiston/baffledpiston.html",
       "aliases": [],

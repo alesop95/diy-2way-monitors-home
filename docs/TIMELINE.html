@@ -26,7 +26,7 @@ h1{font-family:Georgia,serif;font-size:1.6rem;margin:0 0 .3rem}
 <h1>diy-2way-monitors-home</h1>
 <p class="sub">Linea temporale del progetto, un microstep per voce, con la ragione tecnologica adottata per quel passo. Documento generato dal work-log e dal registro delle decisioni: non si scrive a mano e non si corregge a mano, si rigenera. Vive nel repository del progetto e da nessun'altra parte.</p>
 <div class="legenda">
-<span class="tag"><span class="pallino" style="background:#868E96"></span>altro (304)</span>
+<span class="tag"><span class="pallino" style="background:#868E96"></span>altro (310)</span>
 </div>
 <div class="step">
 <span class="dot" style="background:#868E96"></span>
@@ -2154,5 +2154,47 @@ h1{font-family:Georgia,serif;font-size:1.6rem;margin:0 0 .3rem}
 <div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
 <div class="meta">motivo: Fase di manutenzione Ubuntu Studio. Due regressioni prima della correzione. Nella prima, `sincronizza` legge un calendario vuoto e si ferma. `manutenzione_studio.py --registra banco_audio` salva la propria data. Alla ripresa, la sincronizzazione salva `prova_recupero` e perde `banco_audio`. Nella seconda, ripetere la stessa registrazione riscrive il calendario anche a parità di data.</div>
 </div>
-<p class="nota">304 microstep, di cui 229 senza una ragione dichiarata. L'area di ciascuno si dichiara con un campo <code>Area:</code> nella voce del work-log; senza, il passo resta classificato come altro. Il colore non porta mai l'informazione da solo: accanto c'è sempre l'etichetta.</p>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-10 &middot; altro</div>
+<div class="tit">MS-396 - Bundle offline e ritorno del modulo Agenda</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Fase di rilascio della manutenzione Ubuntu Studio. La chiusura cumulativa MS-394/395 porta `main` a `7915d5942f79f374042a64ead6d763ecb0a14de6`. Su Studio, la ricognizione in sola lettura ha trovato HEAD e upstream a `02259955605dab465f6e66cec3432ac61f098aef`, albero pulito e origine sul bundle MS-387. Il timer risponde `active`. Il modulo in esercizio ha SHA-256 `0e049f104a512937c6bdc40577a05f5daee5e0d0607048d6c8e28d900a6f4f70`, coincidente con il commit di installazione `f066389`. L'interfaccia Agenda installata ha SHA-256 `8469f567466942bfb2d7893a47197abc212012c2c0e986efcc3b23ea62a23aa8`, coincidente con la versione nel nuovo bundle.</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-11 &middot; altro</div>
+<div class="tit">MS-397 - Rilascio offline di Agenda confermato su Studio</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Fase di rilascio della manutenzione Ubuntu Studio. La ricevuta inviata dall'operatore riporta trasferimento dei quattro file, ritorno positivo di `--verifica`, tre impronte del manifesto confermate anche durante `--applica`, timer `active` al preflight e fast-forward da `02259955605dab465f6e66cec3432ac61f098aef` a `7915d5942f79f374042a64ead6d763ecb0a14de6`. L'installer conferma il rilascio e lo SHA-256 `7d747fc4f7815d662dc1d2c3124a2e21ee57212513f89c5c76dc10b23abcd41d` del modulo installato. I comandi eseguiti sono quelli della [procedura MS-396](10-ambiente/lavoro-remoto-e-tracciabilita.md#rilascio-offline-di-agenda-studio).</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-11 &middot; altro</div>
+<div class="tit">MS-398 - Allineamento dei pacchetti già in uso</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Manutenzione del sistema di progetto. I dieci pacchetti rilevati sul disco sono stati registrati con 20 coppie di percorsi per i file in uso. Il primo confronto ha segnalato un conflitto nel solo `allinea-tutti.ps1`: la copia locale aveva radici predefinite incorporate, la revisione a monte legge le radici dal livello privato di macchina. Il confronto delle due copie ha ricondotto tutte le differenze a quella revisione e alle relative generalizzazioni. È stata adottata la versione pubblicata. Il vecchio modello Craft è stato sostituito dal nuovo modello a monte.</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-11 &middot; altro</div>
+<div class="tit">MS-399 - Ripresa da una conversazione Codex indisponibile</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Manutenzione del flusso di lavoro. Codex TUI 0.169.0 mostrava lo storico in cache e la bozza, con invio sospeso. Il log locale registra `thread/read`, `thread not loaded` e codice `-32600` per l'identificativo dell'errore. `/status` mostrava il profilo `Workspace` con richiesta di approvazione. Nei registri consultati non è stata trovata la causa a monte della mancata disponibilità. Il sorgente della stessa versione separa la vista di replay dalla sessione interattiva. [Codice del client](https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/app/session_lifecycle.rs).</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-11 &middot; altro</div>
+<div class="tit">MS-400 - Recupero della trascrizione e presa in carico dell'allineamento</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Continuità del lavoro e manutenzione del sistema di progetto. I due identificativi della schermata risultavano indisponibili anche con una nuova lettura dal server. La ricerca nelle radici Codex e nella quarantena non ha trovato la trascrizione. Il controllo delle copie shadow del profilo ha trovato due punti del 10 dicembre, alle 17:52 e alle 18:16. Il secondo conserva la sessione del progetto fino alle 18:07:14. Confermati cartella e primo prompt, analizzate tutte le 34.176 righe JSON, recuperati 274.290.317 byte nel livello privato con impronta uguale alla fonte. La risposta finale coincide con quella nello screenshot e termina chiedendo il riscontro del rilascio MS-396. La ricevuta del proprietario, acquisita in MS-397, completa quel passaggio. La causa dell'indisponibilità del thread resta indeterminata. Il risultato del recupero corregge la copertura della prima ricerca registrata in MS-399.</div>
+</div>
+<div class="step">
+<span class="dot" style="background:#868E96"></span>
+<div class="data">2026-12-11 &middot; altro</div>
+<div class="tit">MS-401 - Falsi positivi negli esempi del presidio dei segreti</div>
+<div class="why manca"><b>Ragione non dichiarata.</b> Il fatto è registrato, il perché no: si dichiara con un campo <code>Ratio:</code> nella voce del work-log, oppure citando la decisione che lo motiva.</div>
+<div class="meta">motivo: Manutenzione del flusso di versionamento del progetto. Il tentativo manuale di `chiudi` supera le suite e la guardia dei 73 file, poi il pre-commit rileva cinque impronte nel nuovo `.claude/templates/tools/presidio-segreti.py`. Il riscontro sul sorgente individua quattro occorrenze nei commenti dimostrativi delle regole e una stringa dell'autotest con separatore newline letterale. La copia coincide con quella pubblicata dal template. Sono state registrate le cinque impronte motivate nel livello privato previsto dal programma. La lezione L-016 richiede di collaudare il sorgente distribuito dello scanner attraverso lo stesso hook che lo accetta nel progetto destinatario.</div>
+</div>
+<p class="nota">310 microstep, di cui 235 senza una ragione dichiarata. L'area di ciascuno si dichiara con un campo <code>Area:</code> nella voce del work-log; senza, il passo resta classificato come altro. Il colore non porta mai l'informazione da solo: accanto c'è sempre l'etichetta.</p>
 </div></body></html>

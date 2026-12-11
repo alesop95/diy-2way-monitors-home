@@ -11,9 +11,21 @@ last-verified-commit: e9f8cada85f4c4d59bde44946492a103b5b2386c
 
 # Lavoro corrente
 
+## Hook del commit verificato, MS-401
+
+I cinque riscontri del tentativo di commit appartengono agli esempi del sorgente del template. `_notes/sicurezza/segreti-eccezioni.txt` conserva le impronte motivate. La prova in un repository temporaneo riproduce il rifiuto senza eccezioni, l'accettazione con le cinque impronte e il rifiuto di un valore diverso. L'hook dei segreti passa con il contenuto proposto. La ricevuta privata conserva impronte dei file ed esiti. La chiusura resta manuale.
+
+## Chiusura dopo il recupero, MS-400
+
+La trascrizione precedente è recuperata fino alla risposta mostrata nello screenshot. Il rilascio Agenda è acquisito in MS-397. Il blocco di `chiudi` derivava dal marcatore scritto dalla passata locale di questa stessa sessione. Conservati elenco e impronta della consegna, l'allineamento confluisce nella milestone locale. Verificare anche `verifica-milestone.py` prima di proporre la chiusura. Le verifiche TrueNAS e il banner seguono i riscontri già previsti.
+
+## Agenda Studio in esercizio, MS-396 e MS-397
+
+MS-396 prepara il bundle e lo verifica in 11 casi isolati. L'operatore applica il bundle su Studio e trasmette la ricevuta. MS-397 registra il fast-forward da `0225995` a `7915d59`, il modulo con l'impronta prevista, il timer attivo durante il preflight e il calendario leggibile dopo l'applicazione. Restano il riscontro del banner al login e il collaudo TrueNAS alla rete di casa. [Verifica in esercizio](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#rilascio-offline-di-agenda-studio).
+
 ## Calendario Studio condiviso, MS-395
 
-Gli aggiornamenti di `scadenze.json` usano un blocco nella cartella di stato locale condivisa. La conciliazione conserva la data più recente e la ripetizione lascia i byte intatti. In caso di blocco occupato il rapporto conserva la prova e il nuovo tentativo ripristina la data. Passati 17 test su Windows e Linux. Rilascio su Studio da applicare con procedura manuale. TrueNAS attende la rete di casa.
+Gli aggiornamenti di `scadenze.json` usano un blocco nella cartella di stato locale condivisa. La conciliazione conserva la data più recente e la ripetizione lascia i byte intatti. In caso di blocco occupato il rapporto conserva la prova e il nuovo tentativo ripristina la data. Passati 17 test su Windows e Linux. Rilascio su Studio documentato in MS-397. TrueNAS attende la rete di casa.
 
 ## Banco di mixing verificabile, MS-394
 

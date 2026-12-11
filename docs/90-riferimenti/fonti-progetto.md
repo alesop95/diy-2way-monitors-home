@@ -2,9 +2,9 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-10. La mappa contiene 340 identità e 574 punti d’uso nei 162 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-11. La mappa contiene 341 identità e 576 punti d’uso nei 162 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
-Letture documentate: 150 (1 a copertura integrale, 149 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
+Letture documentate: 151 (1 a copertura integrale, 150 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -307,6 +307,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-NUMPY-22-CORRELATE](#src-numpy-22-correlate) | NumPy 2.2, numpy.correlate | documentazione_software | verificata | 1 |
 | [SRC-OLIVE-2004-PREFERENCE2](#src-olive-2004-preference2) | A Multiple Regression Model for Predicting Loudspeaker Preference Using Objective Measurements: Part II - Development of the Model | paper_congresso | verificata | 0 |
 | [SRC-OLSON-1951-ENCLOSURES](#src-olson-1951-enclosures) | Direct Radiator Loudspeaker Enclosures | articolo_scientifico | verificata | 0 |
+| [SRC-OPENAI-CODEX-TUI-0169-SESSION-LIFECYCLE](#src-openai-codex-tui-0169-session-lifecycle) | Codex TUI session lifecycle | codice_sorgente_ufficiale | verificata | 2 |
 | [SRC-OSM-152-EXPORT](#src-osm-152-export) | Stored export functions | documentazione_tecnica_primaria | verificata | 1 |
 | [SRC-OSM-152-RELEASE](#src-osm-152-release) | Open Sound Meter v1.5.2 | documentazione_tecnica_primaria | verificata | 1 |
 | [SRC-OSM-EULA-20260925](#src-osm-eula-20260925) | Terms and Conditions and EULA | documentazione_tecnica_primaria | verificata | 1 |
@@ -6530,6 +6531,33 @@ Lettura: parziale. pp. PDF 1 e 4-5 dell'estratto. Forme del cabinet e diffrazion
 Usi progettuali dichiarati: Contesto della geometria di un diffusore. Ristampa JAES 1969 registrata come edizione distinta.
 
 Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
+## SRC-OPENAI-CODEX-TUI-0169-SESSION-LIFECYCLE
+
+Codex TUI session lifecycle
+
+Percorsi di visualizzazione della cronologia e ripresa interattiva nel client terminale.
+
+Fonte canonica: [https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/app/session_lifecycle.rs](https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/app/session_lifecycle.rs).
+
+Responsabile: OpenAI.
+
+Versione: rust-v0.169.0.
+
+Verifica: verificata, data 2026-12-11. Sorgente primario letto sul tag corrispondente alla versione mostrata nello screenshot.
+
+Lettura: parziale. Passi su disponibilità del thread, lettura dal server, replay e ripresa interattiva.
+
+Usi progettuali dichiarati: MS-399, riscontro di implementazione del comportamento del client.
+
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-399 - 2026-12-11 - Ripresa da una conversazione Codex indisponibile», riga 6650.
+
+Contesto locale: Manutenzione del flusso di lavoro. Codex TUI 0.169.0 mostrava lo storico in cache e la bozza, con invio sospeso. Il log locale registra `thread/read`, `thread not loaded` e codice `-32600` per l'identificativo dell'errore. `/status` mostrava il profilo `Workspace` con richiesta di approvazione. Nei registri consultati
+
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 2183.
+
+Contesto locale: <div class="meta">motivo: Manutenzione del flusso di lavoro. Codex TUI 0.169.0 mostrava lo storico in cache e la bozza, con invio sospeso. Il log locale registra `thread/read`, `thread not loaded` e codice `-32600` per l'identificativo dell'errore. `/status` mostrava il profilo `Workspace` con richiesta di approvazione
 
 
 ## SRC-OSM-152-EXPORT

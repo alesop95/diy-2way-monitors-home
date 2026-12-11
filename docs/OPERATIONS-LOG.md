@@ -6611,6 +6611,58 @@ Riletto anche il rapporto operativo esistente con `tools/interventi_studio.py si
 
 La prima rigenerazione della mappa delle fonti si è fermata sulla riscrittura del JSON in Windows. La copia precedente è stata riletta e il secondo tentativo ha aggiornato JSON e Markdown. Il conteggio resta 340 fonti web e 574 usi.
 
+## MS-396 - 2026-12-10 - Bundle offline e ritorno del modulo Agenda
+
+Fase di rilascio della manutenzione Ubuntu Studio. La chiusura cumulativa MS-394/395 porta `main` a `7915d5942f79f374042a64ead6d763ecb0a14de6`. Su Studio, la ricognizione in sola lettura ha trovato HEAD e upstream a `02259955605dab465f6e66cec3432ac61f098aef`, albero pulito e origine sul bundle MS-387. Il timer risponde `active`. Il modulo in esercizio ha SHA-256 `0e049f104a512937c6bdc40577a05f5daee5e0d0607048d6c8e28d900a6f4f70`, coincidente con il commit di installazione `f066389`. L'interfaccia Agenda installata ha SHA-256 `8469f567466942bfb2d7893a47197abc212012c2c0e986efcc3b23ea62a23aa8`, coincidente con la versione nel nuovo bundle.
+
+Preparato `build/rilascio-studio-ms396/` da `main` con bundle completo. `studio-agenda.bundle` ha 39.838.210 byte e SHA-256 `8db8ceb2f96ad564a30c40a57c54947e415828f82b696561e55ba3151ca4f31b`. SHA-256 di `rilascia-agenda-studio.sh` `916c4bf0f27194ada7d93f7c120faf8636ff5815d09ed717ac12f268b904f2d0` e di `rilascio.txt` `efdb0f406042558fcf6a19d0dc7cb75928115d3c0743c645ac9ae22763516731`. Il manifesto protegge i tre file del pacchetto. Il modulo da pubblicare ha SHA-256 `7d747fc4f7815d662dc1d2c3124a2e21ee57212513f89c5c76dc10b23abcd41d`. Il bundle include i sorgenti del calendario e il codice del blocco Veeam già collaudato. Le operazioni dell'installer riguardano il clone e il modulo installato di Agenda.
+
+| Prova nel clone Linux isolato | Esito osservato | Secondi |
+|---|---|---:|
+| `--verifica` | 0, clone e modulo invariati | 0,137 |
+| `--applica` con lavoro locale | 1, modifica conservata | 0,135 |
+| `--applica` con modulo installato modificato | 1, rifiuto prima di avanzare Git | 0,149 |
+| `--verifica` con `rilascio.txt` alterato | 1, SHA-256 incoerente | 0,098 |
+| `--applica` con timer inattivo | 1, rilascio fermato | 0,154 |
+| `--applica` con blocco già occupato | 1, rilascio fermato | 0,094 |
+| Prima applicazione | 0, clone e upstream al commit nuovo, modulo verificato | 2,408 |
+| Seconda applicazione | 0, stesso modulo e stesso tempo di modifica | 0,592 |
+| Ritorno del modulo | 0, impronta precedente e clone al commit nuovo | 0,620 |
+| Secondo ritorno | 0, stesso modulo e stesso tempo di modifica | 0,571 |
+| Riapplicazione | 0, nuova impronta e lettura riuscita | 0,495 |
+
+Il banco ha usato il bundle MS-387 e lo stesso modulo precedente riscontrato su Studio. `bash -n` ha verificato la sintassi. Il timer era simulato nel container senza rete. Tutti gli 11 casi hanno conservato byte e tempo di modifica di `ultimo.json`, `scadenze.json` e del rapporto Markdown. Il clone e i file del banco erano temporanei. In esercizio restano il trasferimento e l'applicazione manuali, seguiti dalla verifica di commit, impronta e stato. [Comandi e ritorno](10-ambiente/lavoro-remoto-e-tracciabilita.md#rilascio-offline-di-agenda-studio).
+
+## MS-397 - 2026-12-11 - Rilascio offline di Agenda confermato su Studio
+
+Fase di rilascio della manutenzione Ubuntu Studio. La ricevuta inviata dall'operatore riporta trasferimento dei quattro file, ritorno positivo di `--verifica`, tre impronte del manifesto confermate anche durante `--applica`, timer `active` al preflight e fast-forward da `02259955605dab465f6e66cec3432ac61f098aef` a `7915d5942f79f374042a64ead6d763ecb0a14de6`. L'installer conferma il rilascio e lo SHA-256 `7d747fc4f7815d662dc1d2c3124a2e21ee57212513f89c5c76dc10b23abcd41d` del modulo installato. I comandi eseguiti sono quelli della [procedura MS-396](10-ambiente/lavoro-remoto-e-tracciabilita.md#rilascio-offline-di-agenda-studio).
+
+La lettura a fine applicazione restituisce `disponibile`, zero avvisi e un'unica voce da fare, la prima rilettura della coppia VBK/VBM sul deposito definitivo. Il JSON riporta ultimo controllo `2026-12-10T23:00:54.749708+00:00`. Le altre scadenze sono Full e banco audio il 6 gennaio 2027, revisione software l'8 gennaio e prova di recupero il 7 marzo. La ricevuta prova l'installazione e la lettura del calendario. Il banner grafico e la prima esecuzione del timer con il modulo nuovo richiedono riscontri propri. TrueNAS resta sospeso fino alla rete domestica secondo MS-390.
+
+## MS-398 - 2026-12-11 - Allineamento dei pacchetti già in uso
+
+Manutenzione del sistema di progetto. I dieci pacchetti rilevati sul disco sono stati registrati con 20 coppie di percorsi per i file in uso. Il primo confronto ha segnalato un conflitto nel solo `allinea-tutti.ps1`: la copia locale aveva radici predefinite incorporate, la revisione a monte legge le radici dal livello privato di macchina. Il confronto delle due copie ha ricondotto tutte le differenze a quella revisione e alle relative generalizzazioni. È stata adottata la versione pubblicata. Il vecchio modello Craft è stato sostituito dal nuovo modello a monte.
+
+La passata di `allinea-dal-template.py` sul solo progetto, con `--applica --rimuovi`, riporta tre fusioni, nessun conflitto residuo e ricevuta al commit `c0bd16e`. La ripetizione in sola lettura restituisce zero fusioni, aggiornamenti, aggiunte e rimozioni. `verifica-pacchetti.py --riepilogo` riscontra dieci istanze complete. Restano 97 opzioni del catalogo senza decisione. [Ricevuta di allineamento](../.claude/ultimo-allineamento.md).
+
+## MS-399 - 2026-12-11 - Ripresa da una conversazione Codex indisponibile
+
+Manutenzione del flusso di lavoro. Codex TUI 0.169.0 mostrava lo storico in cache e la bozza, con invio sospeso. Il log locale registra `thread/read`, `thread not loaded` e codice `-32600` per l'identificativo dell'errore. `/status` mostrava il profilo `Workspace` con richiesta di approvazione. Nei registri consultati non è stata trovata la causa a monte della mancata disponibilità. Il sorgente della stessa versione separa la vista di replay dalla sessione interattiva. [Codice del client](https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/tui/src/app/session_lifecycle.rs).
+
+La nuova sessione ha ritrovato su disco il lavoro MS-396 e ha ricevuto dall'operatore l'esito MS-397. Conservare il passaggio atteso sul disco e verificare che la ricevuta sia stata acquisita prima di chiudere il lavoro. La schermata del client, i riferimenti di sessione e l'estratto operativo restano nel livello privato. Lezione L-014 in `.claude/memory/lezioni-template.md`.
+
+## MS-400 - 2026-12-11 - Recupero della trascrizione e presa in carico dell'allineamento
+
+Continuità del lavoro e manutenzione del sistema di progetto. I due identificativi della schermata risultavano indisponibili anche con una nuova lettura dal server. La ricerca nelle radici Codex e nella quarantena non ha trovato la trascrizione. Il controllo delle copie shadow del profilo ha trovato due punti del 10 dicembre, alle 17:52 e alle 18:16. Il secondo conserva la sessione del progetto fino alle 18:07:14. Confermati cartella e primo prompt, analizzate tutte le 34.176 righe JSON, recuperati 274.290.317 byte nel livello privato con impronta uguale alla fonte. La risposta finale coincide con quella nello screenshot e termina chiedendo il riscontro del rilascio MS-396. La ricevuta del proprietario, acquisita in MS-397, completa quel passaggio. La causa dell'indisponibilità del thread resta indeterminata. Il risultato del recupero corregge la copertura della prima ricerca registrata in MS-399.
+
+`chiudi -SoloControlli` aveva superato la suite. La chiusura reale si fermava più avanti, nella guardia di `verifica-milestone.py`, sui 55 file dell'allineamento. Il comando `python -B -X utf8 .claude/templates/tools/verifica-milestone.py --radice . --json` ha riprodotto il codice 1 prima dello stage. Il marcatore aveva origine nella passata eseguita da questa stessa sessione per richiesta del proprietario. La consegna confluisce nella milestone locale dopo averne conservato marcatore, impronta e inventario. La presa in carico riguarda questa consegna verificata. Dopo la presa in carico la stessa guardia supera il controllo sul perimetro esatto di 73 file e lo stage resta intatto. La lezione L-015 richiede che il preflight percorra anche la guardia del perimetro. [Sequenza e troubleshooting](10-ambiente/lavoro-remoto-e-tracciabilita.md#chiusura-locale-dopo-un-allineamento).
+
+## MS-401 - 2026-12-11 - Falsi positivi negli esempi del presidio dei segreti
+
+Manutenzione del flusso di versionamento del progetto. Il tentativo manuale di `chiudi` supera le suite e la guardia dei 73 file, poi il pre-commit rileva cinque impronte nel nuovo `.claude/templates/tools/presidio-segreti.py`. Il riscontro sul sorgente individua quattro occorrenze nei commenti dimostrativi delle regole e una stringa dell'autotest con separatore newline letterale. La copia coincide con quella pubblicata dal template. Sono state registrate le cinque impronte motivate nel livello privato previsto dal programma. La lezione L-016 richiede di collaudare il sorgente distribuito dello scanner attraverso lo stesso hook che lo accetta nel progetto destinatario.
+
+La prova temporanea parte dallo stesso HEAD e prepara il diff dei 73 file senza cambiare l'indice del progetto. Lo scanner restituisce 1 prima delle eccezioni e 0 con le cinque impronte. Il ritiro di ciascuna eccezione fa riapparire il solo riscontro corrispondente. Un valore diverso in un file di controprova produce codice 1. Dopo il ripristino passano sia lo scanner sia l'hook `.githooks/pre-commit.d/segreti`. Dieci prove riuscite, con rapporti e impronte nel livello privato. [Procedura e troubleshooting](10-ambiente/lavoro-remoto-e-tracciabilita.md#falsi-positivi-negli-esempi-dello-scanner).
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.
