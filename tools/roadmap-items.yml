@@ -263,7 +263,7 @@ voci:
     livello: 2
     dove: ambiente Ubuntu e formazione al mixing
     titolo: "PA-034, valutare SoundCraft per esercizi e bounce"
-    stato: "MS-354 verifica fader ed EQ con guida A/B. MS-358 confronta i cinque WAV offline su Windows e Ubuntu. MS-394 ricalcola le misure dai WAV e include nello schema 2 le prove isolate e la ripetizione."
+    stato: "MS-354 verifica fader ed EQ con guida A/B. MS-394 include nello schema 2 isolate e ripetizione. MS-402 verifica due generazioni Linux identiche, confronto con Windows, ricalcolo delle isolate da entrambi gli ZIP e tre controprove CLI."
     passo: "Il bounce offline è verificato su entrambe le piattaforme e la sessione Ardour è pronta su file. Registrazione e prestazioni dal vivo seguono PA-012 e PA-021."
     fonte: "docs/PENDING-ACTIONS.md"
   - id: 43

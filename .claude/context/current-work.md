@@ -11,6 +11,10 @@ last-verified-commit: e9f8cada85f4c4d59bde44946492a103b5b2386c
 
 # Lavoro corrente
 
+## Schema 2 su Ubuntu e Windows, MS-402
+
+SoundCraft 0.21.0 ha rigenerato due ZIP identici su Ubuntu Studio con Python 3.14.4 e NumPy 2.3.5. Le misure isolate sono ricalcolate dai WAV di entrambi gli archivi. Rapporto massimo picco su limite `0.1537799835205078`, RMS su limite `0.20434690710202902`. Nove prove automatiche e tre controprove CLI passano su Linux. Windows rilegge lo ZIP Linux e conferma il confronto. Il banco temporaneo è rimosso, clone Studio pulito a `7915d59` prima e dopo. Il capitolo home recording e la ricevuta `ms402` riportano le misure complete. La chiusura MS-396 a MS-401 è pubblicata in `3f73fb5`.
+
 ## Hook del commit verificato, MS-401
 
 I cinque riscontri del tentativo di commit appartengono agli esempi del sorgente del template. `_notes/sicurezza/segreti-eccezioni.txt` conserva le impronte motivate. La prova in un repository temporaneo riproduce il rifiuto senza eccezioni, l'accettazione con le cinque impronte e il rifiuto di un valore diverso. L'hook dei segreti passa con il contenuto proposto. La ricevuta privata conserva impronte dei file ed esiti. La chiusura resta manuale.

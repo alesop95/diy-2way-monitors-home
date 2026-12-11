@@ -1,5 +1,9 @@
 # Snapshot di sincronizzazione
 
+## Mixing di schema 2 verificato anche su Ubuntu, MS-402
+
+La chiusura precedente è pubblicata in `3f73fb5`. Su Studio due generazioni con SoundCraft 0.21.0 producono lo stesso ZIP. I cinque confronti con Windows rientrano nelle soglie e le misure isolate sono ricalcolate dai WAV di entrambi gli archivi. Nove prove automatiche e tre controprove CLI riuscite. Clone Studio pulito prima e dopo il banco temporaneo. [Numeri e comandi](../../docs/home-recording/README.md#schema-2-su-entrambe-le-piattaforme).
+
 ## Hook dei segreti e chiusura, MS-401
 
 Il tentativo di commit ha rilevato cinque falsi positivi negli esempi del sorgente distribuito di `presidio-segreti.py`. Le cinque impronte sono riscontrate e motivate nel livello privato previsto dal programma. Dieci prove su una copia con lo stesso HEAD e i 73 file proposti verificano rifiuto iniziale, accettazione, ritiro delle singole eccezioni, valore diverso e hook effettivo. Il prossimo tentativo di chiusura usa queste eccezioni. L-016 registra il collaudo del sorgente dello scanner attraverso il proprio hook. [Riscontri](../../docs/OPERATIONS-LOG.md#ms-401---2026-12-11---falsi-positivi-negli-esempi-del-presidio-dei-segreti).

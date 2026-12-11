@@ -6663,6 +6663,16 @@ Manutenzione del flusso di versionamento del progetto. Il tentativo manuale di `
 
 La prova temporanea parte dallo stesso HEAD e prepara il diff dei 73 file senza cambiare l'indice del progetto. Lo scanner restituisce 1 prima delle eccezioni e 0 con le cinque impronte. Il ritiro di ciascuna eccezione fa riapparire il solo riscontro corrispondente. Un valore diverso in un file di controprova produce codice 1. Dopo il ripristino passano sia lo scanner sia l'hook `.githooks/pre-commit.d/segreti`. Dieci prove riuscite, con rapporti e impronte nel livello privato. [Procedura e troubleshooting](10-ambiente/lavoro-remoto-e-tracciabilita.md#falsi-positivi-negli-esempi-dello-scanner).
 
+## MS-402 - 2026-12-11 - Schema 2 del mixing verificato su Ubuntu Studio
+
+Fase di formazione al mixing e verifica del banco offline di PA-033 e PA-034. La chiusura precedente è pubblicata in `3f73fb5`, riscontrata anche con `git ls-remote origin refs/heads/main`. Il rilascio del 4 dicembre confrontava i cinque bounce, mentre lo schema 2 di MS-394 richiedeva ancora la verifica Linux delle prove isolate archiviate. Il nuovo giro usa gli stessi strumenti senza modifiche al codice applicativo.
+
+Su Ubuntu Studio, Python 3.14.4 e NumPy 2.3.5 rileggono lo ZIP Windows di schema 2. Il tarball Linux SoundCraft 0.21.0 ha SHA-256 `865c004305f8704fc5568b94a28db6f6ce5c2809a0a3ce34a02f62c07fdacf98` e la CLI `09be99a170378a04e9adea5204fb97188f99c81a65ff71288466653a096e1e68`. Due generazioni durano circa 5,718 e 5,713 s e producono ZIP identici. L'archivio conservato ha 8.916.542 byte e SHA-256 `695045adf4a85a02c619cb0c02f4879c88ec4225d8d59ea055794dce7957fbbe`.
+
+I cinque confronti con Windows rientrano nelle soglie. Il massimo rapporto picco su limite è `0.1537799835205078`, quello RMS è `0.20434690710202902`. Le misure isolate di entrambi gli archivi sono ricalcolate dai WAV. Il massimo scarto fra queste misure è `9.635993535539455e-06` dB, con rapporto sulla soglia `0.0009635993535539455`. Zero campioni ai limiti del PCM per i dieci WAV Linux. Nove test automatici e tre controprove CLI passano. Le tre alterazioni aggiornano il manifesto e verificano rispettivamente picco dichiarato, misura isolata e PCM della ripetizione.
+
+Windows rilegge lo ZIP Linux e conferma il confronto. Il clone Studio è pulito a `7915d59` prima e dopo il banco. La cartella temporanea remota è rimossa. Il primo elenco Docker e il primo riscontro Git remoto sono stati negati dal sandbox e ripetuti con autorizzazione. La verifica Linux è stata eseguita su Studio, dove NumPy era già disponibile. Tabelle e comandi nella [guida](home-recording/README.md#schema-2-su-entrambe-le-piattaforme), valori e prove nella sezione `ms402` della [ricevuta](../research-vault/esercizio-mixing-20261204.json).
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.

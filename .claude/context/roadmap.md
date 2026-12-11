@@ -11,6 +11,8 @@ last-verified-commit: f4d82731ab4027ed0fea349e0651b4e6e71de76b
 
 ## Direzione corrente
 
+MS-402 completa il confronto del banco di mixing di schema 2 su Ubuntu Studio e Windows. Due generazioni Linux identiche, cinque confronti entro soglia e tre archivi incoerenti respinti dalla CLI. Il percorso didattico prosegue con PA-033, mentre la registrazione dal vivo dipende dalla catena prevista in PA-012 e PA-021. [Banco e risultati](../../docs/home-recording/README.md#schema-2-su-entrambe-le-piattaforme).
+
 Realizzare una postazione per registrazione multitraccia, formazione al mixing, misura e ascolto autonomo a PC spento con due monitor attivi A24. Il target storico del diffusore è 60 Hz-20 kHz entro ±2 dB. Il [collaudo](../../docs/70-realizzazione/70-realizzazione-e-verifica.md) prevede una verifica diretta e una verifica in ambiente con bersaglio dichiarato. L’[indice home recording](../../docs/home-recording/README.md) porta agli ingressi e alla produzione. Lo [stato tecnico](../../docs/STATO-PROGETTO.md) collega modelli numerici, macchina e backup.
 
 MS-374 aggiorna il pannello su Studio e abilita l'avvio al login. MS-375 consegna un Full esterno verificato. MS-377 prova recupero e avvio in QEMU. MS-378 prepara su Studio il timer utente, la copia esterna locale e le scadenze consultabili al login, indipendenti dalla rete. [Piano e controlli periodici](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).

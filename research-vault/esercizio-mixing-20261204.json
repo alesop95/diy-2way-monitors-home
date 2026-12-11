@@ -789,5 +789,897 @@
       "test_isolated_measurement_requires_consistency_with_the_included_pcm",
       "test_rms_peak_headroom_and_sample_change_on_analytic_signal"
     ]
+  },
+  "ms402": {
+    "python": "3.14.4",
+    "numpy": "2.3.5",
+    "engine_sha256": "09be99a170378a04e9adea5204fb97188f99c81a65ff71288466653a096e1e68",
+    "asset_sha256": "865c004305f8704fc5568b94a28db6f6ce5c2809a0a3ce34a02f62c07fdacf98",
+    "input_sha256": {
+      "tools/esercizio_mixing.py": "c4b74b6efedd11387674c7bafb32b329b6918e90b4b1ef7330ef4394fdab6a28",
+      "tools/test_esercizio_mixing.py": "6cf9e638133f601e3e40bee17876bb9e4ca2bb952fd2b14dd6e5280733416325",
+      "tools/craft_apps_comune.py": "b1ac060c219485d2038c63b8bb78edebdd27f8ba747e1b13394434f682bf67ce",
+      "build/esercizio-mixing-verificabile.zip": "92f1a60c517e7d2154e1651d39dd4ecb54f4f97d3a469b98a0aa56fccf208fef"
+    },
+    "generated": {
+      "engine": "soundcraft-cli 0.21.0 (linux x86_64)",
+      "kick_rms_change_db": -14.999999205956648,
+      "bass_low_band_change_db": -9.057691439280475,
+      "bass_reference_band_change_db": -0.9149382158562602,
+      "bass_low_band_hz": [
+        75,
+        165
+      ],
+      "bass_reference_band_hz": [
+        350,
+        700
+      ],
+      "base_master_attenuation_db": -2.625104074776676,
+      "rms_difference_db": 8.42096170572404e-09,
+      "repeated_pcm_identical": true,
+      "isolated_recomputed_from_wav": true
+    },
+    "comparison": {
+      "reference_engine": "soundcraft-cli 0.21.0 (windows x86_64)",
+      "candidate_engine": "soundcraft-cli 0.21.0 (linux x86_64)",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "bits_per_sample": 24,
+      "frames": 192000,
+      "window_seconds": [
+        10,
+        14
+      ],
+      "limits": {
+        "maximum_sample_difference": 0.0001,
+        "residual_rms": 1e-05,
+        "isolated_delta_db": 0.01
+      },
+      "audio": {
+        "base": {
+          "different_channel_samples": 349597,
+          "maximum_sample_difference": 3.6954879760742188e-06,
+          "residual_rms": 7.862906850236202e-07,
+          "peak_to_limit_ratio": 0.03695487976074219,
+          "rms_to_limit_ratio": 0.07862906850236202,
+          "within_tolerance": true
+        },
+        "solo-fader": {
+          "different_channel_samples": 349500,
+          "maximum_sample_difference": 3.6954879760742188e-06,
+          "residual_rms": 7.861543705254669e-07,
+          "peak_to_limit_ratio": 0.03695487976074219,
+          "rms_to_limit_ratio": 0.07861543705254669,
+          "within_tolerance": true
+        },
+        "solo-eq": {
+          "different_channel_samples": 371193,
+          "maximum_sample_difference": 1.537799835205078e-05,
+          "residual_rms": 2.043399264438214e-06,
+          "peak_to_limit_ratio": 0.1537799835205078,
+          "rms_to_limit_ratio": 0.20433992644382137,
+          "within_tolerance": true
+        },
+        "fader-eq": {
+          "different_channel_samples": 371213,
+          "maximum_sample_difference": 1.537799835205078e-05,
+          "residual_rms": 2.0434690710202904e-06,
+          "peak_to_limit_ratio": 0.1537799835205078,
+          "rms_to_limit_ratio": 0.20434690710202902,
+          "within_tolerance": true
+        },
+        "base-rms": {
+          "different_channel_samples": 344112,
+          "maximum_sample_difference": 2.6226043701171875e-06,
+          "residual_rms": 5.875836354682678e-07,
+          "peak_to_limit_ratio": 0.026226043701171875,
+          "rms_to_limit_ratio": 0.05875836354682677,
+          "within_tolerance": true
+        }
+      },
+      "isolated_delta_db": {
+        "kick_rms_change_db": 3.134985604447138e-10,
+        "bass_low_band_change_db": 9.635993535539455e-06,
+        "bass_reference_band_change_db": 1.1570492262080734e-06
+      },
+      "isolated_delta_to_limit_ratio": {
+        "kick_rms_change_db": 3.134985604447138e-08,
+        "bass_low_band_change_db": 0.0009635993535539455,
+        "bass_reference_band_change_db": 0.00011570492262080734
+      },
+      "isolated_recomputed_from_wav": {
+        "reference": true,
+        "candidate": true
+      },
+      "within_tolerance": true
+    },
+    "report": {
+      "schema": "esercizio-mixing-2",
+      "data_kind": "synthetic",
+      "engine": "soundcraft-cli 0.21.0 (linux x86_64)",
+      "engine_sha256": "09be99a170378a04e9adea5204fb97188f99c81a65ff71288466653a096e1e68",
+      "generator_sha256": "c4b74b6efedd11387674c7bafb32b329b6918e90b4b1ef7330ef4394fdab6a28",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "bits_per_sample": 24,
+      "frames": 192000,
+      "window_seconds": [
+        10,
+        14
+      ],
+      "comparisons_vs_base": {
+        "solo-fader": {
+          "rms_change_db": -0.4916247402901277,
+          "different_channel_samples": 199768,
+          "maximum_sample_difference": 0.2998487949371338
+        },
+        "solo-eq": {
+          "rms_change_db": -2.625104074776676,
+          "different_channel_samples": 332718,
+          "maximum_sample_difference": 0.21464753150939941
+        },
+        "fader-eq": {
+          "rms_change_db": -3.733448492074448,
+          "different_channel_samples": 332722,
+          "maximum_sample_difference": 0.2957463264465332
+        }
+      },
+      "isolated": {
+        "kick_rms_change_db": -14.999999205956648,
+        "bass_low_band_change_db": -9.057691439280475,
+        "bass_reference_band_change_db": -0.9149382158562602,
+        "bass_low_band_hz": [
+          75,
+          165
+        ],
+        "bass_reference_band_hz": [
+          350,
+          700
+        ]
+      },
+      "matched_ab": {
+        "base_master_attenuation_db": -2.625104074776676,
+        "rms_difference_db": 8.42096170572404e-09
+      },
+      "repeated_pcm_identical": true,
+      "cases": {
+        "base": {
+          "commands": [
+            [
+              "mix.volume",
+              {
+                "track": "Kick",
+                "db": -3
+              }
+            ],
+            [
+              "mix.insert",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "plugin": "eq_7band"
+              }
+            ],
+            [
+              "mix.insert_params",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "params": {
+                  "low_mid_freq": 110,
+                  "low_mid_q": 1,
+                  "low_mid_gain": 0
+                }
+              }
+            ],
+            [
+              "mix.volume",
+              {
+                "track": "Master 1",
+                "db": 0
+              }
+            ]
+          ],
+          "eq_parameters_set": 3,
+          "sample_peak_dbfs": -5.5417010613642415,
+          "rms_dbfs": -20.18083665557557,
+          "sample_headroom_db": 5.5417010613642415,
+          "full_scale_channel_samples": 0,
+          "pcm_sha256": "0de247ec2801f85464b281a879035fc3af5ead350116167d813b0e41d5523840"
+        },
+        "solo-fader": {
+          "commands": [
+            [
+              "mix.volume",
+              {
+                "track": "Kick",
+                "db": -18
+              }
+            ],
+            [
+              "mix.insert",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "plugin": "eq_7band"
+              }
+            ],
+            [
+              "mix.insert_params",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "params": {
+                  "low_mid_freq": 110,
+                  "low_mid_q": 1,
+                  "low_mid_gain": 0
+                }
+              }
+            ],
+            [
+              "mix.volume",
+              {
+                "track": "Master 1",
+                "db": 0
+              }
+            ]
+          ],
+          "eq_parameters_set": 3,
+          "sample_peak_dbfs": -6.042327791898034,
+          "rms_dbfs": -20.672461395865696,
+          "sample_headroom_db": 6.042327791898034,
+          "full_scale_channel_samples": 0,
+          "pcm_sha256": "4930d7ed2e8d76470743abb981e5fe8e52ae25c48d18a8caa80de298a13f01ee"
+        },
+        "solo-eq": {
+          "commands": [
+            [
+              "mix.volume",
+              {
+                "track": "Kick",
+                "db": -3
+              }
+            ],
+            [
+              "mix.insert",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "plugin": "eq_7band"
+              }
+            ],
+            [
+              "mix.insert_params",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "params": {
+                  "low_mid_freq": 110,
+                  "low_mid_q": 1,
+                  "low_mid_gain": -12
+                }
+              }
+            ],
+            [
+              "mix.volume",
+              {
+                "track": "Master 1",
+                "db": 0
+              }
+            ]
+          ],
+          "eq_parameters_set": 3,
+          "sample_peak_dbfs": -5.238471596018482,
+          "rms_dbfs": -22.805940730352244,
+          "sample_headroom_db": 5.238471596018482,
+          "full_scale_channel_samples": 0,
+          "pcm_sha256": "62b24570d284592774f20f2e744d06b989bf0a1610ab9be390c11f85df30938f"
+        },
+        "fader-eq": {
+          "commands": [
+            [
+              "mix.volume",
+              {
+                "track": "Kick",
+                "db": -18
+              }
+            ],
+            [
+              "mix.insert",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "plugin": "eq_7band"
+              }
+            ],
+            [
+              "mix.insert_params",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "params": {
+                  "low_mid_freq": 110,
+                  "low_mid_q": 1,
+                  "low_mid_gain": -12
+                }
+              }
+            ],
+            [
+              "mix.volume",
+              {
+                "track": "Master 1",
+                "db": 0
+              }
+            ]
+          ],
+          "eq_parameters_set": 3,
+          "sample_peak_dbfs": -6.245501229762666,
+          "rms_dbfs": -23.914285147650016,
+          "sample_headroom_db": 6.245501229762666,
+          "full_scale_channel_samples": 0,
+          "pcm_sha256": "474f564b05e726fa8f3adbd935901281ecffea7f8f671274f321bf36bf44cadb"
+        },
+        "ripetizione": {
+          "commands": [
+            [
+              "mix.volume",
+              {
+                "track": "Kick",
+                "db": -18
+              }
+            ],
+            [
+              "mix.insert",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "plugin": "eq_7band"
+              }
+            ],
+            [
+              "mix.insert_params",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "params": {
+                  "low_mid_freq": 110,
+                  "low_mid_q": 1,
+                  "low_mid_gain": -12
+                }
+              }
+            ],
+            [
+              "mix.volume",
+              {
+                "track": "Master 1",
+                "db": 0
+              }
+            ]
+          ],
+          "eq_parameters_set": 3,
+          "sample_peak_dbfs": -6.245501229762666,
+          "rms_dbfs": -23.914285147650016,
+          "sample_headroom_db": 6.245501229762666,
+          "full_scale_channel_samples": 0,
+          "pcm_sha256": "474f564b05e726fa8f3adbd935901281ecffea7f8f671274f321bf36bf44cadb"
+        },
+        "kick-base": {
+          "commands": [
+            [
+              "mix.volume",
+              {
+                "track": "Kick",
+                "db": -3
+              }
+            ],
+            [
+              "mix.insert",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "plugin": "eq_7band"
+              }
+            ],
+            [
+              "mix.insert_params",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "params": {
+                  "low_mid_freq": 110,
+                  "low_mid_q": 1,
+                  "low_mid_gain": 0
+                }
+              }
+            ],
+            [
+              "mix.volume",
+              {
+                "track": "Master 1",
+                "db": 0
+              }
+            ],
+            [
+              "mix.solo",
+              {
+                "tracks": [
+                  "Kick"
+                ],
+                "value": true,
+                "exclusive": true
+              }
+            ]
+          ],
+          "eq_parameters_set": 3,
+          "sample_peak_dbfs": -8.761209035448061,
+          "rms_dbfs": -28.720111238249864,
+          "sample_headroom_db": 8.761209035448061,
+          "full_scale_channel_samples": 0,
+          "pcm_sha256": "56410f5943da242beaa617219d5db52bae5ec19355aa35e4de25e7692fcb0495"
+        },
+        "kick-fader": {
+          "commands": [
+            [
+              "mix.volume",
+              {
+                "track": "Kick",
+                "db": -18
+              }
+            ],
+            [
+              "mix.insert",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "plugin": "eq_7band"
+              }
+            ],
+            [
+              "mix.insert_params",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "params": {
+                  "low_mid_freq": 110,
+                  "low_mid_q": 1,
+                  "low_mid_gain": 0
+                }
+              }
+            ],
+            [
+              "mix.volume",
+              {
+                "track": "Master 1",
+                "db": 0
+              }
+            ],
+            [
+              "mix.solo",
+              {
+                "tracks": [
+                  "Kick"
+                ],
+                "value": true,
+                "exclusive": true
+              }
+            ]
+          ],
+          "eq_parameters_set": 3,
+          "sample_peak_dbfs": -23.761197332140945,
+          "rms_dbfs": -43.72011044420651,
+          "sample_headroom_db": 23.761197332140945,
+          "full_scale_channel_samples": 0,
+          "pcm_sha256": "0fa72a5af54183a51a449f816c65c2c39994d765921030ac2bbb124f5e2e550b"
+        },
+        "bass-base": {
+          "commands": [
+            [
+              "mix.volume",
+              {
+                "track": "Kick",
+                "db": -3
+              }
+            ],
+            [
+              "mix.insert",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "plugin": "eq_7band"
+              }
+            ],
+            [
+              "mix.insert_params",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "params": {
+                  "low_mid_freq": 110,
+                  "low_mid_q": 1,
+                  "low_mid_gain": 0
+                }
+              }
+            ],
+            [
+              "mix.volume",
+              {
+                "track": "Master 1",
+                "db": 0
+              }
+            ],
+            [
+              "mix.solo",
+              {
+                "tracks": [
+                  "Bass"
+                ],
+                "value": true,
+                "exclusive": true
+              }
+            ]
+          ],
+          "eq_parameters_set": 3,
+          "sample_peak_dbfs": -10.386782689834689,
+          "rms_dbfs": -21.456402904602538,
+          "sample_headroom_db": 10.386782689834689,
+          "full_scale_channel_samples": 0,
+          "pcm_sha256": "77e378c384987c2092f06db4efc96e52e444ec02df5753286d264bc2654b9863"
+        },
+        "bass-eq": {
+          "commands": [
+            [
+              "mix.volume",
+              {
+                "track": "Kick",
+                "db": -3
+              }
+            ],
+            [
+              "mix.insert",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "plugin": "eq_7band"
+              }
+            ],
+            [
+              "mix.insert_params",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "params": {
+                  "low_mid_freq": 110,
+                  "low_mid_q": 1,
+                  "low_mid_gain": -12
+                }
+              }
+            ],
+            [
+              "mix.volume",
+              {
+                "track": "Master 1",
+                "db": 0
+              }
+            ],
+            [
+              "mix.solo",
+              {
+                "tracks": [
+                  "Bass"
+                ],
+                "value": true,
+                "exclusive": true
+              }
+            ]
+          ],
+          "eq_parameters_set": 3,
+          "sample_peak_dbfs": -10.821240629749681,
+          "rms_dbfs": -25.842143859924587,
+          "sample_headroom_db": 10.821240629749681,
+          "full_scale_channel_samples": 0,
+          "pcm_sha256": "452b1422a473ec45641b3ec91d03cfae93b974aa7eedfe87bfb427d84402958b"
+        },
+        "base-rms": {
+          "commands": [
+            [
+              "mix.volume",
+              {
+                "track": "Kick",
+                "db": -3
+              }
+            ],
+            [
+              "mix.insert",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "plugin": "eq_7band"
+              }
+            ],
+            [
+              "mix.insert_params",
+              {
+                "track": "Bass",
+                "slot": 2,
+                "params": {
+                  "low_mid_freq": 110,
+                  "low_mid_q": 1,
+                  "low_mid_gain": 0
+                }
+              }
+            ],
+            [
+              "mix.volume",
+              {
+                "track": "Master 1",
+                "db": -2.625104074776676
+              }
+            ]
+          ],
+          "eq_parameters_set": 3,
+          "sample_peak_dbfs": -8.166806135482027,
+          "rms_dbfs": -22.805940721931282,
+          "sample_headroom_db": 8.166806135482027,
+          "full_scale_channel_samples": 0,
+          "pcm_sha256": "3f19f0e015ecb331e7501bbe5f47bd91a17db3da9a657437fa50241807ded18a"
+        }
+      }
+    },
+    "member_sha256": {
+      "README.md": "a357aaac17a0e3036ba73a199aa08b505d8858c66edcd70f98059d2c0f86b331",
+      "audio/base-rms.wav": "87b9de2f6a41f0eea58991b0241c85739c32004ee6754e73a6bf1bf786e3097a",
+      "audio/base.wav": "b6c47171d63d7b62d0752807d8447aa5cd7626ef937a4899790ede9afc6f8b96",
+      "audio/fader-eq.wav": "6a74a92280bd7b3a2468961e3af3432fed014e6871aef5c165e65051c7593ce7",
+      "audio/solo-eq.wav": "64a8c5ea5d4ccfcd403f8f61d65b62f08517bf0f77232cd4727de268dbe6073e",
+      "audio/solo-fader.wav": "b09ad419d2d79fb63c065dc21731eb180cb33f300d86b6bfa75409b5e40a04f1",
+      "manifest.json": "ea2efcca76dc91fe06f95da989481a7ab6cd04101f16d073e8ba5fd3195d893f",
+      "prove/bass-base.wav": "e59daf90e08e86760ec08fff870c838468457a93dc055c832b6cba5b27ce64dd",
+      "prove/bass-eq.wav": "07a9c71149045c5e7ceea60e593476bc3038b3beeae4beecbb7b2711f9a48506",
+      "prove/kick-base.wav": "2d9f5c7ba6bacbcbd5a250444889991f7acaa9e2979e29923a1437c22e66a2a6",
+      "prove/kick-fader.wav": "73c75f01a298da8cfb09f7a3c2f3480dd8fa0efd67ef1ca4a67ba4224e544e01",
+      "prove/ripetizione.wav": "6a74a92280bd7b3a2468961e3af3432fed014e6871aef5c165e65051c7593ce7",
+      "report.json": "43d77de9467ce68aa0ffcd330a5e4d572068bbafb7157d07bc9be57340caedf2"
+    },
+    "archive_sha256": "695045adf4a85a02c619cb0c02f4879c88ec4225d8d59ea055794dce7957fbbe",
+    "archive_bytes": 8916542,
+    "second_generation_byte_identical": true,
+    "negative_checks": [
+      {
+        "case": "picco",
+        "exit_code": 2,
+        "diagnostic": "Errore: Misura incoerente base.sample_peak_dbfs: dichiarata -4.5417010613642415, ricalcolata -5.5417010613642415",
+        "manifest_sha256": "46c3c4506e1c8496915888c017be84f612e622c886f67613e3c472f794d21f6d"
+      },
+      {
+        "case": "isolata",
+        "exit_code": 2,
+        "diagnostic": "Errore: Misura incoerente tracce isolate.kick_rms_change_db: dichiarata -13.999999205956648, ricalcolata -14.999999205956648",
+        "manifest_sha256": "19161512f913c7dee2a59603af0b6d944b2a82c5b28e3daf3fe53404cf192139"
+      },
+      {
+        "case": "ripetizione",
+        "exit_code": 2,
+        "diagnostic": "Errore: Le due ripetizioni del mix hanno PCM diverso",
+        "manifest_sha256": "fc903f3d545cd4d2ee27724acc2fb1a746b91a4e5a9fee91e147a48a54e743fa"
+      }
+    ],
+    "commands": [
+      {
+        "arguments": [
+          "/usr/bin/python3",
+          "-B",
+          "<banco>/tools/esercizio_mixing.py",
+          "--verify",
+          "<banco>/build/esercizio-mixing-verificabile.zip"
+        ],
+        "exit_code": 0,
+        "seconds": 0.3435915969312191,
+        "stdout": "{\"engine\": \"soundcraft-cli 0.21.0 (windows x86_64)\", \"kick_rms_change_db\": -14.99999920564315, \"bass_low_band_change_db\": -9.05770107527401, \"bass_reference_band_change_db\": -0.914937058807034, \"bass_low_band_hz\": [75, 165], \"bass_reference_band_hz\": [350, 700], \"base_master_attenuation_db\": -2.6250944133560736, \"rms_difference_db\": 1.4026277028733602e-07, \"repeated_pcm_identical\": true, \"isolated_recomputed_from_wav\": true}\n",
+        "stderr": ""
+      },
+      {
+        "arguments": [
+          "/usr/bin/python3",
+          "-B",
+          "<banco>/tools/esercizio_mixing.py",
+          "--out",
+          "<banco>/ubuntu-1.zip",
+          "--soundcraft",
+          "<banco>/soundcraft-cli"
+        ],
+        "exit_code": 0,
+        "seconds": 5.717968735843897,
+        "stdout": "{\"engine\": \"soundcraft-cli 0.21.0 (linux x86_64)\", \"kick_rms_change_db\": -14.999999205956648, \"bass_low_band_change_db\": -9.057691439280475, \"bass_reference_band_change_db\": -0.9149382158562602, \"bass_low_band_hz\": [75, 165], \"bass_reference_band_hz\": [350, 700], \"base_master_attenuation_db\": -2.625104074776676, \"rms_difference_db\": 8.42096170572404e-09, \"repeated_pcm_identical\": true, \"isolated_recomputed_from_wav\": true}\n",
+        "stderr": ""
+      },
+      {
+        "arguments": [
+          "/usr/bin/python3",
+          "-B",
+          "<banco>/tools/esercizio_mixing.py",
+          "--out",
+          "<banco>/ubuntu-2.zip",
+          "--soundcraft",
+          "<banco>/soundcraft-cli"
+        ],
+        "exit_code": 0,
+        "seconds": 5.712531035067514,
+        "stdout": "{\"engine\": \"soundcraft-cli 0.21.0 (linux x86_64)\", \"kick_rms_change_db\": -14.999999205956648, \"bass_low_band_change_db\": -9.057691439280475, \"bass_reference_band_change_db\": -0.9149382158562602, \"bass_low_band_hz\": [75, 165], \"bass_reference_band_hz\": [350, 700], \"base_master_attenuation_db\": -2.625104074776676, \"rms_difference_db\": 8.42096170572404e-09, \"repeated_pcm_identical\": true, \"isolated_recomputed_from_wav\": true}\n",
+        "stderr": ""
+      },
+      {
+        "arguments": [
+          "/usr/bin/python3",
+          "-B",
+          "<banco>/tools/esercizio_mixing.py",
+          "--verify",
+          "<banco>/ubuntu-1.zip"
+        ],
+        "exit_code": 0,
+        "seconds": 0.32094469596631825,
+        "stdout": "{\"engine\": \"soundcraft-cli 0.21.0 (linux x86_64)\", \"kick_rms_change_db\": -14.999999205956648, \"bass_low_band_change_db\": -9.057691439280475, \"bass_reference_band_change_db\": -0.9149382158562602, \"bass_low_band_hz\": [75, 165], \"bass_reference_band_hz\": [350, 700], \"base_master_attenuation_db\": -2.625104074776676, \"rms_difference_db\": 8.42096170572404e-09, \"repeated_pcm_identical\": true, \"isolated_recomputed_from_wav\": true}\n",
+        "stderr": ""
+      },
+      {
+        "arguments": [
+          "/usr/bin/python3",
+          "-B",
+          "<banco>/tools/esercizio_mixing.py",
+          "--compare",
+          "<banco>/build/esercizio-mixing-verificabile.zip",
+          "<banco>/ubuntu-1.zip"
+        ],
+        "exit_code": 0,
+        "seconds": 0.6093583919573575,
+        "stdout": "{\n  \"reference_engine\": \"soundcraft-cli 0.21.0 (windows x86_64)\",\n  \"candidate_engine\": \"soundcraft-cli 0.21.0 (linux x86_64)\",\n  \"sample_rate_hz\": 48000,\n  \"channels\": 2,\n  \"bits_per_sample\": 24,\n  \"frames\": 192000,\n  \"window_seconds\": [\n    10,\n    14\n  ],\n  \"limits\": {\n    \"maximum_sample_difference\": 0.0001,\n    \"residual_rms\": 1e-05,\n    \"isolated_delta_db\": 0.01\n  },\n  \"audio\": {\n    \"base\": {\n      \"different_channel_samples\": 349597,\n      \"maximum_sample_difference\": 3.6954879760742188e-06,\n      \"residual_rms\": 7.862906850236202e-07,\n      \"peak_to_limit_ratio\": 0.03695487976074219,\n      \"rms_to_limit_ratio\": 0.07862906850236202,\n      \"within_tolerance\": true\n    },\n    \"solo-fader\": {\n      \"different_channel_samples\": 349500,\n      \"maximum_sample_difference\": 3.6954879760742188e-06,\n      \"residual_rms\": 7.861543705254669e-07,\n      \"peak_to_limit_ratio\": 0.03695487976074219,\n      \"rms_to_limit_ratio\": 0.07861543705254669,\n      \"within_tolerance\": true\n    },\n    \"solo-eq\": {\n      \"different_channel_samples\": 371193,\n      \"maximum_sample_difference\": 1.537799835205078e-05,\n      \"residual_rms\": 2.043399264438214e-06,\n      \"peak_to_limit_ratio\": 0.1537799835205078,\n      \"rms_to_limit_ratio\": 0.20433992644382137,\n      \"within_tolerance\": true\n    },\n    \"fader-eq\": {\n      \"different_channel_samples\": 371213,\n      \"maximum_sample_difference\": 1.537799835205078e-05,\n      \"residual_rms\": 2.0434690710202904e-06,\n      \"peak_to_limit_ratio\": 0.1537799835205078,\n      \"rms_to_limit_ratio\": 0.20434690710202902,\n      \"within_tolerance\": true\n    },\n    \"base-rms\": {\n      \"different_channel_samples\": 344112,\n      \"maximum_sample_difference\": 2.6226043701171875e-06,\n      \"residual_rms\": 5.875836354682678e-07,\n      \"peak_to_limit_ratio\": 0.026226043701171875,\n      \"rms_to_limit_ratio\": 0.05875836354682677,\n      \"within_tolerance\": true\n    }\n  },\n  \"isolated_delta_db\": {\n    \"kick_rms_change_db\": 3.134985604447138e-10,\n    \"bass_low_band_change_db\": 9.635993535539455e-06,\n    \"bass_reference_band_change_db\": 1.1570492262080734e-06\n  },\n  \"isolated_delta_to_limit_ratio\": {\n    \"kick_rms_change_db\": 3.134985604447138e-08,\n    \"bass_low_band_change_db\": 0.0009635993535539455,\n    \"bass_reference_band_change_db\": 0.00011570492262080734\n  },\n  \"isolated_recomputed_from_wav\": {\n    \"reference\": true,\n    \"candidate\": true\n  },\n  \"within_tolerance\": true\n}\n",
+        "stderr": ""
+      },
+      {
+        "arguments": [
+          "/usr/bin/python3",
+          "-B",
+          "<banco>/tools/test_esercizio_mixing.py"
+        ],
+        "exit_code": 0,
+        "seconds": 2.6190605701413006,
+        "stdout": "",
+        "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 2.468s\n\nOK\n"
+      },
+      {
+        "arguments": [
+          "/usr/bin/python3",
+          "-B",
+          "<banco>/tools/esercizio_mixing.py",
+          "--verify",
+          "<banco>/picco.zip"
+        ],
+        "exit_code": 2,
+        "seconds": 0.27459310879930854,
+        "stdout": "",
+        "stderr": "Errore: Misura incoerente base.sample_peak_dbfs: dichiarata -4.5417010613642415, ricalcolata -5.5417010613642415\n"
+      },
+      {
+        "arguments": [
+          "/usr/bin/python3",
+          "-B",
+          "<banco>/tools/esercizio_mixing.py",
+          "--verify",
+          "<banco>/isolata.zip"
+        ],
+        "exit_code": 2,
+        "seconds": 0.3298627098556608,
+        "stdout": "",
+        "stderr": "Errore: Misura incoerente tracce isolate.kick_rms_change_db: dichiarata -13.999999205956648, ricalcolata -14.999999205956648\n"
+      },
+      {
+        "arguments": [
+          "/usr/bin/python3",
+          "-B",
+          "<banco>/tools/esercizio_mixing.py",
+          "--verify",
+          "<banco>/ripetizione.zip"
+        ],
+        "exit_code": 2,
+        "seconds": 0.3307667390909046,
+        "stdout": "",
+        "stderr": "Errore: Le due ripetizioni del mix hanno PCM diverso\n"
+      }
+    ],
+    "temporary_directory_removed": true,
+    "verified_at": "2026-12-11T13:25:16.052344+01:00",
+    "schema": "esercizio-mixing-ms402-1",
+    "scope": "Bounce offline sintetico di schema 2, codice 3f73fb5, Windows e Ubuntu Studio.",
+    "source_commit": "3f73fb562457425bbad8d5c99c9ac7a71b544eea",
+    "linux_platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "windows_verifier": {
+      "python": "3.13.14",
+      "numpy": "2.2.2"
+    },
+    "windows_comparison": {
+      "reference_engine": "soundcraft-cli 0.21.0 (windows x86_64)",
+      "candidate_engine": "soundcraft-cli 0.21.0 (linux x86_64)",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "bits_per_sample": 24,
+      "frames": 192000,
+      "window_seconds": [
+        10,
+        14
+      ],
+      "limits": {
+        "maximum_sample_difference": 0.0001,
+        "residual_rms": 1e-05,
+        "isolated_delta_db": 0.01
+      },
+      "audio": {
+        "base": {
+          "different_channel_samples": 349597,
+          "maximum_sample_difference": 3.6954879760742188e-06,
+          "residual_rms": 7.862906850236202e-07,
+          "peak_to_limit_ratio": 0.03695487976074219,
+          "rms_to_limit_ratio": 0.07862906850236202,
+          "within_tolerance": true
+        },
+        "solo-fader": {
+          "different_channel_samples": 349500,
+          "maximum_sample_difference": 3.6954879760742188e-06,
+          "residual_rms": 7.861543705254669e-07,
+          "peak_to_limit_ratio": 0.03695487976074219,
+          "rms_to_limit_ratio": 0.07861543705254669,
+          "within_tolerance": true
+        },
+        "solo-eq": {
+          "different_channel_samples": 371193,
+          "maximum_sample_difference": 1.537799835205078e-05,
+          "residual_rms": 2.043399264438214e-06,
+          "peak_to_limit_ratio": 0.1537799835205078,
+          "rms_to_limit_ratio": 0.20433992644382137,
+          "within_tolerance": true
+        },
+        "fader-eq": {
+          "different_channel_samples": 371213,
+          "maximum_sample_difference": 1.537799835205078e-05,
+          "residual_rms": 2.0434690710202904e-06,
+          "peak_to_limit_ratio": 0.1537799835205078,
+          "rms_to_limit_ratio": 0.20434690710202902,
+          "within_tolerance": true
+        },
+        "base-rms": {
+          "different_channel_samples": 344112,
+          "maximum_sample_difference": 2.6226043701171875e-06,
+          "residual_rms": 5.875836354682678e-07,
+          "peak_to_limit_ratio": 0.026226043701171875,
+          "rms_to_limit_ratio": 0.05875836354682677,
+          "within_tolerance": true
+        }
+      },
+      "isolated_delta_db": {
+        "kick_rms_change_db": 3.134985604447138e-10,
+        "bass_low_band_change_db": 9.635993535539455e-06,
+        "bass_reference_band_change_db": 1.1570492262080734e-06
+      },
+      "isolated_delta_to_limit_ratio": {
+        "kick_rms_change_db": 3.134985604447138e-08,
+        "bass_low_band_change_db": 0.0009635993535539455,
+        "bass_reference_band_change_db": 0.00011570492262080734
+      },
+      "isolated_recomputed_from_wav": {
+        "reference": true,
+        "candidate": true
+      },
+      "within_tolerance": true
+    },
+    "both_isolated_measurements_recomputed_from_wav": true,
+    "unit_test_count": 9,
+    "studio_clone_before": {
+      "head": "7915d5942f79f374042a64ead6d763ecb0a14de6",
+      "dirty_paths": 0,
+      "status_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "studio_clone_after": {
+      "head": "7915d5942f79f374042a64ead6d763ecb0a14de6",
+      "dirty_paths": 0,
+      "status_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
   }
 }

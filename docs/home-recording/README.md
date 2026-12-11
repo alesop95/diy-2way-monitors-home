@@ -198,8 +198,36 @@ Per ripetere il confronto, eseguire il banco su Ubuntu indicando il binario dell
 
 ```powershell
 cd "E:/diy-2way-monitors-home"
-python -B tools/esercizio_mixing.py --compare "build/esercizio-mixing.zip" "build/esercizio-mixing-ubuntu.zip"
+python -B tools/esercizio_mixing.py --compare "build/esercizio-mixing-verificabile.zip" "build/esercizio-mixing-ubuntu.zip"
 ```
+
+### Schema 2 su entrambe le piattaforme
+
+L'11 dicembre, MS-402, il codice del banco alla revisione `3f73fb5` è stato eseguito in una cartella temporanea su Ubuntu Studio con Python 3.14.4 e NumPy 2.3.5. Il binario portabile è SoundCraft CLI 0.21.0, con asset e programma verificati per SHA-256. Due generazioni hanno prodotto lo stesso ZIP di 8.916.542 byte. L'archivio Linux è stato riletto anche su Windows. La sezione `ms402` della [ricevuta](../../research-vault/esercizio-mixing-20261204.json) conserva parametri, misure, rapporti, comandi, tempi e impronte.
+
+Entrambi gli archivi usano lo schema 2. I quattro WAV isolati consentono il ricalcolo indipendente di guadagno del Kick e confronto in banda del Bass. La ripetizione consente di confrontare direttamente i due PCM del mix combinato. Tutti i dieci WAV Linux hanno zero campioni ai limiti del PCM e margine sul picco di almeno 5,238471596 dB.
+
+| File | Picco del residuo | Picco / limite | RMS del residuo | RMS / limite |
+|---|---:|---:|---:|---:|
+| base | `3.69548797607e-06` | `0.0369548797607` | `7.86290685024e-07` | `0.0786290685024` |
+| solo-fader | `3.69548797607e-06` | `0.0369548797607` | `7.86154370525e-07` | `0.0786154370525` |
+| solo-eq | `1.53779983521e-05` | `0.153779983521` | `2.04339926444e-06` | `0.204339926444` |
+| fader-eq | `1.53779983521e-05` | `0.153779983521` | `2.04346907102e-06` | `0.204346907102` |
+| base-rms | `2.62260437012e-06` | `0.0262260437012` | `5.87583635468e-07` | `0.0587583635468` |
+
+I residui sono espressi in unità di fondo scala. Il rapporto 1 raggiunge la rispettiva soglia del banco. Lo scarto massimo fra le misure isolate è `9.635993535539455e-06` dB, con rapporto sul limite `0.0009635993535539455`. Questi confronti riguardano il bounce digitale della stessa demo e finestra.
+
+Su Linux passano le nove prove automatiche esistenti. Tre controprove sulla CLI alterano il picco dichiarato, una misura isolata o il PCM della ripetizione, aggiornando le impronte del manifesto. Tutte restituiscono 2 con la diagnosi attesa. Nel terzo caso sono aggiornate anche impronta PCM e misure della ripetizione, così la verifica raggiunge il confronto dei due mix.
+
+La rilettura dalla postazione usa i due archivi conservati in `build/`.
+
+```powershell
+cd "E:/diy-2way-monitors-home"
+python -B tools/esercizio_mixing.py --verify "build/esercizio-mixing-ubuntu.zip"
+python -B tools/esercizio_mixing.py --compare "build/esercizio-mixing-verificabile.zip" "build/esercizio-mixing-ubuntu.zip"
+```
+
+Il banco temporaneo è stato rimosso. Il clone Studio risulta pulito a `7915d59` prima e dopo la prova.
 
 ## Lavoro aperto
 

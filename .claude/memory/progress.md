@@ -1982,6 +1982,12 @@ Controlli ordinari verdi. Il manifesto e il sorgente dello script coincidono con
 
 File toccati: tools/rilascia-agenda-studio.sh, tools/roadmap-items.yml, docs/10-ambiente/lavoro-remoto-e-tracciabilita.md, docs/OPERATIONS-LOG.md, docs/PENDING-ACTIONS.md, docs/TIMELINE.html, .claude/context/current-work.md, .claude/context/STACK.md, .claude/context/deployment.md, .claude/memory/index.md, .claude/memory/progress.md.
 
+## 2026-12-11 - Schema 2 del mixing su Ubuntu Studio, MS-402
+
+**Template:** nessuna. Chiusura precedente pubblicata in `3f73fb5`, riscontrata su origin/main. Il banco esistente di PA-033 e PA-034 passa su Ubuntu Studio con Python 3.14.4, NumPy 2.3.5 e SoundCraft 0.21.0 portabile. Due ZIP identici. Le isolate sono ricalcolate dai WAV di entrambi gli archivi. Nove prove automatiche e tre controprove CLI riuscite. Windows rilegge lo ZIP Linux e conferma le soglie. Il rapporto massimo RMS su limite è `0.20434690710202902`.
+
+Il clone Studio resta pulito a `7915d59` e il banco temporaneo remoto è rimosso. Il primo accesso Docker e il primo riscontro Git remoto erano negati dal sandbox, poi riusciti con autorizzazione. La verifica usa Studio con NumPy già disponibile. La ricevuta pubblica conserva parametri, comandi, tempi, tutte le misure e le impronte. La prima scrittura di tre blocchi documentali tramite pipe PowerShell aveva sostituito gli accenti con punti interrogativi. Corrette le sole aggiunte, usando una trasmissione ASCII con Unicode esplicito, e riletti i byte prima della verifica. File toccati: guida home recording, ricevuta mixing, registro operativo, timeline, pendenze, roadmap, stack, lavoro corrente, scheda roadmap, snapshot, progress e file di ripresa. Zero subagenti.
+
 ## 2026-12-11 - Falsi positivi del presidio dei segreti, MS-401
 
 **Template:** L-016. Il tentativo manuale supera le suite e la guardia del perimetro, poi l'hook rileva cinque impronte nel sorgente distribuito dello scanner. Quattro riscontri appartengono a commenti dimostrativi e uno a una stringa dell'autotest. Confermata l'identità della copia con la fonte. Registrate le cinque eccezioni motivate nel livello privato prescritto dal programma.

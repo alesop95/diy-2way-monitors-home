@@ -10,6 +10,8 @@ last-verified-commit: b4a9d54b71585179847bc51fc158d2b763b67122
 
 # Stack del progetto
 
+MS-402 verifica `esercizio_mixing.py` di schema 2 anche su Ubuntu Studio, con Python 3.14.4, NumPy 2.3.5 e CLI portabile SoundCraft 0.21.0. Il banco usa una copia temporanea dei sorgenti e conserva il confronto numerico con Windows. I quattro WAV isolati e la ripetizione sono verificati nello ZIP su entrambe le piattaforme. [Ricevuta e comandi](../../docs/home-recording/README.md#schema-2-su-entrambe-le-piattaforme).
+
 MS-401 verifica l'hook `.githooks/pre-commit.d/segreti`, che usa `presidio-segreti.py` dalla copia sotto `.claude/templates/tools/`. In questo progetto `chiudi` cerca gli strumenti ordinari in `tools/` e `scripts/`, mentre l'hook considera anche quella copia. La prova sul contenuto del commit deve quindi includere l'hook. Cinque impronte dimostrative del sorgente sono motivate nel file privato di eccezioni previsto dal programma. [Riscontro](../../docs/OPERATIONS-LOG.md#ms-401---2026-12-11---falsi-positivi-negli-esempi-del-presidio-dei-segreti).
 
 Da MS-395 `manutenzione_studio.py` espone l'aggiornamento serializzato di `scadenze.json` nella cartella di stato locale. Lo usano la registrazione manuale e `interventi_studio.py`, con `flock` Linux e `msvcrt` Windows. I lettori usano il calendario pubblicato con sostituzione atomica.
