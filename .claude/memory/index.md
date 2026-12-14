@@ -1,5 +1,19 @@
 # Snapshot di sincronizzazione
 
+## Tutor matematico e stato del gate, MS-407
+
+MS-407 configura learning-agent su consenso esplicito: dalle basi al livello avanzato con rigore matematico, tutti i formati, tempo e cadenza non noti. Il profilo LEARNER_PROFILE.md usa unita logiche a richiesta e una mappa delle dipendenze; nessun modulo e ancora superato. Tre ruoli, tre skill e comandi di ingresso istanziati; wrapper Codex verificati. Knowledge MCP e Anki assenti. Il gate ha 24 decisioni, di cui 16 adozioni e otto rinvii motivati, e 83 voci ancora prive di decisione. PA-033 resta da riprendere dopo il gate; le prove fisiche rimangono sospese.
+
+## Censimento degli hook e temporanei delle prove, MS-406
+
+Il proprietario autorizza anche learning-agent con la risposta si certo che voglio aggiungerlo: istanziazione del tutor locale in corso. Knowledge MCP e Anki restano fuori da questa autorizzazione. Censita operations-log già prescritta in CLAUDE; otto pacchetti rimandati per trigger assente, duplicazione o compatibilità da risolvere. Ventitre decisioni registrate prima dell'adozione del tutor; gate complessivo ancora aperto.
+
+Il 14 dicembre il proprietario conferma con procediamo il censimento di hooks-starter proposto nel gate. Quattordici file già presenti e identici ai modelli sono registrati come adozione esistente; il catalogo ha ora 14 decisioni e 93 voci senza decisione. La prosecuzione rileva un residuo vuoto della prova tipografica nel repository: creato alle 13:00:29 dal tentativo precedente, risultava illeggibile a Git ed era sfuggito alla pulizia dello scratchpad. Dopo verifica del percorso e del contenuto vuoto, viene spostato nello scratchpad e rimosso con lo strumento prescritto. Non conteneva file da recuperare.
+
+## Valutazione dei nuovi pacchetti, MS-405 in corso
+
+Il 14 dicembre il proprietario sceglie di valutare i nuovi pacchetti. Ripresa coerente a 561b387 e dieci adozioni complete; 97 voci del catalogo non erano ancora passate dal gate. Le decisioni dipendenti dai fatti vengono separate dalle nuove adozioni da confermare. Il proprietario adotta anonymization e micro-passi (ADR-066 e ADR-067). Riconoscitore, regola e norma istanziati; 23 autotest, 12 prove locali e prima scansione reale riusciti. Le eccezioni locali riguardano righe esatte; dati operativi privati e storia distinta in PA-042. Il proprietario adotta anche tutti i 16 comandi-ragionamento: skill canoniche copiate e wrapper Codex verificati. Otto controprove della configurazione reale riuscite. Il gate resta aperto su 94 voci ancora prive di decisione; nessuna tornata conclusa registrata. PA-033 resta il fronte di sviluppo da riprendere dopo il gate; TrueNAS e prove fisiche restano differiti.
+
 ## Edizioni di mixing identificate, MS-404
 
 MS-404 identifica le edizioni dei tre libri già autorizzati in PA-033-01. Izhaki: terza edizione, colophon e LoC 2018, ebook online 2017. Senior: esemplare 2011 identificato per ISBN senza dedurre il numero di edizione. Moylan: seconda edizione e copyright 2007. Risposte LoC e Crossref conservate per impronta; lettura tecnica ancora parziale. [Dati e riscontri](../../docs/home-recording/README.md#edizioni-identificate-nel-lotto-pa-033-01). TrueNAS resta da preparare prima del futuro collaudo; nessuna operazione fisica richiesta.

@@ -98,7 +98,9 @@ Le fonti non lette restano note (ADR-041): prima di dire che una fonte manca si 
 
 ## Sviluppo e identità
 
-git locale, identità `alesop95`, alias SSH `github-personal`, remoto `git@github-personal:alesop95/diy-2way-monitors-home.git` già collegato. Commit e push sono sempre manuali dell'utente, e vanno presentati nel formato della regola `git-commands-format.md`.
+git locale, identità `<utente-studio>`, alias SSH `github-personal`, remoto `git@github-personal:<utente-studio>/diy-2way-monitors-home.git` già collegato. Commit e push sono sempre manuali dell'utente, e vanno presentati nel formato della regola `git-commands-format.md`.
+
+Regola sempre attiva di riservatezza: `.claude/rules/anonymization.md`, adottata il 14 dicembre 2026. La chiusura esegue scansione reale, autotest e prove delle eccezioni; pattern e mappa vivono nel livello privato ignorato. Durante le procedure manuali del proprietario vale ADR-067: un passo per volta con esito atteso; nelle scelte restano alternative, rischi e consiglio.
 
 ## Standard
 
@@ -123,3 +125,7 @@ Norme caricate su richiesta, una riga per situazione con le parole con cui si pr
 - Si imposta o si verifica user.name e user.email, si collega o si cambia il remoto o l'alias SSH, si inizializza un repository, un push fallisce per permessi, `/status` mostra un account Claude diverso da quello atteso, si autentica o si usa `gh`: skill `identita-git`.
 - Apertura di sessione: le righe di `python .claude/templates/tools/verifica-pacchetti.py --riepilogo` entrano nella prima risposta; se dicono «Gate dovuto» si avvia la skill `gate-pacchetti`.
 - Il progetto gira su una VM o su un server, si sta sviluppando sulla macchina remota, si sposta lo sviluppo sulla postazione, si rilascia sulla macchina, si ammette un client o un nome, si irrobustisce la macchina: skill `progetti-su-vm`.
+
+## Tutor locale
+
+Learning-agent adottato il 14 dicembre 2026. Profilo e progresso didattico in LEARNER_PROFILE.md alla radice; pedagogia in .claude/context/learning-agent-reference.md. I riferimenti relativi dei modelli si interpretano da questi percorsi canonici; il catalogo resta .claude/templates/PACKAGES.md. In Codex si usano build-roadmap, learn-topic e review-session; in Claude Code anche /profile, /learn e /review. Il proprietario dichiara partenza dalle basi fino al livello avanzato, rigore matematico e tutti i formati. Tempo e cadenza non sono noti: usare unita logiche a richiesta, come dichiarato nel profilo, senza inventare un calendario e senza riproporre quella domanda a ogni lezione. Non attribuire prerequisiti o progressi non verificati. Nei file pubblicabili conservare soltanto dati didattici non identificanti; eventuali informazioni personali sensibili restano nel livello privato ignorato. Riutilizzare le sole fonti autorizzate e rispettare la sospensione delle prove fisiche. Knowledge MCP e Anki richiedono scelte separate.

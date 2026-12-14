@@ -13,9 +13,9 @@
 | Scheda madre | ASUSTeK H170-PRO, BIOS 3805 |
 | Processore e memoria | Intel i7-6700, 16 GB DDR4 |
 | Disco | NVMe 500 GB, `nvme0n1` |
-| Interfaccia di rete | `enp3s0`, MAC `2c:4d:54:53:a4:fb` |
-| Indirizzo attuale | `10.61.10.204` |
-| Utente | `alesop95` |
+| Interfaccia di rete | `enp3s0`, MAC `AA:BB:CC:00:00:01` |
+| Indirizzo attuale | `192.0.2.22` |
+| Utente | `<utente-studio>` |
 | Sistema da installare | Ubuntu Studio 26.04.1 LTS |
 
 ## BIOS, prima di installare
@@ -54,12 +54,12 @@ Secondo: la riga di `nvme0n1p4`, dove si imposta soltanto il punto di montaggio 
 
 Terzo: la schermata di riepilogo prima di scrivere. Deve comparire una formattazione *soltanto* per `nvme0n1p2`. Fino a quel pulsante nulla è stato scritto sul disco.
 
-Nell'ultima schermata l'utente va creato con lo stesso nome, cioè `alesop95`, altrimenti il `/home` conservato risulta di proprietà di un altro identificativo numerico e i permessi vanno corretti a mano.
+Nell'ultima schermata l'utente va creato con lo stesso nome, cioè `<utente-studio>`, altrimenti il `/home` conservato risulta di proprietà di un altro identificativo numerico e i permessi vanno corretti a mano.
 
 ## Primo avvio, tre verifiche
 
 ```bash
-ls -la /home/alesop95/ && df -h /home
+ls -la /home/<utente-studio>/ && df -h /home
 ls ~/electroacoustics && ls -la ~/Desktop
 lsb_release -a && uname -r
 ```
@@ -159,12 +159,12 @@ I limiti realtime non arrivano all'utente. I file in `/etc/security/limits.d/` c
 | Fotografia della macchina prima dell'azzeramento | `docs/10-ambiente/fotografia-macchina-2026-09-07.md` |
 | Registro degli interventi | `docs/OPERATIONS-LOG.md` |
 | Sequenza numerata delle azioni | in testa a `docs/PENDING-ACTIONS.md` |
-| Repository | `github.com/alesop95/diy-2way-monitors-home` |
-| Backup di `/home`, 4,4 GB | `C:\Users\Utente\Desktop\_backup-ubuntu-studio\home-alesop95-2026-09-07.tar` |
+| Repository | `github.com/<utente-studio>/diy-2way-monitors-home` |
+| Backup di `/home`, 4,4 GB | `C:\Users\Utente\Desktop\_backup-ubuntu-studio\home-<utente-studio>-2026-09-07.tar` |
 | Immagine e Rufus | `C:\Users\Utente\Desktop\_iso-ubuntu-studio\` |
 
 Il ripristino del backup, se servisse, si fa in streaming attraverso `ssh` e va lanciato dalla postazione Windows.
 
 ```bash
-ssh alesop95@10.61.10.204 "cd / && sudo tar xpf - --numeric-owner" < home-alesop95-2026-09-07.tar
+ssh <utente-studio>@192.0.2.22 "cd / && sudo tar xpf - --numeric-owner" < home-<utente-studio>-2026-09-07.tar
 ```

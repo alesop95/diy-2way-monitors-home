@@ -2,6 +2,7 @@ categoria,percorso_relativo,percorso_assoluto_postazione
 Contesto e didattica,.claude/context/STACK.md,E:\diy-2way-monitors-home\.claude\context\STACK.md
 Contesto e didattica,.claude/context/current-work.md,E:\diy-2way-monitors-home\.claude\context\current-work.md
 Contesto e didattica,.claude/context/deployment.md,E:\diy-2way-monitors-home\.claude\context\deployment.md
+Contesto e didattica,.claude/context/learning-agent-reference.md,E:\diy-2way-monitors-home\.claude\context\learning-agent-reference.md
 Contesto e didattica,.claude/context/refactor-01-wine-32-bit-su-ubuntu.md,E:\diy-2way-monitors-home\.claude\context\refactor-01-wine-32-bit-su-ubuntu.md
 Contesto e didattica,.claude/context/refactor-02-il-prefix-non-e-una-cartella.md,E:\diy-2way-monitors-home\.claude\context\refactor-02-il-prefix-non-e-una-cartella.md
 Contesto e didattica,.claude/context/refactor-03-file-non-basta-per-dotnet.md,E:\diy-2way-monitors-home\.claude\context\refactor-03-file-non-basta-per-dotnet.md
@@ -15,6 +16,8 @@ Contesto e didattica,.claude/context/refactor-10-sorgenti-e-risorse.md,E:\diy-2w
 Contesto e didattica,.claude/context/refactor-11-dati-e-verdetti.md,E:\diy-2way-monitors-home\.claude\context\refactor-11-dati-e-verdetti.md
 Contesto e didattica,.claude/context/refactor-12-la-somma-ha-una-fase.md,E:\diy-2way-monitors-home\.claude\context\refactor-12-la-somma-ha-una-fase.md
 Contesto e didattica,.claude/context/refactor-13-distinta-e-compatibilita.md,E:\diy-2way-monitors-home\.claude\context\refactor-13-distinta-e-compatibilita.md
+Contesto e didattica,.claude/context/refactor-14-eccezioni-che-scadono.md,E:\diy-2way-monitors-home\.claude\context\refactor-14-eccezioni-che-scadono.md
+Contesto e didattica,.claude/context/refactor-15-tutor-e-prove-di-apprendimento.md,E:\diy-2way-monitors-home\.claude\context\refactor-15-tutor-e-prove-di-apprendimento.md
 Contesto e didattica,.claude/context/roadmap.md,E:\diy-2way-monitors-home\.claude\context\roadmap.md
 Contesto e didattica,.claude/context/studio-didattico-master.md,E:\diy-2way-monitors-home\.claude\context\studio-didattico-master.md
 Memoria e lezioni,.claude/memory/decisions.md,E:\diy-2way-monitors-home\.claude\memory\decisions.md
@@ -25,6 +28,7 @@ Configurazioni documentate,config/controllo-ascolto/README.md,E:\diy-2way-monito
 Configurazioni documentate,config/pi/README.md,E:\diy-2way-monitors-home\config\pi\README.md
 Documentazione tecnica e procedure,docs/00-workflow.md,E:\diy-2way-monitors-home\docs\00-workflow.md
 Documentazione tecnica e procedure,docs/10-ambiente/README.md,E:\diy-2way-monitors-home\docs\10-ambiente\README.md
+Documentazione tecnica e procedure,docs/10-ambiente/anonimizzazione-e-controlli.md,E:\diy-2way-monitors-home\docs\10-ambiente\anonimizzazione-e-controlli.md
 Documentazione tecnica e procedure,docs/10-ambiente/architettura-ambiente-wine.md,E:\diy-2way-monitors-home\docs\10-ambiente\architettura-ambiente-wine.md
 Documentazione tecnica e procedure,docs/10-ambiente/backup-finale-setup-2026-11.md,E:\diy-2way-monitors-home\docs\10-ambiente\backup-finale-setup-2026-11.md
 Documentazione tecnica e procedure,docs/10-ambiente/backup-ottimizzazione-2026-11.md,E:\diy-2way-monitors-home\docs\10-ambiente\backup-ottimizzazione-2026-11.md

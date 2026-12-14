@@ -9,7 +9,7 @@ Dopo la reinstallazione del sistema, l'ambiente Wine era stato ricostruito segue
 Il primo avvio del programma è fallito con una riga sola.
 
 ```
-wine: '/home/alesop95/.wine' is a 32-bit installation, it cannot support 64-bit applications.
+wine: '/home/<utente-studio>/.wine' is a 32-bit installation, it cannot support 64-bit applications.
 ```
 
 Il messaggio va letto al contrario di come si è tentati di leggerlo, e questa inversione è il primo insegnamento della vicenda. Non dice che il prefix sia difettoso, e non dice che AKABAK sia a 64 bit. Dice che il *caricatore* che è stato avviato era quello a 64 bit, e che un caricatore a 64 bit non lavora dentro un prefix a 32 bit. Il soggetto della frase è il programma che sta parlando, non il prefix nominato.
@@ -241,7 +241,7 @@ cp -a ~/.wine ~/.wine-prima-di-wine10 && du -sh ~/.wine-prima-di-wine10
 ```
 
 ```
-831M    /home/alesop95/.wine-prima-di-wine10
+831M    /home/<utente-studio>/.wine-prima-di-wine10
 ```
 
 La migrazione è andata a buon fine e il programma si è aperto dichiarando `3.2.4 b126 - 32 Professional`. Ne segue che la fase 8 della procedura, che prevedeva di reinstallare i programmi e riattivare la licenza, si riduce a una verifica. Vale però registrare una discrepanza aperta invece di ignorarla: la documentazione del progetto afferma che l'edizione ottenuta sia Standard e non professionale malgrado il nome dell'installer, mentre la finestra dichiara `32 Professional`. Il numero e la lettera potrebbero indicare l'architettura seguita dall'edizione, oppure l'affermazione precedente potrebbe essere sbagliata. Non è verificato, e va accertato leggendo lo stato del release code dal menu di aiuto.
@@ -311,7 +311,7 @@ La prima è quella sul display appena raccontata: avevo dichiarato che una sessi
 La seconda è più istruttiva perché ha prodotto anche una correzione inutile su file reali. Avevo affermato che i due lanciatori sulla scrivania della macchina fossero rotti, in quanto invocavano il programma con il nome `wine-stable`, che credevo inesistente su questo sistema, e li avevo corretti a `wine` registrando la cosa come un difetto risolto.
 
 ```
-Exec=env WINEPREFIX="/home/alesop95/.wine" wine-stable C:\\\\users\\\\Public\\\\Desktop\\\\AKABAK.lnk
+Exec=env WINEPREFIX="/home/<utente-studio>/.wine" wine-stable C:\\\\users\\\\Public\\\\Desktop\\\\AKABAK.lnk
 ```
 
 Il file `/usr/bin/wine-stable` esiste, è installato dal pacchetto `wine`, ed è esattamente lo script a cui `/usr/bin/wine` rimanda attraverso il sistema delle alternative. I due nomi sono lo stesso programma, quindi la mia correzione non ha cambiato niente, e soprattutto ha lasciato intatto il difetto reale: entrambe le forme finiscono nel caricatore a 64 bit, quindi entrambi i lanciatori avrebbero fallito sul prefix a 32 bit con lo stesso messaggio incontrato a riga di comando. La correzione giusta è `wine32`, ed è quella applicata dopo la diagnosi.

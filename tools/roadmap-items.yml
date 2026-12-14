@@ -249,7 +249,7 @@ voci:
     livello: 2
     dove: "revisioni Git e pubblicazione del progetto"
     titolo: "PA-042, riferimenti identificanti nella storia precedente"
-    stato: "Tre vecchi riferimenti a un percorso esterno anonimizzati nei documenti correnti. Riferimenti ancora presenti in HEAD, storia Git non riscritta; nessun documento aziendale importato."
+    stato: "MS-405 estende la correzione corrente agli identificativi locali rilevati da anonymization. Storia non riscritta; conservazione separata dei pattern e della mappa da verificare. Nessuna dipendenza da hardware."
     passo: "Con l'utente definire ambito e copie prima di preparare l'eventuale bonifica delle revisioni e del remoto; operazioni Git manuali."
     fonte: "docs/PENDING-ACTIONS.md"
   - id: 41
@@ -273,3 +273,17 @@ voci:
     stato: "MS-355 verifica copia locale, lettura delle impronte, recupero di 4.979 file, riapertura di SQLite e ricompilazione della tesi con J scollegato."
     passo: "Usare la procedura verificata sul supporto separato scelto per la conservazione."
     fonte: "docs/90-riferimenti/biblioteca-e-vault-fonti.md"
+  - id: 45
+    livello: 2
+    dove: sistema di progetto e catalogo del template
+    titolo: Gate dei pacchetti opzionali
+    stato: "MS-405: adottati e collaudati anonymization e i sedici comandi-ragionamento; adottata la modalità micro-passi. MS-407 configura il tutor matematico locale. Censimenti e rinvii motivati: 24 decisioni, 83 voci ancora prive di decisione. Tornata complessiva aperta."
+    passo: "Continuare la valutazione per settore, conservando i rifiuti precedenti; chiedere soltanto le nuove capacità pertinenti. PA-033 riprende dopo il gate."
+    fonte: ".claude/pacchetti.json"
+  - id: 46
+    livello: 2
+    dove: percorso personale di acustica e mixing
+    titolo: Tutor dalle basi al livello avanzato
+    stato: "MS-407: profilo e mappa delle dipendenze pronti, tutti i formati, rigore matematico. Tempo non noto; nessuna unita già superata."
+    passo: "Aprire R00.1 a richiesta: definizioni, ipotesi, dimostrazione, modello e misura; avanzare dopo una risposta verificata."
+    fonte: "LEARNER_PROFILE.md"

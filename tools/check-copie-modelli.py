@@ -75,6 +75,14 @@ ECCEZIONI = {
 }
 
 
+# Il README di anonymization prescrive di adattare questa regola al progetto.
+# Il percorso esatto evita di esentare un file omonimo sotto tools/.
+ECCEZIONI_PERCORSO = {
+    os.path.join(".claude", "rules", "anonymization.md"):
+        "regola istanziata per adattare ambito, riferimenti pubblici e configurazione privata al progetto",
+}
+
+
 def leggi(percorso):
     with open(percorso, "rb") as f:
         return f.read()
@@ -125,6 +133,8 @@ def confronta(radice, tutti=False):
                 continue
             if leggi(copia) == leggi(modello):
                 identici.append((relativo, dest))
+            elif dest in ECCEZIONI_PERCORSO:
+                dichiarati.append((relativo, dest, ECCEZIONI_PERCORSO[dest]))
             elif nome in ECCEZIONI:
                 dichiarati.append((relativo, dest, ECCEZIONI[nome]))
             else:
@@ -210,13 +220,20 @@ def self_test():
         scrivi(os.path.join(MODELLI, "pacchetto", "tools", "dashes-exclude.txt"), "a\n")
         scrivi(os.path.join("tools", "dashes-exclude.txt"), "a\nb\n")
 
+        scrivi(os.path.join(MODELLI, "anonymization", "rules", "anonymization.md"), "regola generica\n")
+        scrivi(os.path.join(".claude", "rules", "anonymization.md"), "regola adattata\n")
+        scrivi(os.path.join(MODELLI, "anonymization", "tools", "anonymization.md"), "a\n")
+        scrivi(os.path.join("tools", "anonymization.md"), "b\n")
+
         identici, divergenti, assenti, dichiarati, conflitti = confronta(base)
         atteso = {
             "identici": {os.path.join("tools", "uguale.py")},
             "divergenti": {os.path.join("tools", "diverso.py"),
-                           os.path.join(".claude", "rules", "regola.md")},
+                           os.path.join(".claude", "rules", "regola.md"),
+                           os.path.join("tools", "anonymization.md")},
             "assenti": {os.path.join("tools", "assente.py")},
-            "dichiarati": {os.path.join("tools", "dashes-exclude.txt")},
+            "dichiarati": {os.path.join("tools", "dashes-exclude.txt"),
+                           os.path.join(".claude", "rules", "anonymization.md")},
         }
         ottenuto = {
             "identici": {d for _, d in identici},

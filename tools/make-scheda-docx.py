@@ -59,7 +59,7 @@ from pathlib import Path
 
 TITOLO = "REINSTALLAZIONE UBUNTU STUDIO · SCHEDA OPERATIVA"
 SOTTOTITOLO = (
-    "ASUS H170-PRO · BIOS 3805 · utente alesop95 · NVMe 500 GB nvme0n1 · "
+    "ASUS H170-PRO · BIOS 3805 · utente <utente-studio> · NVMe 500 GB nvme0n1 · "
     "chiavetta Kingston GPT/UEFI · Ubuntu Studio 26.04.1 LTS"
 )
 
@@ -145,12 +145,12 @@ SEQUENZA = [
     ("nvme0n1p1 → /boot/efi", "Punto di montaggio /boot/efi  ·  formattazione NON SPUNTATA. Si riusa quella esistente.", "giallo"),
     ("nvme0n1p3 → swap", "Assegna come swap.", None),
     ("Schermata di riepilogo", "TERZO DEI TRE MOMENTI, ed è l'unico controllo che conta davvero. Leggi l'elenco delle operazioni previste: una formattazione deve comparire SOLTANTO per nvme0n1p2. Se la parola compare accanto a nvme0n1p4 o a nvme0n1p1, torna indietro. Fino a questo pulsante nulla è stato scritto sul disco.", "rosso"),
-    ("Utente", "Usa lo stesso nome alesop95, altrimenti il /home esistente risulta di proprietà di un altro identificativo numerico e i permessi vanno corretti a mano.", "giallo"),
+    ("Utente", "Usa lo stesso nome <utente-studio>, altrimenti il /home esistente risulta di proprietà di un altro identificativo numerico e i permessi vanno corretti a mano.", "giallo"),
 ]
 
 VERIFICHE_TITOLO = "4 · PRIMO AVVIO, TRE VERIFICHE"
 VERIFICHE_COMANDI = [
-    "ls -la /home/alesop95/ && df -h /home",
+    "ls -la /home/<utente-studio>/ && df -h /home",
     "ls ~/electroacoustics && ls -la ~/Desktop",
     "lsb_release -a && uname -r",
 ]

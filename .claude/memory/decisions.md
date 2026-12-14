@@ -216,7 +216,7 @@ Data: 2026-09-07. Stato: accettata. Supera la parte sull'architettura di ADR-004
 
 Contesto: tre decisioni precedenti poggiavano sull'affermazione, presa dal documento sorgente, che Akabak 3 sia una applicazione a 64 bit senza build a 32 bit, e ne concludevano che servisse un prefix a 64 bit e che l'architettura `i386` fosse un residuo da non riprodurre sulla macchina nuova. L'ispezione del prefix funzionante sulla macchina smentisce la premessa.
 
-I fatti misurati. Il prefix in uso è `/home/alesop95/.wine` e il suo registro dichiara `#arch=win32`, cioè è un prefix a *32 bit*; la cartella `syswow64` è assente, come deve essere in un prefix a 32 bit. L'eseguibile installato, `AKABAK.exe`, è `PE32 executable, Intel 80386`, cioè *a 32 bit*. Lo stesso vale per `VACS_32.exe`, e la libreria che entrambi portano si chiama `Matrix32.dll`. Nel prefix non esiste alcun `winetricks.log`, non esiste `Microsoft.NET/Framework/v4` e non è installato alcun font Microsoft di base.
+I fatti misurati. Il prefix in uso è `/home/<utente-studio>/.wine` e il suo registro dichiara `#arch=win32`, cioè è un prefix a *32 bit*; la cartella `syswow64` è assente, come deve essere in un prefix a 32 bit. L'eseguibile installato, `AKABAK.exe`, è `PE32 executable, Intel 80386`, cioè *a 32 bit*. Lo stesso vale per `VACS_32.exe`, e la libreria che entrambi portano si chiama `Matrix32.dll`. Nel prefix non esiste alcun `winetricks.log`, non esiste `Microsoft.NET/Framework/v4` e non è installato alcun font Microsoft di base.
 
 Decisione: Akabak e VACS vanno in un prefix a *32 bit*, senza dipendenze installate con winetricks, riproducendo la configurazione che funziona. L'architettura `i386` va dichiarata sul sistema, perché è necessaria e non residua. VituixCAD ed EASE Focus restano su prefix a 64 bit, perché i loro requisiti sono dichiarati dai rispettivi produttori e su questa macchina non sono mai stati installati, quindi non c'è nulla da riprodurre e nulla da smentire.
 
@@ -767,3 +767,33 @@ Data: 2026-12-10. Stato: deposito scelto, configurazione e prove su TrueNAS sosp
 Il deposito definitivo è una condivisione SMB del TrueNAS domestico. Si prevede un dataset cifrato dedicato, un account con accesso limitato alla condivisione e il mount su Studio in `/mnt/studio-backup`. Nomi del server e credenziali si definiscono quando il NAS è operativo. Il Full si produce nel deposito Veeam locale e si copia su TrueNAS con verifica di VBK e VBM. La copia verificata sulla postazione resta la copia di cautela fino alla prima copia e prova di recupero dal deposito domestico. [Piano e verifica MS-389](../../docs/OPERATIONS-LOG.md#ms-389---2026-12-10---scelta-del-deposito-truenas-e-blocco-locale-della-consegna).
 
 Il proprietario stabilisce in MS-390 che si predispone e si collauda la condivisione reale quando Studio e TrueNAS saranno sulla rete di casa. La copia del Full e la prova di recupero dal NAS dipendono da quella condizione.
+
+## ADR-066 - Controllo delle identità con configurazione privata ed eccezioni puntuali
+
+Data: 2026-12-14. Stato: accettata dal proprietario, risposta esplicita di adozione e collaudo di anonymization.
+
+Contesto: il progetto pubblica documentazione operativa e memoria. Il primo audit trova identificativi locali nei materiali storici e nei valori predefiniti dei trasferimenti. I listini dei componenti e le coordinate delle figure producono anche falsi positivi: escludere intere cartelle lascerebbe senza controllo il contenuto futuro.
+
+Decisione: istanziare il riconoscitore, una regola sempre attiva e i casi storici del pacchetto; mantenere pattern, mappa e sostituzioni nel livello privato ignorato. Le eccezioni locali richiedono motivo, categoria, percorso esatto e SHA-256 della riga completa. Trasferimenti attraverso l'alias studio; nome dell'archivio storico nel file privato di macchina. Restano attivi i controlli preesistenti di privacy, identità e segreti.
+
+Motivazione: distinguere riferimenti pubblici da identificativi privati senza cambiare i risultati tecnici e senza autorizzare automaticamente nuovi contenuti. La modifica di una riga ammessa la riporta sotto controllo. Le istruzioni di macchina prevalgono sulla deroga del modello per l'identità dell'autore.
+
+Conseguenze: dodici prove locali e ventitre autotest riusciti; corretta anche l'omissione dei percorsi personali dal riepilogo. La correzione dell'albero corrente non riscrive la storia, non modifica gli accessi e non certifica i binari esclusi. PA-042 comprende le revisioni precedenti e la conservazione separata dei dati privati della guardia. Procedura in docs/10-ambiente/anonimizzazione-e-controlli.md; L-018 registra le differenze da portare al template.
+
+## ADR-067 - Micro-passi durante le procedure eseguite dal proprietario
+
+Data: 2026-12-14. Stato: accettata, risposta esplicita: adotta micro-passi.
+
+Contesto: nelle procedure su una macchina l'esito intermedio può cambiare il passo successivo. Il proprietario vuole proseguire lo sviluppo e mantenere comprensibili i comandi da eseguire.
+
+Decisione: durante una sequenza operativa manuale si consegna un passo per volta con l'output atteso e si attende l'esito. Ogni scelta porta alternative, rischi e raccomandazione. Il dettaglio delle motivazioni, delle misure e delle correzioni si conserva nei documenti nello stesso giro.
+
+Conseguenze: adozione normativa, senza software o nuovi strumenti, come prescritto dal README del pacchetto. Fuori dalle procedure manuali resta lo stile discorsivo del progetto. Questa decisione non impone un nuovo consenso per il lavoro locale già autorizzato e non riapre le verifiche fisiche sospese.
+
+## ADR-068 - Tutor locale dalle basi al livello avanzato, con prove esplicite
+
+Data: 2026-12-14. Stato: accettata. Il proprietario approva learning-agent e dichiara di voler partire dalle basi dimostrando matematicamente i risultati, senza prerequisiti presunti, fino al livello avanzato. Chiede tutti i formati e non conosce tempo o frequenza dedicati.
+
+Decisione: istanziare il tutor locale, il recupero degli estratti e l'esaminatore, con tre skill manuali. LEARNER_PROFILE.md conserva livello iniziale, obiettivo avanzato, mappa delle dipendenze e progresso. Tempo e cadenza restano null con modalità a richiesta per unita logiche; nessun calendario dedotto. Il rigore richiede definizioni, ipotesi, dominio e passaggi espliciti, distinguendo teoremi, assunzioni dei modelli, dati empirici e scelte operative.
+
+Conseguenze: nessun modulo completato finché non viene posta e valutata una domanda di richiamo o applicazione. Recupero limitato alle fonti autorizzate con copertura dichiarata; nessun nuovo lotto o documento personale aperto per implicazione. Knowledge MCP e Anki restano scelte separate. Gli esercizi su file continuano; le verifiche fisiche restano sospese. La configurazione e pronta per una prima unita a richiesta, non costituisce una prova di efficacia pedagogica già osservata. Approfondimento didattico 15.

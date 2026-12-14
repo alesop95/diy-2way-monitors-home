@@ -4,7 +4,7 @@
 
 Radice di questa postazione: `E:\diy-2way-monitors-home`. Ogni percorso relativo delle tabelle va aggiunto a questa radice. Il [CSV completo](../../data/catalogo-documentazione.csv) include anche il percorso assoluto Windows. L’elenco censisce i file pubblicabili presenti, compresi quelli ancora da aggiungere manualmente a git; esclude template, binari, appunti privati e fonti della biblioteca esterna.
 
-218 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
+222 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
 
 Per le prove binarie correnti, i manuali privati, i modelli CAD e gli archivi dei tentativi precedenti consultare la [mappa degli artefatti](artefatti-e-prove.md). Per fonti e punti d’uso consultare la [mappa del pedigree](fonti-progetto.md).
 
@@ -16,6 +16,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 |---|
 | [docs/00-workflow.md](../../docs/00-workflow.md) |
 | [docs/10-ambiente/README.md](../../docs/10-ambiente/README.md) |
+| [docs/10-ambiente/anonimizzazione-e-controlli.md](../../docs/10-ambiente/anonimizzazione-e-controlli.md) |
 | [docs/10-ambiente/architettura-ambiente-wine.md](../../docs/10-ambiente/architettura-ambiente-wine.md) |
 | [docs/10-ambiente/backup-finale-setup-2026-11.md](../../docs/10-ambiente/backup-finale-setup-2026-11.md) |
 | [docs/10-ambiente/backup-ottimizzazione-2026-11.md](../../docs/10-ambiente/backup-ottimizzazione-2026-11.md) |
@@ -127,6 +128,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [.claude/context/STACK.md](../../.claude/context/STACK.md) |
 | [.claude/context/current-work.md](../../.claude/context/current-work.md) |
 | [.claude/context/deployment.md](../../.claude/context/deployment.md) |
+| [.claude/context/learning-agent-reference.md](../../.claude/context/learning-agent-reference.md) |
 | [.claude/context/refactor-01-wine-32-bit-su-ubuntu.md](../../.claude/context/refactor-01-wine-32-bit-su-ubuntu.md) |
 | [.claude/context/refactor-02-il-prefix-non-e-una-cartella.md](../../.claude/context/refactor-02-il-prefix-non-e-una-cartella.md) |
 | [.claude/context/refactor-03-file-non-basta-per-dotnet.md](../../.claude/context/refactor-03-file-non-basta-per-dotnet.md) |
@@ -140,6 +142,8 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [.claude/context/refactor-11-dati-e-verdetti.md](../../.claude/context/refactor-11-dati-e-verdetti.md) |
 | [.claude/context/refactor-12-la-somma-ha-una-fase.md](../../.claude/context/refactor-12-la-somma-ha-una-fase.md) |
 | [.claude/context/refactor-13-distinta-e-compatibilita.md](../../.claude/context/refactor-13-distinta-e-compatibilita.md) |
+| [.claude/context/refactor-14-eccezioni-che-scadono.md](../../.claude/context/refactor-14-eccezioni-che-scadono.md) |
+| [.claude/context/refactor-15-tutor-e-prove-di-apprendimento.md](../../.claude/context/refactor-15-tutor-e-prove-di-apprendimento.md) |
 | [.claude/context/roadmap.md](../../.claude/context/roadmap.md) |
 | [.claude/context/studio-didattico-master.md](../../.claude/context/studio-didattico-master.md) |
 

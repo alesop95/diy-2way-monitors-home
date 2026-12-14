@@ -259,3 +259,11 @@ tools/test_somma_acustica.py: ventidue test e mutazione della somma dei moduli r
 data/catena-riferimento.json conserva quantità, canali nominali, osservazioni commerciali e lotti stimati; docs/67 è la vista operativa e docs/63 mantiene modelli e relazione tecnica. Confronto con mappa-pc/mappa-alsa example e variante A24 eseguito: indici4/5/6/7 e driver invariati, verified/hardware_qualified/manufacturing_release/purchase_authorized falsi. Nessun nuovo programma o test per modifiche documentali; restano46 comandi locali.
 
 V3 confermati per costo, ADR-058. Subtotale587,25€, budget867,25-1087,25 senza switch; alternativa A800+160€ non scelta. Somme verificate con Decimal, prezzi/IVA/stock separati dalle stime e dal preventivo italiano. C-01 e guadagni/protezioni restano da qualificare. PDF Dayton non letto, portale ufficiale di calibrazione leggibile senza seriale; coperture nel vault/catena-riferimento-20261126. Nessun nuovo accesso host, installazione o acquisizione.
+
+## Controllo dei dati identificanti, MS-405
+
+Dal 14 dicembre 2026 tools/Test-Anonymization.py controlla i testi pubblicabili con configurazione privata. La copia locale aggiunge eccezioni per categoria, percorso e SHA-256 della riga intera e riporta i percorsi personali nel riepilogo. La chiusura Windows/Unix esegue scansione, 23 autotest e la suite locale tools/test_anonymization_progetto.py di 12 prove. La procedura è in docs/10-ambiente/anonimizzazione-e-controlli.md; ADR-066 e L-018 registrano le differenze dal modello. Nessuna modifica remota o riscrittura storica.
+
+## Tutor locale, MS-407
+
+Learning-agent installa i ruoli tutor, kb-retriever ed examiner, le skill build-roadmap, learn-topic e review-session e i comandi /profile, /learn e /review. In Codex si richiamano le tre skill con $ e si usano i ruoli generati da codex-parita. LEARNER_PROFILE.md e lo stato didattico; il riferimento pedagogico e in learning-agent-reference.md. Nessun server aggiunto. Configurazione e progresso osservato restano distinti; il tempo non noto e dichiarato esplicitamente.

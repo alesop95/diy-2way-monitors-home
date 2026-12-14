@@ -17,7 +17,7 @@
 
 [CmdletBinding()]
 param(
-    [string]$StudioHost = 'alesop95@10.61.10.204',
+    [string]$StudioHost = 'studio',
     [string]$StudioBase = 'electroacoustics',
     [switch]$SoloVerifica
 )

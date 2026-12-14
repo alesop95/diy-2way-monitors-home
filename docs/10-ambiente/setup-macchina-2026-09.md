@@ -66,7 +66,7 @@ Sul passo irreversibile la trappola concreta si è manifestata come previsto e v
 
 Un passo della sequenza si era fermato a metà e ha bloccato il pulsante di avanzamento: `nvme0n1p2` era stata marcata per la formattazione ma non aveva ricevuto il punto di montaggio `/`. L'installatore non consente di proseguire senza una radice, e il pulsante grigio non era un guasto ma un requisito non soddisfatto. È il genere di stallo che si legge male, perché l'attenzione va al pulsante invece che alla colonna vuota.
 
-L'ultima schermata ha creato l'utente con lo stesso nome, `alesop95`. Era una prescrizione della scheda e la sua ragione operativa si è verificata: l'utente nuovo ha ricevuto identificativo numerico `1000`, identico al vecchio, quindi `/home/alesop95` è rimasto di `1000:1000` e non è stato necessario alcun `chown` ricorsivo su 402 GB.
+L'ultima schermata ha creato l'utente con lo stesso nome, `<utente-studio>`. Era una prescrizione della scheda e la sua ragione operativa si è verificata: l'utente nuovo ha ricevuto identificativo numerico `1000`, identico al vecchio, quindi `/home/<utente-studio>` è rimasto di `1000:1000` e non è stato necessario alcun `chown` ricorsivo su 402 GB.
 
 Alle 17:50 i log registrano il completamento. `curtin`, che è il componente che partiziona, copia il sistema e installa il boot loader, chiude con `install-grub: SUCCESS`, `configuring-bootloader: SUCCESS` e infine `curtin: Installation finished.`. Alle 17:50:38 la configurazione finale del sistema riporta successo, con un solo avvertimento, `failed to rmdir /target/cdrom: [Errno 16] Device or resource busy`. Alle 17:50:40 lo stato dell'installatore passa a `DONE`.
 
@@ -105,21 +105,21 @@ sudo systemctl enable --now ssh && systemctl is-active ssh && ip -br a
 Dal lato della postazione Windows è servito rimuovere la voce vecchia dall'archivio delle chiavi note, perché l'identità della macchina è cambiata legittimamente con la reinstallazione e un cambio di chiave host è indistinguibile da un attacco per chi legge solo il messaggio d'errore.
 
 ```powershell
-ssh-keygen -R 10.61.10.204
+ssh-keygen -R 192.0.2.22
 ```
 
 La connessione è stata poi verificata in modo non interattivo, che è la proprietà che serve al progetto: con `BatchMode` attivo nessuna richiesta di password è possibile, quindi una risposta positiva dimostra che l'autenticazione è passata per chiave.
 
 ```bash
-ssh -o IdentitiesOnly=yes -o BatchMode=yes -i ~/.ssh/id_ed25519_studio alesop95@10.61.10.204 "echo CONNESSO; hostname; uname -r"
+ssh -o IdentitiesOnly=yes -o BatchMode=yes -i ~/.ssh/id_ed25519_studio <utente-studio>@192.0.2.22 "echo CONNESSO; hostname; uname -r"
 ```
 
 Per accorciare i comandi successivi è stato aggiunto un alias nel file di configurazione SSH della postazione, che l'agente non può scrivere perché le regole di permesso del progetto negano l'accesso ai percorsi delle chiavi, e che è stato quindi creato a mano dall'utente. Da quel momento la macchina si raggiunge come `ssh studio`.
 
 ```
 Host studio
-    HostName 10.61.10.204
-    User alesop95
+    HostName 192.0.2.22
+    User <utente-studio>
     IdentityFile ~/.ssh/id_ed25519_studio
     IdentitiesOnly yes
     ServerAliveInterval 30
@@ -137,16 +137,16 @@ La raccolta diagnostica ha copiato in `~/diag/` i log che richiedono privilegi, 
 sudo tail -n 300 /var/log/installer/subiquity-server-debug.log > ~/diag/subiquity-tail.txt && wc -l ~/diag/subiquity-tail.txt
 ```
 
-Primo difetto, i limiti realtime. I file in `/etc/security/limits.d/` concedono `rtprio 95` e `memlock unlimited` ai gruppi `audio` e `pipewire`, e Ubuntu Studio li installa da sé in `30-ubuntustudio-audio.conf`. L'utente creato dall'installatore però non apparteneva a nessuno dei due, quindi `ulimit -r` rispondeva `0` e la memoria bloccabile era 8192 kB: i limiti erano scritti e non in vigore.
+Primo difetto, i limiti realtime. I file in `/etc/security/limits.d/` concedono `rtprio 95` e `memlock unlimited` ai gruppi `audio` e `pipewire`, e Ubuntu Studio li installa da sé in `<host-studio>-audio.conf`. L'utente creato dall'installatore però non apparteneva a nessuno dei due, quindi `ulimit -r` rispondeva `0` e la memoria bloccabile era 8192 kB: i limiti erano scritti e non in vigore.
 
 ```bash
-sudo usermod -aG audio,pipewire alesop95 && id -nG alesop95
+sudo usermod -aG audio,pipewire <utente-studio> && id -nG <utente-studio>
 ```
 
 La trappola di questo difetto merita di stare a verbale perché è generale. La verifica prescritta dalla procedura era leggere i valori nei file di configurazione, e quei valori erano giusti: chi si fermasse lì concluderebbe che la catena è configurata. Solo il confronto fra ciò che il file concede e ciò che `ulimit` riporta davvero mostra che il permesso non arriva all'utente. È la stessa differenza fra una regola scritta e una regola in vigore che aveva già prodotto un falso negativo sul nome del kernel.
 
 ```bash
-sudo -u alesop95 -i bash -c 'id -nG; echo "rtprio: $(ulimit -r)"; echo "memlock: $(ulimit -l)"'
+sudo -u <utente-studio> -i bash -c 'id -nG; echo "rtprio: $(ulimit -r)"; echo "memlock: $(ulimit -l)"'
 ```
 
 Questo comando esiste per una ragione precisa: l'appartenenza a un gruppo si applica al login e non subito, quindi la sessione in corso non la vede. Avviare una sessione di login nuova permette di verificare senza riavviare. L'esito è stato `rtprio: 95` e `memlock: unlimited`, quindi i limiti risultano in vigore, ed è un esito migliore dell'atteso perché non tutte le configurazioni applicano i limiti a una sessione aperta in questo modo.

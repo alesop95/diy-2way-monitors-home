@@ -147,3 +147,23 @@ Com’era e perché restava aperto. Nome del componente, numero di uscite e prez
 Il salto di qualità. Quantità e collegamenti numerati, decisione V3 nel suo perimetro, prezzi/stock e stime separati, C-01 esplicito e qualifiche false. La distinta non sceglie la vite dal conteggio dei fori e il download HTML non diventa un PDF letto.
 
 Dove leggere il dettaglio: [refactor-13-distinta-e-compatibilita.md](refactor-13-distinta-e-compatibilita.md).
+
+## 14. Una decisione sui dati deve scadere quando i dati cambiano
+
+Contesto. L'adozione del controllo di anonimizzazione incontra listini pubblici e coordinate numeriche che hanno la stessa forma di dati riservati.
+
+Com'era e perché era fragile. L'esclusione per cartella e categoria offerta dal modello avrebbe ammesso anche una riga futura mai letta. Il riconoscitore dei percorsi personali aveva inoltre una categoria assente dal riepilogo: il dato arrivava al calcolo ma non all'operatore.
+
+Il salto senior e perché è meglio. L'eccezione locale conserva categoria, percorso e impronta della riga completa con la motivazione privata. Una modifica del contenuto invalida la decisione precedente; i numeri delle simulazioni restano intatti. Una prova richiede anche che ogni categoria rilevata arrivi al risultato visibile.
+
+Dove leggere il dettaglio: [Eccezioni che scadono quando cambia il contenuto](refactor-14-eccezioni-che-scadono.md).
+
+## 15. Il tempo non noto e il progresso ancora da dimostrare
+
+Contesto. Il proprietario adotta il tutor e chiede rigore dalle basi al livello avanzato, tutti i formati e un percorso senza un tempo dedicato già noto.
+
+Com'era e perché era fragile. Uno scaffold riempito con minuti e frequenza convenzionali avrebbe attribuito risposte mai date. Una roadmap costruita poteva inoltre essere confusa con conoscenza acquisita, soprattutto in un progetto con molte fonti soltanto censite o lette in parte.
+
+Il salto senior e perché e meglio. Il profilo conserva il tempo non noto e dichiara unita logiche a richiesta. Separa la prossima unita dal progresso verificato; distingue enunciati dimostrati, assunzioni fisiche e misure. Il tutor recupera gli estratti autorizzati e registra il superamento soltanto dopo la risposta del proprietario.
+
+Dove leggere il dettaglio: [Tutor e prove di apprendimento](refactor-15-tutor-e-prove-di-apprendimento.md).

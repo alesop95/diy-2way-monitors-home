@@ -131,7 +131,7 @@ Le dipendenze di EASE Focus sono due e non le quattro che la documentazione del 
    /usr/bin/wine                         collegamento creato dal metapacchetto
    /usr/local/bin/winetricks             script preso dalla sorgente ufficiale
 
-   /home/alesop95/
+   /home/<utente-studio>/
        .wine/                            prefix, strato 3
            system.reg                    prima riga: #arch=win32 o win64
            user.reg
@@ -140,7 +140,7 @@ Le dipendenze di EASE Focus sono due e non le quattro che la documentazione del 
                windows/                  la finta installazione di Windows
                Program Files/            i programmi, strato 4
                ProgramData/RDTeam/       Akabak.ini, con la licenza
-               users/alesop95/           AppData, Temp, documenti
+               users/<utente-studio>/           AppData, Temp, documenti
        wineprefixes/                     gli altri tre prefix
        electroacoustics/                 gli installer del corredo
 ```

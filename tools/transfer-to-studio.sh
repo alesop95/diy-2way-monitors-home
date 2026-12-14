@@ -8,11 +8,11 @@
 #   bash tools/transfer-to-studio.sh               trasferimento completo
 #
 # L'host e la destinazione si possono sovrascrivere da ambiente:
-#   STUDIO_HOST=alesop95@10.61.10.204 STUDIO_BASE=~/electroacoustics bash tools/transfer-to-studio.sh
+#   STUDIO_HOST=studio STUDIO_BASE=~/electroacoustics bash tools/transfer-to-studio.sh
 
 set -euo pipefail
 
-STUDIO_HOST="${STUDIO_HOST:-alesop95@10.61.10.204}"
+STUDIO_HOST="${STUDIO_HOST:-studio}"
 STUDIO_BASE="${STUDIO_BASE:-electroacoustics}"
 
 # Chiave dedicata all'host. Serve perche' su questa postazione non esiste una voce in

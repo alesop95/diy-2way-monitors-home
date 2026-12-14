@@ -150,6 +150,273 @@
           "destinazione": "tools/costruisci-timeline.py"
         }
       ]
+    },
+    "anonymization": {
+      "stato": "adottato",
+      "data": "2026-12-14",
+      "motivo": "Approvazione esplicita del proprietario. Riconoscitore, regola e norma istanziati; 23 autotest, 12 prove locali e scansione reale riusciti. ADR-066; eccezioni puntuali private e differenze locali documentate.",
+      "file": [
+        {
+          "origine": ".claude/templates/anonymization/tools/Test-Anonymization.py",
+          "destinazione": "tools/Test-Anonymization.py"
+        },
+        {
+          "origine": ".claude/templates/anonymization/rules/anonymization.md",
+          "destinazione": ".claude/rules/anonymization.md"
+        },
+        {
+          "origine": ".claude/templates/anonymization/norme/anonymization.md",
+          "destinazione": ".claude/norme/anonymization.md"
+        }
+      ],
+      "configurazione": {
+        "patterns": "_notes/.anonymization-patterns.json"
+      }
+    },
+    "micro-passi": {
+      "stato": "adottato",
+      "data": "2026-12-14",
+      "motivo": "Approvazione esplicita del proprietario. Adozione normativa senza file, come previsto dal README; ADR-067 governa un passo operativo per volta con esito atteso e decisioni motivate."
+    },
+    "comandi-ragionamento": {
+      "stato": "adottato",
+      "data": "2026-12-14",
+      "motivo": "Approvazione esplicita: tutti i sedici comandi. Copie canoniche e wrapper Codex verificati con codex-parita.py --check; invocazione manuale, nessuna libreria o server aggiunto.",
+      "file": [
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/artefatto/SKILL.md",
+          "destinazione": ".claude/skills/artefatto/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/assumptions/SKILL.md",
+          "destinazione": ".claude/skills/assumptions/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/brief/SKILL.md",
+          "destinazione": ".claude/skills/brief/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/devil/SKILL.md",
+          "destinazione": ".claude/skills/devil/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/ghost/SKILL.md",
+          "destinazione": ".claude/skills/ghost/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/godmode/SKILL.md",
+          "destinazione": ".claude/skills/godmode/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/lockin/SKILL.md",
+          "destinazione": ".claude/skills/lockin/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/matrix/SKILL.md",
+          "destinazione": ".claude/skills/matrix/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/ooda/SKILL.md",
+          "destinazione": ".claude/skills/ooda/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/premortem/SKILL.md",
+          "destinazione": ".claude/skills/premortem/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/redteam/SKILL.md",
+          "destinazione": ".claude/skills/redteam/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/roast/SKILL.md",
+          "destinazione": ".claude/skills/roast/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/secondorder/SKILL.md",
+          "destinazione": ".claude/skills/secondorder/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/silent/SKILL.md",
+          "destinazione": ".claude/skills/silent/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/steal/SKILL.md",
+          "destinazione": ".claude/skills/steal/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/steelman/SKILL.md",
+          "destinazione": ".claude/skills/steelman/SKILL.md"
+        }
+      ]
+    },
+    "hooks-starter": {
+      "stato": "adottato",
+      "data": "2026-12-14",
+      "motivo": "Gia in uso. Il proprietario conferma il censimento proposto con procediamo; quattordici file presenti e identici ai modelli. Registrata la provenienza delle istanze esistenti.",
+      "file": [
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/apertura-sessione.ps1",
+          "destinazione": ".claude/hooks/apertura-sessione.ps1"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/apertura-sessione.sh",
+          "destinazione": ".claude/hooks/apertura-sessione.sh"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/chiusura-sessione.ps1",
+          "destinazione": ".claude/hooks/chiusura-sessione.ps1"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/chiusura-sessione.sh",
+          "destinazione": ".claude/hooks/chiusura-sessione.sh"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/md-unwrap-auto.ps1",
+          "destinazione": ".claude/hooks/md-unwrap-auto.ps1"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/md-unwrap-auto.sh",
+          "destinazione": ".claude/hooks/md-unwrap-auto.sh"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/pre-commit-checks.ps1",
+          "destinazione": ".claude/hooks/pre-commit-checks.ps1"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/pre-commit-checks.sh",
+          "destinazione": ".claude/hooks/pre-commit-checks.sh"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/protect-sensitive-files.ps1",
+          "destinazione": ".claude/hooks/protect-sensitive-files.ps1"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/protect-sensitive-files.sh",
+          "destinazione": ".claude/hooks/protect-sensitive-files.sh"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/secret-scan.ps1",
+          "destinazione": ".claude/hooks/secret-scan.ps1"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/secret-scan.sh",
+          "destinazione": ".claude/hooks/secret-scan.sh"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/session-context.ps1",
+          "destinazione": ".claude/hooks/session-context.ps1"
+        },
+        {
+          "origine": ".claude/templates/hooks-starter/hooks/session-context.sh",
+          "destinazione": ".claude/hooks/session-context.sh"
+        }
+      ]
+    },
+    "guardia-pubblicazione": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Modello incompatibile con PDF e timeline intenzionalmente pubblici: dieci riscontri osservati. Serve adattamento verificato prima dell'adozione, senza eliminare le consegne del progetto."
+    },
+    "gancio-globale": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "La macchina ha gia un gancio globale, diverso dal modello distribuito. Il progetto ha la propria catena di controlli; la revisione del gancio di macchina appartiene al relativo repository e non e una nuova installazione da dedurre qui."
+    },
+    "readme-sync": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "README di 53 righe scritto a mano; il pre-commit documenta la scelta preesistente di non adottare la sincronizzazione. Trigger di un README ampio assente."
+    },
+    "automation-starter": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Nessun task LLM ricorrente senza terminale richiesto. Agenda Studio copre gia promemoria deterministici; non si aggiunge una pipeline headless con autenticazione distinta."
+    },
+    "stack-profiles": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Nessun manifesto supportato alla radice. Il fallback generico ripete le convenzioni gia raccolte in STACK; il profilo Python imporrebbe una diversa catena di test e strumenti, fuori dal censimento corrente."
+    },
+    "claude-code-handoff": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Non e richiesta una scheda sulle capacita di Claude Code o la sua ridistillazione periodica. Il fronte attivo resta lo sviluppo audio e il gate; la pipeline dedicata si rivaluta su quel bisogno."
+    },
+    "subagent-template": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Esistono gia i ruoli code-reviewer e security-auditor; debugger ed explorer aggiungerebbero ruoli sovrapposti alle capacita native. Nessuna nuova esigenza di orchestrazione dichiarata."
+    },
+    "vps-baseline": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Studio e Pi sono macchine proprie per la rete locale; non esiste nel perimetro corrente una VPS cloud o una nuova esposizione a Internet da qualificare."
+    },
+    "operations-log": {
+      "stato": "adottato",
+      "data": "2026-12-14",
+      "motivo": "Gia in uso e prescritto esplicitamente da CLAUDE.md: registro dei microstep e tracciabilita presenti. Censimento della pratica esistente, senza ricopiare gli scheletri sopra i documenti autoriali.",
+      "file": [
+        {
+          "origine": ".claude/templates/operations-log/OPERATIONS-LOG.md",
+          "destinazione": "docs/OPERATIONS-LOG.md"
+        },
+        {
+          "origine": ".claude/templates/operations-log/tracciabilita-microstep.md",
+          "destinazione": "docs/90-riferimenti/tracciabilita-microstep.md"
+        }
+      ]
+    },
+    "learning-agent": {
+      "stato": "adottato",
+      "data": "2026-12-14",
+      "motivo": "Approvazione esplicita e calibrazione dichiarata: dalle basi al livello avanzato con rigore matematico, tutti i formati, tempo e cadenza non noti. Tutor locale con tre ruoli e tre skill; profilo e mappa delle dipendenze pronti per unita a richiesta. Knowledge MCP e Anki non inclusi; nessun progresso didattico presunto.",
+      "file": [
+        {
+          "origine": ".claude/templates/learning-agent/agents/examiner.md",
+          "destinazione": ".claude/agents/examiner.md"
+        },
+        {
+          "origine": ".claude/templates/learning-agent/agents/kb-retriever.md",
+          "destinazione": ".claude/agents/kb-retriever.md"
+        },
+        {
+          "origine": ".claude/templates/learning-agent/agents/tutor.md",
+          "destinazione": ".claude/agents/tutor.md"
+        },
+        {
+          "origine": ".claude/templates/learning-agent/commands/learn.md",
+          "destinazione": ".claude/commands/learn.md"
+        },
+        {
+          "origine": ".claude/templates/learning-agent/commands/profile.md",
+          "destinazione": ".claude/commands/profile.md"
+        },
+        {
+          "origine": ".claude/templates/learning-agent/commands/review.md",
+          "destinazione": ".claude/commands/review.md"
+        },
+        {
+          "origine": ".claude/templates/learning-agent/skills/build-roadmap/SKILL.md",
+          "destinazione": ".claude/skills/build-roadmap/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/learning-agent/skills/learn-topic/SKILL.md",
+          "destinazione": ".claude/skills/learn-topic/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/learning-agent/skills/review-session/SKILL.md",
+          "destinazione": ".claude/skills/review-session/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/learning-agent/LEARNER_PROFILE.md",
+          "destinazione": "LEARNER_PROFILE.md"
+        },
+        {
+          "origine": ".claude/templates/learning-agent/reference/learning-agent-handoff.md",
+          "destinazione": ".claude/context/learning-agent-reference.md"
+        }
+      ]
     }
   }
 }

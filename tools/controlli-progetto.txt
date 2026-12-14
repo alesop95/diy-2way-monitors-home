@@ -3,8 +3,10 @@
 md-unwrap.py --check .
 sync-ambiente.py --check
 check-copie-modelli.py
+check-copie-modelli.py --self-test
 Test-Allineamento.py
 check-privato.py
+test_anonymization_progetto.py
 test_backup_ubuntu.py
 test_interventi_studio.py
 test_prova_recupero_ubuntu.py

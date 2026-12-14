@@ -1,7 +1,37 @@
 {
+  ".claude/rules/anonymization.md": {
+    "testa": "558e96e2b9d86a73fd445dd3644b1e67ae518fad",
+    "il": "2026-12-14",
+    "locale_sha256_lf": "ba2beb3164254942275fcd6af7df59380ba4a25b3d8fdf016b954050094fe58a"
+  },
   ".claude/rules/git-identity-and-repo.md": {
     "testa": "32a736499a91d3c38c960ace63031981c83b2a53",
     "il": "2026-09-29"
+  },
+  ".claude/templates/fix-typography/tools/test-tipografia.py": {
+    "testa": "c419007261a09eb2c9e64af0e29a048dc45664f3",
+    "il": "2026-12-14",
+    "locale_sha256_lf": "ac6570ca086bb2235d3dfdd1e98fcb5bd4d4cae58229761e0980f6e12c08006d"
+  },
+  ".claude/templates/tools/allinea-dal-template.py": {
+    "testa": "6d4e5c4945b8421f64fb8ff14316712e8e849b84",
+    "il": "2026-12-14",
+    "locale_sha256_lf": "2ae04f79d9581f7d6c72d933b1b6113913ccec0c37bdc8a2b72d882d76f385e4"
+  },
+  "LEARNER_PROFILE.md": {
+    "testa": "7d3e76ad84678f1eace5a57cd6609042c7dedb72",
+    "il": "2026-12-14",
+    "locale_sha256_lf": "b6e73f42019fb1a97191f904be1d716011bad768e3a79a8b6aa5d6d56abf842a"
+  },
+  "docs/90-riferimenti/tracciabilita-microstep.md": {
+    "testa": "47569e6f05341a19b1a3b6c6dd02a0a0e2aa0b07",
+    "il": "2026-12-14",
+    "locale_sha256_lf": "6a26cb22df5edf88f37c4f327ff17caa66bc7acd805fde160cc8207d0d1751b1"
+  },
+  "docs/OPERATIONS-LOG.md": {
+    "testa": "3a717e52a1a64b1e10a749d8b43d62651ee22028",
+    "il": "2026-12-14",
+    "locale_sha256_lf": "9bb74d12866697cfe9bab562e5e4754f6b4736f53b663c6cac6197f22ab4d0af"
   },
   "docs/latex/README.md": {
     "testa": "46e25154e899c8e6ae9c5bcb63ea144ed1984bdb",
@@ -11,5 +41,10 @@
   "tools/estratti-lotto.py": {
     "testa": "a7f61f16e6220630f7336aceda43b023814870e0",
     "il": "2026-10-19"
+  },
+  "tools/test-tipografia.py": {
+    "testa": "c419007261a09eb2c9e64af0e29a048dc45664f3",
+    "il": "2026-12-14",
+    "locale_sha256_lf": "ac6570ca086bb2235d3dfdd1e98fcb5bd4d4cae58229761e0980f6e12c08006d"
   }
 }

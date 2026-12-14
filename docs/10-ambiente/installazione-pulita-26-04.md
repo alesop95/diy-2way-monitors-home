@@ -196,7 +196,7 @@ Questa è la vera assicurazione, e va fatta anche se la procedura non prevede di
 La destinazione dipende da che cosa si ha a disposizione: un disco esterno è la scelta naturale. Il comando qui sotto copia verso un disco montato, preservando permessi e collegamenti.
 
 ```bash
-sudo rsync -aHAX --info=progress2 /home/ /media/alesop95/DISCO-ESTERNO/backup-home/
+sudo rsync -aHAX --info=progress2 /home/ /media/<utente-studio>/DISCO-ESTERNO/backup-home/
 ```
 
 Controllo di uscita della fase 1: la copia esiste, la sua dimensione è coerente con quella di `/home` letta in fase 0.2, e i materiali del manifest sono su `/home` con le impronte verificate. Solo a questo punto si può toccare il disco.
@@ -370,7 +370,7 @@ Se l'installatore lo permette, conviene catturare uno screenshot della schermata
 
 ### 4.3 Le altre scelte dell'installatore
 
-Il nome utente va mantenuto identico a quello attuale, cioè `alesop95`. Questa non è una preferenza estetica: i file sotto `/home/alesop95` appartengono a un identificativo utente numerico, e creare un utente con nome diverso, o con un identificativo numerico diverso, lascerebbe tutta la home appartenente a un utente inesistente, con permessi da riparare a mano. Se l'installatore assegna comunque un identificativo diverso, la riparazione è nella fase 5.
+Il nome utente va mantenuto identico a quello attuale, cioè `<utente-studio>`. Questa non è una preferenza estetica: i file sotto `/home/<utente-studio>` appartengono a un identificativo utente numerico, e creare un utente con nome diverso, o con un identificativo numerico diverso, lascerebbe tutta la home appartenente a un utente inesistente, con permessi da riparare a mano. Se l'installatore assegna comunque un identificativo diverso, la riparazione è nella fase 5.
 
 La cifratura del disco non va attivata, perché cifrerebbe solo la partizione nuova e complicherebbe l'accesso a `/home` esistente.
 
@@ -389,15 +389,15 @@ lsblk -f
 df -h
 cat /etc/fstab
 ls -la /home/
-ls -la /home/alesop95/ | head -30
+ls -la /home/<utente-studio>/ | head -30
 id
-stat -c "%U %G %n" /home/alesop95
+stat -c "%U %G %n" /home/<utente-studio>
 ```
 
 Esito atteso: `/home` è montata sulla sua partizione, i file di prima ci sono, e la proprietà dei file corrisponde all'utente corrente. Se `stat` mostrasse un identificativo numerico invece di un nome utente, significa che l'identificativo assegnato dall'installatore è diverso da quello di prima, e la riparazione è la seguente.
 
 ```bash
-sudo chown -R alesop95:alesop95 /home/alesop95
+sudo chown -R <utente-studio>:<utente-studio> /home/<utente-studio>
 ```
 
 ### 5.2 Verifica dei materiali trasferiti
@@ -441,7 +441,7 @@ Il controllo corretto è sulla riga di comando del kernel e sui limiti di priori
 
 ```bash
 cat /proc/cmdline
-cat /etc/security/limits.d/30-ubuntustudio-audio.conf
+cat /etc/security/limits.d/<host-studio>-audio.conf
 dpkg -l | grep -i lowlatency
 systemctl --user is-active pipewire pipewire-pulse wireplumber
 ```
@@ -457,7 +457,7 @@ Su questo controllo va segnalata una trappola, perché la verifica ingenua produ
 Se i gruppi mancano si aggiungono, tenendo presente che l'appartenenza si applica al login e non alla sessione in corso: la verifica va quindi fatta in una sessione di login nuova, oppure dopo un riaccesso.
 
 ```bash
-sudo usermod -aG audio,pipewire alesop95 && id -nG alesop95
+sudo usermod -aG audio,pipewire <utente-studio> && id -nG <utente-studio>
 ```
 
 Controllo di uscita: i dispositivi audio presenti compaiono in ingresso e in uscita e una riproduzione di prova si sente, con i parametri di avvio confermati in `/proc/cmdline` e i limiti realtime confermati da `ulimit -r -l` e non dalla sola lettura dei file di configurazione.
@@ -753,7 +753,7 @@ sudo ethtool -s enp3s0 wol g
 
 Il nome dell'interfaccia va letto dal secondo comando e non assunto. L'impostazione di `ethtool` non è persistente al riavvio e va resa permanente con un servizio o una regola di rete, secondo quanto la 26.04 prevede.
 
-Dalla postazione Windows il risveglio si invia poi con un pacchetto magico all'indirizzo MAC della macchina, che è `2c:4d:54:53:a4:fb`, rilevato dalla tabella ARP durante questa sessione.
+Dalla postazione Windows il risveglio si invia poi con un pacchetto magico all'indirizzo MAC della macchina, che è `AA:BB:CC:00:00:01`, rilevato dalla tabella ARP durante questa sessione.
 
 ### 10.3 Chiave SSH per l'accesso senza password
 
@@ -780,11 +780,11 @@ Se la chiave esiste già il comando chiede di sovrascriverla, e la risposta è n
 L'installazione della chiave sulla macchina. In PowerShell si fa a mano ciò che `ssh-copy-id` automatizza, cioè si legge la chiave pubblica e la si accoda al file delle chiavi autorizzate, creando la cartella con i permessi che il servizio SSH pretende. In Git Bash si usa `ssh-copy-id`, che esiste.
 
 ```powershell
-type "$env:USERPROFILE\.ssh\id_ed25519_studio.pub" | ssh alesop95@10.61.10.204 "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys"
+type "$env:USERPROFILE\.ssh\id_ed25519_studio.pub" | ssh <utente-studio>@192.0.2.22 "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys"
 ```
 
 ```bash
-ssh-copy-id -i ~/.ssh/id_ed25519_studio.pub alesop95@10.61.10.204
+ssh-copy-id -i ~/.ssh/id_ed25519_studio.pub <utente-studio>@192.0.2.22
 ```
 
 I permessi non sono un dettaglio estetico: il servizio SSH rifiuta di usare un file di chiavi autorizzate accessibile ad altri utenti, e senza `chmod` l'autenticazione continuerebbe a fallire senza spiegare perché. È il motivo per cui il comando in una riga li imposta esplicitamente.
@@ -792,15 +792,15 @@ I permessi non sono un dettaglio estetico: il servizio SSH rifiuta di usare un f
 La verifica che l'installazione sia riuscita, da eseguire subito e prima di modificare la configurazione del servizio.
 
 ```bash
-ssh -o IdentitiesOnly=yes -i ~/.ssh/id_ed25519_studio alesop95@10.61.10.204 "echo CONNESSO; hostname"
+ssh -o IdentitiesOnly=yes -i ~/.ssh/id_ed25519_studio <utente-studio>@192.0.2.22 "echo CONNESSO; hostname"
 ```
 
 Poi si aggiunge a `~/.ssh/config` della postazione una voce come la seguente, che dà l'alias `studio` e fissa quale chiave usare.
 
 ```
 Host studio
-    HostName 10.61.10.204
-    User alesop95
+    HostName 192.0.2.22
+    User <utente-studio>
     IdentityFile ~/.ssh/id_ed25519_studio
     IdentitiesOnly yes
 ```
@@ -842,7 +842,7 @@ ssh -o BatchMode=yes studio 'echo chiave accettata'
 
 ### 10.4 Indirizzo stabile
 
-Rinviata il 2026-10-01 a quando la macchina sarà nella rete di casa, che è quella dove vivrà: la rete attuale è quella dell'azienda, e una prenotazione fatta qui resterebbe sul router sbagliato. La voce è PA-022. L'indirizzo `10.61.10.204` arriva da DHCP e potrebbe cambiare. Su una macchina che si raggiunge per nome dagli strumenti conviene fissarlo, con una prenotazione sul router basata sull'indirizzo MAC, che è la strada preferibile perché resta gestita in un punto solo, oppure con un indirizzo statico configurato sulla macchina.
+Rinviata il 2026-10-01 a quando la macchina sarà nella rete di casa, che è quella dove vivrà: la rete attuale è quella dell'azienda, e una prenotazione fatta qui resterebbe sul router sbagliato. La voce è PA-022. L'indirizzo `192.0.2.22` arriva da DHCP e potrebbe cambiare. Su una macchina che si raggiunge per nome dagli strumenti conviene fissarlo, con una prenotazione sul router basata sull'indirizzo MAC, che è la strada preferibile perché resta gestita in un punto solo, oppure con un indirizzo statico configurato sulla macchina.
 
 ## Fase 11: verifica finale e chiusura
 
@@ -884,7 +884,7 @@ Il sistema si installa ma non avvia. È tipicamente un problema di avvio UEFI. S
 
 ### Troubleshooting della fase 10
 
-*A, `` sed: -e expression #1, char 52: unterminated `s' command `` lanciando il comando dalla postazione con `ssh -t`.* Caso incontrato il 2026-10-01 sulla postazione Windows, in Windows PowerShell 5.1, verso la macchina `alessio-ubuntustudio`.
+*A, `` sed: -e expression #1, char 52: unterminated `s' command `` lanciando il comando dalla postazione con `ssh -t`.* Caso incontrato il 2026-10-01 sulla postazione Windows, in Windows PowerShell 5.1, verso la macchina `<host-studio>`.
 
 Sintomo. Dopo la password di `sudo`, `sed` termina con l'errore sopra e la connessione si chiude; i comandi successivi, legati con `&&`, non partono.
 

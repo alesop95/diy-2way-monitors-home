@@ -5,12 +5,12 @@ generated-date: 2026-09-30
 covers-paths:
   - .claude/context/deployment.md
   - docs/10-ambiente/veeam-agent-linux.md
-last-verified-commit: 3536a169771d53cd6c7ff615044cc9a9b9b4afe2
+last-verified-commit: 561b387a36a521017e23d11c608bfc78a7d70655
 ---
 
 # Deployment
 
-## Studio al 10 dicembre 2026
+## Ultimi riscontri su Studio e stato documentale al 14 dicembre 2026
 
 Il pannello di laboratorio e Agenda Studio partono nella sessione utente. In MS-383 il proprietario ha applicato il kit v4 e conservato la versione precedente per il ritorno. Il clone coincide con il bundle offline. Verificati i 29 file installati, il timer attivo e il pannello in mute a -60 dB. MS-384 ha riavviato l'unità della sola shell Plasma e verificato l'esito della notifica durante il controllo ordinario nella sessione Wayland. [Procedura di rilascio e manutenzione](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#piano-di-manutenzione).
 
@@ -20,9 +20,13 @@ MS-385 corregge il calcolo delle scadenze alla riapertura di Agenda Studio. Il 1
 
 MS-388 aggiorna il clone e il bundle offline a `0225995` per i controlli Veeam. Riscontrati albero pulito, corrispondenza dei due script col commit e avvio della CLI. La prima verifica del Full sul deposito definitivo resta aperta in Agenda. [Riscontro MS-388](../../docs/OPERATIONS-LOG.md#ms-388---2026-12-10---strumenti-di-verifica-del-full-rilasciati-su-studio).
 
-MS-395 introduce il blocco condiviso per le scadenze. Prove verdi su Windows e su Linux isolato. Il bundle MS-396 porta `interventi_studio.py` e `manutenzione_studio.py` nel clone e aggiorna la copia installata del secondo modulo nella libreria di Agenda. Il collaudo del deposito TrueNAS è sospeso fino alla rete domestica.
+MS-395 introduce il blocco condiviso per le scadenze. Prove verdi su Windows e su Linux isolato. Il bundle MS-396 porta `interventi_studio.py` e `manutenzione_studio.py` nel clone e aggiorna la copia installata del secondo modulo nella libreria di Agenda. TrueNAS deve ancora essere preparato prima del futuro collaudo sulla rete domestica; nessuna operazione fisica richiesta adesso.
 
 MS-396 prepara il bundle offline `build/rilascio-studio-ms396/` da `0225995` a `7915d59`. Ricognizione su Studio coerente con la base e timer attivo. Passati 11 casi in clone Linux isolato, compresi ritorno del modulo in esercizio e riapplicazione. MS-397 acquisisce la ricevuta dell'operatore e verifica commit, impronta e lettura del calendario. Restano il banner al login e la prima verifica del Full su TrueNAS. [Procedura](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md#rilascio-offline-di-agenda-studio).
+
+## Stato applicativo corrente
+
+Il progetto sviluppa runtime Python, pannello e Agenda Studio. Lo sviluppo e le prove su file avvengono sulla postazione; i rilasci su Studio sono manuali con bundle, verifiche e ritorno documentati. MS-405 modifica soltanto il repository locale: pacchetti, guardie e anonimizzazione non sono stati rilasciati su Studio. Gli identificativi operativi vivono nel livello privato; i trasferimenti usano l'alias studio. Il recupero isolato QEMU e il Full su file restano prove distinte, con limiti dichiarati.
 
 ## Riscontri storici
 
@@ -30,9 +34,9 @@ Il 2026-11-23, ADR-057 e MS-317, il proprietario ha installato e avviato il pann
 
 Aggiornamento 2026-11-18, MS-241 e MS-242: il pieno precedente all'ottimizzazione CPU è copiato e verificato anche sul disco esterno, in una cartella datata nuova. Dopo autorizzazione sui tre nomi esatti sono stati rimossi soltanto i vecchi file esterni di settembre; i tre punti locali restano su Ubuntu. La correzione CPU è riuscita nella sessione corrente; la persistenza dopo riavvio e il ripristino completo restano non provati. Dettagli e limiti nelle procedure del backup e del lavoro remoto del blocco ambiente.
 
-> Questo progetto non ha codice applicativo né un rilascio: la scheda esiste dal 2026-09-30 per la sola sezione del modello di separazione, chiesta dal gate dell'inizializzazione. Fino a quella data era dichiarata non creata per scelta, e il suo equivalente per il trasferimento dei materiali resta `docs/TRANSFER-MANIFEST.md`. Commit e push restano operazioni manuali dell'utente.
+> Fotografia storica del settembre 2026, superata per i fronti applicativi. Allora il progetto non aveva codice applicativo né un rilascio: la scheda esiste dal 2026-09-30 per la sola sezione del modello di separazione, chiesta dal gate dell'inizializzazione. Fino a quella data era dichiarata non creata per scelta, e il suo equivalente per il trasferimento dei materiali resta `docs/TRANSFER-MANIFEST.md`. Commit e push restano operazioni manuali dell'utente.
 
-## Modello di separazione adottato a settembre 2026
+## Modello di separazione adottato a settembre 2026, fotografia storica
 
 > Scelto al gate del 2026-09-30 fra i modelli del catalogo `.claude/skills/separazione-ambienti/RIFERIMENTO.md`, registrato come ADR-024 in `memory/decisions.md`. La spiegazione di ciascuna forma sta in `docs/separazione-ambienti/GUIDA.md`, con le fonti in `docs/separazione-ambienti/FONTI.md`.
 

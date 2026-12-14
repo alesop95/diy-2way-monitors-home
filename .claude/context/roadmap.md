@@ -4,12 +4,14 @@ generated-from-branch: main
 generated-date: 2026-09-04
 covers-paths:
   - docs/**
-last-verified-commit: f4d82731ab4027ed0fea349e0651b4e6e71de76b
+last-verified-commit: 561b387a36a521017e23d11c608bfc78a7d70655
 ---
 
 # Roadmap
 
 ## Direzione corrente
+
+MS-405 adotta anonymization, micro-passi e tutti i sedici comandi-ragionamento su conferme separate. Controllo effettivo, prove locali e parità verificati. La tornata resta aperta su 94 voci senza decisione; PA-033 riprende dopo il gate. PA-042 comprende la storia degli identificativi e la conservazione separata della configurazione privata. Nessuna prova fisica riaperta.
 
 MS-404 identifica le edizioni dei tre libri già autorizzati in PA-033-01. Izhaki: terza edizione, colophon e LoC 2018, ebook online 2017. Senior: esemplare 2011 identificato per ISBN senza dedurre il numero di edizione. Moylan: seconda edizione e copyright 2007. Risposte LoC e Crossref conservate per impronta; lettura tecnica ancora parziale. [Dati e riscontri](../../docs/home-recording/README.md#edizioni-identificate-nel-lotto-pa-033-01). TrueNAS resta da preparare prima del futuro collaudo; nessuna operazione fisica richiesta.
 

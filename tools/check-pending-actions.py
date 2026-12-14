@@ -38,11 +38,16 @@ COPIA_G = Path(r"G:\LIBRARY\LOUDSPEAKERS & ELECTROACOUSTIC\K-ARRAY WORKSHOP\EASE
 # versione di questo controllo inchiodava il percorso su E: e lo spostamento sul Desktop
 # lo avrebbe fatto dichiarare assente, riportando PA-007 a bloccata per un motivo falso.
 # Il nome del file e' l'invariante, non la cartella che lo contiene.
-BACKUP_HOME_NOME = "home-alesop95-2026-09-07.tar"
+# Il nome reale resta nel livello privato; senza configurazione non si cerca un falso nome.
+try:
+    _macchina = json.loads((Path(__file__).resolve().parents[1] / "_notes" / "studio-macchina.json").read_text(encoding="utf-8"))
+except FileNotFoundError:
+    _macchina = {}
+BACKUP_HOME_NOME = _macchina.get("backup_home_nome")
 BACKUP_HOME_CANDIDATI = [
     Path(r"C:\Users\Utente\Desktop\_backup-ubuntu-studio") / BACKUP_HOME_NOME,
     Path(r"E:\_backup-ubuntu-studio") / BACKUP_HOME_NOME,
-]
+] if BACKUP_HOME_NOME else []
 BACKUP_HOME_BYTE = 4_662_927_360
 
 
@@ -265,7 +270,7 @@ def controlla_manuali() -> None:
             print("  Attenzione: porta via l'unica copia delle 8 voci scartate dal censimento.")
         else:
             print("  BLOCCATA: manca il backup di /home fuori dalla macchina, cioe' la fase 1.3.")
-            print("  Cercato come " + BACKUP_HOME_NOME + " in: "
+            print("  Cercato come " + (BACKUP_HOME_NOME or "<configurare _notes/studio-macchina.json>") + " in: "
                   + ", ".join(str(p.parent) for p in BACKUP_HOME_CANDIDATI))
     else:
         riga("ok", "COMPIUTA: la cartella non e' piu' sul Desktop")
@@ -528,9 +533,9 @@ def controlla_voci_recenti() -> None:
 
     print("\nPA-022  Indirizzo stabile e accesso alla macchina nella rete di casa")
     riga("  ", "macchina nella rete di casa: NO al 2026-10-01, sta nella rete dell'azienda")
-    riga("ok", "MAC di enp3s0 noto e verificato il 2026-10-01: 2c:4d:54:53:a4:fb")
+    riga("ok", "MAC di enp3s0 verificato il 2026-10-01; valore nel livello privato")
     print("  BLOCCATA dal trasloco. Allora: prenotazione DHCP sul router di casa per quel")
-    print("  MAC e alias studio aggiornato, perche' oggi punta a 10.61.10.204.")
+    print("  MAC e alias studio da aggiornare dopo il trasferimento nella rete di casa.")
 
     print("\nPA-023  Configurare le credenziali dei tre strumenti di ricerca")
     tolti = not Path("E:/diy-2way-monitors-home/.mcp.json").exists() and not Path("E:/diy-2way-monitors-home/.venv").exists()

@@ -154,7 +154,7 @@ Due avvertenze di conduzione, entrambe nate da prove sprecate e non da prudenza 
 
 Un tono puro non dichiara la propria identità, quindi una prova alternata accerta che i canali siano due e distinti ma non quale sia quale: l'informazione sull'ordine sta nell'istante iniziale, che l'ascoltatore perde se arriva a riproduzione avviata, e un cablaggio invertito produrrebbe la stessa osservazione. Le due forme che risolvono il problema sono il segnale parlato, indipendente dal momento in cui si ascolta, e una sequenza con una pausa iniziale dichiarata, che riporta l'istante iniziale sotto il controllo di chi ascolta.
 
-La forma usata su `alessio-ubuntustudio` il 2026-09-21 è la seconda, su preferenza dell'utente per il tono puro: trenta secondi di silenzio dichiarati, venti secondi sul solo canale sinistro, quattro secondi di silenzio, venti secondi sul solo canale destro. Della sua invocazione esatta il registro conserva la struttura e l'esito e non il testo del comando, quindi la forma che segue è quella che produce quella struttura e va confermata alla prima riesecuzione invece di essere data per verificata: `speaker-test` seleziona il canale singolo con l'opzione `-s`, dove `1` è il sinistro e `2` il destro.
+La forma usata su `<host-studio>` il 2026-09-21 è la seconda, su preferenza dell'utente per il tono puro: trenta secondi di silenzio dichiarati, venti secondi sul solo canale sinistro, quattro secondi di silenzio, venti secondi sul solo canale destro. Della sua invocazione esatta il registro conserva la struttura e l'esito e non il testo del comando, quindi la forma che segue è quella che produce quella struttura e va confermata alla prima riesecuzione invece di essere data per verificata: `speaker-test` seleziona il canale singolo con l'opzione `-s`, dove `1` è il sinistro e `2` il destro.
 
 Il criterio è che il primo tono si senta a sinistra e il secondo a destra. Una inversione va accertata qui e non dopo, perché si propaga a ogni misura stereo successiva ed è invisibile all'ascolto ordinario.
 
@@ -202,49 +202,49 @@ Ogni voce nasce da un caso osservato su una macchina reale fra il 20 e il 21 set
 
 Sintomo: `pactl info` riporta `auto_null`, `pactl list short cards` non riporta alcuna scheda e `wpctl status` mostra la sola uscita fittizia, mentre `/proc/asound/cards` e `aplay -l` riportano regolarmente la scheda integrata. Causa: la sessione attiva del posto non è quella dell'utente, tipicamente perché lo schermo di accesso la tiene, quindi la lista di controllo di accesso sui nodi di `/dev/snd/` è assegnata a quell'altra sessione. Rimedio: fare un accesso alla sessione grafica dell'utente, non sbloccare uno schermo, e ripetere la misura.
 
-La parte da non sbagliare è l'interpretazione prima del rimedio. Questa misura non dice che la catena audio sia guasta e non dice che funzioni: è vacua, e trattarla come un esito è il difetto che la regola sulle prove che misurano descrive. Osservato su `alessio-ubuntustudio` il 2026-09-20 dentro la fotografia della fase 11, dove per giunta compariva accanto a decine di voci corrette, che è il modo in cui una misura senza valore passa inosservata.
+La parte da non sbagliare è l'interpretazione prima del rimedio. Questa misura non dice che la catena audio sia guasta e non dice che funzioni: è vacua, e trattarla come un esito è il difetto che la regola sulle prove che misurano descrive. Osservato su `<host-studio>` il 2026-09-20 dentro la fotografia della fase 11, dove per giunta compariva accanto a decine di voci corrette, che è il modo in cui una misura senza valore passa inosservata.
 
 ### B, la stessa misura da SSH che prima era cieca e ora non lo è
 
 Sintomo: una pagina o un microstep dichiarano che la misura raccolta da SSH non sia informativa, e la misura raccolta da SSH è invece corretta. Causa: quella dichiarazione era contingente sullo stato del posto e non sul canale, e lo stato è cambiato, tipicamente per un riavvio o per un accesso alla console. Rimedio: riprovare il canale invece di darlo per cieco, e correggere la portata dell'affermazione dove è scritta.
 
-Vale come regola oltre l'audio, ed è la stessa che governa le etichette di indisponibilità delle fonti: una etichetta che sopravvive alla propria causa scoraggia dal misurare, e costa più della sua assenza. Osservato il 2026-09-21 su `alessio-ubuntustudio`, ed è la correzione di portata registrata in MS-156.
+Vale come regola oltre l'audio, ed è la stessa che governa le etichette di indisponibilità delle fonti: una etichetta che sopravvive alla propria causa scoraggia dal misurare, e costa più della sua assenza. Osservato il 2026-09-21 su `<host-studio>`, ed è la correzione di portata registrata in MS-156.
 
 ### C, l'utente appartiene ai gruppi e il processo audio no
 
 Sintomo: `id` elenca i gruppi `audio` e `pipewire`, mentre la riga `Groups` del processo di gestione audio non li contiene. Causa: quel processo è nato prima che i gruppi fossero assegnati, e un processo non rilegge mai i propri gruppi; appartenendo al gestore di servizi dell'utente, sopravvive al logout grafico finché esiste una qualunque sessione di quell'utente, connessioni SSH comprese. Rimedio: riavviare la macchina. Riavviare il servizio non serve, perché eredita i gruppi del gestore che lo lancia.
 
-Osservato su `alessio-ubuntustudio` il 2026-09-20, con un processo nato il 2026-09-09 alle 12:57, cioè prima che l'utente fosse aggiunto ai due gruppi lo stesso giorno più tardi, e chiuso dal riavvio del 2026-09-21 alle 16:04. È la terza occorrenza in dodici giorni della stessa forma, dopo il PATH non rilette da un terminale aperto e il gruppo `veeam` mancante in una sessione nata prima dell'installazione del pacchetto.
+Osservato su `<host-studio>` il 2026-09-20, con un processo nato il 2026-09-09 alle 12:57, cioè prima che l'utente fosse aggiunto ai due gruppi lo stesso giorno più tardi, e chiuso dal riavvio del 2026-09-21 alle 16:04. È la terza occorrenza in dodici giorni della stessa forma, dopo il PATH non rilette da un terminale aperto e il gruppo `veeam` mancante in una sessione nata prima dell'installazione del pacchetto.
 
 ### D, tutti i profili analogici dichiarati non disponibili
 
 Sintomo: `pactl list cards` riporta `available: no` su ogni profilo analogico e le porte di uscita analogica come non disponibili, mentre i profili digitali sono disponibili. Causa: il rilevamento della presenza sui jack funziona e le prese sono libere. Rimedio: collegare qualcosa al jack, dopo il che i profili passano a disponibili e il server audio seleziona da sé l'analogico, che ha priorità maggiore.
 
-Non c'è nulla da configurare, ed è il punto in cui si perde tempo cercando un driver. Osservato su `alessio-ubuntustudio` il 2026-09-21 in entrambi i versi, cioè il passaggio a disponibile collegando le cuffie e il ritorno a non disponibile dopo il riavvio a prese libere.
+Non c'è nulla da configurare, ed è il punto in cui si perde tempo cercando un driver. Osservato su `<host-studio>` il 2026-09-21 in entrambi i versi, cioè il passaggio a disponibile collegando le cuffie e il ritorno a non disponibile dopo il riavvio a prese libere.
 
 ### E, l'uscita torna digitale dopo ogni riavvio
 
 Sintomo: il sink predefinito è quello S/PDIF a ogni avvio, anche dopo aver usato l'uscita analogica. Causa: nessuna preferenza di profilo è registrata, perché il passaggio all'analogico era una selezione automatica e non una scelta, e a prese libere il profilo digitale è il più prioritario fra quelli disponibili, dato che una presa S/PDIF non ha rilevamento della presenza e dichiara la propria disponibilità come sconosciuta invece di dichiararsi vuota. Rimedio: nessuno, se il jack analogico verrà occupato, perché l'analogico torna da sé; dove serva una uscita fissa indipendente dai jack, la preferenza va dichiarata esplicitamente.
 
-La diagnosi che separa questo caso da una impostazione perduta è la fase 8: l'assenza del file `default-profile` dimostra che non c'era alcuna scelta da perdere. Osservato su `alessio-ubuntustudio` il 2026-09-21.
+La diagnosi che separa questo caso da una impostazione perduta è la fase 8: l'assenza del file `default-profile` dimostra che non c'era alcuna scelta da perdere. Osservato su `<host-studio>` il 2026-09-21.
 
 ### F, una prova di ascolto dà un esito che non corrisponde ad alcuna prova
 
 Sintomo: l'ascoltatore riferisce una sequenza che nessuna delle prove lanciate produce, per esempio un canale ripetuto e poi entrambi. Causa: due riproduzioni sovrapposte sullo stesso dispositivo, perché la precedente non era terminata; il suo limite di tempo era più lungo di quanto si credesse e una riproduzione non lascia traccia visibile a chi la lancia da remoto. Rimedio: fermare tutto, verificare il silenzio con `pgrep` sul processo di prova e con il conteggio dei flussi verso l'uscita, e rifare la prova.
 
-Osservato il 2026-09-21 su `alessio-ubuntustudio`, ed è un errore di conduzione mio e non della catena. La regola che ne discende sta nella fase 5: lo stato di una riproduzione si legge, non si deduce dal tempo trascorso.
+Osservato il 2026-09-21 su `<host-studio>`, ed è un errore di conduzione mio e non della catena. La regola che ne discende sta nella fase 5: lo stato di una riproduzione si legge, non si deduce dal tempo trascorso.
 
 ### G, la prova conferma i canali ma non il loro ordine
 
 Sintomo: l'ascoltatore riferisce che i canali si alternano correttamente, e resta impossibile dire se il sinistro sia il sinistro. Causa: un tono alternato porta l'informazione sull'ordine nel solo istante iniziale, che si perde sedendosi a riproduzione avviata; un cablaggio invertito produce la stessa osservazione. Rimedio: usare un segnale parlato, che dichiara il proprio nome, oppure una sequenza con pausa iniziale dichiarata, come nella fase 6.
 
-Osservato due volte di fila il 2026-09-21 su `alessio-ubuntustudio`, ed è la ragione per cui la fase 6 esiste come fase separata dalla 5.
+Osservato due volte di fila il 2026-09-21 su `<host-studio>`, ed è la ragione per cui la fase 6 esiste come fase separata dalla 5.
 
 ### H, l'uscita HDMI muta con il volume a zero
 
 Sintomo: selezionando l'uscita HDMI non si sente nulla, con lo stato di silenziamento disattivato, che è la forma in cui una configurazione si maschera da guasto. Causa: lo stato conservato da WirePlumber registra per quella porta i volumi dei due canali a zero. Rimedio: alzare il volume di quella porta, oppure rimuovere la voce dallo stato conservato, dopo averne letto il contenuto.
 
-Su `alessio-ubuntustudio` la voce esiste, porta la data del 14 novembre 2025 ed è un residuo del sistema precedente, sopravvissuto dentro `/home` alla reinstallazione dell'8 settembre 2026. Oggi è inerte perché l'HDMI non è in uso, e sta qui perché si manifesterebbe molto dopo, quando nessuno collegherebbe più il sintomo alla sua causa. Di passaggio è una conferma indipendente che `/home` sia sopravvissuto: un file di stato di undici mesi prima non potrebbe esistere su un filesystem creato a settembre.
+Su `<host-studio>` la voce esiste, porta la data del 14 novembre 2025 ed è un residuo del sistema precedente, sopravvissuto dentro `/home` alla reinstallazione dell'8 settembre 2026. Oggi è inerte perché l'HDMI non è in uso, e sta qui perché si manifesterebbe molto dopo, quando nessuno collegherebbe più il sintomo alla sua causa. Di passaggio è una conferma indipendente che `/home` sia sopravvissuto: un file di stato di undici mesi prima non potrebbe esistere su un filesystem creato a settembre.
 
 ## Il criterio che chiude
 

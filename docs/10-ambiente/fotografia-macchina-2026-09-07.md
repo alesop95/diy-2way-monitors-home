@@ -56,7 +56,7 @@ Questo è un riscontro che vale registrare, perché è la prima volta che una af
 
 Il nome della macchina è `i7-6700-16GBDDR4-500GBSSD`, che descrive l'hardware e conferma quanto documentato: processore i7-6700, 16 GB di RAM DDR4, SSD da 500 GB.
 
-L'utente è `alesop95`, con identificativo numerico 1000, e appartiene fra gli altri ai gruppi `sudo`, `audio` e `plugdev`. L'appartenenza al gruppo `audio` è uno dei controlli previsti dalla fase 6 della procedura, e risulta già soddisfatto.
+L'utente è `<utente-studio>`, con identificativo numerico 1000, e appartiene fra gli altri ai gruppi `sudo`, `audio` e `plugdev`. L'appartenenza al gruppo `audio` è uno dei controlli previsti dalla fase 6 della procedura, e risulta già soddisfatto.
 
 Il sistema è Ubuntu 25.04, nome in codice `plucky`, con kernel `6.14.0-35-generic`.
 
@@ -108,7 +108,7 @@ Va infine registrato che *la Scarlett 2i2 non è collegata*. L'elenco USB non ri
 
 ## L'ambiente Wine reale
 
-C'è *un solo prefix*, ed è quello di default: `/home/alesop95/.wine`. Non esistono prefix separati per programma.
+C'è *un solo prefix*, ed è quello di default: `/home/<utente-studio>/.wine`. Non esistono prefix separati per programma.
 
 Questo chiude *entrambe* le lacune dichiarate nello storico di Akabak e VACS. In quale prefix i due programmi siano installati: nel prefix condiviso di default, secondo l'approccio che il documento sorgente chiamava fare come per Akabak e di cui riconosceva il rischio. E quale variante di VACS sia installata e come fu risolto il suo fallimento iniziale: è la variante a *32 bit*, `VACS_32.exe`, ed è quella la risoluzione.
 
@@ -142,7 +142,7 @@ La decisione resta quindi difendibile, ma su tre motivi invece di quattro, e con
 
 La fase 0.3 chiede lo stato di salute del disco con `smartctl`, e quel comando richiede privilegi. Vale spiegare perché in modo preciso, invece di fermarsi a constatarlo, perché la ragione indica anche quali alternative esistono e quali no.
 
-I dati SMART di un disco NVMe si leggono interrogando il controller, che sul sistema è il dispositivo a caratteri `/dev/nvme0`. I suoi permessi sono `crw------- root root`, cioè lettura e scrittura per il solo utente root, senza alcun gruppo a cui delegare l'accesso. Il dispositivo a blocchi `/dev/nvme0n1` è invece `brw-rw---- root disk`, quindi accessibile al gruppo `disk`, ma l'utente `alesop95` appartiene ai gruppi `adm`, `cdrom`, `sudo`, `audio`, `dip`, `plugdev`, `users` e `lpadmin`, e *non* a `disk`. Non esiste quindi una via non privilegiata: né per appartenenza a un gruppo, né tramite `udisksctl`, che su questa macchina non è installato.
+I dati SMART di un disco NVMe si leggono interrogando il controller, che sul sistema è il dispositivo a caratteri `/dev/nvme0`. I suoi permessi sono `crw------- root root`, cioè lettura e scrittura per il solo utente root, senza alcun gruppo a cui delegare l'accesso. Il dispositivo a blocchi `/dev/nvme0n1` è invece `brw-rw---- root disk`, quindi accessibile al gruppo `disk`, ma l'utente `<utente-studio>` appartiene ai gruppi `adm`, `cdrom`, `sudo`, `audio`, `dip`, `plugdev`, `users` e `lpadmin`, e *non* a `disk`. Non esiste quindi una via non privilegiata: né per appartenenza a un gruppo, né tramite `udisksctl`, che su questa macchina non è installato.
 
 Tre informazioni si ricavano comunque, e due di esse correggono o completano quanto era documentato.
 

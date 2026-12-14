@@ -15,7 +15,7 @@ Un prefix[^1] non è una cartella di lavoro né una cartella di installazione: �
 La struttura si legge con un comando. Sul prefix appena creato per VituixCAD il primo livello contiene due voci.
 
 ```
-drwxrwxr-x 4 alesop95 alesop95 4096 Sep 14 11:02 /home/alesop95/wineprefixes/vituixcad64
+drwxrwxr-x 4 <utente-studio> <utente-studio> 4096 Sep 14 11:02 /home/<utente-studio>/wineprefixes/vituixcad64
 dosdevices
 drive_c
 ```
@@ -32,12 +32,12 @@ La prima è attesa. La seconda dice una cosa che vale conoscere: la lettera `Z:`
 Accanto a questo c'è un secondo meccanismo di collegamento, dentro la cartella utente del prefix.
 
 ```
-lrwxrwxrwx Desktop   -> /home/alesop95/Desktop
-lrwxrwxrwx Documents -> /home/alesop95/Documents
-lrwxrwxrwx Downloads -> /home/alesop95/Downloads
+lrwxrwxrwx Desktop   -> /home/<utente-studio>/Desktop
+lrwxrwxrwx Documents -> /home/<utente-studio>/Documents
+lrwxrwxrwx Downloads -> /home/<utente-studio>/Downloads
 ```
 
-Le cartelle personali dell'utente Windows non sono cartelle vere dentro il prefix: sono collegamenti a quelle Linux. Ne discende un fatto che il progetto ha usato per una decisione, in MS-096: `C:\users\alesop95\Documents\AkabakProjects` e `~/Documents/AkabakProjects` sono la stessa cartella. Poter scegliere un percorso su `C:` invece che su `Z:` senza per questo nascondere i file dentro il prefix è il motivo per cui la radice di lavoro dei progetti è stata messa là e non altrove: un programma Windows si aspetta di lavorare su `C:`, e `Z:` è la via che più facilmente incontra difetti nei programmi vecchi.
+Le cartelle personali dell'utente Windows non sono cartelle vere dentro il prefix: sono collegamenti a quelle Linux. Ne discende un fatto che il progetto ha usato per una decisione, in MS-096: `C:\users\<utente-studio>\Documents\AkabakProjects` e `~/Documents/AkabakProjects` sono la stessa cartella. Poter scegliere un percorso su `C:` invece che su `Z:` senza per questo nascondere i file dentro il prefix è il motivo per cui la radice di lavoro dei progetti è stata messa là e non altrove: un programma Windows si aspetta di lavorare su `C:`, e `Z:` è la via che più facilmente incontra difetti nei programmi vecchi.
 
 Il terzo componente del prefix non si vede nell'elenco perché è un file: il registro. Wine lo tiene in tre file di testo nella radice del prefix, cioè `system.reg`, `user.reg` e `userdef.reg`, che sono l'equivalente delle arnie del registro di Windows. È un dettaglio operativamente prezioso, perché rende ispezionabile con `grep` uno stato che su Windows richiederebbe un editor dedicato. La prima riga di `system.reg` dichiara l'architettura del prefix.
 
@@ -76,7 +76,7 @@ Il costo dello spazio è inoltre minore di quanto sembri, perché il grosso di u
 Il comando prescritto per creare il prefix di VituixCAD ha risposto così.
 
 ```
-wine: chdir to /home/alesop95/wineprefixes/vituixcad64 : No such file or directory
+wine: chdir to /home/<utente-studio>/wineprefixes/vituixcad64 : No such file or directory
 ```
 
 Il messaggio va letto per quello che dice, ed è una distinzione che si perde facilmente: Wine non stava tentando di creare la cartella, stava tentando di entrarci. La causa è che Wine crea la cartella del prefix ma non le cartelle che la contengono, e `~/wineprefixes` non esisteva affatto, perché l'unico prefix presente sulla macchina, `~/.wine`, sta direttamente nella cartella dell'utente ed è nato lì nel 2025.
@@ -84,7 +84,7 @@ Il messaggio va letto per quello che dice, ed è una distinzione che si perde fa
 La verifica è stata fatta con un prefix usa e getta invece che ragionando: creata la sola cartella padre, lo stesso comando ha risposto in modo diverso.
 
 ```
-wine: created the configuration directory '/home/alesop95/wineprefixes/prova-diagnosi'
+wine: created the configuration directory '/home/<utente-studio>/wineprefixes/prova-diagnosi'
 ```
 
 La parte istruttiva non è il difetto ma la sua estensione. La fase 7 della procedura crea quattro prefix con quattro righe consecutive e non crea mai la cartella che li contiene: chiunque ricostruisse l'ambiente da zero fallirebbe al primo comando con quel messaggio, che parla di un accesso e non di una creazione, e manderebbe la diagnosi sulla pista sbagliata. È lo stesso difetto di forma già incontrato con `winecfg`, cioè un comando prescritto che non può riuscire nell'ambiente in cui la procedura dice di eseguirlo, ed è la ragione per cui una procedura non eseguita non è una procedura verificata.
