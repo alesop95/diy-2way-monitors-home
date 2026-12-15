@@ -277,7 +277,7 @@ voci:
     livello: 2
     dove: sistema di progetto e catalogo del template
     titolo: Gate dei pacchetti opzionali
-    stato: "MS-405: adottati e collaudati anonymization e i sedici comandi-ragionamento; adottata la modalità micro-passi. MS-407 configura il tutor matematico locale. Censimenti e rinvii motivati: 24 decisioni, 83 voci ancora prive di decisione. Tornata complessiva aperta."
+    stato: "MS-405: adottati e collaudati anonymization e i sedici comandi-ragionamento; adottata la modalità micro-passi. MS-407 configura il tutor matematico locale. MS-408 recupera i rifiuti ADR-031 e registra i rinvii da fatti. MS-409 censisce quattro pacchetti in uso su conferma; MS-410 adotta e collauda verifica-link: 49 decisioni, 58 voci ancora prive di decisione; tornata complessiva aperta."
     passo: "Continuare la valutazione per settore, conservando i rifiuti precedenti; chiedere soltanto le nuove capacità pertinenti. PA-033 riprende dopo il gate."
     fonte: ".claude/pacchetti.json"
   - id: 46

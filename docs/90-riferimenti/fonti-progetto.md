@@ -2,7 +2,7 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-11. La mappa contiene 345 identità e 584 punti d’uso nei 166 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-11. La mappa contiene 359 identità e 584 punti d’uso nei 169 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
 Letture documentate: 155 (1 a copertura integrale, 154 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
@@ -42,9 +42,12 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-1749304317C1B8D7](#src-1749304317c1b8d7) | docs.kernel.org | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-18E5A475096DE953](#src-18e5a475096de953) | Model 12 su Linux Mint e Ardour, forum | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-1993CF689FB0CAD7](#src-1993cf689fb0cad7) | Pagina del software dell’analizzatore Pico | fonte_del_confronto_storico | registrata | 2 |
+| [SRC-1BABA7EE4B4CEFEA](#src-1baba7ee4b4cefea) | Riferimento web già dichiarato in research-vault/paper/olson1951enclosures.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-1BF23F483EB65EB9](#src-1bf23f483eb65eb9) | scheda Yamaha MG10XU, UAC2 | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-1D43D50DF26CFC89](#src-1d43d50df26cfc89) | discourse.ubuntu.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-1E64BCA3F77728E0](#src-1e64bca3f77728e0) | manuals.plus | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-2225F4F1C215679A](#src-2225f4f1c215679a) | Riferimento web già dichiarato in research-vault/paper/small1973vented1.md | riferimento_storico | da_riconciliare | 0 |
+| [SRC-25B7CE0E98D1122A](#src-25b7ce0e98d1122a) | Riferimento web già dichiarato in .claude/norme/git-commands-format.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-272C2DDA8ECFE3EF](#src-272c2dda8ecfe3ef) | www.daytonaudio.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-291D9DCB7A5D4F3F](#src-291d9dcb7a5d4f3f) | www.hifiberry.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-2AFD8DC105BFCA8A](#src-2afd8dc105bfca8a) | pw-dump | documentazione_software_primaria | verificata | 3 |
@@ -96,6 +99,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-5819A24C58339C92](#src-5819a24c58339c92) | rivenditore che dichiara la classe | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-5D7D7A4878B121F2](#src-5d7d7a4878b121f2) | www.thomann.it | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-5DF473E2037417C6](#src-5df473e2037417c6) | raw.githubusercontent.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-5E0BBD9753956CE4](#src-5e0bbd9753956ce4) | Riferimento web già dichiarato in research-vault/paper/rife1989mls.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-5E5C8885E8C146B9](#src-5e5c8885e8c146b9) | ramsete.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-5EB913F2C1C3329D](#src-5eb913f2c1c3329d) | www.hifiberry.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-5F34ED4912D5D4D1](#src-5f34ed4912d5d4d1) | github.com | riferimento_storico_da_classificare | da_verificare | 2 |
@@ -110,6 +114,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-654261862AFF3D48](#src-654261862aff3d48) | www.costruireaudio.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-65B9780C024097DA](#src-65b9780c024097da) | www.raspberrypi.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-67638E56DCD481F3](#src-67638e56dcd481f3) | github.com | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-679D869ED7A23BFA](#src-679d869ed7a23bfa) | Riferimento web già dichiarato in research-vault/paper/thiele1971vented2.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-67BB5CCCC44C999A](#src-67bb5cccc44c999a) | stessa patch | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-67BD8DE1B5270227](#src-67bd8de1b5270227) | www.dell.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-681C2BD439C79616](#src-681c2bd439c79616) | www.parts-express.com | riferimento_storico_da_classificare | da_verificare | 1 |
@@ -135,9 +140,11 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-76785B7EC0211534](#src-76785b7ec0211534) | aes.org | riferimento_storico_da_classificare | da_verificare | 5 |
 | [SRC-77107B9A34C92A4B](#src-77107b9a34c92a4b) | dispositivi supportati dall'interfaccia di controllo | fonte_del_confronto_storico | registrata | 3 |
 | [SRC-777BC2D6137E5046](#src-777bc2d6137e5046) | www.hypex.nl | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-78F638A06F4EC264](#src-78f638a06f4ec264) | Riferimento web già dichiarato in research-vault/paper/leach2002inductance.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-79A463AFA89BAA4B](#src-79a463afa89baa4b) | cdimage.ubuntu.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-79F5C548C88F30A7](#src-79f5c548c88f30a7) | www.audiophonics.fr | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-7AE1871A9DD812E0](#src-7ae1871a9dd812e0) | frase su classe e Linux, prezzo in USD | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-7AFBBF67FB47DD4F](#src-7afbbf67fb47dd4f) | Riferimento web già dichiarato in .claude/norme/git-commands-format.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-7C73408D22C56636](#src-7c73408d22c56636) | www.ti.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-7CA41567B01945DF](#src-7ca41567b01945df) | pagina prodotto | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-7DD3D4A2C287445A](#src-7dd3d4a2c287445a) | prezzo CQ-18T | fonte_del_confronto_storico | registrata | 1 |
@@ -211,6 +218,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-B5FFC3376179796E](#src-b5ffc3376179796e) | www.simplywise.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-BA1FD932A2DB210A](#src-ba1fd932a2db210a) | support.audient.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-BCE9D7DE4671AA2B](#src-bce9d7de4671aa2b) | discourse.ubuntu.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-BDE053E0E44B9CB8](#src-bde053e0e44b9cb8) | Riferimento web già dichiarato in research-vault/paper/lipshitz1982audibility.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-BITNER-LP0285](#src-bitner-lp0285) | BiTsound INSTAL Speaker Cable OFC | scheda_produttore | verificata | 2 |
 | [SRC-C135A8E0A1D033DE](#src-c135a8e0a1d033de) | changelog Ubuntu della versione candidata | riferimento_storico_da_classificare | da_verificare | 3 |
 | [SRC-C1ED38714AD119C2](#src-c1ed38714ad119c2) | FreeCAD 1.1.4 | riferimento_storico_da_classificare | da_verificare | 4 |
@@ -267,6 +275,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-E79EBC4DFC33F26B](#src-e79ebc4dfc33f26b) | www.thomann.it | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-E7F0967B89CB3576](#src-e7f0967b89cb3576) | auverdion.de | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-E87C94B21640C6FA](#src-e87c94b21640c6fa) | www.manualslib.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-EAB05326486CE68D](#src-eab05326486ce68d) | Riferimento web già dichiarato in research-vault/paper/olson1969enclosures.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-EC63B8F664A1018E](#src-ec63b8f664a1018e) | www.kiriengine.app | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-ECB23F8679E02BEF](#src-ecb23f8679e02bef) | fonte Yamaha originale | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-ED2D0EEA28C51188](#src-ed2d0eea28c51188) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
@@ -275,15 +284,20 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-EKO-XL-XB-USER-PDF](#src-eko-xl-xb-user-pdf) | XL, XB-Series Amplifications Operating Instructions | manuale_locale_fornito | verificata | 2 |
 | [SRC-F188F9D10967D8C7](#src-f188f9d10967d8c7) | oalib.hlsresearch.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-F24E79B661278617](#src-f24e79b661278617) | mcp.openalex.org | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-F3AA57B5E7867E6B](#src-f3aa57b5e7867e6b) | Riferimento web già dichiarato in research-vault/paper/olive2004preference1.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-F3FDD7F658367DE0](#src-f3fdd7f658367de0) | USB del V71, Vendor e Generic | fonte_del_confronto_storico | registrata | 1 |
+| [SRC-F455040FC375FBFC](#src-f455040fc375fbfc) | Riferimento web già dichiarato in research-vault/paper/mueller2001sweeps.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-F5078198525D1342](#src-f5078198525d1342) | www.diyaudio.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-F6489F680938A008](#src-f6489f680938a008) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-F67F8D8838B4D874](#src-f67f8d8838b4d874) | specifiche AR12c, esaurita | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-F76D539A38C56585](#src-f76d539a38c56585) | www.afmg.eu | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-F8334180A5A5F150](#src-f8334180a5a5f150) | Riferimento web già dichiarato in research-vault/paper/vanderkooy1984phase.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-F89A383016D35EAF](#src-f89a383016d35eaf) | File-Level Backup | manuale_produttore | verificata | 1 |
 | [SRC-F8AF1EB59952D5FE](#src-f8af1eb59952d5fe) | cdimage.ubuntu.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-F938A767D3D0E1AA](#src-f938a767d3d0e1aa) | www.behringer.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-FB3D5DC36ABEED1C](#src-fb3d5dc36abeed1c) | Riferimento web già dichiarato in research-vault/paper/leach2002inductance.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-FC31BF0DE8D082C2](#src-fc31bf0de8d082c2) | sound-au.com | riferimento_storico_da_classificare | da_verificare | 1 |
+| [SRC-FCF4B1DF821B4C9C](#src-fcf4b1df821b4c9c) | Riferimento web già dichiarato in .claude/norme/git-commands-format.md | riferimento_storico | da_riconciliare | 0 |
 | [SRC-FD42B4DF08EA2DEB](#src-fd42b4df08ea2deb) | produttore | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-FD991D2C270A2225](#src-fd991d2c270a2225) | manuale systemd 259 | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-FOSI-V3-MANUAL](#src-fosi-v3-manual) | Fosi Audio V3 Product User Instruction | manuale_produttore | verificata | 3 |
@@ -1004,6 +1018,27 @@ Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-04
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
 
+## SRC-1BABA7EE4B4CEFEA
+
+Riferimento web già dichiarato in research-vault/paper/olson1951enclosures.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Audio/1951_Audio/Olson_On_Diffraction/Direct_Radiator_LS_Enclosures.pdf](https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Audio/1951_Audio/Olson_On_Diffraction/Direct_Radiator_LS_Enclosures.pdf).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/olson1951enclosures.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
 ## SRC-1BF23F483EB65EB9
 
 scheda Yamaha MG10XU, UAC2
@@ -1055,6 +1090,48 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Fonti non lette», riga 288.
 
 Contesto locale: - `https://support.arturia.com/hc/en-us/articles/6037520901788-MiniFuse-4-Installation-and-Update` e `https://manuals.plus/asin/B00QHURLHM`: non lette, risposta 403; la conformità alla classe del MiniFuse 4 non è dichiarata in nessuna pagina letta
+
+
+## SRC-2225F4F1C215679A
+
+Riferimento web già dichiarato in research-vault/paper/small1973vented1.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://aes2.org/publications/elibrary-page/?id=1967](https://aes2.org/publications/elibrary-page/?id=1967).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/small1973vented1.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
+## SRC-25B7CE0E98D1122A
+
+Riferimento web già dichiarato in .claude/norme/git-commands-format.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://git-scm.com/docs/gitsubmodules](https://git-scm.com/docs/gitsubmodules).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: .claude/norme/git-commands-format.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
 
 
 ## SRC-272C2DDA8ECFE3EF
@@ -2086,6 +2163,27 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/quirks.c` e `https://raw.githubusercontent.com/torvalds/linux/master/sound/usb/mixer_scarlett2.c` (kernel, ramo principale, lette il 2026-10-06 solo nella parte restituita dallo strumento, i primi 100000 caratteri)
 
 
+## SRC-5E0BBD9753956CE4
+
+Riferimento web già dichiarato in research-vault/paper/rife1989mls.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://www.aes.org/e-lib/browse.cfm?elib=6086](https://www.aes.org/e-lib/browse.cfm?elib=6086).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/rife1989mls.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
 ## SRC-5E5C8885E8C146B9
 
 ramsete.com
@@ -2348,6 +2446,27 @@ Contesto locale: Le due famiglie condividono il modo in cui si carica un program
 Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazione-e-dsp.md), sezione «Fonti lette», riga 244.
 
 Contesto locale: - `https://github.com/hifiberry/hifiberry-dsp` (README, letto il 2026-10-06)
+
+
+## SRC-679D869ED7A23BFA
+
+Riferimento web già dichiarato in research-vault/paper/thiele1971vented2.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://aes.org/e-lib/browse.cfm?elib=2163](https://aes.org/e-lib/browse.cfm?elib=2163).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/thiele1971vented2.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
 
 
 ## SRC-67BB5CCCC44C999A
@@ -2867,6 +2986,27 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://www.hypex.nl/products/amplifier-families/fusion-amplifier-family/fusionamp-fa122` (pagina del FA122, letta il 2026-10-06; il prezzo richiede il login)
 
 
+## SRC-78F638A06F4EC264
+
+Riferimento web già dichiarato in research-vault/paper/leach2002inductance.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://leachlegacy.ece.gatech.edu/papers/vcinduc.html](https://leachlegacy.ece.gatech.edu/papers/vcinduc.html).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/leach2002inductance.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
 ## SRC-79A463AFA89BAA4B
 
 cdimage.ubuntu.com
@@ -2922,6 +3062,27 @@ Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-r
 Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 97.
 
 Contesto locale: / https://www.rme-usa.com/fireface-ucx-ii.html / frase su classe e Linux, prezzo in USD / letta /
+
+
+## SRC-7AFBBF67FB47DD4F
+
+Riferimento web già dichiarato in .claude/norme/git-commands-format.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://git-scm.com/docs/git-push#Documentation/git-push.txt---recurse-submodulescheckon-demandonlyno](https://git-scm.com/docs/git-push#Documentation/git-push.txt---recurse-submodulescheckon-demandonlyno).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: .claude/norme/git-commands-format.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
 
 
 ## SRC-7C73408D22C56636
@@ -4449,6 +4610,27 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: Discussione sull'annuncio di Ubuntu Studio 26.04 LTS e note di rilascio sul forum della comunità Ubuntu: `https://discourse.ubuntu.com/t/ubuntu-studio-26-04-lts-released/80832` e `https://discourse.ubuntu.com/t/ubuntu-studio-26-04-lts-release-notes/79113`. Elencate dalla stessa ricerca e non lette.
 
 
+## SRC-BDE053E0E44B9CB8
+
+Riferimento web già dichiarato in research-vault/paper/lipshitz1982audibility.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://www.aes.org/e-lib/browse.cfm?elib=3824](https://www.aes.org/e-lib/browse.cfm?elib=3824).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/lipshitz1982audibility.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
 ## SRC-BITNER-LP0285
 
 BiTsound INSTAL Speaker Cable OFC
@@ -5665,6 +5847,27 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: È l'unico candidato letto che costa meno di cento euro con quattro uscite bilanciate. La pagina del manuale elenca le uscite come "1 x ¼" stereo (Phones), 2 x ¼" TRS (Main Line Out), 2 x XLR (Main Line Out), 4 x ¼" TRS (Playback Line Out), 4 x RCA (Playback Line Out)", e i comandi come "PLAYBACK OUTPUTS A 1/L & 2/R / B
 
 
+## SRC-EAB05326486CE68D
+
+Riferimento web già dichiarato in research-vault/paper/olson1969enclosures.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://aes2.org/publications/elibrary-page/?id=1609](https://aes2.org/publications/elibrary-page/?id=1609).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/olson1969enclosures.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
 ## SRC-EC63B8F664A1018E
 
 www.kiriengine.app
@@ -5809,6 +6012,27 @@ Uso in [.claude/memory/decisions.md](../../.claude/memory/decisions.md), sezione
 Contesto locale: Decisione. `.mcp.json` in radice dichiara il server ufficiale `openalex` su `https://mcp.openalex.org/mcp`, e `.codex/config.toml` lo stesso per Codex. Nessun token nei file: il login OAuth si fa nello store privato del client.
 
 
+## SRC-F3AA57B5E7867E6B
+
+Riferimento web già dichiarato in research-vault/paper/olive2004preference1.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://www.aes.org/e-lib/browse.cfm?elib=12794](https://www.aes.org/e-lib/browse.cfm?elib=12794).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/olive2004preference1.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
 ## SRC-F3FDD7F658367DE0
 
 USB del V71, Vendor e Generic
@@ -5826,6 +6050,27 @@ Usi progettuali dichiarati: Home recording. Riferimento riportato in docs/home-r
 Uso in [docs/home-recording/20-catena-di-ingresso.md](../../docs/home-recording/20-catena-di-ingresso.md), sezione «Fonti», riga 136.
 
 Contesto locale: / https://www.roland.com/global/products/v71/specifications/ / USB del V71, Vendor e Generic / letta /
+
+
+## SRC-F455040FC375FBFC
+
+Riferimento web già dichiarato in research-vault/paper/mueller2001sweeps.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://www.aes.org/e-lib/browse.cfm?elib=10189](https://www.aes.org/e-lib/browse.cfm?elib=10189).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/mueller2001sweeps.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
 
 
 ## SRC-F5078198525D1342
@@ -5898,6 +6143,27 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: Download gratuito di EASE Focus 3: `https://www.afmg.eu/en/ease-focus-3-free-download`
 
 
+## SRC-F8334180A5A5F150
+
+Riferimento web già dichiarato in research-vault/paper/vanderkooy1984phase.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://aes2.org/publications/elibrary-page/?id=11899](https://aes2.org/publications/elibrary-page/?id=11899).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/vanderkooy1984phase.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
 ## SRC-F89A383016D35EAF
 
 File-Level Backup
@@ -5955,6 +6221,27 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 Contesto locale: Behringer ECM8000: `https://www.behringer.com/product.html?modelCode=0506-AAA`
 
 
+## SRC-FB3D5DC36ABEED1C
+
+Riferimento web già dichiarato in research-vault/paper/leach2002inductance.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://aes2.org/publications/elibrary-page/?id=11074](https://aes2.org/publications/elibrary-page/?id=11074).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/leach2002inductance.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
 ## SRC-FC31BF0DE8D082C2
 
 sound-au.com
@@ -5970,6 +6257,27 @@ Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le 
 Uso in [docs/50-progettazione/52-crossover-passivo-o-attivo.md](../../docs/50-progettazione/52-crossover-passivo-o-attivo.md), sezione «Fonti», riga 59.
 
 Contesto locale: Rod Elliott, "Benefits of Bi-Amping (Not Quite Magic, But Close) - Part 1", Elliott Sound Products, pubblicato nel 1998 e aggiornato il 2017-07-07: `https://sound-au.com/bi-amp.htm`. Letta il 2026-10-01 da questo indirizzo, dopo che l'indirizzo `sound.whsites.net` non risolveva il nome. Autorevole su perdite di inserzi
+
+
+## SRC-FCF4B1DF821B4C9C
+
+Riferimento web già dichiarato in .claude/norme/git-commands-format.md
+
+Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.
+
+Fonte canonica: [https://git-scm.com/docs/git-submodule](https://git-scm.com/docs/git-submodule).
+
+Responsabile: Da riconciliare.
+
+Versione: Non identificata.
+
+Verifica: da_riconciliare, data 2026-12-14. Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro.
+
+Lettura: non_letta_in_questo_giro. Rilevato e classificato il solo riferimento; nessun contenuto web aperto.
+
+Usi progettuali dichiarati: MS-410, confronto degli indirizzi citati con i registri. Provenienza: .claude/norme/git-commands-format.md
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
 
 
 ## SRC-FD42B4DF08EA2DEB

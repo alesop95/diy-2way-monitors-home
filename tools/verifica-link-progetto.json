@@ -1,0 +1,23 @@
+{
+  "registri_testo": [
+    "docs/90-riferimenti/fonti-progetto.md",
+    "research-vault/anagrafiche-fonti-web.json",
+    "research-vault/usi-fonti-progetto.json",
+    "research-vault/fonti.json",
+    "research-vault/fonti-proposte.json",
+    "research-vault/tracked-sources.md",
+    "docs/anti-slop/FONTI.md",
+    "docs/separazione-ambienti/FONTI.md"
+  ],
+  "registri_json": [],
+  "esclusi_tracciati": [
+    ".claude/templates/",
+    ".agents/skills/",
+    ".codex/agents/",
+    "research-vault/reference/"
+  ],
+  "cartelle_non_tracciate": [],
+  "non_fonti": "_notes/fonti/link-non-fonti.json",
+  "cache_brevi": "_notes/fonti/link-brevi.json",
+  "_regola": "Il confronto riconosce indirizzi censiti, inclusi candidati e riferimenti non letti; non attribuisce consultazione. Copie di template, wrapper e riferimento importato restano fuori; skill autoriali, codice e documenti tracciati restano nel perimetro."
+}

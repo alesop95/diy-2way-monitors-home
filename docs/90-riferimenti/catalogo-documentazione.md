@@ -4,7 +4,7 @@
 
 Radice di questa postazione: `E:\diy-2way-monitors-home`. Ogni percorso relativo delle tabelle va aggiunto a questa radice. Il [CSV completo](../../data/catalogo-documentazione.csv) include anche il percorso assoluto Windows. L’elenco censisce i file pubblicabili presenti, compresi quelli ancora da aggiungere manualmente a git; esclude template, binari, appunti privati e fonti della biblioteca esterna.
 
-222 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
+225 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
 
 Per le prove binarie correnti, i manuali privati, i modelli CAD e gli archivi dei tentativi precedenti consultare la [mappa degli artefatti](artefatti-e-prove.md). Per fonti e punti d’uso consultare la [mappa del pedigree](fonti-progetto.md).
 
@@ -36,6 +36,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [docs/10-ambiente/setup-macchina-2026-09.md](../../docs/10-ambiente/setup-macchina-2026-09.md) |
 | [docs/10-ambiente/ubuntu-studio-installazione.md](../../docs/10-ambiente/ubuntu-studio-installazione.md) |
 | [docs/10-ambiente/veeam-agent-linux.md](../../docs/10-ambiente/veeam-agent-linux.md) |
+| [docs/10-ambiente/verifica-dei-collegamenti.md](../../docs/10-ambiente/verifica-dei-collegamenti.md) |
 | [docs/10-ambiente/verifica-prima-del-trasferimento.md](../../docs/10-ambiente/verifica-prima-del-trasferimento.md) |
 | [docs/10-ambiente/wine-configurazione.md](../../docs/10-ambiente/wine-configurazione.md) |
 | [docs/10-ambiente/wine-corredo-progetto-stanza.md](../../docs/10-ambiente/wine-corredo-progetto-stanza.md) |
@@ -120,6 +121,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [docs/piani/2026-11-30-completamento-nominale.md](../../docs/piani/2026-11-30-completamento-nominale.md) |
 | [docs/separazione-ambienti/FONTI.md](../../docs/separazione-ambienti/FONTI.md) |
 | [docs/separazione-ambienti/GUIDA.md](../../docs/separazione-ambienti/GUIDA.md) |
+| [docs/superpowers/plans/2026-12-14-verifica-link.md](../../docs/superpowers/plans/2026-12-14-verifica-link.md) |
 
 ## Contesto e didattica
 
@@ -144,6 +146,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [.claude/context/refactor-13-distinta-e-compatibilita.md](../../.claude/context/refactor-13-distinta-e-compatibilita.md) |
 | [.claude/context/refactor-14-eccezioni-che-scadono.md](../../.claude/context/refactor-14-eccezioni-che-scadono.md) |
 | [.claude/context/refactor-15-tutor-e-prove-di-apprendimento.md](../../.claude/context/refactor-15-tutor-e-prove-di-apprendimento.md) |
+| [.claude/context/refactor-16-la-configurazione-del-controllo.md](../../.claude/context/refactor-16-la-configurazione-del-controllo.md) |
 | [.claude/context/roadmap.md](../../.claude/context/roadmap.md) |
 | [.claude/context/studio-didattico-master.md](../../.claude/context/studio-didattico-master.md) |
 

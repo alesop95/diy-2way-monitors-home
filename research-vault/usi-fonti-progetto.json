@@ -2,7 +2,7 @@
   "schema": "fonti-usi-audio-1",
   "data": "2026-12-11",
   "perimetro": {
-    "file": 166,
+    "file": 169,
     "radici": [
       "docs",
       ".claude/context",
@@ -930,6 +930,27 @@
       ]
     },
     {
+      "id": "SRC-1BABA7EE4B4CEFEA",
+      "url": "https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Audio/1951_Audio/Olson_On_Diffraction/Direct_Radiator_LS_Enclosures.pdf",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in research-vault/paper/olson1951enclosures.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/olson1951enclosures.md",
+      "usi": []
+    },
+    {
       "id": "SRC-1BF23F483EB65EB9",
       "url": "https://data.musicdata.cz/Data/Yamaha/DataSheets/MG10XU.pdf",
       "aliases": [],
@@ -1002,6 +1023,48 @@
         "stato": "da_riconciliare",
         "copertura": "Consultare i microstep e la scheda della fonte per le eventuali letture precedenti."
       }
+    },
+    {
+      "id": "SRC-2225F4F1C215679A",
+      "url": "https://aes2.org/publications/elibrary-page/?id=1967",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in research-vault/paper/small1973vented1.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/small1973vented1.md",
+      "usi": []
+    },
+    {
+      "id": "SRC-25B7CE0E98D1122A",
+      "url": "https://git-scm.com/docs/gitsubmodules",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in .claude/norme/git-commands-format.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: .claude/norme/git-commands-format.md",
+      "usi": []
     },
     {
       "id": "SRC-272C2DDA8ECFE3EF",
@@ -2448,6 +2511,27 @@
       }
     },
     {
+      "id": "SRC-5E0BBD9753956CE4",
+      "url": "https://www.aes.org/e-lib/browse.cfm?elib=6086",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in research-vault/paper/rife1989mls.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/rife1989mls.md",
+      "usi": []
+    },
+    {
       "id": "SRC-5E5C8885E8C146B9",
       "url": "http://ramsete.com/",
       "aliases": [],
@@ -2820,6 +2904,27 @@
         "stato": "da_riconciliare",
         "copertura": "Consultare i microstep e la scheda della fonte per le eventuali letture precedenti."
       }
+    },
+    {
+      "id": "SRC-679D869ED7A23BFA",
+      "url": "https://aes.org/e-lib/browse.cfm?elib=2163",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in research-vault/paper/thiele1971vented2.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/thiele1971vented2.md",
+      "usi": []
     },
     {
       "id": "SRC-67BB5CCCC44C999A",
@@ -3540,6 +3645,27 @@
       }
     },
     {
+      "id": "SRC-78F638A06F4EC264",
+      "url": "https://leachlegacy.ece.gatech.edu/papers/vcinduc.html",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in research-vault/paper/leach2002inductance.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/leach2002inductance.md",
+      "usi": []
+    },
+    {
       "id": "SRC-79A463AFA89BAA4B",
       "url": "https://cdimage.ubuntu.com/ubuntustudio/releases/26.04/release/ubuntustudio-26.04.1-desktop-amd64.iso",
       "aliases": [],
@@ -3618,6 +3744,27 @@
           "contesto": "| https://www.rme-usa.com/fireface-ucx-ii.html | frase su classe e Linux, prezzo in USD | letta |"
         }
       ]
+    },
+    {
+      "id": "SRC-7AFBBF67FB47DD4F",
+      "url": "https://git-scm.com/docs/git-push#Documentation/git-push.txt---recurse-submodulescheckon-demandonlyno",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in .claude/norme/git-commands-format.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: .claude/norme/git-commands-format.md",
+      "usi": []
     },
     {
       "id": "SRC-7C73408D22C56636",
@@ -5691,6 +5838,27 @@
       }
     },
     {
+      "id": "SRC-BDE053E0E44B9CB8",
+      "url": "https://www.aes.org/e-lib/browse.cfm?elib=3824",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in research-vault/paper/lipshitz1982audibility.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/lipshitz1982audibility.md",
+      "usi": []
+    },
+    {
       "id": "SRC-BITNER-LP0285",
       "url": "https://bitner-cablefactory.com/data/t4txt_photos/09383060420_BiTsound%C2%AEINSTAL%20Speaker%20Cable%20OFC.pdf",
       "aliases": [],
@@ -7375,6 +7543,27 @@
       }
     },
     {
+      "id": "SRC-EAB05326486CE68D",
+      "url": "https://aes2.org/publications/elibrary-page/?id=1609",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in research-vault/paper/olson1969enclosures.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/olson1969enclosures.md",
+      "usi": []
+    },
+    {
       "id": "SRC-EC63B8F664A1018E",
       "url": "https://www.kiriengine.app/blog/Best_Free_3D_Scanner_Apps_2026",
       "aliases": [],
@@ -7590,6 +7779,27 @@
       }
     },
     {
+      "id": "SRC-F3AA57B5E7867E6B",
+      "url": "https://www.aes.org/e-lib/browse.cfm?elib=12794",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in research-vault/paper/olive2004preference1.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/olive2004preference1.md",
+      "usi": []
+    },
+    {
       "id": "SRC-F3FDD7F658367DE0",
       "url": "https://www.roland.com/global/products/v71/specifications/",
       "aliases": [],
@@ -7614,6 +7824,27 @@
           "contesto": "| https://www.roland.com/global/products/v71/specifications/ | USB del V71, Vendor e Generic | letta |"
         }
       ]
+    },
+    {
+      "id": "SRC-F455040FC375FBFC",
+      "url": "https://www.aes.org/e-lib/browse.cfm?elib=10189",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in research-vault/paper/mueller2001sweeps.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/mueller2001sweeps.md",
+      "usi": []
     },
     {
       "id": "SRC-F5078198525D1342",
@@ -7714,6 +7945,27 @@
       }
     },
     {
+      "id": "SRC-F8334180A5A5F150",
+      "url": "https://aes2.org/publications/elibrary-page/?id=11899",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in research-vault/paper/vanderkooy1984phase.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/vanderkooy1984phase.md",
+      "usi": []
+    },
+    {
       "id": "SRC-F89A383016D35EAF",
       "url": "https://helpcenter.veeam.com/docs/agentforlinux/userguide/file_backup.html",
       "aliases": [],
@@ -7790,6 +8042,27 @@
       }
     },
     {
+      "id": "SRC-FB3D5DC36ABEED1C",
+      "url": "https://aes2.org/publications/elibrary-page/?id=11074",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in research-vault/paper/leach2002inductance.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: research-vault/paper/leach2002inductance.md",
+      "usi": []
+    },
+    {
       "id": "SRC-FC31BF0DE8D082C2",
       "url": "https://sound-au.com/bi-amp.htm",
       "aliases": [],
@@ -7812,6 +8085,27 @@
         "stato": "da_riconciliare",
         "copertura": "Consultare i microstep e la scheda della fonte per le eventuali letture precedenti."
       }
+    },
+    {
+      "id": "SRC-FCF4B1DF821B4C9C",
+      "url": "https://git-scm.com/docs/git-submodule",
+      "aliases": [],
+      "titolo": "Riferimento web già dichiarato in .claude/norme/git-commands-format.md",
+      "ente": "Da riconciliare",
+      "tipo": "riferimento_storico",
+      "versione": "Non identificata",
+      "spiegazione": "Censimento di un indirizzo già presente nel progetto; nessuna nuova lettura o equivalenza fra URL attribuita.",
+      "verifica": {
+        "stato": "da_riconciliare",
+        "data": "2026-12-14",
+        "nota": "Riscontrata la presenza nei file elencati; metadati, identità esterna e raggiungibilità non verificati in questo giro."
+      },
+      "lettura": {
+        "stato": "non_letta_in_questo_giro",
+        "copertura": "Rilevato e classificato il solo riferimento; nessun contenuto web aperto."
+      },
+      "usi_progettuali": "MS-410, confronto degli indirizzi citati con i registri. Provenienza: .claude/norme/git-commands-format.md",
+      "usi": []
     },
     {
       "id": "SRC-FD42B4DF08EA2DEB",

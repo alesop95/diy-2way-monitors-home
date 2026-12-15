@@ -11,6 +11,22 @@ last-verified-commit: e9f8cada85f4c4d59bde44946492a103b5b2386c
 
 # Lavoro corrente
 
+## Controllo dei collegamenti e lezioni alla fonte, MS-410/411
+
+MS-410 adotta e collauda verifica-link su conferma esplicita: sette controprove e 37 prove del pacchetto passano; tre casi tornano rossi sulla configurazione alterata, senza cambiare gli originali. La CLI classifica tutti gli indirizzi dei 545 file tracciati misurati, conservando i quattordici riferimenti storici da riconciliare. MS-411 porta tutte le 22 lezioni alla fonte canonica e ne registra le ricevute, con tre righe di parità per i due client. Fonte e copie locali coincidono sui file trasferiti; pubblicazione e distribuzione ancora manuali. Il gate resta aperto con 49 decisioni, di cui 21 adozioni, 25 rinvii e tre rifiuti, e 58 voci senza decisione. Nessuna lezione del tutor avviata e nessuna prova fisica riaperta.
+
+Verifiche conclusive del 15 dicembre 2026: Controlli verdi su entrambi i repository, 36 file nel progetto e 17 nel template. Le verifiche complete non cambiano i contenuti del perimetro e gli indici reali restano vuoti. Le tre firme delle schede, l'inventario dello Stack e l'istanza tipografica interna del template sono stati riconciliati dopo i riscontri intermedi conservati. La matrice del template passa su 18 funzionalità e 82 strumenti; il controllo delle lezioni del progetto riporta zero aperte e 22 recepite. Restano manuali commit, push e distribuzione agli altri progetti. Il gate resta aperto sulle 58 voci non ancora decise; nessuna tornata conclusa registrata.
+
+## Quattro pacchetti in uso censiti, MS-409
+
+MS-409 registra la conferma esplicita del proprietario per doc-ingest, book-to-skill, knowledge-wiki e latex già in uso. Tredici file di istanza censiti, verificati e conservati senza modifiche. Il gate ha 48 decisioni: 20 adozioni, 25 rinvii e tre rifiuti; restano 59 voci senza decisione. Nessuna nuova installazione, compilazione, connessione o lezione del tutor.
+
+Il controllo strutturale conferma le quattro istanze: book-to-skill 1/1 file, doc-ingest 2/2, knowledge-wiki 3/3 e latex 7/7. L'audit generale restituisce 1 soltanto perché micro-passi è una convenzione normativa senza file richiesti, classificata non-verificabile: non è una nuova istanza mancante e non viene trasformata in una prova di comportamento. Resta aperto questo limite del riepilogo automatico. Valutato senza installazione verifica-link: 482 file tracciati, 397 indirizzi noti nei tre registri e 137 indirizzi non classificati in 36 file, nessun breve irrisolto. La scansione non legge cache o appunti privati e non usa la rete; i 137 indirizzi non equivalgono a 137 fonti mancanti. Proposta la nuova adozione al proprietario; risposta pendente, nessuna configurazione attivata nella chiusura.
+
+## Ripresa dello sviluppo e censimento del catalogo, MS-408
+
+MS-408 verifica la chiusura dell'utente a 4c8c772: 120 file salvati e albero pulito prima di riprendere. Censiti i tre rifiuti storici ADR-031 e diciassette rinvii decisi dai fatti; il gate ha ora 44 decisioni, con 16 adozioni, 25 rinvii e tre rifiuti, e 63 voci ancora prive di decisione. In attesa della conferma per censire doc-ingest, book-to-skill, knowledge-wiki e latex già in uso. Il tutor resta configurato senza avviare lezioni durante lo sviluppo; nessuna prova fisica riaperta.
+
 ## Tutor matematico e stato del gate, MS-407
 
 MS-407 configura learning-agent su consenso esplicito: dalle basi al livello avanzato con rigore matematico, tutti i formati, tempo e cadenza non noti. Il profilo LEARNER_PROFILE.md usa unita logiche a richiesta e una mappa delle dipendenze; nessun modulo e ancora superato. Tre ruoli, tre skill e comandi di ingresso istanziati; wrapper Codex verificati. Knowledge MCP e Anki assenti. Il gate ha 24 decisioni, di cui 16 adozioni e otto rinvii motivati, e 83 voci ancora prive di decisione. PA-033 resta da riprendere dopo il gate; le prove fisiche rimangono sospese.

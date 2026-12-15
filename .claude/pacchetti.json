@@ -417,6 +417,201 @@
           "destinazione": ".claude/context/learning-agent-reference.md"
         }
       ]
+    },
+    "grc-skills": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Nessun obiettivo di conformità, sistema di gestione o rendicontazione normativa richiesto per questo progetto personale di monitor e registrazione."
+    },
+    "diagrams": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Il trigger del catalogo richiede diagrammi .mmd sotto .claude/context/diagrams; cartella e file assenti. Non si aggiunge un renderer senza diagrammi da renderizzare."
+    },
+    "docx-to-docs": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Non è richiesta la trasformazione di un DOCX sorgente in un nuovo albero documentale. La biblioteca viene consultata a fette con doc-ingest; conversione e ingestione restano capacità distinte."
+    },
+    "rea": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Nessun bersaglio di reverse engineering o protocollo non documentato autorizzato nel lavoro corrente. Non si deduce un incarico dal solo uso di software proprietario."
+    },
+    "claude-seo": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Il progetto produce documentazione tecnica e un pannello locale; non è richiesto un sito pubblico da ottimizzare per i motori di ricerca."
+    },
+    "figma-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Nessun file Figma o flusso di progetto che lo assuma come fonte del design."
+    },
+    "vercel-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Rilasci manuali sulle macchine di studio, nessun hosting o flusso Vercel dichiarato."
+    },
+    "linear-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Le pendenze sono documentate in PENDING-ACTIONS e roadmap; nessun team o flusso Linear dichiarato."
+    },
+    "sentry-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Nessun progetto o servizio di monitoraggio Sentry attivo dichiarato."
+    },
+    "stratega-impresa": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Il progetto riguarda monitor domestici, registrazione e documentazione; non la strategia o il piano industriale di un'impresa."
+    },
+    "codebase-learning": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Sviluppo ancora attivo, chiarito dal proprietario; non è richiesta l'apertura di un percorso sull'architettura del software finito."
+    },
+    "repomix": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Il trigger del catalogo dipende da codebase-learning attivo, che qui non è adottato; nessun corpus consolidato del codice richiesto."
+    },
+    "deepwiki-skill": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Il trigger dipende da codebase-learning attivo e dalla sua documentazione di apprendimento; percorso non aperto."
+    },
+    "deepwiki-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Il trigger dipende da codebase-learning attivo e da indicizzazione pubblica autorizzata; nessuno dei due è stabilito per questo giro."
+    },
+    "voicestudio-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Voicestudio non attivo e nessun uso conversazionale della voce, doppiaggio o dettatura richiesto. Il lavoro corrente su PCM e mixing non implica questo server."
+    },
+    "security-audit": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "Il pacchetto richiede numerosi subagent per l'audit; token-economy del progetto vieta delegare l'audit di sicurezza. Nessuna nuova orchestrazione di audit richiesta."
+    },
+    "zotero-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-14",
+      "motivo": "La biblioteca dichiarata usa vault, registro bibliografico e SQLite locali. Nessuna libreria o sincronizzazione Zotero richiesta nel flusso corrente."
+    },
+    "openalex": {
+      "stato": "rifiutato",
+      "data": "2026-10-01",
+      "motivo": "Rifiuto esplicito già registrato in ADR-031 e MS-179, censito il 14 dicembre 2026 senza riproporre la scelta. La ricerca manuale e le skill locali restano autorizzate; nessun consenso a costi o nuovi servizi."
+    },
+    "paperqa2": {
+      "stato": "rifiutato",
+      "data": "2026-10-01",
+      "motivo": "Rifiuto esplicito già registrato in ADR-031 e MS-179, censito il 14 dicembre 2026 senza riproporre la scelta. La ricerca manuale e le skill locali restano autorizzate; nessun consenso a costi o nuovi servizi."
+    },
+    "feynman": {
+      "stato": "rifiutato",
+      "data": "2026-10-01",
+      "motivo": "Rifiuto esplicito già registrato in ADR-031 e MS-179, censito il 14 dicembre 2026 senza riproporre la scelta. La ricerca manuale e le skill locali restano autorizzate; nessun consenso a costi o nuovi servizi."
+    },
+    "doc-ingest": {
+      "stato": "adottato",
+      "data": "2026-12-14",
+      "motivo": "Censimento di pacchetto già in uso, confermato esplicitamente dal proprietario insieme agli altri tre. Verificata la presenza delle istanze; file attuali e personalizzazioni conservati senza copie, download, installazioni o compilazioni nuove. Il controllo strutturale non equivale a una nuova prova funzionale.",
+      "file": [
+        {
+          "origine": ".claude/templates/doc-ingest/doc-ingest.py",
+          "destinazione": "tools/doc-ingest.py"
+        },
+        {
+          "origine": ".claude/templates/doc-ingest/cache-storage.py",
+          "destinazione": "tools/cache-storage.py"
+        }
+      ]
+    },
+    "book-to-skill": {
+      "stato": "adottato",
+      "data": "2026-12-14",
+      "motivo": "Censimento di pacchetto già in uso, confermato esplicitamente dal proprietario insieme agli altri tre. Verificata la presenza delle istanze; file attuali e personalizzazioni conservati senza copie, download, installazioni o compilazioni nuove. Il controllo strutturale non equivale a una nuova prova funzionale.",
+      "file": [
+        {
+          "origine": ".claude/templates/book-to-skill/skills/book-digest/SKILL.md",
+          "destinazione": ".claude/skills/book-digest/SKILL.md"
+        }
+      ]
+    },
+    "knowledge-wiki": {
+      "stato": "adottato",
+      "data": "2026-12-14",
+      "motivo": "Censimento di pacchetto già in uso, confermato esplicitamente dal proprietario insieme agli altri tre. Verificata la presenza delle istanze; file attuali e personalizzazioni conservati senza copie, download, installazioni o compilazioni nuove. Il controllo strutturale non equivale a una nuova prova funzionale.",
+      "file": [
+        {
+          "origine": ".claude/templates/knowledge-wiki/WIKI-SCHEMA.md",
+          "destinazione": "knowledge/WIKI-SCHEMA.md"
+        },
+        {
+          "origine": ".claude/templates/knowledge-wiki/log.md",
+          "destinazione": "knowledge/log.md"
+        },
+        {
+          "origine": ".claude/templates/knowledge-wiki/skills/wiki-digest/SKILL.md",
+          "destinazione": ".claude/skills/wiki-digest/SKILL.md"
+        }
+      ]
+    },
+    "latex": {
+      "stato": "adottato",
+      "data": "2026-12-14",
+      "motivo": "Censimento di pacchetto già in uso, confermato esplicitamente dal proprietario insieme agli altri tre. Verificata la presenza delle istanze; file attuali e personalizzazioni conservati senza copie, download, installazioni o compilazioni nuove. Il controllo strutturale non equivale a una nuova prova funzionale.",
+      "file": [
+        {
+          "origine": ".claude/templates/latex/scripts/build.ps1",
+          "destinazione": "scripts/build.ps1"
+        },
+        {
+          "origine": ".claude/templates/latex/scripts/build.sh",
+          "destinazione": "scripts/build.sh"
+        },
+        {
+          "origine": ".claude/templates/latex/scripts/setup-tex.ps1",
+          "destinazione": "scripts/setup-tex.ps1"
+        },
+        {
+          "origine": ".claude/templates/latex/scripts/setup-tex.sh",
+          "destinazione": "scripts/setup-tex.sh"
+        },
+        {
+          "origine": ".claude/templates/latex/tex-packages.txt",
+          "destinazione": "tex-packages.txt"
+        },
+        {
+          "origine": ".claude/templates/latex/latexmkrc",
+          "destinazione": ".latexmkrc"
+        },
+        {
+          "origine": ".claude/templates/latex/skills/latex-build/SKILL.md",
+          "destinazione": ".claude/skills/latex-build/SKILL.md"
+        }
+      ]
+    },
+    "verifica-link": {
+      "stato": "adottato",
+      "data": "2026-12-14",
+      "motivo": "Sì, adotta e collauda: consenso esplicito dopo la prova su 482 file. Confronto offline con registri e non fonti puntuali per file; non attribuisce letture. Sette controprove locali e 37 prove del pacchetto passano.",
+      "file": [
+        {
+          "origine": ".claude/templates/verifica-link/tools/verifica-link-progetto.py",
+          "destinazione": "tools/verifica-link-progetto.py"
+        },
+        {
+          "origine": ".claude/templates/verifica-link/verifica-link-progetto.esempio.json",
+          "destinazione": "tools/verifica-link-progetto.json"
+        }
+      ]
     }
   }
 }

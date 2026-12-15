@@ -5,7 +5,7 @@ generated-date: 2026-09-30
 covers-paths:
   - .claude/context/deployment.md
   - docs/10-ambiente/veeam-agent-linux.md
-last-verified-commit: 561b387a36a521017e23d11c608bfc78a7d70655
+last-verified-commit: 4c8c7721dc942f5b5327630f5d74ac83adcce23a
 ---
 
 # Deployment

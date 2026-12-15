@@ -59,3 +59,5 @@ Punto d'ingresso delle fonti di registrazione e mixing: `docs/home-recording/REA
 Il retrieval legge ogni volta i passaggi pertinenti e conserva riferimento e copertura. Una voce bibliografica o un'edizione identificata non equivale al capitolo letto. Se le fonti autorizzate non coprono una domanda, dichiarare la lacuna prima di proporre altre letture. Non aprire documenti personali o nuovi lotti per deduzione dall'adozione del tutor.
 
 Gli esercizi pratici possono usare calcoli, codice e segnali su file. Restano sospese le verifiche che richiedono hardware, ascolto o interventi fisici del proprietario. Knowledge MCP e Anki non sono connessi; il progresso e gli errori si registrano qui, senza dichiarare uno scheduling automatico dei ripassi.
+
+La configurazione del tutor non avvia una lezione durante lo sviluppo del progetto. Le unità partono da una richiesta di apprendimento; una conferma di prosecuzione conserva l'attività in corso. Questo chiarimento non modifica livello, preferenze, cadenza non nota o progresso.

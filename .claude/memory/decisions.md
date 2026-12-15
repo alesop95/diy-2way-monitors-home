@@ -797,3 +797,9 @@ Data: 2026-12-14. Stato: accettata. Il proprietario approva learning-agent e dic
 Decisione: istanziare il tutor locale, il recupero degli estratti e l'esaminatore, con tre skill manuali. LEARNER_PROFILE.md conserva livello iniziale, obiettivo avanzato, mappa delle dipendenze e progresso. Tempo e cadenza restano null con modalità a richiesta per unita logiche; nessun calendario dedotto. Il rigore richiede definizioni, ipotesi, dominio e passaggi espliciti, distinguendo teoremi, assunzioni dei modelli, dati empirici e scelte operative.
 
 Conseguenze: nessun modulo completato finché non viene posta e valutata una domanda di richiamo o applicazione. Recupero limitato alle fonti autorizzate con copertura dichiarata; nessun nuovo lotto o documento personale aperto per implicazione. Knowledge MCP e Anki restano scelte separate. Gli esercizi su file continuano; le verifiche fisiche restano sospese. La configurazione e pronta per una prima unita a richiesta, non costituisce una prova di efficacia pedagogica già osservata. Approfondimento didattico 15.
+
+## ADR-069 - Ogni lezione torna alla fonte canonica del template
+
+Data: 2026-12-14. Stato: accettata, istruzione esplicita del proprietario.
+
+La correzione di un caso locale e la registrazione di una lezione comportano la propagazione alla fonte canonica del template. Il trasferimento comprende codice o norma e il relativo riscontro; una patch pronta o una copia nel bundle locale non equivalgono alla ricezione. Per una lezione già attuata si verifica il punto che la copre e lo si registra, evitando duplicazioni. L'autorizzazione alle modifiche non cambia la chiusura manuale di ciascun repository o la distribuzione manuale agli altri progetti.

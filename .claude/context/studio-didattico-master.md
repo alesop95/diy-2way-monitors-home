@@ -167,3 +167,13 @@ Com'era e perché era fragile. Uno scaffold riempito con minuti e frequenza conv
 Il salto senior e perché e meglio. Il profilo conserva il tempo non noto e dichiara unita logiche a richiesta. Separa la prossima unita dal progresso verificato; distingue enunciati dimostrati, assunzioni fisiche e misure. Il tutor recupera gli estratti autorizzati e registra il superamento soltanto dopo la risposta del proprietario.
 
 Dove leggere il dettaglio: [Tutor e prove di apprendimento](refactor-15-tutor-e-prove-di-apprendimento.md).
+
+## 16. Verificare la configurazione del controllo
+
+Contesto. Il confronto dei collegamenti deve usare i registri e il perimetro effettivi, oltre a un algoritmo corretto.
+
+Com'era e perché era fragile. La bozza ignorava registri esistenti e nascondeva tutte le skill; una prima fixture leggeva anche il registro privato come documento.
+
+Il salto di qualità. Consumare la configurazione reale con Git isolato e verificare fonte sconosciuta, eccezione nel proprio ambito e mutazione delle esclusioni. Sette prove verdi e tre fallimenti pertinenti sulla copia alterata distinguono i comportamenti.
+
+Dove leggere il dettaglio: [La configurazione del controllo](refactor-16-la-configurazione-del-controllo.md).

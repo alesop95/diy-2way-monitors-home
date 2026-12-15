@@ -5,10 +5,12 @@ generated-date: 2026-09-04
 covers-paths:
   - tools/**
   - docs/**
-last-verified-commit: b4a9d54b71585179847bc51fc158d2b763b67122
+last-verified-commit: 4c8c7721dc942f5b5327630f5d74ac83adcce23a
 ---
 
 # Stack del progetto
+
+MS-410 aggiunge `tools/verifica-link-progetto.py` e `tools/test_verifica_link_progetto.py`: consumatore del pacchetto e sette controprove sulla configurazione reale. La CLI offline usa la libreria standard, registri esistenti ed eccezioni URL per file; le prove usano Git e fixture temporanee isolate. Il controllo si attiva nella chiusura quando trova `tools/verifica-link-progetto.json`. Le misure riguardano classificazione e perimetro dei file tracciati, senza attestare lettura o disponibilità web. [Guida e limiti](../../docs/10-ambiente/verifica-dei-collegamenti.md).
 
 MS-402 verifica `esercizio_mixing.py` di schema 2 anche su Ubuntu Studio, con Python 3.14.4, NumPy 2.3.5 e CLI portabile SoundCraft 0.21.0. Il banco usa una copia temporanea dei sorgenti e conserva il confronto numerico con Windows. I quattro WAV isolati e la ripetizione sono verificati nello ZIP su entrambe le piattaforme. [Ricevuta e comandi](../../docs/home-recording/README.md#schema-2-su-entrambe-le-piattaforme).
 
