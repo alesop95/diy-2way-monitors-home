@@ -5,10 +5,14 @@ generated-date: 2026-09-30
 covers-paths:
   - .claude/context/deployment.md
   - docs/10-ambiente/veeam-agent-linux.md
-last-verified-commit: 4c8c7721dc942f5b5327630f5d74ac83adcce23a
+last-verified-commit: 776bbb86e9ff057115d8e1b14af8dfaccaaf928b
 ---
 
 # Deployment
+
+## Consegna della prima LAN, MS-415
+
+La procedura è in docs/10-ambiente/arrivo-sulla-rete-di-casa.md: console, indirizzo stabile, identità dell’host, client effettivo e stato utente. Nessun rilascio o intervento remoto eseguito in questa passata. Ultima ricevuta installata MS-397, clone 7915d59; le modifiche locali successive richiedono un rilascio esplicito solo quando pertinente. TrueNAS è una dipendenza del deposito definitivo, non del primo accesso LAN.
 
 ## Ultimi riscontri su Studio e stato documentale al 14 dicembre 2026
 

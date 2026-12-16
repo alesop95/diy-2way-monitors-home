@@ -2,6 +2,10 @@
 
 Direttiva dell'utente del 2026-11-18: sviluppare dalla postazione attuale tutto ciò che può essere sviluppato qui e usare SSH per preparare e collaudare Ubuntu Studio finché è raggiungibile. Ogni ottimizzazione e sviluppo deve conservare il motivo della scelta e le prove. È una modalità di lavoro, non una dichiarazione che la macchina sia già pronta.
 
+## Consegna per il trasferimento a casa
+
+La sequenza corrente è in [arrivo sulla rete di casa](arrivo-sulla-rete-di-casa.md), MS-415: console e DHCP, client effettivo e identità SSH, stato utente e Agenda. Il primo accesso LAN precede la qualifica del deposito TrueNAS. Nessuna prova domestica eseguita. La documentazione sotto conserva procedure e riscontri delle fasi precedenti.
+
 ## Dove vive il lavoro
 
 Codice, configurazioni, modelli parametrici, simulazioni, distinta e documentazione tecnica nascono nel repository di progetto sulla postazione. Ubuntu è la macchina sulla quale verificare il comportamento Linux, l'integrazione audio e le applicazioni installate. Ogni trasferimento deve indicare quali file e versione sono stati usati: la sola copia presente sul sistema remoto non diventa la fonte del progetto. Il blocco ambiente viene propagato al progetto gemello con `tools/sync-ambiente.py`.

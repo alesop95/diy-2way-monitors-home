@@ -71,3 +71,4 @@ somma_acustica.py --manifest data/somma-acustica-demo/invertito.json --out build
 somma_acustica.py --manifest data/somma-acustica-demo/ritardo-6-campioni.json --out build/somma-acustica-20261126/ritardo-6-campioni --check
 caratterizzazione.py --manifest build/somma-acustica-20261126/allineato/dataset.json --out build/caratterizzazione-somma-20261126 --check
 test_verifica_link_progetto.py
+lint-didattica.py --self-test

@@ -251,5 +251,25 @@
       "risposte_recuperate_byte_per_byte": 4,
       "nuovo_backup_creato": false
     }
+  },
+  "verifica_conclusiva_ms414": {
+    "data": "2026-12-16",
+    "elementi_autorizzati": 6,
+    "elementi_nel_manifesto": 6,
+    "documenti": 5,
+    "preset": 1,
+    "riletture": [
+      {
+        "sha256_originale": "a326a87b4db8db0f393590835099ec551467a715fd979c1e06ee3cba1f8de55b",
+        "copertura": "PDF pagina 11, Setting the Gain"
+      },
+      {
+        "sha256_originale": "4ee4fdd630abe6857564ac2af03340e042c41baa49bc7b44d654f20eec86008d",
+        "copertura": "Titoli Main related problems e Structure of a DAW nella cache DOCX"
+      }
+    ],
+    "byte_estratti_verificati": 1097301,
+    "consegna": "docs/home-recording/lotto-pa033-consegna.md",
+    "esito": "fase documentale e banco su file conclusi; letture parziali, nessuna qualifica fisica"
   }
 }

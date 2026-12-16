@@ -128,6 +128,8 @@ Norme caricate su richiesta, una riga per situazione con le parole con cui si pr
 
 ## Tutor locale
 
+Stato dal 16 dicembre 2026: tutor sospeso per ADR-070. Proseguire con lo sviluppo e la consegna verso la rete di casa; la configurazione adottata resta disponibile per una futura riapertura esplicita.
+
 Learning-agent adottato il 14 dicembre 2026. Profilo e progresso didattico in LEARNER_PROFILE.md alla radice; pedagogia in .claude/context/learning-agent-reference.md. I riferimenti relativi dei modelli si interpretano da questi percorsi canonici; il catalogo resta .claude/templates/PACKAGES.md. In Codex si usano build-roadmap, learn-topic e review-session; in Claude Code anche /profile, /learn e /review. Il proprietario dichiara partenza dalle basi fino al livello avanzato, rigore matematico e tutti i formati. Tempo e cadenza non sono noti: usare unita logiche a richiesta, come dichiarato nel profilo, senza inventare un calendario e senza riproporre quella domanda a ogni lezione. Non attribuire prerequisiti o progressi non verificati. Nei file pubblicabili conservare soltanto dati didattici non identificanti; eventuali informazioni personali sensibili restano nel livello privato ignorato. Riutilizzare le sole fonti autorizzate e rispettare la sospensione delle prove fisiche. Knowledge MCP e Anki richiedono scelte separate.
 
 Ogni lezione appresa va propagata al template canonico, come ribadito dal proprietario il 14 dicembre 2026. Portare codice o norma alla fonte, verificarli e registrare la ricezione; il solo aggiornamento del bundle locale non conclude il trasferimento. Per i principi già coperti indicare puntualmente dove sono attuati. Commit, push e distribuzione ai progetti restano manuali.

@@ -39,13 +39,13 @@ Precisazione del proprietario dell’11 dicembre 2026, MS-403: la preparazione d
 | Spesa, PA-012/024 | Catena e distinta consolidate nel capitolo67; V3 confermati per priorità al costo, ADR-058. Revisione commerciale del26 novembre con IVA/stock e stime separati. | C-01: schema diretto e isolato nel [capitolo68](70-realizzazione/68-cablaggio-quattro-vie.md), qualifica differita. Restano preventivo e disponibilità della variante esatta. |
 | Combo, PA-038/039 | Manuali acquisiti, schede e protocolli, EKO 30 W identificato documentalmente come XB30. | Schemi delle revisioni; diagnosi, speaker montato e misure sospesi. |
 | Fonti, PA-025/027 | OCR storico e primo spoglio GPU conclusi. La [mappa delle letture](90-riferimenti/fonti-progetto.md) riporta i conteggi e collega fonti e passaggi d'uso. Il recupero dei mirror e dei registri è stato provato senza J. | Otto PDF restano nella lista di acquisizione per le edizioni esatte. Le prossime letture seguono la decisione tecnica da documentare. Il [vault](../research-vault/00-START.md) collega archivio e prove. |
-| Versionamento, PA-003/042 | Documenti correnti anonimizzati. Il raccoglitore del template ha rilevato le nuove lezioni L-008-L-010. | Recepimento delle lezioni nel template. La valutazione della storia Git resta manuale. |
+| Versionamento, PA-003/042 | Documenti correnti anonimizzati; ventidue lezioni ricevute e versionate nel template, MS-412. | Verificare il residuo generico storico di PA-003 e la distribuzione manuale. La valutazione della storia Git resta PA-042. |
 
 ## Come si legge una voce
 
 Ogni azione ha un identificativo nella forma `PA-NNN`, una data di apertura, la descrizione di che cosa va fatto, la condizione che ne blocca l'esecuzione, il criterio di completamento e lo stato. Una voce non si cancella quando è compiuta: si marca come compiuta con la data, così che il registro resti la storia di ciò che è stato deciso e non solo di ciò che resta da fare.
 
-## Sequenza operativa: che cosa deve fare l'utente, e in che ordine
+## Sequenza storica: contesto delle prime operazioni
 
 Questa sezione esiste perché il registro per voce risponde alla domanda sbagliata. Dice per ciascuna azione se è eseguibile, ma non dice in che ordine affrontarle né quali appartengono alla procedura di installazione invece che a questo registro, e chi si siede al lavoro ha bisogno esattamente di quell'ordine. Si aggiorna quando cambia, e ogni voce rimanda al posto dove sta il dettaglio.
 
@@ -69,153 +69,20 @@ Le azioni sono numerate e nell'ordine in cui vanno eseguite. Dove una dipende da
 
 Restano fuori da questa sequenza le voci a bassa priorità che non dipendono da essa e non la bloccano: PA-002 sulla licenza di Ramsete, PA-003 sulla propagazione al template, PA-004 sul disco `G:`. Si affrontano quando capita l'occasione, non in un ordine.
 
-## PA-010 - Verificare che i file personali siano tutti sulla macchina, prima di cancellarli altrove
+## Stato corrente e archivio, 16 dicembre 2026
 
-Data di apertura: 2026-09-09. Stato: aperta e dormiente dal 2026-10-01: l'utente ha dichiarato che non ha in programma alcuna cancellazione, quindi l'inventario non si fa finché una cancellazione non viene decisa da lui. Nessuna copia esterna si cancella in ogni caso senza il suo permesso, secondo il vincolo di `CLAUDE.md`.
+Le ventidue azioni aperte o differite sono raccolte sotto; ventuno azioni concluse conservano il testo nell’archivio finale. Il criterio è l’ultimo riscontro, non la prima formulazione storica della voce. Il manifest di MS-413 conserva le impronte dei quarantatre corpi originali e verifica che nessuno sia perso nel riordino.
 
-Che cosa va fatto. Prima di cancellare qualunque copia di materiale personale che oggi vive fuori dalla macchina Ubuntu Studio, cioè sulla postazione Windows, sull'SSD esterno `J:` o sul disco `G:` non ancora ispezionato, va accertato che il corrispondente sia presente e integro dentro `/home/<utente-studio>`. La verifica riguarda i file di lavoro personali e non il solo corredo software, quindi comprende i progetti Ardour, il materiale di acustica della stanza, i simulatori, i documenti sciolti sulla scrivania e tutto ciò che l'utente riconosce come proprio.
+Il tutor è sospeso per ADR-070 ed esce dall’agenda di sviluppo attiva. Adozione, configurazione e decisione restano in memoria, timeline e approfondimenti 15/17. Nessuna unità è stata erogata o superata. Le verifiche fisiche restano sospese come dichiarato sopra.
 
-Perché conta, ed è una richiesta esplicita dell'utente. Il 2026-09-09 la reinstallazione ha conservato `/home` e la scrivania si è ripresentata con i suoi contenuti, il che rende naturale concludere che non manchi nulla. Quella conclusione non è verificata: si è osservato che le icone della scrivania ci sono e che `~/electroacoustics` conta 281 file per 728 MB come documentato, che sono due controlli su un perimetro molto più ampio. Cancellare una copia esterna sulla base di una impressione visiva è esattamente il genere di passo che non si può annullare.
-
-Condizione di sblocco. Nessuna condizione esterna impedisce la verifica in sé, che si può fare adesso via SSH. La cancellazione delle copie esterne, invece, dipende da questa verifica e non va anticipata. La voce resta aperta finché l'inventario non è fatto e confrontato.
-
-Criterio di completamento. Esiste un confronto documentato fra il contenuto personale delle copie esterne e quello di `/home/<utente-studio>`, fatto per impronta del contenuto e non per dimensione occupata, dato che il tranello del `du -sh` è già costato una inferenza sbagliata in MS-024. Da quel confronto risulta un elenco esplicito di ciò che esiste solo fuori dalla macchina, e ogni voce di quell'elenco è stata trasferita oppure dichiarata volutamente non trasferita.
-
-Nota sul software. La richiesta dell'utente comprende anche l'utilizzo del software, cioè non soltanto i file di dato ma la loro apribilità: un progetto Ardour o un modello Akabak conservato senza il programma che lo apre è un archivio e non un materiale di lavoro. La verifica va quindi estesa a quali formati restano leggibili sulla macchina dopo la ricostruzione dell'ambiente delle fasi da 6 a 9.
-
-## PA-011 - Backup Veeam della macchina, a ricostruzione finita
-
-Aggiornamento 2026-11-18, MS-241: la copia esterna corrente è il pieno del 18 novembre, con archivio e descrittore verificati per SHA-256. I due vecchi archivi esterni e il vecchio descrittore sono stati sostituiti dopo autorizzazione sui nomi esatti; i punti di settembre restano nel deposito Ubuntu. Il controllo meccanico ora verifica la presenza e le dimensioni della coppia corrente, senza ricalcolare le impronte a ogni apertura. Il dettaglio storico sotto resta riferito alla prima chiusura.
-
-Data di apertura: 2026-09-09. Stato: compiuta il 2026-09-17, sette giorni dopo l'apertura. Il racconto sta nei microstep da MS-117 a MS-135, e la procedura replicabile che ne è stata estratta in `docs/10-ambiente/veeam-agent-linux.md`.
-
-Che cosa va fatto. Un backup completo della macchina Ubuntu Studio con Veeam, da eseguire quando la ricostruzione dell'ambiente è finita e verificata, non prima.
-
-Perché conta, e perché è diverso dal backup che già esiste. L'archivio da 4,4 GB prodotto il 2026-09-07 e conservato sulla postazione Windows è una copia di `/home` fatta con `tar`, cioè dei soli dati dell'utente, ed è servito come presidio contro l'errore umano nel partizionamento. Non contiene il sistema, i pacchetti installati, la configurazione della catena audio a bassa latenza, i prefix Wine ricostruiti né le licenze attivate. Un backup di macchina intera ha uno scopo diverso: rendere ripetibile in poche ore il risultato di una ricostruzione che, come questa sessione dimostra, costa più di un giorno.
-
-Condizione di sblocco. Che le fasi da 6 a 9 siano compiute e verificate, cioè catena audio, Wine con l'architettura `i386` dichiarata, programmi reinstallati, licenza Akabak riattivata e corredo installato. Un backup preso prima congelerebbe uno stato intermedio che nessuno vuole ripristinare.
-
-Criterio di completamento. Il backup esiste, il suo supporto di destinazione è dichiarato, e ne è stato provato il ripristino almeno in forma parziale, perché un backup mai riletto è una speranza e non una copia. Va dichiarato anche dove risiede, dato che la regola imparata da PA-009 vale anche qui: un disco rimovibile non è il posto dove tenere l'unica copia di qualcosa.
-
-Esito del 2026-09-17, criterio per criterio. Il backup esiste: è `backup-file-sistema_2026-09-17T154511.vbk` da 17 627 570 176 byte, prodotto in sette minuti da un lavoro a livello di file con Veeam Agent for Linux nella variante senza modulo del kernel, accompagnato dal descrittore `backup-file-sistema.vbm` da 10 831 byte. Il supporto di destinazione è dichiarato: `J:\backup-macchine\<host-studio>\`, e la copia è stata verificata confrontando le impronte `sha256` alle due estremità. Il ripristino è stato provato e non rimandato: il punto è stato montato, sei file confrontati per impronta fra sistema vivo e archivio e quattro conteggi di file nei prefix di Wine trovati coincidenti, ed è stato verificato per assenza che il deposito non si sia copiato dentro sé stesso. Dove risiede è dichiarato qui e verificato a ogni corsa da `tools/check-pending-actions.py`, che controlla l'esistenza del file al percorso di destinazione, perché il disco è rimovibile e una chiusura che non si rimisura è una dichiarazione e non un fatto.
-
-Tre cose che la chiusura non risolve, dichiarate perché una voce chiusa non sembri risolvere più di quanto risolva. La destinazione resta provvisoria e il NAS domestico la sostituirà, e con essa va ripresa la decisione sulla cifratura, qui rinviata con motivazione in MS-131: l'archivio contiene l'intero sistema, quindi anche le impronte delle password, e su un filesystem che non conserva i permessi POSIX la protezione che sulla macchina viene dalla cartella del deposito non esiste. L'archivio non è una immagine avviabile e non può esserlo su questa macchina, per quanto accertato in MS-120, MS-121 e MS-122, quindi il ripristino passa da una installazione nuova seguita dal riversamento, e l'immagine avviabile resta quella da prendere con Clonezilla a macchina spenta. E una copia sola su un disco solo non è una strategia di backup ma il primo esemplare di una, che lo diventa quando il NAS esiste: vale anche qui la regola imparata da PA-009.
-
-Sull'esperienza precedente dell'utente va registrato un accertamento fatto il 2026-09-09, perché ridimensiona quanto sia riutilizzabile. Il progetto `home-lab-cybersec-networking` contiene una strategia di backup con Veeam sotto `docs/03-spunti-di-sviluppo/05-strategia-di-backup/`, ma la sua unica pagina è `01-veeam-agent-for-windows.md` e il README della cartella elenca soltanto quella: una ricerca di `linux` e `ubuntu` in quel blocco non restituisce nulla. Trasferibili sono quindi i concetti, cioè la scelta della destinazione, il criterio di ritenzione e la prova di ripristino, mentre l'agente per Linux è un prodotto diverso, con un proprio modulo del kernel per gli snapshot e un proprio servizio, e va documentato da zero. Su Ubuntu Studio non cambia nulla rispetto a Ubuntu, e questa è una delle poche affermazioni che si possono fare senza verificarle su questa macchina, perché l'abbiamo misurata: kernel generico, stessi archivi, stesso `apt`, con la sola differenza della selezione di pacchetti.
-
-Da definire, e non va inventato adesso. Se l'agente gratuito per Linux basti allo scopo, quale sia la destinazione e con quale frequenza. Sono decisioni che si prendono quando la voce si sblocca, e la loro assenza qui è voluta.
-
-Aggiunta del 2026-09-15, che chiude la destinazione in forma dichiaratamente provvisoria. L'utente ha scelto l'SSD esterno T7, cioè il volume `J:` della postazione, scrivendo alla sua radice, e ha dichiarato il motivo per cui la scelta è temporanea: il consolidamento di un NAS per la macchina privata è un progetto in corso tracciato altrove, sotto `E:\home-lab-cybersec-networking\nas-consolidation`, e i backup organizzati partiranno quando quel NAS esisterà. Fino ad allora queste sono copie di cautela, il cui scopo dichiarato è ripartire da una macchina con tutto installato se qualcosa va storto, non una politica di ritenzione.
-
-La scelta va letta insieme a due fatti già registrati qui, e non li contraddice: PA-009 dice che un disco rimovibile non è il posto dove tenere l'unica copia, e resta vero, ma una copia di cautela su disco rimovibile è comunque incomparabilmente meglio di nessuna copia, e la sua provvisorietà è dichiarata invece che dimenticata. Lo spazio disponibile su quel volume era di 78,2 GB al 2026-09-15, contro circa 31 GB occupati sulla macchina fra radice e `/home`, quindi basta per una copia e non per molte, il che è coerente con lo scopo dichiarato.
-
-Le alternative scartate e il perché, così che la decisione non vada rifatta da zero. Le due condivisioni di rete `\\NAS-INTRA\Backup` e `\\NAS-INTRA3\Public`, con 2952 e 1529 GB liberi, sono NAS aziendali e il progetto è personale. Un disco interno della postazione, tipicamente `E:`, è stato scartato per una ragione tecnica precisa e non per preferenza, ed è il motivo per cui esiste PA-013.
-
-L'utente ha inoltre fissato l'ordine: il backup si prende dopo avere finito di installare il corredo, ARTA compreso, e non prima. È la stessa condizione di sblocco già scritta qui sopra, ribadita esplicitamente il 2026-09-15.
-
-Aggiunta del 2026-09-16 sulla forma dell'accesso, decisa dall'utente. Il T7 resta collegato alla postazione Windows e non viene spostato sulla macchina, quindi Veeam scrive su un percorso locale della macchina e il risultato viene poi trasferito su `J:` attraverso la rete. La scelta ha due conseguenze che vanno scritte perché non sono evidenti e perché nessuna delle due la rende sbagliata, ma entrambe vanno conosciute prima del ripristino.
-
-La prima è che la copia transita sul disco interno della macchina, cioè proprio il disco che il backup esiste per proteggere: finché il trasferimento non è compiuto, quel backup non protegge da un guasto del disco, e l'unico stato che conta come raggiunto è quello in cui i file sono su `J:`. La seconda è che al momento del ripristino il T7 andrà comunque collegato alla macchina, oppure il backup andrà riportato su di essa attraverso la rete, perché il supporto di avvio di Veeam deve poter leggere l'archivio: lo spostamento fisico viene soltanto rimandato, e al momento peggiore per farlo. Se questo diventasse scomodo, l'alternativa resta collegare il T7 direttamente alla macchina, che era la via più breve.
-
-Accertamento del 2026-09-16 che cambia la natura della copia, e va letto prima di ogni altra cosa. Su questa macchina il backup a livello di volume con Veeam non è disponibile: la variante senza modulo del kernel non lo sa fare su partizioni semplici, e i due moduli esistenti, `veeamsnap` e `blksnap`, non compilano contro il kernel `7.0.0-31-generic` perché appartengono a una generazione precedente. Il racconto è in MS-120, MS-121 e MS-122, e la pagina prescrittiva che ne è stata estratta è `docs/10-ambiente/veeam-agent-linux.md`.
-
-Ne discende che questa voce si soddisfa con un backup a livello di file dell'intero sistema, che conserva i file con permessi e proprietà ma non produce una immagine avviabile. La differenza va dichiarata perché cambia il criterio di completamento: il ripristino non è l'avvio di un supporto che riscrive i volumi, ma una installazione nuova del sistema seguita dal riversamento dei file. Per questo progetto la perdita si misura in un'ora di reinstallazione e non in contenuto, perché ciò che costa ricostruire, cioè i quattro prefix Wine, le licenze attivate e la configurazione della catena audio, vive interamente in file.
-
-Resta aperta e consigliata una seconda via per l'immagine avviabile vera, che non passa da Veeam e non dipende dal kernel installato: Clonezilla avviato da chiavetta a macchina spenta, che copia le partizioni così come sono. Richiede la presenza fisica davanti alla macchina e il disco di destinazione collegato a lei, quindi non sostituisce la copia da remoto ma la completa, ed è il modo ragionevole di avere entrambe.
-
-Un fatto misurato il 2026-09-16 sul supporto: il T7 è formattato exFAT, 500 GB complessivi e 78 GB liberi. Non è un impedimento, perché Veeam vi deposita file e l'exFAT non pone limiti di dimensione che contino a questa scala, ma è il motivo per cui l'archivio non porta con sé permessi e proprietà dei file: quelli vivono dentro l'archivio di Veeam e non nel filesystem che lo ospita, il che è esattamente il comportamento voluto.
-
-Aggiunta del 2026-09-10, che apre una discrepanza invece di chiuderla. L'utente ha riconfermato l'intenzione e ha aggiunto di avere già sperimentato Veeam da Ubuntu proprio nel progetto `home-lab-cybersec-networking`. L'affermazione non coincide con l'accertamento riportato nel paragrafo precedente, che in quel repository ha trovato una sola pagina di strategia di backup, dedicata all'agente per Windows, e nessuna occorrenza di `linux` o `ubuntu` nel blocco. Le due si conciliano in due modi con conseguenze diverse, quindi la discrepanza si dichiara. Se l'esperimento su Linux è stato eseguito e non documentato, esiste esperienza riutilizzabile da recuperare, e la sua assenza da quel repository è un difetto di tracciamento di quel progetto e non di questo. Se invece riguardava l'agente per Windows, come la sola pagina esistente suggerisce, l'agente per Linux resta da documentare da zero e la conclusione qui sopra non cambia. La verifica costa una domanda e va fatta quando la voce si sblocca; fino ad allora nessuna delle due versioni va scritta come fatto.
-
-Chiusura del 2026-09-16, per lettura e non per domanda. La discrepanza si risolve nel primo dei due rami: l'esperienza su Linux esiste ed è documentata, ma non nella cartella della strategia di backup, dove era stata cercata. Sta nel censimento hardware del sottoprogetto di consolidamento, dove una delle due macchine Linux porta installati `veeam-libs` e `veeam-nosnap` alla versione `6.3.2.1307` insieme al pacchetto del repository ufficiale, e sta nel documento di passaggio dello stesso sottoprogetto, che dichiara il backup delle due macchine Linux eseguito e collaudato con un ripristino reale, con le macchine riavviate e verificate dall'interno. Il dettaglio riutilizzabile che conta è la variante `nosnap`, cioè quella che non compila alcun modulo del kernel, ed è la scelta giusta anche qui perché Ubuntu Studio porta un kernel proprio. Il racconto, con il compromesso che quella variante comporta, è in MS-117.
-
-## PA-012 - Scegliere l'interfaccia audio, che serve a due progetti e non a uno
-
-Data di apertura: 2026-09-09. Stato: aperta.
-
-Voce aggiunta il 2026-10-06 con MS-223. Con ADR-045 l'interfaccia può fare anche da convertitore dei monitor attivi, se ha quattro uscite analogiche indipendenti: la ricerca è in `docs/60-dsp/54-amplificazione-e-dsp.md`, e consiglia il Behringer UMC404HD con la misura del fruscio al tweeter prima di confermare. La scelta chiude insieme questa voce e PA-024. Il 2026-10-06 l'utente ha scelto la candidata, il UMC404HD, da confermare con la misura del fruscio al tweeter: è ADR-046. Resta da aggiornare la stessa voce nel progetto gemello, in una sessione aperta lì.
-
-Che cosa va fatto. Scegliere e acquisire l’interfaccia audio per la registrazione multitraccia con Ardour, l’ascolto a quattro vie e la misura su Ubuntu Studio. La PA-001 del precedente repository confluisce in questa voce. Il [confronto dei candidati](home-recording/20-catena-di-ingresso.md) conserva requisiti, topologie e fonti del 30 settembre.
-
-Perché conta qui. La fase 8 di questo progetto misura i diffusori costruiti, e una misura acustica richiede un ingresso microfonico con alimentazione phantom per un microfono XLR calibrato, che la scheda integrata `ALC887-VD` non ha. Senza interfaccia la fase 8 non è eseguibile in quella forma, e la scelta del microfono resta bloccata a monte: `docs/30-stanza/20-misura-stanza.md` conclude a favore di un XLR calibrato individualmente soltanto sotto la condizione che l'interfaccia esista, e dichiara che in sua assenza l'UMIK-1 USB sarebbe la scelta giusta senza discussione. Le due decisioni sono quindi in sequenza e non in parallelo.
-
-I due vincoli fissati dall'utente il 2026-09-09, e vanno trattati come requisiti e non come preferenze. Il primo è che l'interfaccia funzioni come dispositivo di classe audio, cioè che il kernel Linux la riconosca senza driver proprietari: elimina la classe di problemi peggiore su questa piattaforma, dove un produttore che rilascia driver solo per Windows e macOS rende l'hardware inutilizzabile a ogni aggiornamento di kernel. Il secondo è che la stessa interfaccia regga anche le misure di questo progetto, non solo la registrazione, quindi serve almeno un ingresso microfonico con phantom a 48 V e una qualità di conversione dichiarata dal produttore.
-
-Due vincoli che l'utente ha esplicitamente non fissato, e la loro assenza va registrata perché altrimenti verrebbe riempita per ipotesi: il numero di ingressi simultanei necessari, che è il parametro che elimina più modelli di ogni altro, e un tetto di spesa. Nessuno dei due va assunto: vanno chiesti quando la valutazione si apre.
-
-Un fatto storico da non ripetere. Le versioni precedenti della documentazione dichiaravano come dato di fatto che la macchina possedesse una Focusrite Scarlett 2i2 di seconda generazione, e l'affermazione derivava da un file alla radice contenente il solo indirizzo della pagina di download dei driver. L'utente possiede quella interfaccia ma non la impiega in questo progetto. Il ritiro è in MS-079, e la lezione operativa per questa voce è che l'inventario dell'hardware si scrive da ciò che si osserva sul bus, non da un segnalibro.
-
-Condizione di sblocco. Nessuna condizione esterna impedisce la valutazione, che si può fare adesso; l'acquisto dipende dai due parametri mancanti, che sono dell'utente. La voce resta aperta finché l'interfaccia non è scelta.
-
-Criterio di completamento. Esiste un documento nel progetto gemello che confronta un numero limitato di candidati sui due vincoli dichiarati, con la verifica esplicita del supporto di classe audio su Linux fatta su fonte primaria e non su un forum, e la scelta è registrata come decisione architetturale in entrambi i progetti. Dopo l'acquisto, il controllo di uscita della fase 6 di `docs/10-ambiente/installazione-pulita-26-04.md` va riscritto nominando il dispositivo reale, e la scelta del microfono in `docs/30-stanza/20-misura-stanza.md` va promossa da condizionale a decisa.
-
-
-Requisiti dichiarati dall'utente il 2026-09-21, che cambiano la classe del dispositivo e non solo i suoi numeri. L'interfaccia deve permettere di registrare una batteria elettronica e una chitarra elettrica, e di suonare e mixare dal vivo dentro Ardour basso, chitarra, batteria e voce; l'utente considera inoltre di affiancarle un mixer. La voce nasce quindi rifondata: non è più la scelta di una interfaccia da misura che serva anche a registrare, ma la scelta di una catena di ingresso multicanale di cui la misura acustica è il caso più semplice.
-
-Tre punti tecnici che la valutazione dovrà affrontare e che le comparative comuni saltano. Il primo è l'impedenza di ingresso: una chitarra o un basso con pickup passivi sono sorgenti ad alta impedenza, e un ingresso di linea da qualche decina di kiloohm li carica abbassando la risonanza del pickup e togliendo le alte frequenze; serve un ingresso strumento ad alta impedenza, tipicamente attorno a un megaohm, ed è un requisito che elimina molti dispositivi. Il secondo è il numero di ingressi simultanei, che la lista dichiarata porta ad almeno cinque, cioè due per la batteria in stereo più chitarra, basso e voce, e quindi a otto nella pratica: una interfaccia a due ingressi, che sarebbe perfetta per la sola misura acustica, è esclusa. Il conto cambia se il modulo della batteria elettronica espone una uscita USB multitraccia conforme alla classe audio, nel qual caso non occupa alcun ingresso, e il modello del modulo va quindi accertato prima di contare. Il terzo è la topologia, che sono tre strade distinte: una interfaccia multicanale con il missaggio dentro Ardour, un mixer analogico che somma verso due canali di una interfaccia semplice, oppure un mixer digitale che è anche interfaccia multicanale. La seconda costa meno e perde la registrazione separata delle tracce, quindi la possibilità di correggere un bilanciamento dopo; la terza dà i fader fisici e le tracce separate insieme, ed è quella su cui il vincolo di conformità alla classe audio pesa di più, perché molti mixer digitali dipendono da driver che su Linux non esistono.
-
-Parametri dichiarati dall'utente il 2026-09-21, poche ore dopo l'apertura di questo paragrafo. Gli ingressi simultanei sono otto, scelti con margine sulla lista dichiarata e non al minimo, il che porta la valutazione nella fascia dove i mixer digitali con interfaccia multicanale diventano candidati reali. Non esiste un tetto di spesa dichiarato, quindi la ricerca non ha un filtro di prezzo e deve presentare i candidati per fascia dichiarando che cosa si guadagni salendo, con il rischio, che va accettato consapevolmente, di produrre più candidati e una raccomandazione meno netta. Sul modulo della batteria elettronica l'utente ha chiarito il 2026-09-21 che lo strumento non è ancora stato acquistato, e questo cambia la natura del problema invece di lasciarlo aperto: il modulo non è un vincolo da subire ma una variabile da progettare insieme all'interfaccia.
-
-La conseguenza è che le due scelte si condizionano e vanno fatte insieme. Un modulo che esponga una uscita USB audio multitraccia conforme alla classe audio manda al computer i singoli pezzi della batteria su canali separati senza occupare alcun ingresso dell'interfaccia e senza driver proprietari; con un modulo così gli ingressi dell'interfaccia restano tutti liberi per il resto, e la batteria si registra per pezzi invece che in stereo già sommato, che è la differenza fra poter rifare un bilanciamento dopo e non poterlo fare. Un modulo con le sole uscite analogiche ne consuma due e consegna la batteria già mixata. Ne segue che la scelta del modulo non viene dopo quella dell'interfaccia: un modulo con USB multitraccia può permettere una interfaccia più piccola, e una interfaccia a otto ingressi rende meno critico il modulo.
-
-Valutazione avviata il 2026-09-30 per decisione dell'utente (MS-170): una ricerca dei candidati per le tre topologie e per i moduli di batteria con uscita USB multitraccia, con la conformità di classe verificata su fonte primaria e ogni fonte registrata come letta o soltanto elencata. Il documento di confronto nasce nel progetto gemello, come il criterio di completamento prescrive, e la voce resta aperta finché l'utente non sceglie. Scritto lo stesso giorno: `E:\home-recording-training-mixing-setup\docs\20-catena-di-ingresso.md`, MS-172. Dal 2026-10-01 l'acquisto si fa alla fine insieme agli altri, per ADR-027, e i prezzi vanno riletti in quel momento. La raccomandazione della ricerca è la topologia A con la Focusrite Scarlett 18i20 di quarta generazione, con la RME Fireface UCX II a spesa libera e il TASCAM Model 12 se servono fader fisici; nessun modulo di batteria trovato dichiara insieme conformità alla classe e multitraccia, quindi l'interfaccia si dimensiona sulle uscite analogiche del modulo.
-
-Aggiornamento MS-339. Il confronto del 30 settembre è consultabile nella [catena di ingresso](home-recording/20-catena-di-ingresso.md). La [distinta corrente](70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md) adotta UMC1820 come base nominale. Al momento della scelta esecutiva si riscontrano compatibilità Hi-Z, numero di ingressi reali, clock, monitoraggio, phantom e vie di uscita. Il report sul gain staging è tracciato come PA-021.
-## PA-001 - Cancellare la copia del corredo software su SSD esterno
-
-Data di apertura: 2026-09-04. *Compiuta il 2026-09-07.* Stato: chiusa.
-
-L'esito, con la distinzione fra ciò che è accertato e ciò che non lo è. La cartella `J:\Progetto stanza (software)` *non esiste più sul disco*, verificato con il disco collegato. Le due copie restanti sono intatte: quella sul Desktop della postazione conta 650 file per 2,3 GB, e quella sulla macchina Ubuntu Studio conta 281 file per 728 MB con le impronte verificate. Nessun dato è andato perduto.
-
-Non è invece accertato il momento né il modo della cancellazione, e va detto invece di ricostruirlo. Il comando lanciato dall'utente ha risposto che il percorso non esisteva, e nello stesso momento lo strumento riportava il disco come non collegato: le due cose sono compatibili sia con una cartella già rimossa in precedenza sia con un disco assente al momento del comando. Alle 14 dello stesso giorno la cartella era presente, perché il confronto delle impronte ne ha letto tutti e 650 i file. Fra quel momento e la verifica successiva è scomparsa. Poiché l'obiettivo della voce era che quella copia non ci fosse più e le altre due sì, la voce è compiuta a prescindere da quale delle due spiegazioni sia quella giusta.
-
-Che cosa va fatto. Cancellare la cartella `J:\Progetto stanza (software)` dall'SSD esterno, una volta che il corredo utile è stato trasferito sulla macchina Ubuntu Studio e la sua integrità è stata verificata. È l'utente a chiedere questo promemoria, e la ragione è che quella copia è ridondante rispetto a quella sul Desktop della postazione Windows.
-
-Le tre condizioni di sblocco, e il loro stato al 2026-09-07.
-
-La prima, il disco collegato e visibile, è *soddisfatta*. Il 2026-09-04 `J:` non risultava fra le unità montate; il 2026-09-07 è stato collegato ed è visibile.
-
-La seconda, la corrispondenza fra le due copie verificata per impronte, è *soddisfatta*. Il confronto ha dato 650 file su ciascuna copia, gli stessi nomi, le stesse dimensioni, 2.380.021.546 byte in totale su entrambe, e le impronte SHA-256 di tutti e 650 i file coincidenti, senza alcun file presente su una sola delle due. La dichiarazione dell'utente che si trattasse di una copia uno a uno è quindi confermata come fatto.
-
-La terza, il trasferimento del corredo verso la macchina Ubuntu Studio completato con le impronte verificate secondo `docs/TRANSFER-MANIFEST.md`, è *soddisfatta il 2026-09-07*. Il trasferimento è stato eseguito e verificato: 8 file del manifest e 6 voci del corredo per 273 file, tutte le impronte coincidenti, per 728 MB sotto `~/electroacoustics` con un collegamento sulla scrivania della macchina. Il dettaglio, compresi i due difetti dello strumento trovati durante l'operazione, è in MS-038.
-
-*Le tre condizioni sono quindi tutte soddisfatte e la cancellazione è autorizzata.* Resta un'azione dell'utente e non dell'agente, perché cancellare 2,3 GB da un disco esterno è una operazione distruttiva su materiale personale: il comando è in fondo a questa voce.
-
-Il tranello nel metodo di verifica, che vale registrare perché avrebbe portato a una conclusione sbagliata. Il comando `du -sh` riportava dimensioni sensibilmente diverse fra le due copie, per esempio 14 MB contro 5,9 MB su LSPCad 5.25 e 36 MB contro 15 MB su LSPCad 6.32, e a prima vista sembrava una divergenza di contenuto. Non lo era: `du` misura lo spazio occupato, che dipende dalla dimensione dei cluster del filesystem e arrotonda per eccesso ogni file, e i due dischi hanno cluster di dimensione diversa. Il conteggio dei byte reali e le impronte hanno mostrato copie identiche. È la dimostrazione pratica del perché il criterio di confronto deve essere l'impronta del contenuto e non lo spazio occupato.
-
-Una inferenza sbagliata da ritirare, registrata qui perché una versione precedente di questa voce la dava per probabile. Si era osservato che nella copia sul Desktop la versione 3.1.10 di EASE Focus era un collegamento e non una cartella, e concluso che quel contenuto esistesse presumibilmente sul solo SSD, quindi che la cancellazione dovesse essere limitata a ciò che era effettivamente duplicato. È falso: il collegamento è presente e identico su entrambe le copie. La lettura del collegamento ha però rivelato dove punta davvero, e questo ha aperto PA-004.
-
-Il criterio di completamento. La cartella non esiste più su `J:`, e sulla macchina Ubuntu Studio il corredo utile è presente con le impronte verificate.
-
-Nota sul perimetro. Questa azione riguarda la copia su SSD, non quella sul Desktop della postazione Windows. Quest'ultima è la copia di lavoro da cui parte il trasferimento, e la sua eventuale rimozione è una decisione separata, da prendere dopo che il materiale è sulla macchina e non insieme a questa.
-
-Il comando di cancellazione, da eseguire dall'utente sulla postazione Windows. Prima di lanciarlo conviene rilanciare il controllo, che conferma le tre condizioni.
-
-```powershell
-python tools/check-pending-actions.py
-Remove-Item -LiteralPath "J:\Progetto stanza (software)" -Recurse -Force
-```
-
-```bash
-python tools/check-pending-actions.py
-rm -rf "/j/Progetto stanza (software)"
-```
-
-Nota sul perimetro di installazione, aggiunta il 2026-09-07 a fronte di una domanda dell'utente. Il percorso indicato per la messa in opera sotto Wine era la sola copia sul Desktop; `J:` era stato nominato soltanto come la copia da cancellare. L'utente ha poi chiesto che anche il contenuto di `J:` fosse fatto funzionare sulla macchina. La verifica per impronte rende la richiesta priva di conseguenze pratiche: essendo le due copie identiche file per file, il piano di installazione già scritto le copre entrambe, e non c'è alcun programma su `J:` che non sia già nel piano. Il perimetro di installazione resta quindi quello di ADR-010, e nessuna voce va aggiunta.
-
-## PA-002 - Verificare lo stato di licenza di Ramsete 27b
-
-Data di apertura: 2026-09-04. Stato: COMPIUTA il 2026-10-01 con MS-173. La copia del corredo è l'installatore originale di Ramsete 2.7b distribuito dagli autori, dimostrato per impronta SHA-256 sui tre file; l'uso completo richiede una chiave acquistabile tramite Spectra, e senza chiave il programma lavora in modalità dimostrativa con precisione ridotta. L'esito è l'esclusione dichiarata in ADR-026, revocabile.
-
-Che cosa va fatto. Accertare dal sito del produttore se la copia di Ramsete 27b presente nel corredo sia una versione dimostrativa liberamente distribuibile oppure una copia completa che richiede licenza.
-
-Perché conta. È la condizione che decide se Ramsete entra nel piano di installazione, e con essa se serve un prefix Wine a 32 bit e la dichiarazione dell'architettura `i386` sul sistema. Il quadro è in `docs/10-ambiente/wine-corredo-progetto-stanza.md` e l'emendamento condizionato alla decisione sui prefix è ADR-009.
-
-Il criterio di completamento. Una risposta documentata con la fonte, e la conseguente installazione oppure l'esclusione dichiarata.
-
-Nota di priorità. Bassa. Il ruolo di Ramsete nel workflow sarebbe l'acustica architettonica, che è già coperta da Akabak, licenziato e funzionante. È un supplemento facoltativo e non un tassello mancante, quindi non blocca nulla.
+## Azioni aperte o differite
 
 ## PA-003 - Propagare al template le correzioni trovate qui
+
+Stato corrente al 16 dicembre 2026: le ventidue lezioni L-001 a L-022 sono ricevute e versionate nel template dal 15 dicembre. Restano distinti i requisiti generici storici di ingestione DOCX con formule, lingua OCR e selezione incrementale degli estratti, oltre alla verifica degli altri casi e alla distribuzione manuale. Questi residui del template non riaprono la consegna nominale dei monitor. MS-412/413 conserva i riscontri; la cronologia seguente resta consultabile.
+
+### Cronologia conservata
+
 
 Voce aggiunta il 2026-10-06 con MS-218. Lo strumento generico `lavoro-a-lotti/tools/estratti-lotto.py` del template sceglie i documenti con `--salta`, che non basta quando la cache cresce durante il lavoro. Va aggiunta, solo in aggiunta, un'opzione che escluda i documenti già lavorati riconoscendoli da un'impronta del contenuto, come fa `--nuovi` qui.
 
@@ -295,6 +162,381 @@ Il criterio di completamento. Un inventario del percorso su `G:`, la decisione s
 
 Nota metodologica. Questa voce nasce da una inferenza sbagliata corretta: si era concluso che il contenuto della 3.1.10 vivesse sul solo SSD, mentre il collegamento è identico su entrambe le copie e punta a un terzo luogo. La lezione operativa è che un collegamento va letto, non interpretato dal nome: due minuti di lettura del file hanno sostituito una supposizione con un percorso esatto.
 
+## PA-010 - Verificare che i file personali siano tutti sulla macchina, prima di cancellarli altrove
+
+Data di apertura: 2026-09-09. Stato: aperta e dormiente dal 2026-10-01: l'utente ha dichiarato che non ha in programma alcuna cancellazione, quindi l'inventario non si fa finché una cancellazione non viene decisa da lui. Nessuna copia esterna si cancella in ogni caso senza il suo permesso, secondo il vincolo di `CLAUDE.md`.
+
+Che cosa va fatto. Prima di cancellare qualunque copia di materiale personale che oggi vive fuori dalla macchina Ubuntu Studio, cioè sulla postazione Windows, sull'SSD esterno `J:` o sul disco `G:` non ancora ispezionato, va accertato che il corrispondente sia presente e integro dentro `/home/<utente-studio>`. La verifica riguarda i file di lavoro personali e non il solo corredo software, quindi comprende i progetti Ardour, il materiale di acustica della stanza, i simulatori, i documenti sciolti sulla scrivania e tutto ciò che l'utente riconosce come proprio.
+
+Perché conta, ed è una richiesta esplicita dell'utente. Il 2026-09-09 la reinstallazione ha conservato `/home` e la scrivania si è ripresentata con i suoi contenuti, il che rende naturale concludere che non manchi nulla. Quella conclusione non è verificata: si è osservato che le icone della scrivania ci sono e che `~/electroacoustics` conta 281 file per 728 MB come documentato, che sono due controlli su un perimetro molto più ampio. Cancellare una copia esterna sulla base di una impressione visiva è esattamente il genere di passo che non si può annullare.
+
+Condizione di sblocco. Nessuna condizione esterna impedisce la verifica in sé, che si può fare adesso via SSH. La cancellazione delle copie esterne, invece, dipende da questa verifica e non va anticipata. La voce resta aperta finché l'inventario non è fatto e confrontato.
+
+Criterio di completamento. Esiste un confronto documentato fra il contenuto personale delle copie esterne e quello di `/home/<utente-studio>`, fatto per impronta del contenuto e non per dimensione occupata, dato che il tranello del `du -sh` è già costato una inferenza sbagliata in MS-024. Da quel confronto risulta un elenco esplicito di ciò che esiste solo fuori dalla macchina, e ogni voce di quell'elenco è stata trasferita oppure dichiarata volutamente non trasferita.
+
+Nota sul software. La richiesta dell'utente comprende anche l'utilizzo del software, cioè non soltanto i file di dato ma la loro apribilità: un progetto Ardour o un modello Akabak conservato senza il programma che lo apre è un archivio e non un materiale di lavoro. La verifica va quindi estesa a quali formati restano leggibili sulla macchina dopo la ricostruzione dell'ambiente delle fasi da 6 a 9.
+
+## PA-012 - Scegliere l'interfaccia audio, che serve a due progetti e non a uno
+
+Data di apertura: 2026-09-09. Stato: aperta.
+
+Voce aggiunta il 2026-10-06 con MS-223. Con ADR-045 l'interfaccia può fare anche da convertitore dei monitor attivi, se ha quattro uscite analogiche indipendenti: la ricerca è in `docs/60-dsp/54-amplificazione-e-dsp.md`, e consiglia il Behringer UMC404HD con la misura del fruscio al tweeter prima di confermare. La scelta chiude insieme questa voce e PA-024. Il 2026-10-06 l'utente ha scelto la candidata, il UMC404HD, da confermare con la misura del fruscio al tweeter: è ADR-046. Resta da aggiornare la stessa voce nel progetto gemello, in una sessione aperta lì.
+
+Che cosa va fatto. Scegliere e acquisire l’interfaccia audio per la registrazione multitraccia con Ardour, l’ascolto a quattro vie e la misura su Ubuntu Studio. La PA-001 del precedente repository confluisce in questa voce. Il [confronto dei candidati](home-recording/20-catena-di-ingresso.md) conserva requisiti, topologie e fonti del 30 settembre.
+
+Perché conta qui. La fase 8 di questo progetto misura i diffusori costruiti, e una misura acustica richiede un ingresso microfonico con alimentazione phantom per un microfono XLR calibrato, che la scheda integrata `ALC887-VD` non ha. Senza interfaccia la fase 8 non è eseguibile in quella forma, e la scelta del microfono resta bloccata a monte: `docs/30-stanza/20-misura-stanza.md` conclude a favore di un XLR calibrato individualmente soltanto sotto la condizione che l'interfaccia esista, e dichiara che in sua assenza l'UMIK-1 USB sarebbe la scelta giusta senza discussione. Le due decisioni sono quindi in sequenza e non in parallelo.
+
+I due vincoli fissati dall'utente il 2026-09-09, e vanno trattati come requisiti e non come preferenze. Il primo è che l'interfaccia funzioni come dispositivo di classe audio, cioè che il kernel Linux la riconosca senza driver proprietari: elimina la classe di problemi peggiore su questa piattaforma, dove un produttore che rilascia driver solo per Windows e macOS rende l'hardware inutilizzabile a ogni aggiornamento di kernel. Il secondo è che la stessa interfaccia regga anche le misure di questo progetto, non solo la registrazione, quindi serve almeno un ingresso microfonico con phantom a 48 V e una qualità di conversione dichiarata dal produttore.
+
+Due vincoli che l'utente ha esplicitamente non fissato, e la loro assenza va registrata perché altrimenti verrebbe riempita per ipotesi: il numero di ingressi simultanei necessari, che è il parametro che elimina più modelli di ogni altro, e un tetto di spesa. Nessuno dei due va assunto: vanno chiesti quando la valutazione si apre.
+
+Un fatto storico da non ripetere. Le versioni precedenti della documentazione dichiaravano come dato di fatto che la macchina possedesse una Focusrite Scarlett 2i2 di seconda generazione, e l'affermazione derivava da un file alla radice contenente il solo indirizzo della pagina di download dei driver. L'utente possiede quella interfaccia ma non la impiega in questo progetto. Il ritiro è in MS-079, e la lezione operativa per questa voce è che l'inventario dell'hardware si scrive da ciò che si osserva sul bus, non da un segnalibro.
+
+Condizione di sblocco. Nessuna condizione esterna impedisce la valutazione, che si può fare adesso; l'acquisto dipende dai due parametri mancanti, che sono dell'utente. La voce resta aperta finché l'interfaccia non è scelta.
+
+Criterio di completamento. Esiste un documento nel progetto gemello che confronta un numero limitato di candidati sui due vincoli dichiarati, con la verifica esplicita del supporto di classe audio su Linux fatta su fonte primaria e non su un forum, e la scelta è registrata come decisione architetturale in entrambi i progetti. Dopo l'acquisto, il controllo di uscita della fase 6 di `docs/10-ambiente/installazione-pulita-26-04.md` va riscritto nominando il dispositivo reale, e la scelta del microfono in `docs/30-stanza/20-misura-stanza.md` va promossa da condizionale a decisa.
+
+
+Requisiti dichiarati dall'utente il 2026-09-21, che cambiano la classe del dispositivo e non solo i suoi numeri. L'interfaccia deve permettere di registrare una batteria elettronica e una chitarra elettrica, e di suonare e mixare dal vivo dentro Ardour basso, chitarra, batteria e voce; l'utente considera inoltre di affiancarle un mixer. La voce nasce quindi rifondata: non è più la scelta di una interfaccia da misura che serva anche a registrare, ma la scelta di una catena di ingresso multicanale di cui la misura acustica è il caso più semplice.
+
+Tre punti tecnici che la valutazione dovrà affrontare e che le comparative comuni saltano. Il primo è l'impedenza di ingresso: una chitarra o un basso con pickup passivi sono sorgenti ad alta impedenza, e un ingresso di linea da qualche decina di kiloohm li carica abbassando la risonanza del pickup e togliendo le alte frequenze; serve un ingresso strumento ad alta impedenza, tipicamente attorno a un megaohm, ed è un requisito che elimina molti dispositivi. Il secondo è il numero di ingressi simultanei, che la lista dichiarata porta ad almeno cinque, cioè due per la batteria in stereo più chitarra, basso e voce, e quindi a otto nella pratica: una interfaccia a due ingressi, che sarebbe perfetta per la sola misura acustica, è esclusa. Il conto cambia se il modulo della batteria elettronica espone una uscita USB multitraccia conforme alla classe audio, nel qual caso non occupa alcun ingresso, e il modello del modulo va quindi accertato prima di contare. Il terzo è la topologia, che sono tre strade distinte: una interfaccia multicanale con il missaggio dentro Ardour, un mixer analogico che somma verso due canali di una interfaccia semplice, oppure un mixer digitale che è anche interfaccia multicanale. La seconda costa meno e perde la registrazione separata delle tracce, quindi la possibilità di correggere un bilanciamento dopo; la terza dà i fader fisici e le tracce separate insieme, ed è quella su cui il vincolo di conformità alla classe audio pesa di più, perché molti mixer digitali dipendono da driver che su Linux non esistono.
+
+Parametri dichiarati dall'utente il 2026-09-21, poche ore dopo l'apertura di questo paragrafo. Gli ingressi simultanei sono otto, scelti con margine sulla lista dichiarata e non al minimo, il che porta la valutazione nella fascia dove i mixer digitali con interfaccia multicanale diventano candidati reali. Non esiste un tetto di spesa dichiarato, quindi la ricerca non ha un filtro di prezzo e deve presentare i candidati per fascia dichiarando che cosa si guadagni salendo, con il rischio, che va accettato consapevolmente, di produrre più candidati e una raccomandazione meno netta. Sul modulo della batteria elettronica l'utente ha chiarito il 2026-09-21 che lo strumento non è ancora stato acquistato, e questo cambia la natura del problema invece di lasciarlo aperto: il modulo non è un vincolo da subire ma una variabile da progettare insieme all'interfaccia.
+
+La conseguenza è che le due scelte si condizionano e vanno fatte insieme. Un modulo che esponga una uscita USB audio multitraccia conforme alla classe audio manda al computer i singoli pezzi della batteria su canali separati senza occupare alcun ingresso dell'interfaccia e senza driver proprietari; con un modulo così gli ingressi dell'interfaccia restano tutti liberi per il resto, e la batteria si registra per pezzi invece che in stereo già sommato, che è la differenza fra poter rifare un bilanciamento dopo e non poterlo fare. Un modulo con le sole uscite analogiche ne consuma due e consegna la batteria già mixata. Ne segue che la scelta del modulo non viene dopo quella dell'interfaccia: un modulo con USB multitraccia può permettere una interfaccia più piccola, e una interfaccia a otto ingressi rende meno critico il modulo.
+
+Valutazione avviata il 2026-09-30 per decisione dell'utente (MS-170): una ricerca dei candidati per le tre topologie e per i moduli di batteria con uscita USB multitraccia, con la conformità di classe verificata su fonte primaria e ogni fonte registrata come letta o soltanto elencata. Il documento di confronto nasce nel progetto gemello, come il criterio di completamento prescrive, e la voce resta aperta finché l'utente non sceglie. Scritto lo stesso giorno: `E:\home-recording-training-mixing-setup\docs\20-catena-di-ingresso.md`, MS-172. Dal 2026-10-01 l'acquisto si fa alla fine insieme agli altri, per ADR-027, e i prezzi vanno riletti in quel momento. La raccomandazione della ricerca è la topologia A con la Focusrite Scarlett 18i20 di quarta generazione, con la RME Fireface UCX II a spesa libera e il TASCAM Model 12 se servono fader fisici; nessun modulo di batteria trovato dichiara insieme conformità alla classe e multitraccia, quindi l'interfaccia si dimensiona sulle uscite analogiche del modulo.
+
+Aggiornamento MS-339. Il confronto del 30 settembre è consultabile nella [catena di ingresso](home-recording/20-catena-di-ingresso.md). La [distinta corrente](70-realizzazione/67-catena-di-riferimento-e-dipendenze-esecutive.md) adotta UMC1820 come base nominale. Al momento della scelta esecutiva si riscontrano compatibilità Hi-Z, numero di ingressi reali, clock, monitoraggio, phantom e vie di uscita. Il report sul gain staging è tracciato come PA-021.
+
+## PA-014 - Decidere la via verso il GLL del monitor, dato che ARTA in modalità dimostrativa non salva
+
+Data di apertura: 2026-09-15. Stato: aperta; ricerca e analisi su file sviluppate il 2026-11-26, MS-321.
+
+Rettifica corrente: [ricerca e procedura](50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md) distinguono misura e authoring. Le fonti ufficiali non sostengono la precedente equivalenza fra salvataggio ARTA e creazione GLL, né la gratuità di SpeakerLab. La pipeline locale usa dati aperti senza attendere un GLL. Restano da scegliere e qualificare gli strumenti sull’hardware quando le verifiche saranno riaperte; nessuna licenza da acquistare ora. I paragrafi seguenti conservano il ragionamento storico che ha aperto la voce, superato su questi punti.
+
+Che cosa va fatto. Decidere come si produrrà il file GLL del monitor autocostruito, sapendo che la via attribuita finora a questo compito non è percorribile senza spesa.
+
+Perché esiste. ARTA è shareware, e il limite della modalità dimostrativa è stato misurato il 2026-09-15 invece di essere rimandato: il programma è pienamente funzionante tranne che per il caricamento e il salvataggio dei file, come dichiarano concordi la finestra di avvio e il file `Readme.txt`. Produrre un GLL è esattamente un salvataggio, quindi il ruolo che la documentazione di questo progetto assegna ad ARTA non è esercitabile senza licenza. Non è una limitazione aggirabile con un accorgimento, perché non riguarda che cosa il programma sappia fare ma che cosa gli sia permesso conservare. Il racconto è in MS-116.
+
+Voce aggiunta il 2026-10-06 con MS-210. `chiudi-sessione.ps1` lancia `fix-accents.py`, `fix-dashes.py` e `fix-missing-accents.py` su `.` senza escludere i file ignorati da git, mentre `md-unwrap.py` riceve `--only-tracked`. Così una pagina della wiki locale, che non entrerà mai in un commit, ha fermato il commit di MS-209. Nel template lo strumento va corretto con un'opzione equivalente a `--only-tracked`, oppure con il passaggio dei soli file tracciati, e la correzione va riportata qui con `check-copie-modelli.py`.
+
+Condizione di sblocco. Nessuna condizione esterna la blocca in senso stretto, ma non ha senso deciderla adesso: la fase 8 richiede un diffusore costruito e misurato, che non esiste. La voce si sblocca quando il progetto arriva alla caratterizzazione del prototipo.
+
+Direttiva dell'utente del 2026-09-16, che restringe il campo e va rispettata invece di essere riaperta. La via da cercare è un sostituto gratuito e open source che copra quella funzione, non l'acquisto della licenza. L'acquisto resta l'ultima risorsa, da considerare soltanto se la ricerca di un sostituto, fatta e scritta, mostra che non esiste, e quella dimostrazione va fatta e scritta, non assunta.
+
+Criterio di completamento. La via è scelta e motivata, e le alternative scartate sono nominate. La ricerca parte dagli strumenti liberi che misurano una risposta e ne esportano i dati, e deve chiarire un punto che oggi non è chiaro: se il formato GLL sia producibile soltanto con gli strumenti del suo autore, nel qual caso il sostituto non riguarda la produzione del GLL ma il modo di fare il confronto senza di esso. Distinguere le due cose è la prima cosa da fare, perché cercare un sostituto per una funzione che nessuno strumento libero può svolgere sarebbe tempo perso.
+
+Che cosa non va fatto adesso. Comprare la licenza in anticipo perché sembra la via più semplice. Il programma serve alla fine del progetto, i prezzi e le versioni cambiano, e una licenza acquistata oggi per un uso fra molti mesi è denaro immobilizzato su una scelta non ancora istruita.
+
+## PA-020 - Scegliere come rilevare la geometria della stanza, e rilevarla
+
+Data di apertura: 2026-09-21, da una domanda dell'utente. Stato: aperta, con una condizione di sblocco che dipende da un dato non ancora noto. Dal 2026-10-01 il metro laser si compera alla fine insieme agli altri acquisti, per ADR-027; le tabelle B, C, D ed E del protocollo, che chiedono un metro a nastro, restano eseguibili adesso.
+
+Che cosa va fatto. Scegliere fra le quattro vie descritte in `docs/30-stanza/30-modellazione-e-simulazione.md`, eseguire il rilievo della stanza, verificarne la scala con il metro laser, e ricalcare in Blender il modello pulito a poche facce che la fase 2 richiede, con pareti, soffitto spiovente, mobili, schermo, scrivania, seduta e le posizioni candidate dei monitor.
+
+Perché esiste. La pagina della fase 2 prescriveva che cosa il modello debba contenere e con quale strumento si costruisca, e taceva su da dove escano le dimensioni. Il rilievo si fa una volta sola e rifarlo costa quanto farlo, quindi la scelta del metodo va fatta prima e non durante. La sezione che colma la lacuna è stata scritta lo stesso giorno.
+
+Condizione di sblocco soddisfatta il 2026-09-21: il dispositivo è un Samsung Galaxy S25 Ultra con sistema aggiornato. Da qui discende la via, e la scelta merita tre righe perché non è quella che il titolo della voce faceva prevedere.
+
+Il dato sul sensore, promosso da inferenza a fatto il 2026-09-21 con una ricerca. Il Galaxy S25 Ultra non ha un sensore LiDAR né un sensore a tempo di volo dedicato: Samsung ha abbandonato l'hardware di profondità dedicato dopo la serie S20, e sui modelli Ultra successivi la profondità si ricava dall'autofocus laser e dall'elaborazione su più fotocamere. Il dispositivo supporta però l'interfaccia di profondità di ARCore, che è il requisito che le applicazioni di scansione pongono davvero. Le fonti sono nel registro, e resta valida la verifica da trenta secondi sul dispositivo, che costa meno di quanto costi discutere se la fonte sia aggiornata.
+
+L'applicazione scelta, con il motivo della scelta e quello delle esclusioni. Si usa *Scaniverse*, di Niantic Spatial, per tre ragioni che la documentazione del produttore dichiara: i requisiti su Android sono Android 7 o superiore, 4 GB di memoria e il supporto ad ARCore con l'interfaccia di profondità, che questo dispositivo soddisfa; la modalità fotogrammetrica esiste ed è dichiarata per i dispositivi privi di sensore di profondità; e l'esportazione delle mesh comprende OBJ, con elaborazione interamente sul dispositivo, quindi senza crediti né code di rendering. Polycam è esclusa perché il suo piano gratuito esporta soltanto in GLTF e OBJ richiede un abbonamento, e perché il suo supporto Android è dichiarato meno curato di quello iOS. KIRI Engine resta come riserva, con tre esportazioni gratuite a settimana, che per una stanza bastano. RealityScan è esclusa perché è orientata agli oggetti con molta trama e non agli ambienti.
+
+Due accorgimenti pratici che pesano più della scelta dell'applicazione. Il primo rimedia al difetto strutturale della fotogrammetria, cioè che una parete tinteggiata non offre punti riconoscibili e il modello ne esce bucato proprio dove servono le superfici: si attaccano temporaneamente sulle pareti lisce qualche decina di elementi visibili e irregolari, per esempio foglietti adesivi o crocette di nastro di carta, distribuiti e non allineati, e si tolgono dopo. Il secondo è che il soffitto spiovente va inquadrato deliberatamente, perché è la parte che si tende a saltare ed è quella da cui dipende il comportamento modale.
+
+La conseguenza buona è che questo non riporta il caso alla fotogrammetria pura. ARCore ricostruisce la posa della fotocamera combinando le immagini con i sensori inerziali, quindi la scala esce metrica e non arbitraria, e non serve includere un oggetto di lunghezza nota nell'inquadratura. Resta la deriva di scala su una scansione lunga, che è precisamente ciò che la verifica con il metro laser esiste per cogliere.
+
+Il limite specifico di questa stanza, che non vale in generale e che decide quale applicazione usare. Le applicazioni che producono planimetrie modellano una stanza come pareti estruse verticalmente con un soffitto piano: sono le più comode e sbagliano proprio la caratteristica che qui conta, dato che il soffitto è spiovente e la sua pendenza è ciò che distingue il comportamento modale di questa stanza da quello di una scatola. Serve quindi uno scanner che produca una mesh e non una planimetria.
+
+La via scelta è ibrida e non sceglie fra le due. Il telefono cattura la disposizione reale, cioè dove stanno scrivania, schermo, seduta e mobili, che è la parte che a mano costa ore. Il metro laser prende il guscio, cioè le tre dimensioni principali, le due altezze del soffitto spiovente e la sua pendenza, che sono le quote da cui dipendono le frequenze modali. In Blender si ricalca il modello pulito usando la scansione come sagoma e le quote laser come vincoli. Il metro laser resta un acquisto necessario in ogni caso.
+
+La formulazione generale della condizione, che resta valida per un'altra macchina o un altro dispositivo, era la seguente. Sapere quale dispositivo mobile sia disponibile, perché è il dato che decide la via. Serve sapere se abbia un sensore a tempo di volo e se supporti l'interfaccia di profondità di ARCore: senza almeno la seconda, la scansione degrada a fotogrammetria e conviene valutare il rilievo manuale. La condizione originaria, che resta la formulazione generale, era la seguente. Sapere quale dispositivo mobile sia disponibile, perché è il dato che decide la via. Un iPhone o un iPad Pro dal 12 Pro in avanti porta un sensore LiDAR e rende la scansione la via migliore, con scala metrica per costruzione; un dispositivo Android rende la via possibile ma di resa variabile; l'assenza di entrambi lascia la fotogrammetria, che al chiuso è il caso peggiore del metodo, oppure il rilievo manuale con il metro laser. Il metro laser serve comunque in tutti e quattro i casi per la verifica di scala, quindi il suo acquisto non dipende da questa scelta.
+
+Criterio di completamento. Esiste in Blender un modello a poche facce della stanza, tracciato e non importato grezzo; tre o quattro distanze lunghe prese con il metro laser sono state confrontate con il modello e lo scarto è scritto accanto a esso; e le posizioni candidate dei monitor sono nel modello. La verifica di scala va registrata con i numeri, perché una verifica non ripetibile vale quanto una non fatta.
+
+Protocollo scritto il 2026-09-21, ed è MS-158. La parte di questa voce che non richiede la stanza è fatta: `docs/30-stanza/35-rilievo-geometrico.md` porta la convenzione di origine e assi, la sequenza con i suoi due punti fragili, le sei tabelle da riempire e il ricalco in Blender, e i suoi campi sono l'unione di ciò che le fasi 1, 2 e 3 pretendono invece di un elenco plausibile. Ne è emerso il campo che si dimentica, cioè il materiale di ogni superficie, che serve al calcolo di Sabine nella fase 3 e è il solo non ricostruibile dopo essere usciti dalla stanza. Restano due cose e nessuna è documentale: il metro laser, che serve alla sola tabella A, e la verifica da trenta secondi di Scaniverse sul dispositivo. Le tabelle da B a E si possono riempire con un metro a nastro prima che il laser arrivi.
+
+Due criteri aggiunti il 2026-09-21 dopo il primo tratto della verifica sul dispositivo, perché questa voce non contemplava né il caso del dispositivo non supportato né quello dell'esportazione a pagamento, ed è MS-159. Il primo è che l'applicazione parta e offra una modalità di cattura che produca una mesh e non soltanto splat gaussiani, dato che all'avvio propone due esperienze e la nuova dichiara le funzioni di `Classic` come non ancora presenti: uno splat non è una mesh e da esso non si ricavano superfici a cui assegnare un assorbimento. Soddisfatto lo stesso 2026-09-21: il selettore di cattura offre `Mesh`, descritta dall'applicazione come modalità classica con più opzioni di esportazione, accanto a `Splat`. Il secondo è che l'esportazione in OBJ sia disponibile senza pagare; l'account non serve, perché lo dichiara l'applicazione stessa per `Classic`, mentre sull'esportazione nessuna fonte del progetto si pronuncia. Se il secondo criterio cade, cambia l'applicazione e non il metodo, con KIRI Engine come riserva già annotata.
+
+Misurato il 2026-09-21 e registrato in MS-161, con una conseguenza sulla scelta della modalità. L'applicazione offre due modalità di elaborazione, cioè `Area` per fusione di profondità, dichiarata migliore per stanze e spazi, e `Detail` per fotogrammetria, dichiarata migliore per oggetti con trama e raccomandata dall'applicazione. Ne segue che su questo dispositivo la via per profondità esiste e la scansione non degrada a fotogrammetria, il che conferma per misura il supporto all'interfaccia di profondità di ARCore; e ne segue che per la stanza va scelta `Area` e non la raccomandata, perché la raccomandazione vale per l'oggetto tipico e non per un ambiente. La domanda con cui questa voce era nata, cioè se ci fosse una modalità basata su sensore, era mal posta: il sensore dedicato non c'è e una via per profondità c'è comunque.
+
+Via della scansione abbandonata il 2026-09-22 per decisione dell'utente, ed è MS-162. Resta da accertare se l'applicazione non funzioni su quel dispositivo, perché il rimedio identificato non è stato provato e nessun testo di errore è stato raccolto: risulta soltanto che non ha funzionato nei tentativi fatti. La voce non resta bloccata, perché la scansione era un accorciamento e non un requisito, e il rilievo torna alla quarta via della pagina della fase 2, cioè quella manuale, che il protocollo copre già senza modifiche. Cambia però la natura della voce: non attende più una verifica ma un acquisto, cioè il metro laser, e diventa in questo simile a PA-012. I due criteri aggiunti il 2026-09-21 sulla scala e sull'esportazione decadono con la via che li richiedeva e vanno letti come non più pertinenti invece che come non soddisfatti. KIRI Engine resta la riserva annotata, da valutare solo se il rilievo manuale degli arredi si rivelerà più oneroso del previsto.
+
+Un vincolo di ordine, da non invertire. Il modello non va validato prima della fase 1: il suo criterio di validazione è l'accordo fra i modi che l'analisi in Octave prevede e i picchi che la misura in REW mostra, quindi il modello si costruisce adesso e si valida quando la misura esisterà. Costruirlo adesso è comunque giusto, perché non dipende da alcun acquisto ed è l'unico lavoro di progetto eseguibile mentre PA-012 resta aperta.
+
+## PA-021 - Studio della catena di ingresso e report sul gain staging in LaTeX
+
+Data di apertura: 2026-09-21, su richiesta esplicita dell’utente. Metodo disponibile nel [report LaTeX](latex/pdf/gain-staging.pdf), con fonti nominali, ipotesi dichiarate, formule e protocollo di misura. La qualifica resta aperta per i dati delle sorgenti e i riscontri della catena scelta.
+
+Il metodo copre impedenze, livelli, headroom, taratura della scala digitale, rumore e somma sul bus. Il calcolo è ripetibile con `tools/gain_staging.py`. I valori di prova illustrano il procedimento. Per la scelta finale si registrano valori di scheda o misura per ogni apparecchio.
+
+Il banco WAV verifica identità, polarità e scarto temporale delle esportazioni. La [sessione Ardour a cinque tracce](home-recording/README.md#sessione-ardour-a24) è stata generata e riaperta con backend virtuale. Il [confronto del master](home-recording/README.md#dal-banco-a-cinque-wav-al-master-stereo) verifica sul PCM l'instradamento delle playlist, il panorama e i livelli di riferimento. Per chiudere PA-021 servono i collegamenti verificati, la taratura e le misure sui singoli ingressi della catena scelta.
+
+MS-392 rende disponibile il collaudo prima della scrittura del master di banco. La ricevuta include le impronte delle tracce, della sessione e del WAV finale.
+
+Perché esiste. La scelta dell'interfaccia e del mixer non si fa su una tabella comparativa ma su un calcolo, e il calcolo va scritto perché è la parte che si dimentica e che serve di nuovo a ogni cambio di apparecchio. Il gain staging in particolare è la sequenza dei guadagni che determina dove il rumore entra e dove il segnale satura, e si sbaglia in silenzio.
+
+ADR-022 documenta l’adozione del pacchetto LaTeX il 21 settembre 2026. ADR-064 trasferisce il report sul gain staging nell’impianto LaTeX unificato. Il paragrafo seguente conserva la proposta originaria.
+
+Proposta storica del 21 settembre. Il contenuto era assegnato a `home-recording-training-mixing-setup`, perché là vive la valutazione dell'interfaccia e là stanno gli strumenti musicali; questo progetto ne consuma il solo esito relativo alla catena di misura. La proposta è quindi istanziare il pacchetto `latex` nel progetto gemello e tenere qui la voce già prevista dalla roadmap per il report di progetto dei monitor, che ha un innesco dichiarato alle fasi 4 e 5 e non va anticipato. La decisione resta dell'utente e va scritta qui qualunque sia.
+
+Condizione di sblocco. La stessa di PA-012 per la parte di scelta, cioè il numero di ingressi simultanei, il tetto di spesa e il modello del modulo della batteria elettronica. La taratura richiede l’esemplare e il routing di registrazione e ascolto qualificato.
+
+Criterio di completamento. Compilazione LaTeX verificata. Per chiudere la qualifica, documentare i numeri reali della catena scelta e rifare i calcoli. Per ogni livello e impedenza conservare la scheda tecnica o la misura.
+
+## PA-022 - Indirizzo stabile e accesso alla macchina nella rete di casa, dopo il trasloco
+
+Procedura di consegna MS-415: [arrivo sulla rete di casa](10-ambiente/arrivo-sulla-rete-di-casa.md). La prima connessione LAN precede la qualifica del deposito TrueNAS. Indirizzo reale, interfaccia e PC client si riscontrano a casa, conservando i valori nel livello privato.
+
+Data di apertura: 2026-10-01, da una precisazione dell'utente. Stato: aperta, bloccata dal trasloco della macchina.
+
+Che cosa va fatto. Quando la macchina Ubuntu sarà nella rete di casa, dove vivrà, dare all'indirizzo una forma stabile e rifare il collegamento per nome dalla postazione da cui la si raggiungerà.
+
+Perché esiste. La sottofase 10.4 della procedura di installazione prescrive una prenotazione DHCP sul router per l'indirizzo `192.0.2.22` e il MAC `AA:BB:CC:00:00:01`. Il 2026-10-01 l'utente ha precisato che la rete attuale è quella dell'azienda e non quella finale: la macchina andrà a casa. Una prenotazione fatta oggi starebbe su un router che la macchina lascerà, quindi la sottofase non si esegue adesso. Il MAC resta valido, perché è della scheda e non della rete; l'indirizzo e la sottorete cambieranno.
+
+Conseguenza da non dimenticare. L'alias `studio` nel file `~/.ssh/config` della postazione punta oggi a `192.0.2.22`, e con esso ogni comando di questo progetto che dice `ssh studio`. Nella rete di casa quell'indirizzo non varrà più, e va riletto da quale postazione si raggiungerà la macchina, perché la postazione Windows attuale è in azienda.
+
+Condizione di sblocco. La macchina accesa e collegata nella rete di casa.
+
+Criterio di completamento. Una prenotazione DHCP sul router di casa per il MAC `AA:BB:CC:00:00:01`, oppure un indirizzo statico configurato sulla macchina, con l'indirizzo scritto nella procedura; l'alias `studio` aggiornato sulla postazione da cui la si raggiunge; `ssh studio` verificato con la sola chiave.
+
+## PA-024 - Scegliere il modulo di amplificazione e processore per i cabinet attivi, verificandone il software su Linux
+
+Data di apertura: 2026-10-02, da ADR-033. Stato: aperta. La ricerca è fatta il 2026-10-06 con MS-222 ed è in `docs/60-dsp/54-amplificazione-e-dsp.md`, con il criterio dell'utente di costo minimo e soluzione open source; resta la scelta dell'utente, a partire dalla via d'ingresso del segnale. L'acquisto si fa alla fine con gli altri, per ADR-027.
+
+Che cosa va fatto. Scegliere, per ciascun cabinet, due canali di amplificazione e un processore digitale per il crossover, separati oppure integrati in un modulo da montare sul retro. Dimensionare la potenza sugli altoparlanti che la fase 4a sceglierà.
+
+Il vincolo che pesa più degli altri. Il processore si configura di solito con un programma del costruttore, e la macchina di progetto è Linux. Per ogni candidato va accertato, su fonte primaria, come si caricano i coefficienti biquad esportati da VituixCAD: programma nativo per Linux, programma per Windows che giri sotto Wine, configurazione da un'altra macchina, oppure formato aperto. È lo stesso tipo di verifica fatto per l'interfaccia audio in PA-012.
+
+Condizione di sblocco. Nessuna per la ricerca; la scelta definitiva della potenza dipende dagli altoparlanti della fase 4a.
+
+Criterio di completamento. Un confronto scritto dei candidati con le fonti lette, la verifica della configurazione da Linux per ciascuno, la scelta dell'utente registrata come ADR, e la voce nella lista degli acquisti finali.
+
+## PA-025 - Scaricare i PDF delle fonti selezionate per la tesi
+
+Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato nel browser dall'utente con MS-195.
+
+Che cosa va fatto. Scaricare con i propri accessi, cioè AES E-Library, IEEE Xplore, ASA e open access, i PDF delle fonti selezionate e salvarli in `research-vault/papers/` con il nome uguale alla chiave. L'elenco aggiornato, con i collegamenti, è la nota generata `research-vault/04-Paper-da-scaricare.md`; dopo ogni gruppo di file si rilancia `python tools/registro-fonti.py`, che li registra con l'impronta in `papers/manifest.json` e li toglie dall'elenco. Poi l'agente verifica ciascun PDF, cioè titolo, autori, sede e pagine, lo promuove a verificata e lo porta in `research-vault/bibliography.bib`. I PDF della libreria JabRef non esistono, come l'utente ha chiarito il 2026-10-02: i paper della libreria che servono alla tesi si aggiungono alla selezione e si scaricano allo stesso modo.
+
+Condizione di sblocco. Nessuna: dipende dall'utente.
+
+Criterio di completamento. Nessuna voce in `04-Paper-da-scaricare.md`, e ogni fonte selezionata verificata o scartata con il motivo.
+
+Il 3 dicembre è stata acquisita e riscontrata l'edizione pubblicata di Müller e Massarani. Le pp. 444 e 452 entrano nel protocollo di misura e nella relazione. Il [manifesto dei paper](../research-vault/papers/manifest.json) conserva l'impronta. La lista generata ha ancora tredici PDF e riporta il residuo dell'acquisizione, distinto dai riferimenti già citati nella relazione.
+
+MS-349 acquisisce anche i due articoli di Toole del 2006 e del 2015. Il [criterio di uscita](50-progettazione/50-progettazione-monitor.md#il-criterio-di-uscita) usa i passaggi riscontrati per definire banda valida, verifica del diffusore e riscontro in ambiente. La lista generata scende a dodici PDF.
+
+MS-350 recupera quattro delle dodici edizioni richieste, con esiti e localizzatori nelle schede di D'Appolito, Olive, Struck e Temme, e Putzeys. Dalla copia su J è stata verificata anche la prima edizione del libro di Toole. Recuperato l'Olson originale del 1951. La ristampa del 1969 mantiene la propria voce in elenco. L'articolo sulla linearizzazione di fase del 1984 è AES 4468, mentre 11899 è il preprint del 1981. Gli otto PDF ancora mancanti sono elencati con il riscontro bibliografico in `fonti-proposte.json`. Il protocollo A24 usa i passaggi già verificati e può essere applicato al prototipo quando saranno riaperte le prove.
+
+## PA-027 - Censimento completo di `J:`, biblioteca delle fonti alla maniera di JabRef, vault su `J:`
+
+Data di apertura: 2026-10-05, da MS-197. Stato: aperta. Forma decisa in ADR-038; il 2026-10-05, con MS-201, biblioteca e vault sono generati su `J:` da `tools/biblioteca.py`, con 8194 fonti e 208 ancora da classificare. Il 2026-10-05 sera, con MS-206, le voci da classificare sono zero e le fonti 7755, con 439 non pertinenti escluse; il 2026-10-06, con MS-208, il materiale sui pedali per chitarra ha un ramo proprio di nove sottogruppi; la rigenerazione del vault attende il disco `J:`. Restano la classificazione dei residui, l'OCR delle scansioni e la decisione dell'utente sui nomi di persona nei file di `J:`.
+
+Che cosa va fatto. Le richieste dell'utente sono tre.
+- Analizzare le fonti, oltre a quelle web, controllando tutte le sottocartelle pertinenti di `J:\MAIN` e di `J:\_____da sistemare ancora`. Il conteggio di partenza per cartella è in MS-197.
+- Costruire una biblioteca completa, con tutti i paper e i punti presi nel progetto, suddivisa come l'albero dei gruppi di `ELE_Technical_Library.bib`.
+- Costruire dentro `J:\MAIN\LOUDSPEAKERS & ELECTROACOUSTIC` il vault completissimo delle fonti che arrivano da tutte le parti.
+
+Condizione di sblocco. Il disco `J:` collegato, la conferma dell'utente su quali cartelle siano pertinenti, e il suo permesso per scrivere il vault su `J:`. Su `J:` nessun file esistente si cancella o si sovrascrive.
+
+Criterio di completamento. Ogni cartella pertinente indicizzata e convertita. La biblioteca generata da uno strumento, con ogni fonte in almeno un gruppo. Il vault su `J:` aperto in Obsidian, con le note delle fonti e i collegamenti ai capitoli della tesi.
+
+Al 3 dicembre il perimetro storico è indicizzato e il primo spoglio GPU è concluso. Il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato) collega i materiali locali alla lettura nel progetto. Restano la verifica dei passaggi richiesti dalle nuove sezioni e la manutenzione del vault su disco.
+
+## PA-029 - Portare nei progetti di acustica il rimando al vault delle fonti
+
+Data di apertura: 2026-10-05, da ADR-039. Stato: aperta.
+
+Che cosa va fatto. In ciascun progetto attinente all'acustica si aggiunge al `CLAUDE.md`, o alla regola che governa le fonti, il rimando al vault `J:\MAIN\LOUDSPEAKERS & ELECTROACOUSTIC\_VAULT FONTI\` come base bibliografica comune, con la consegna di ADR-039. I candidati, riconosciuti dal nome della cartella su `E:` il 2026-10-05 e da confermare con l'utente, sono `home-recording-training-mixing-setup`, `feature-based_characterization_loudspeakers`, `rodrainaudio-reverse-eng`, `harmonic-tension-vst3` e `thesis`. Il 2026-10-06 l'utente ha aggiunto il progetto della pedaliera analogica per chitarra, ancora da creare, che è PA-030: userà il ramo Guitar and effects engineering. La regola generale va anche al template, come voce di PA-003.
+
+Condizione di sblocco. Una sessione aperta in ciascun progetto, e la conferma dell'utente sull'elenco.
+
+Criterio di completamento. Ogni progetto confermato porta il rimando, e il template porta la regola generale.
+
+## PA-030 - Creare il progetto della pedaliera analogica per chitarra
+
+Data di apertura: 2026-10-06, da MS-209. Stato: aperta, il momento lo decide l'utente.
+
+Che cosa va fatto. L'utente vuole progettare una pedaliera analogica per chitarra completa, dal circuito al PCB fino all'ordine dei componenti, riprendendo il lavoro avviato con un amico. Quel lavoro sta nella cartella `ragionamenti_MUSIC` di `ANALOG (AUDIO) ELECTRONICS`, con gli appunti sugli amplificatori, la pedaliera con un controller MIDI autocostruito e un documento sui pedali e sulle risposte all'impulso. Il progetto si crea dal template come repository a sé, con la sua ricerca bibliografica, che parte dal ramo Guitar and effects engineering del vault su `J:`, dalla pagina della wiki sul TS808 e dal criterio dello stadio per stadio scritto in `research-vault/08-Piano-ricerca-online.md`.
+
+Condizione di sblocco. L'indicazione dell'utente di creare il progetto, e il nome che vuole dargli.
+
+Criterio di completamento. Il repository esiste, istanziato dal template, con il rimando al vault delle fonti di ADR-039 e la prima ricerca bibliografica sul filone dei pedali.
+
+## PA-032 - Ripartire dalla stanza sistemata: misure, modello in Blender e i tre numeri della fase 4a
+
+Aggiornamento 2026-11-17, MS-233 e MS-234: tavolo ST-120 acquistato e montato; proposta in `docs/home-recording/55-proposta-sistema-home-recording.md`. Ripiano superiore nominale 118 × 30 cm e quota 93 cm verificati sulle fonti ufficiali: chiedere soltanto disposizione, schermo e seduta. Il cabinet esplorativo da 23 × 30 cm di base supera la profondità del ripiano se ruotato di 30°; forma e posizione restano da rivedere. PA-036 conserva il seguito operativo.
+
+Data di apertura: 2026-10-06, da MS-226. Stato: aperta, in attesa che l'utente finisca di sistemare fisicamente la stanza.
+
+Che cosa va fatto. Quando i mobili sono al loro posto, la sessione riparte da qui, in quest'ordine. Primo, i tre numeri dei requisiti della fase 4a, cioè distanza d'ascolto, pressione sonora massima al punto d'ascolto e frequenza più bassa, con la posizione possibile dei monitor che la stanza sistemata consente. Secondo, il protocollo con cui l'utente consegna le misure della stanza: che cosa misurare, con quale strumento, in che unità, rispetto a quale origine e in quale formato di file, così che il rilievo geometrico di PA-020 e il modello della fase 2 partano da dati coerenti. Terzo, il lavoro sulla macchina Ubuntu Studio via SSH con l'alias `studio`: la verifica e il setup degli strumenti della catena che lì sono configurabili, a partire da Blender per il modello della stanza, poi Octave con MATAA, REW e gli strumenti sotto Wine già documentati in `docs/10-ambiente/`.
+
+Condizione di sblocco. L'utente comunica che la stanza è sistemata.
+
+Criterio di completamento. I tre numeri scritti nella pagina della fase 4a, il protocollo di consegna delle misure scritto come pagina prescrittiva sotto `docs/`, il modello della stanza avviato in Blender sulla macchina, e da lì il primo passo dei requisiti calcolati.
+
+## PA-033 - Le fonti di produzione musicale per il progetto
+
+Stato corrente al 16 dicembre 2026: il lotto PA-033-01 è concluso per lo sviluppo del banco su file in MS-414, con sei elementi effettivi, copertura e impiego dichiarati. La [consegna](home-recording/lotto-pa033-consegna.md) conserva formule, limiti e riscontri. La biblioteca più ampia e gli eventuali nuovi lotti sono differiti e richiedono un tema e una autorizzazione; non bloccano la rete di casa. La storia sotto conserva il mandato più ampio, che non viene dichiarato eseguito integralmente.
+
+### Cronologia conservata
+
+Data di apertura: 2026-10-07, da MS-228. MS-342 consegna il primo lotto e il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato). MS-403 riconcilia le cinque letture parziali e il campione di preset con impronte, copertura e usi nella [ricevuta](../research-vault/letture-mixing-pa033.json). La cache del lotto passa il controllo offline. MS-404 identifica per ISBN le edizioni dei tre libri, con frontespizi, colophon e riscontro LoC; distingue data online e anno del volume per Izhaki. Le letture tecniche restano parziali. I prossimi lotti seguono il protocollo di ricerca e gli schemi privati di esclusione. La cartella degli acquisti rimane esclusa.
+
+Che cosa va fatto. L'utente ha indicato come fonti locali del progetto gemello `home-recording-training-mixing-setup` la cartella `PRODUCTION AND TECHNOLOGIES` sotto `MUSIC` in `J:\MAIN`. Un censimento a soli nomi e dimensioni, fatto il 2026-10-07 senza aprire alcun file, conta 3074 file per 15,90 GB. Sono in gran parte audio: 2174 `.mp3`, 209 `.wav`, 74 `.peak` e 21 sessioni `.ptx`. I documenti sono 133 `.pdf`, 232 `.xps`, 19 `.docx` e 19 `.txt`. Le sottocartelle principali sono MIXING con 2212 file, i tutorial pratici di produzione con 625, il corso Music Production technologies di Milano del 2019 con 146, poi DAWs, un corso Berklee sul music business, i libri utili, una masterclass e una cartella `[ACQUISTI]`. Gli schemi di ADR-042 non riconoscono documenti personali, ma la cartella degli acquisti potrebbe contenere ricevute, e prima di indicizzarla va chiesto all'utente. Il lavoro è indicizzare e convertire i soli documenti con gli strumenti dei lotti, cioè non l'audio, portare le fonti nella biblioteca e nel vault comuni di ADR-039, e poi schedarle con il metodo di ADR-041 al passo dei capitoli del gemello.
+
+Indicazione storica del 7 ottobre 2026, prima di ADR-064. L'impianto previsto viveva nel gemello, con la sua cache, la sua wiki e le sue schede, e il solo rimando al vault comune di ADR-039. Il lavoro si fa in una sessione aperta nel gemello. La cartella `[ACQUISTI]` è esclusa dagli schemi rafforzati di MS-229 e non si apre senza un permesso espresso. Il prompt di avvio della sessione nel gemello, da incollare là, è questo: "Dobbiamo costruire in questo progetto l'impianto per le fonti di produzione musicale in J:\MAIN\MUSIC\PRODUCTION AND TECHNOLOGIES, descritto in PA-033 del progetto diy-2way-monitors-home. In ordine: allinea il progetto al template E:\template-claude-developing con la procedura di allineamento, così arrivano la regola documenti-personali.md, doc-ingest.py con l'opzione --esclusi e gli strumenti del pacchetto lavoro-a-lotti; istanzia i pacchetti knowledge-wiki, doc-ingest e lavoro-a-lotti; crea il file locale degli schemi dei documenti personali partendo da esclusi-personali.esempio.txt; indicizza e converti i soli documenti della cartella, non l'audio, verificando prima come convertire i 232 file .xps; aggiungi il rimando al vault comune delle fonti di ADR-039, che è PA-029; poi proponi il primo lotto di schede, con il permesso per ogni lancio."
+
+Condizione di sblocco. Disponibilità del corpus e autorizzazione del lotto secondo il protocollo del vault. Dalla sezione home recording si aggiorna la bibliografia comune del progetto.
+
+Criterio di completamento. Documenti ammessi indicizzati nel vault comune e prime schede di lettura collegate ai capitoli di registrazione e mixing.
+
+## PA-036 - Chiudere macchina e progetto costruttivo della catena condivisa
+
+Aggiornamento 2026-11-19 dopo il riavvio dell'utente: CPU e disponibilità CAD/DSP dopo nuovo boot e accesso utente verificate, compresi tre modelli riaperti, GUI e intero banco virtuale. Non chiedere di ripetere il riavvio o le installazioni già riuscite. PA-036 resta aperta per hardware, target/stanza, progetto esecutivo e backup finale; il servizio MIDI fallito è PA-040. Procedura e limiti in `docs/10-ambiente/collaudo-dopo-riavvio-2026-11.md`.
+
+Aggiornamento MS-273/274 dello stesso giorno: PA-040 compiuta, MIDI corretto e verificato con nuovo manager della sessione utente; zero unità fallite. Nuovo Full finale avviato alle 17:41:11 con limite quattro per preservare i tre precedenti: attendere e rileggere questa corsa, poi copia nuova e verifica su J. La sostituzione dei due file esterni del 18 novembre richiede autorizzazione nominativa dopo la verifica; niente è stato eliminato. Procedura in `docs/10-ambiente/backup-finale-setup-2026-11.md`.
+
+Aggiornamento MS-275/276: backup finale Success, quattro Full locali conservati; otto file del setup e 82 voci CAD riletti, mount chiuso. Copia esterna del 19 novembre verificata alle 17:59:32. L'utente risponde sì alla sostituzione dei due file del 18 ma deve staccare subito J: nessuna cancellazione e pulizia rinviata al prossimo collegamento. Non avviare altre operazioni sul supporto; indicata espulsione sicura Windows, non eseguita dall'agente. PA-036 resta aperta per hardware, carico DAW, stanza/target e progetto esecutivo, senza chiedere di rifare backup, riavvio o installazioni riusciti.
+
+Aggiornamento 2026-11-20, MS-277/278: supporto ricollegato e pulizia esatta già autorizzata conclusa dopo nuovo controllo SHA-256; un solo pieno esterno completo corrente e ricevuta precedente conservata, 18,54 GiB recuperati. CamillaDSP interrogato via SSH: 4.1.3, Inactive, mute true, -60 dB. Guida d'uso nella catena condivisa in `docs/10-ambiente/camilladsp-uso-quotidiano.md`. Il motore e il banco sono collaudati, mentre profili mix/ascolto, routing fisico, hardware e taratura acustica restano da realizzare; non scambiare il filtro di laboratorio per il crossover dei monitor.
+
+Aggiornamento MS-244, giro 18/19 novembre: FreeCAD 1.1.4 preparato e collaudato su file e GUI, con comando e menu utente; campione persistente. Non richiedere di ripetere l'installazione CAD o il comando CPU già riusciti. Restano installazione persistente DSP, prova dopo riavvio, catena hardware e progetto dei monitor; gli strumenti posseduti aggiunti sono PA-038 e PA-039.
+
+Aggiornamento MS-241 e MS-242, 2026-11-18: copia esterna del nuovo backup verificata per entrambe le impronte; rimossi solo i tre vecchi file esterni autorizzati, punti locali preservati. Aggiornamento del solo cpupower-gui eseguito dall'utente e verificato via SSH: versione corretta, unità config -a, servizio abilitato e riuscito. Restano CAD, prova dopo riavvio e preparazione persistente DSP; il comando APT non va richiesto di nuovo.
+
+Direttiva 2026-11-18, MS-240: sviluppo dalla postazione e interventi sulla macchina via SSH; ogni modifica conserva motivo, stato precedente, comandi, prova e ripristino. Preparata la procedura `docs/10-ambiente/lavoro-remoto-e-tracciabilita.md`. Il nuovo backup è nel deposito locale `/home/veeam-repo`, circa 18,54 GiB più descrittore; copia esterna non ancora eseguita. Comandi compilati conservati nel livello privato e da eseguire dall'utente dalla postazione.
+
+Aggiornamento 2026-11-18: nuovo backup pieno concluso Success e riletto, con cinque impronte e due conteggi coincidenti; punti di settembre preservati e montaggio chiuso. Resta la copia del nuovo punto fuori macchina. La correzione CPU richiede ancora sudo manuale. Le firme storiche sono state ricollegate tramite la mappa della riscrittura, senza falsa nuova verifica del contenuto.
+
+Aggiornamento 2026-11-18, MS-237: lo schermo è differito. Collaudo elettrico DSP su file riuscito su Windows e Ubuntu, con prove negative non vacue; nessun servizio o percorso hardware installato. Prima dell'aggiornamento CPU occorre un backup nuovo riletto: gli ultimi archivi visibili risalgono a settembre. FreeCAD portabile ufficiale individuato, ancora da collaudare. Il confronto teorico ed esecutivo avrà il supporto già indicato in PA-037.
+
+Data di apertura: 2026-11-17, MS-233. Stato: aperta. Schermo da acquistare, MS-235: l'utente richiede il minimo sufficiente, con costo, energia e comodità prioritari e nessun gaming. Full HD proposto come minimo; confrontare 23,8-24 Full HD e 27 Full HD. QHD rimane opzionale, non un vincolo. Preparata richiesta di preventivo per il fornitore; prezzi e disponibilità Esprinet non verificati. Aggiornamento dello stesso giro: l'utente chiede di rivedere tutto prima dell'approvazione e precisa che le casse saranno sul ripiano superiore dello ST-120. Le quote pubbliche del ripiano sono state verificate: pezzo 2, 118 × 30 cm, superficie a 93 cm da terra (MS-234); non vanno richieste di nuovo all'utente. Restano ingombro e posizione dello schermo, altezza delle orecchie e disposizione nella stanza. Cabinet, driver e spesa restano esplorativi. Nessun progetto costruttivo da congelare prima di questi dati. Proposta completa in `docs/home-recording/55-proposta-sistema-home-recording.md`; la ricognizione macchina è nel blocco ambiente condiviso. L'utente ha già montato ST-120 e delegato una proposta per home recording e ascolto personale.
+
+Che cosa serve dall'utente: rivedere i requisiti proposti, consegnare distanza e geometria effettive quando disponibili, confermare il perimetro delle registrazioni simultanee prima dell'acquisto e lanciare manualmente le modifiche privilegiate preparate dopo backup. La proposta mantiene otto ingressi e propone UMC1820; non modifica automaticamente ADR-046. Per contenere il costo propone inizialmente un'unica coppia con due profili.
+
+Lavoro ancora dell'agente: simulare driver e volume, congelare il progetto, produrre CAD nativo/STEP/DXF e distinta verificata, qualificare l'amplificazione nel prezzo completo, preparare il singolo aggiornamento CPU e il collaudo dei profili audio. FreeCAD non ha candidato negli indici APT locali: scegliere un canale ufficiale dopo verifica, senza presentare un comando d'installazione non provato come riuscito.
+
+Criterio di completamento: per la macchina apertura e salvataggio dei progetti, servizio CPU corretto, backup riletto e routing DSP controllato; con l'interfaccia, loopback e stabilità sul carico di registrazione. Per i monitor, simulazione e modello fabbricabile, poi misure del prototipo. Una pagina di proposta non chiude nessuno dei due traguardi.
+
+## PA-037 - Confrontare il progetto teorico con il supporto alla realizzazione
+
+Data di apertura: 2026-11-18, MS-236. Stato: supporto disponibile, dichiarato dall'utente; confronto esecutivo da fare al completamento teorico. Il contatto aiuterà con il progetto dei monitor due vie e con un falegname. Nomi e recapiti sono conservati solo nel livello privato.
+
+Condizione di sblocco: requisiti e progetto teorico dei monitor verificati. Preparare assieme CAD, tavole quotate, distinta pannelli, fresature, materiali, tolleranze e collegamenti da discutere con questo supporto prima di ordinare i tagli. Il contatto è già individuato: non riproporne la ricerca come lavoro ancora mancante. Le comunicazioni restano dell'utente.
+
+## PA-038 - Amplificatori posseduti e caratterizzazione per home recording
+
+Data di apertura: 2026-11-18. Stato: aperta. L'utente include nel progetto Marshall MG15 e Fender Frontman 65R, con studio circuitale, modelli lineari e non lineari e integrazione nella catena audio. Inventario e schede in `docs/80-strumenti-posseduti/`, dati in `data/strumenti-posseduti.json`. Manuale Marshall acquisito e controllato sulle immagini; esportazione dello studio Fender assorbita con correzioni, manuale ufficiale consultato. Revisioni fisiche e schemi restano da identificare; nessuna misura compiuta. L'utente annuncia ulteriori scansioni.
+
+Condizione di avanzamento: collegare manuali, schemi e targhette all'esemplare, definire i punti di accesso e il protocollo dei livelli, poi simulare e misurare. Il modello teorico non va presentato come risposta misurata del prodotto. La preparazione Ubuntu e il progetto dei monitor proseguono; i combo sono risorse per suonare e registrare da caratterizzare.
+
+## PA-039 - Sostituire lo speaker dell'amplificatore EKO per basso
+
+Data di apertura: 2026-11-18. L'utente dichiara necessario il cambio altoparlante e lo farà seguire dal contatto già individuato per i due vie. Modello dell'amplificatore, impedenza, sigla del cono, quote, cabinet e documentazione sono in attesa. Prima dell'ordine vanno verificati compatibilità elettrica, meccanica e acustica e preventivo; la scheda `docs/80-strumenti-posseduti/eko-basso.md` conserva i dati richiesti e il perché. Nessun ricambio scelto.
+
+Aggiornamento 2026-11-20: manuale XL/XB di undici pagine fornito, versione basso da 30 W dichiarata. Corrispondenza documentale XB30, speaker 10″ 8 Ω, 30 W nelle condizioni 8 Ω/1 kHz/1% THD; valori riscontrati sulla tabella, non dal suo OCR inaffidabile. Lo speaker è sospettato guasto perché il suono è percepito come rotto; diagnosi ancora da eseguire. Restano riscontro di targhetta e trasduttore montato, prova del guasto col tecnico, quote interne/fissaggi e confronto del preventivo. Non chiedere nuovamente il manuale o quale versione in watt l'utente abbia dichiarato.
+
+## PA-041 - Qualificare le due modalità PC e Raspberry Pi sull'hardware
+
+Stato corrente al 16 dicembre 2026: qualifica fisica PC/Pi ancora aperta e sospesa. Installazione del controllo sul PC e abilitazione al login verificate in MS-374/376; non vanno riproposte. Restano Pi reale, identità delle uscite, clock, volume, hotplug e comportamento sotto carico o guasto.
+
+### Cronologia conservata
+
+
+Il controllo dei riferimenti identificanti nelle revisioni precedenti è una pendenza distinta, PA-042 sotto; non riguarda il collaudo audio.
+
+Data di apertura: 2026-11-20, ADR-051. L'ascolto a PC spento è requisito esplicito: sviluppati architettura, componenti, modello dei driver, dodici profili dimostrativi su file e protocollo nel documento 63. Restano acquisto/disponibilità di interfaccia e Pi, identificazione ALSA, mappa delle quattro uscite, clock da CD, volume comune, installazione e avvio autonomi, hotplug e carico DAW. Aggiornamento 2026-11-23: controllo e pannello implementati, 46 metodi di test e banco motore reale file 44,1/48 kHz. MS-317: installazione manuale e servizio in esercizio verificati; rimangono abilitazione al login e qualifica fisica PC/Pi sospesa. L'API e le fixture non attestano i jack o le protezioni.
+
+## PA-042 - Valutare i riferimenti identificanti nelle revisioni Git precedenti
+
+Data di apertura: 2026-11-20, MS-297. Il controllo mirato ha rilevato tre riferimenti storici a un percorso esterno nei documenti correnti: ADR, microstep e timeline. Sono stati anonimizzati senza importare documenti o dati aziendali e senza alterare la motivazione tecnica. L'eccezione alla cronologia append-only è limitata alla rimozione dell'identificatore e viene registrata apertamente. I tre riferimenti sono presenti anche in HEAD: le revisioni precedenti non sono state riscritte.
+
+Resta da valutare con l'utente la bonifica delle revisioni precedenti e dell'eventuale remoto, identificando ambito, cloni e copie prima di proporre una riscrittura. Commit, push e modifiche della storia restano manuali. L'anonimizzazione dell'albero corrente non certifica l'assenza degli stessi riferimenti nella storia; nessuna cancellazione di repository o pubblicazione forzata eseguita.
+
+Aggiornamento del 14 dicembre 2026, MS-405. Il primo audit di anonymization estende la ricognizione agli identificativi locali presenti nella documentazione e nei vecchi strumenti di trasferimento. Il contenuto corrente è corretto e i valori restano nella mappa privata; le revisioni precedenti non sono bonificate. Verificare anche la conservazione separata di pattern, mappa, sostituzioni e configurazione privata della macchina: il piano corrente di backup_ricerca non li include. Nessun backup esterno creato in questa passata.
+
+Condizione di sblocco. Decisione esplicita sull'ambito storico, sui cloni e sulle copie, prima di preparare una bonifica; eventuali operazioni Git e sul remoto restano manuali. Questa voce non dipende da hardware, taratura o rete di casa.
+
+Criterio di completamento. Ambito delle revisioni e delle copie verificato, decisione sulla storia e procedura di conservazione privata documentate con riscontri. La scansione verde dell'albero corrente copre soltanto i testi e i pattern dichiarati; non certifica binari o storia.
+
+## PA-043 - Analizzatore di spettro con Raspberry Pi Pico
+
+Origine: PA-004 del precedente progetto home recording, importata in MS-339.
+
+Data di apertura: 2026-10-26. Stato: proposto dall'utente come sottoprogetto, con la valutazione che segue, e in attesa della sua decisione.
+
+Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingresso è portato a metà della tensione di alimentazione da due resistenze, con un condensatore che toglie la componente continua. Il segnale passa per la finestra di Blackman e la FFT, con N da 1024 a 16384. I dati vanno al PC in seriale a 115200 baud, con funzioni di media e MAXHOLD; un display LCD lo rende autonomo, e con un ADC esterno si arriva a 50 MS/s. Il software si scarica dalla pagina Elektor dell'articolo, `https://www.elektormagazine.com/magazine/elektor-312/62150`, non ancora letta, quindi licenza e linguaggio non sono verificati. Gli esempi dell'articolo sono segnali radio a onde lunghe, non audio.
+
+Se ha senso qui. Sì, come progetto di elettronica e di formazione, non come strumento di misura audio, e la distinzione decide come lo si costruisce.
+
+Come strumento di misura perde contro ciò che la macchina ha già. Un ADC a 12 bit ha un rapporto segnale rumore teorico di quantizzazione di circa 74 dB, calcolato con 6,02 per 12 più 1,76 e non misurato: è molto sotto la Scarlett 2i2 a 24 bit. Per la stanza e i diffusori, poi, REW con il microfono di misura del progetto dei monitor resta lo strumento giusto.
+
+Ha però tre usi che nessuna scheda audio copre. Vede fino a 250 kHz, cioè residui ultrasonici che una scheda audio taglia: la portante di commutazione di un amplificatore in classe D, come quelli valutati per i monitor attivi, oppure un'oscillazione parassita in un circuito analogico. È proprio lo strumento da banco che servirebbe alla pedaliera analogica di PA-030 del progetto dei monitor. Insegna poi in modo concreto finestre, risoluzione in frequenza, aliasing e filtro anti-aliasing, cioè i concetti che stanno dietro ogni analizzatore di una DAW, e in un progetto di training sono contenuto e non contorno. Infine, con il display diventa un analizzatore visivo autonomo da tenere in studio.
+
+Due avvertenze prima di collegarlo a una catena audio. La prima riguarda il livello. Con il punto medio a metà dei 3,3 V la dinamica è di circa ±1,65 V, mentre un'uscita professionale a +4 dBu ha picchi di circa 1,74 V; un'uscita per altoparlante è molto più alta. Serve quindi un partitore o uno stadio di adattamento, e il valore dei 3,3 V è una deduzione dallo schema, non letta nell'articolo. La seconda riguarda il collegamento seriale: a 115200 baud passano circa 11 500 byte al secondo, quindi il PC riceve qualche migliaio di campioni al secondo e il refresh resta lento. Va bene per guardare, non per un uso dal vivo. Anche questo è un calcolo, non una misura.
+
+Condizione di sblocco. La decisione dell'utente di aprirlo. Il primo passo è leggere la pagina Elektor del software, per licenza, linguaggio e formato dei dati.
+
+Criterio di completamento. Il sottoprogetto aperto con il proprio perimetro, cioè strumento da banco per la pedaliera, didattica o display da studio, oppure la decisione motivata di non farlo.
+
+## Archivio delle azioni compiute
+
+## PA-001 - Cancellare la copia del corredo software su SSD esterno
+
+Data di apertura: 2026-09-04. *Compiuta il 2026-09-07.* Stato: chiusa.
+
+L'esito, con la distinzione fra ciò che è accertato e ciò che non lo è. La cartella `J:\Progetto stanza (software)` *non esiste più sul disco*, verificato con il disco collegato. Le due copie restanti sono intatte: quella sul Desktop della postazione conta 650 file per 2,3 GB, e quella sulla macchina Ubuntu Studio conta 281 file per 728 MB con le impronte verificate. Nessun dato è andato perduto.
+
+Non è invece accertato il momento né il modo della cancellazione, e va detto invece di ricostruirlo. Il comando lanciato dall'utente ha risposto che il percorso non esisteva, e nello stesso momento lo strumento riportava il disco come non collegato: le due cose sono compatibili sia con una cartella già rimossa in precedenza sia con un disco assente al momento del comando. Alle 14 dello stesso giorno la cartella era presente, perché il confronto delle impronte ne ha letto tutti e 650 i file. Fra quel momento e la verifica successiva è scomparsa. Poiché l'obiettivo della voce era che quella copia non ci fosse più e le altre due sì, la voce è compiuta a prescindere da quale delle due spiegazioni sia quella giusta.
+
+Che cosa va fatto. Cancellare la cartella `J:\Progetto stanza (software)` dall'SSD esterno, una volta che il corredo utile è stato trasferito sulla macchina Ubuntu Studio e la sua integrità è stata verificata. È l'utente a chiedere questo promemoria, e la ragione è che quella copia è ridondante rispetto a quella sul Desktop della postazione Windows.
+
+Le tre condizioni di sblocco, e il loro stato al 2026-09-07.
+
+La prima, il disco collegato e visibile, è *soddisfatta*. Il 2026-09-04 `J:` non risultava fra le unità montate; il 2026-09-07 è stato collegato ed è visibile.
+
+La seconda, la corrispondenza fra le due copie verificata per impronte, è *soddisfatta*. Il confronto ha dato 650 file su ciascuna copia, gli stessi nomi, le stesse dimensioni, 2.380.021.546 byte in totale su entrambe, e le impronte SHA-256 di tutti e 650 i file coincidenti, senza alcun file presente su una sola delle due. La dichiarazione dell'utente che si trattasse di una copia uno a uno è quindi confermata come fatto.
+
+La terza, il trasferimento del corredo verso la macchina Ubuntu Studio completato con le impronte verificate secondo `docs/TRANSFER-MANIFEST.md`, è *soddisfatta il 2026-09-07*. Il trasferimento è stato eseguito e verificato: 8 file del manifest e 6 voci del corredo per 273 file, tutte le impronte coincidenti, per 728 MB sotto `~/electroacoustics` con un collegamento sulla scrivania della macchina. Il dettaglio, compresi i due difetti dello strumento trovati durante l'operazione, è in MS-038.
+
+*Le tre condizioni sono quindi tutte soddisfatte e la cancellazione è autorizzata.* Resta un'azione dell'utente e non dell'agente, perché cancellare 2,3 GB da un disco esterno è una operazione distruttiva su materiale personale: il comando è in fondo a questa voce.
+
+Il tranello nel metodo di verifica, che vale registrare perché avrebbe portato a una conclusione sbagliata. Il comando `du -sh` riportava dimensioni sensibilmente diverse fra le due copie, per esempio 14 MB contro 5,9 MB su LSPCad 5.25 e 36 MB contro 15 MB su LSPCad 6.32, e a prima vista sembrava una divergenza di contenuto. Non lo era: `du` misura lo spazio occupato, che dipende dalla dimensione dei cluster del filesystem e arrotonda per eccesso ogni file, e i due dischi hanno cluster di dimensione diversa. Il conteggio dei byte reali e le impronte hanno mostrato copie identiche. È la dimostrazione pratica del perché il criterio di confronto deve essere l'impronta del contenuto e non lo spazio occupato.
+
+Una inferenza sbagliata da ritirare, registrata qui perché una versione precedente di questa voce la dava per probabile. Si era osservato che nella copia sul Desktop la versione 3.1.10 di EASE Focus era un collegamento e non una cartella, e concluso che quel contenuto esistesse presumibilmente sul solo SSD, quindi che la cancellazione dovesse essere limitata a ciò che era effettivamente duplicato. È falso: il collegamento è presente e identico su entrambe le copie. La lettura del collegamento ha però rivelato dove punta davvero, e questo ha aperto PA-004.
+
+Il criterio di completamento. La cartella non esiste più su `J:`, e sulla macchina Ubuntu Studio il corredo utile è presente con le impronte verificate.
+
+Nota sul perimetro. Questa azione riguarda la copia su SSD, non quella sul Desktop della postazione Windows. Quest'ultima è la copia di lavoro da cui parte il trasferimento, e la sua eventuale rimozione è una decisione separata, da prendere dopo che il materiale è sulla macchina e non insieme a questa.
+
+Il comando di cancellazione, da eseguire dall'utente sulla postazione Windows. Prima di lanciarlo conviene rilanciare il controllo, che conferma le tre condizioni.
+
+```powershell
+python tools/check-pending-actions.py
+Remove-Item -LiteralPath "J:\Progetto stanza (software)" -Recurse -Force
+```
+
+```bash
+python tools/check-pending-actions.py
+rm -rf "/j/Progetto stanza (software)"
+```
+
+Nota sul perimetro di installazione, aggiunta il 2026-09-07 a fronte di una domanda dell'utente. Il percorso indicato per la messa in opera sotto Wine era la sola copia sul Desktop; `J:` era stato nominato soltanto come la copia da cancellare. L'utente ha poi chiesto che anche il contenuto di `J:` fosse fatto funzionare sulla macchina. La verifica per impronte rende la richiesta priva di conseguenze pratiche: essendo le due copie identiche file per file, il piano di installazione già scritto le copre entrambe, e non c'è alcun programma su `J:` che non sia già nel piano. Il perimetro di installazione resta quindi quello di ADR-010, e nessuna voce va aggiunta.
+
+## PA-002 - Verificare lo stato di licenza di Ramsete 27b
+
+Data di apertura: 2026-09-04. Stato: COMPIUTA il 2026-10-01 con MS-173. La copia del corredo è l'installatore originale di Ramsete 2.7b distribuito dagli autori, dimostrato per impronta SHA-256 sui tre file; l'uso completo richiede una chiave acquistabile tramite Spectra, e senza chiave il programma lavora in modalità dimostrativa con precisione ridotta. L'esito è l'esclusione dichiarata in ADR-026, revocabile.
+
+Che cosa va fatto. Accertare dal sito del produttore se la copia di Ramsete 27b presente nel corredo sia una versione dimostrativa liberamente distribuibile oppure una copia completa che richiede licenza.
+
+Perché conta. È la condizione che decide se Ramsete entra nel piano di installazione, e con essa se serve un prefix Wine a 32 bit e la dichiarazione dell'architettura `i386` sul sistema. Il quadro è in `docs/10-ambiente/wine-corredo-progetto-stanza.md` e l'emendamento condizionato alla decisione sui prefix è ADR-009.
+
+Il criterio di completamento. Una risposta documentata con la fonte, e la conseguente installazione oppure l'esclusione dichiarata.
+
+Nota di priorità. Bassa. Il ruolo di Ramsete nel workflow sarebbe l'acustica architettonica, che è già coperta da Akabak, licenziato e funzionante. È un supplemento facoltativo e non un tassello mancante, quindi non blocca nulla.
+
 ## PA-005 - Completare le tre voci privilegiate della fase 0
 
 Data di apertura: 2026-09-07. Stato: COMPIUTA il 2026-09-30 per decisione dell'utente (MS-170): due voci su tre sono state eseguite, e la terza, cioè l'esito reale di `sudo apt update` sul sistema precedente, è chiusa come irrilevante perché ADR-013 ha azzerato quel sistema e il suo esito non poteva più informare alcuna scelta.
@@ -360,58 +602,6 @@ Remove-Item -LiteralPath "C:\Users\Utente\Desktop\Progetto stanza (software)" -R
 
 Il primo comando non è decorativo: riverifica che il materiale sulla macchina corrisponda ancora, e va lanciato subito prima della cancellazione e non ore prima.
 
-## PA-014 - Decidere la via verso il GLL del monitor, dato che ARTA in modalità dimostrativa non salva
-
-Data di apertura: 2026-09-15. Stato: aperta; ricerca e analisi su file sviluppate il 2026-11-26, MS-321.
-
-Rettifica corrente: [ricerca e procedura](50-progettazione/65-caratterizzazione-aperta-e-dati-di-misura.md) distinguono misura e authoring. Le fonti ufficiali non sostengono la precedente equivalenza fra salvataggio ARTA e creazione GLL, né la gratuità di SpeakerLab. La pipeline locale usa dati aperti senza attendere un GLL. Restano da scegliere e qualificare gli strumenti sull’hardware quando le verifiche saranno riaperte; nessuna licenza da acquistare ora. I paragrafi seguenti conservano il ragionamento storico che ha aperto la voce, superato su questi punti.
-
-Che cosa va fatto. Decidere come si produrrà il file GLL del monitor autocostruito, sapendo che la via attribuita finora a questo compito non è percorribile senza spesa.
-
-Perché esiste. ARTA è shareware, e il limite della modalità dimostrativa è stato misurato il 2026-09-15 invece di essere rimandato: il programma è pienamente funzionante tranne che per il caricamento e il salvataggio dei file, come dichiarano concordi la finestra di avvio e il file `Readme.txt`. Produrre un GLL è esattamente un salvataggio, quindi il ruolo che la documentazione di questo progetto assegna ad ARTA non è esercitabile senza licenza. Non è una limitazione aggirabile con un accorgimento, perché non riguarda che cosa il programma sappia fare ma che cosa gli sia permesso conservare. Il racconto è in MS-116.
-
-Voce aggiunta il 2026-10-06 con MS-210. `chiudi-sessione.ps1` lancia `fix-accents.py`, `fix-dashes.py` e `fix-missing-accents.py` su `.` senza escludere i file ignorati da git, mentre `md-unwrap.py` riceve `--only-tracked`. Così una pagina della wiki locale, che non entrerà mai in un commit, ha fermato il commit di MS-209. Nel template lo strumento va corretto con un'opzione equivalente a `--only-tracked`, oppure con il passaggio dei soli file tracciati, e la correzione va riportata qui con `check-copie-modelli.py`.
-
-Condizione di sblocco. Nessuna condizione esterna la blocca in senso stretto, ma non ha senso deciderla adesso: la fase 8 richiede un diffusore costruito e misurato, che non esiste. La voce si sblocca quando il progetto arriva alla caratterizzazione del prototipo.
-
-Direttiva dell'utente del 2026-09-16, che restringe il campo e va rispettata invece di essere riaperta. La via da cercare è un sostituto gratuito e open source che copra quella funzione, non l'acquisto della licenza. L'acquisto resta l'ultima risorsa, da considerare soltanto se la ricerca di un sostituto, fatta e scritta, mostra che non esiste, e quella dimostrazione va fatta e scritta, non assunta.
-
-Criterio di completamento. La via è scelta e motivata, e le alternative scartate sono nominate. La ricerca parte dagli strumenti liberi che misurano una risposta e ne esportano i dati, e deve chiarire un punto che oggi non è chiaro: se il formato GLL sia producibile soltanto con gli strumenti del suo autore, nel qual caso il sostituto non riguarda la produzione del GLL ma il modo di fare il confronto senza di esso. Distinguere le due cose è la prima cosa da fare, perché cercare un sostituto per una funzione che nessuno strumento libero può svolgere sarebbe tempo perso.
-
-Che cosa non va fatto adesso. Comprare la licenza in anticipo perché sembra la via più semplice. Il programma serve alla fine del progetto, i prezzi e le versioni cambiano, e una licenza acquistata oggi per un uso fra molti mesi è denaro immobilizzato su una scelta non ancora istruita.
-
-## PA-015 - Impedire meccanicamente agli strumenti tipografici di scrivere sotto .claude/templates/
-
-Data di apertura: 2026-09-16. Stato: compiuta. Costruita nel template il 2026-09-16 con MS-124, arrivata qui il 2026-09-17 con il riallineamento di MS-129, dove la sua efficacia è stata anche misurata.
-
-Che cosa va fatto. Aggiungere agli strumenti `fix-accents.py`, `fix-missing-accents.py` e `fix-dashes.py` un rifiuto esplicito a scrivere qualunque file che si trovi sotto `.claude/templates/`, con un messaggio che ne spieghi la ragione invece di fallire in silenzio.
-
-Perché esiste. `CLAUDE.md` vieta di correggere in questo repository i file che sono copie del template, perché farlo allarga la divergenza che PA-003 esiste per chiudere. Il divieto è oggi affidato all'attenzione di chi lancia il comando, ed è stato violato due volte nella stessa sessione del 2026-09-15 e 2026-09-16, la seconda meno di un'ora dopo averlo scritto come regola in MS-115. Il racconto della ripetizione e della conseguenza che se ne trae è in MS-123.
-
-Il principio non è nuovo in questo progetto ed è precisamente quello che rende affidabile `md-unwrap`, che si rifiuta di scrivere un file il cui rendering cambierebbe invece di fidarsi di chi lo lancia. Una convenzione che un comando può violare per distrazione va difesa dal comando.
-
-Condizione di sblocco. Nessuna condizione esterna la blocca, ma la modifica non va fatta in questo repository: quegli strumenti sono condivisi con `template-claude-developing` e una modifica locale allargherebbe proprio la divergenza in questione. Appartiene quindi alla propagazione all'indietro tracciata in PA-003, ed è una ragione in più per eseguirla.
-
-Criterio di completamento. I tre strumenti rifiutano un percorso sotto `.claude/templates/` con un messaggio esplicito, il rifiuto è coperto da un caso nella suite `tools/test-tipografia.py`, e la modifica è nel template e non soltanto qui.
-
-Esito del 2026-09-16. Tutti e tre i criteri sono soddisfatti nel template, con una aggiunta che la prova ha reso necessaria: il rifiuto ha un interruttore esplicito, `--includi-modelli`, perché dentro il template quei file sono gli originali e una guardia senza scavalcamento avrebbe impedito la manutenzione tipografica del template stesso. La prova nuova lancia gli strumenti come processi, perché la guardia vive nella raccolta dei file e non nella funzione di trasformazione, ed è stata sottoposta alla verifica di non vacuità prescritta da `prove-che-misurano.md`.
-
-## PA-013 - Escludere i backup Veeam dalla sincronizzazione giornaliera di sync-dev
-
-Data di apertura: 2026-09-15. Stato: COMPIUTA il 2026-09-30 con MS-169: `$ExcludeFiles` di `C:\Scripts\sync-dev\Config-sync-dev.ps1` esclude `*.vbk`, `*.vib` e `*.vbm`, verificato con una corsa a vuoto e il suo controllo negativo, e documentato nel README di quel repository. Il commit in `sync-dev` resta un gesto dell'utente.
-
-Che cosa va fatto. Dichiarare allo script `C:\Scripts\sync-dev` della postazione di ignorare i backup Veeam, sia quello di questa macchina sia gli altri che vi si accumuleranno suddivisi per macchina, finché il NAS domestico non sarà disponibile.
-
-Perché esiste, e perché non è un dettaglio. Lo script copia ogni giorno il contenuto di `E:` verso l'SSD esterno T7, cioè il volume `J:`. Un backup di macchina intera collocato sotto `E:` verrebbe quindi ricopiato integralmente ogni giorno verso `J:`, che è circa 30 GB di traffico e di scrittura quotidiani su un disco a stato solido, per duplicare una copia che non cambia. È il motivo per cui la destinazione scelta in PA-011 è la radice di `J:` e non una cartella di `E:`: si evita il problema invece di risolverlo.
-
-La voce resta aperta lo stesso, e non è una precauzione oziosa. La destinazione attuale è dichiaratamente provvisoria e cambierà quando il NAS esisterà; nel momento in cui un backup finisse sotto `E:`, anche solo di passaggio, l'esclusione diventerebbe necessaria e nessuno se ne ricorderebbe. La conoscenza che serve a scriverla, cioè che lo script esiste e che cosa copia, è disponibile adesso e va fissata adesso.
-
-Condizione di sblocco. Nessuna condizione esterna la blocca: è eseguibile in qualunque momento sulla postazione. Diventa obbligatoria quando una destinazione di backup cade sotto un percorso che `sync-dev` copia.
-
-Criterio di completamento. Lo script porta una regola di esclusione che nomina i backup Veeam per percorso o per estensione, la regola è verificata con una corsa a vuoto che mostra il backup non fra i file da copiare, e il comportamento è documentato nel repository che possiede lo script, che non è questo.
-
-Dove vive la decisione di fondo. Il consolidamento del NAS per la macchina privata è tracciato in `E:\home-lab-cybersec-networking\nas-consolidation`, ed è quello il progetto che chiuderà sia questa voce sia la provvisorietà della destinazione di PA-011. Qui resta il legame, perché una voce che dipende da un altro progetto senza nominarlo è una voce che nessuno sa chiudere.
-
 ## PA-008 - Recuperare 1,2 GiB di cartelle di servizio su J:
 
 Data di apertura: 2026-09-07. Stato: COMPIUTA il 2026-10-01 con MS-176. `FOUND.002` e `.Spotlight-V100` risultavano già assenti; `FOUND.000` e `FOUND.001` erano state ricreate da due riparazioni di `chkdsk` del 2026-09-14 e del 2026-09-29, con un frammento da 128 KiB ciascuna, lette e cancellate dall'agente senza un permesso esplicito per quei file: è l'errore registrato in MS-177, da cui nasce il vincolo scritto in `CLAUDE.md`. Lo spazio recuperabile misurato è zero.
@@ -467,6 +657,84 @@ Gli indicatori da guardare sono gli stessi usati per il disco interno: percentua
 Il criterio di completamento. Un esito registrato, e la conseguente decisione se quel disco possa continuare a ospitare backup oppure vada sostituito.
 
 Nota di priorità. Media, e più alta di quanto sembri: su quel disco vivono 371 GiB di materiale personale e due archivi di backup che il confronto ha dimostrato non ridondanti. Se il supporto è malato, quello è il posto sbagliato dove tenerli.
+
+## PA-011 - Backup Veeam della macchina, a ricostruzione finita
+
+Aggiornamento 2026-11-18, MS-241: la copia esterna corrente è il pieno del 18 novembre, con archivio e descrittore verificati per SHA-256. I due vecchi archivi esterni e il vecchio descrittore sono stati sostituiti dopo autorizzazione sui nomi esatti; i punti di settembre restano nel deposito Ubuntu. Il controllo meccanico ora verifica la presenza e le dimensioni della coppia corrente, senza ricalcolare le impronte a ogni apertura. Il dettaglio storico sotto resta riferito alla prima chiusura.
+
+Data di apertura: 2026-09-09. Stato: compiuta il 2026-09-17, sette giorni dopo l'apertura. Il racconto sta nei microstep da MS-117 a MS-135, e la procedura replicabile che ne è stata estratta in `docs/10-ambiente/veeam-agent-linux.md`.
+
+Che cosa va fatto. Un backup completo della macchina Ubuntu Studio con Veeam, da eseguire quando la ricostruzione dell'ambiente è finita e verificata, non prima.
+
+Perché conta, e perché è diverso dal backup che già esiste. L'archivio da 4,4 GB prodotto il 2026-09-07 e conservato sulla postazione Windows è una copia di `/home` fatta con `tar`, cioè dei soli dati dell'utente, ed è servito come presidio contro l'errore umano nel partizionamento. Non contiene il sistema, i pacchetti installati, la configurazione della catena audio a bassa latenza, i prefix Wine ricostruiti né le licenze attivate. Un backup di macchina intera ha uno scopo diverso: rendere ripetibile in poche ore il risultato di una ricostruzione che, come questa sessione dimostra, costa più di un giorno.
+
+Condizione di sblocco. Che le fasi da 6 a 9 siano compiute e verificate, cioè catena audio, Wine con l'architettura `i386` dichiarata, programmi reinstallati, licenza Akabak riattivata e corredo installato. Un backup preso prima congelerebbe uno stato intermedio che nessuno vuole ripristinare.
+
+Criterio di completamento. Il backup esiste, il suo supporto di destinazione è dichiarato, e ne è stato provato il ripristino almeno in forma parziale, perché un backup mai riletto è una speranza e non una copia. Va dichiarato anche dove risiede, dato che la regola imparata da PA-009 vale anche qui: un disco rimovibile non è il posto dove tenere l'unica copia di qualcosa.
+
+Esito del 2026-09-17, criterio per criterio. Il backup esiste: è `backup-file-sistema_2026-09-17T154511.vbk` da 17 627 570 176 byte, prodotto in sette minuti da un lavoro a livello di file con Veeam Agent for Linux nella variante senza modulo del kernel, accompagnato dal descrittore `backup-file-sistema.vbm` da 10 831 byte. Il supporto di destinazione è dichiarato: `J:\backup-macchine\<host-studio>\`, e la copia è stata verificata confrontando le impronte `sha256` alle due estremità. Il ripristino è stato provato e non rimandato: il punto è stato montato, sei file confrontati per impronta fra sistema vivo e archivio e quattro conteggi di file nei prefix di Wine trovati coincidenti, ed è stato verificato per assenza che il deposito non si sia copiato dentro sé stesso. Dove risiede è dichiarato qui e verificato a ogni corsa da `tools/check-pending-actions.py`, che controlla l'esistenza del file al percorso di destinazione, perché il disco è rimovibile e una chiusura che non si rimisura è una dichiarazione e non un fatto.
+
+Tre cose che la chiusura non risolve, dichiarate perché una voce chiusa non sembri risolvere più di quanto risolva. La destinazione resta provvisoria e il NAS domestico la sostituirà, e con essa va ripresa la decisione sulla cifratura, qui rinviata con motivazione in MS-131: l'archivio contiene l'intero sistema, quindi anche le impronte delle password, e su un filesystem che non conserva i permessi POSIX la protezione che sulla macchina viene dalla cartella del deposito non esiste. L'archivio non è una immagine avviabile e non può esserlo su questa macchina, per quanto accertato in MS-120, MS-121 e MS-122, quindi il ripristino passa da una installazione nuova seguita dal riversamento, e l'immagine avviabile resta quella da prendere con Clonezilla a macchina spenta. E una copia sola su un disco solo non è una strategia di backup ma il primo esemplare di una, che lo diventa quando il NAS esiste: vale anche qui la regola imparata da PA-009.
+
+Sull'esperienza precedente dell'utente va registrato un accertamento fatto il 2026-09-09, perché ridimensiona quanto sia riutilizzabile. Il progetto `home-lab-cybersec-networking` contiene una strategia di backup con Veeam sotto `docs/03-spunti-di-sviluppo/05-strategia-di-backup/`, ma la sua unica pagina è `01-veeam-agent-for-windows.md` e il README della cartella elenca soltanto quella: una ricerca di `linux` e `ubuntu` in quel blocco non restituisce nulla. Trasferibili sono quindi i concetti, cioè la scelta della destinazione, il criterio di ritenzione e la prova di ripristino, mentre l'agente per Linux è un prodotto diverso, con un proprio modulo del kernel per gli snapshot e un proprio servizio, e va documentato da zero. Su Ubuntu Studio non cambia nulla rispetto a Ubuntu, e questa è una delle poche affermazioni che si possono fare senza verificarle su questa macchina, perché l'abbiamo misurata: kernel generico, stessi archivi, stesso `apt`, con la sola differenza della selezione di pacchetti.
+
+Da definire, e non va inventato adesso. Se l'agente gratuito per Linux basti allo scopo, quale sia la destinazione e con quale frequenza. Sono decisioni che si prendono quando la voce si sblocca, e la loro assenza qui è voluta.
+
+Aggiunta del 2026-09-15, che chiude la destinazione in forma dichiaratamente provvisoria. L'utente ha scelto l'SSD esterno T7, cioè il volume `J:` della postazione, scrivendo alla sua radice, e ha dichiarato il motivo per cui la scelta è temporanea: il consolidamento di un NAS per la macchina privata è un progetto in corso tracciato altrove, sotto `E:\home-lab-cybersec-networking\nas-consolidation`, e i backup organizzati partiranno quando quel NAS esisterà. Fino ad allora queste sono copie di cautela, il cui scopo dichiarato è ripartire da una macchina con tutto installato se qualcosa va storto, non una politica di ritenzione.
+
+La scelta va letta insieme a due fatti già registrati qui, e non li contraddice: PA-009 dice che un disco rimovibile non è il posto dove tenere l'unica copia, e resta vero, ma una copia di cautela su disco rimovibile è comunque incomparabilmente meglio di nessuna copia, e la sua provvisorietà è dichiarata invece che dimenticata. Lo spazio disponibile su quel volume era di 78,2 GB al 2026-09-15, contro circa 31 GB occupati sulla macchina fra radice e `/home`, quindi basta per una copia e non per molte, il che è coerente con lo scopo dichiarato.
+
+Le alternative scartate e il perché, così che la decisione non vada rifatta da zero. Le due condivisioni di rete `\\NAS-INTRA\Backup` e `\\NAS-INTRA3\Public`, con 2952 e 1529 GB liberi, sono NAS aziendali e il progetto è personale. Un disco interno della postazione, tipicamente `E:`, è stato scartato per una ragione tecnica precisa e non per preferenza, ed è il motivo per cui esiste PA-013.
+
+L'utente ha inoltre fissato l'ordine: il backup si prende dopo avere finito di installare il corredo, ARTA compreso, e non prima. È la stessa condizione di sblocco già scritta qui sopra, ribadita esplicitamente il 2026-09-15.
+
+Aggiunta del 2026-09-16 sulla forma dell'accesso, decisa dall'utente. Il T7 resta collegato alla postazione Windows e non viene spostato sulla macchina, quindi Veeam scrive su un percorso locale della macchina e il risultato viene poi trasferito su `J:` attraverso la rete. La scelta ha due conseguenze che vanno scritte perché non sono evidenti e perché nessuna delle due la rende sbagliata, ma entrambe vanno conosciute prima del ripristino.
+
+La prima è che la copia transita sul disco interno della macchina, cioè proprio il disco che il backup esiste per proteggere: finché il trasferimento non è compiuto, quel backup non protegge da un guasto del disco, e l'unico stato che conta come raggiunto è quello in cui i file sono su `J:`. La seconda è che al momento del ripristino il T7 andrà comunque collegato alla macchina, oppure il backup andrà riportato su di essa attraverso la rete, perché il supporto di avvio di Veeam deve poter leggere l'archivio: lo spostamento fisico viene soltanto rimandato, e al momento peggiore per farlo. Se questo diventasse scomodo, l'alternativa resta collegare il T7 direttamente alla macchina, che era la via più breve.
+
+Accertamento del 2026-09-16 che cambia la natura della copia, e va letto prima di ogni altra cosa. Su questa macchina il backup a livello di volume con Veeam non è disponibile: la variante senza modulo del kernel non lo sa fare su partizioni semplici, e i due moduli esistenti, `veeamsnap` e `blksnap`, non compilano contro il kernel `7.0.0-31-generic` perché appartengono a una generazione precedente. Il racconto è in MS-120, MS-121 e MS-122, e la pagina prescrittiva che ne è stata estratta è `docs/10-ambiente/veeam-agent-linux.md`.
+
+Ne discende che questa voce si soddisfa con un backup a livello di file dell'intero sistema, che conserva i file con permessi e proprietà ma non produce una immagine avviabile. La differenza va dichiarata perché cambia il criterio di completamento: il ripristino non è l'avvio di un supporto che riscrive i volumi, ma una installazione nuova del sistema seguita dal riversamento dei file. Per questo progetto la perdita si misura in un'ora di reinstallazione e non in contenuto, perché ciò che costa ricostruire, cioè i quattro prefix Wine, le licenze attivate e la configurazione della catena audio, vive interamente in file.
+
+Resta aperta e consigliata una seconda via per l'immagine avviabile vera, che non passa da Veeam e non dipende dal kernel installato: Clonezilla avviato da chiavetta a macchina spenta, che copia le partizioni così come sono. Richiede la presenza fisica davanti alla macchina e il disco di destinazione collegato a lei, quindi non sostituisce la copia da remoto ma la completa, ed è il modo ragionevole di avere entrambe.
+
+Un fatto misurato il 2026-09-16 sul supporto: il T7 è formattato exFAT, 500 GB complessivi e 78 GB liberi. Non è un impedimento, perché Veeam vi deposita file e l'exFAT non pone limiti di dimensione che contino a questa scala, ma è il motivo per cui l'archivio non porta con sé permessi e proprietà dei file: quelli vivono dentro l'archivio di Veeam e non nel filesystem che lo ospita, il che è esattamente il comportamento voluto.
+
+Aggiunta del 2026-09-10, che apre una discrepanza invece di chiuderla. L'utente ha riconfermato l'intenzione e ha aggiunto di avere già sperimentato Veeam da Ubuntu proprio nel progetto `home-lab-cybersec-networking`. L'affermazione non coincide con l'accertamento riportato nel paragrafo precedente, che in quel repository ha trovato una sola pagina di strategia di backup, dedicata all'agente per Windows, e nessuna occorrenza di `linux` o `ubuntu` nel blocco. Le due si conciliano in due modi con conseguenze diverse, quindi la discrepanza si dichiara. Se l'esperimento su Linux è stato eseguito e non documentato, esiste esperienza riutilizzabile da recuperare, e la sua assenza da quel repository è un difetto di tracciamento di quel progetto e non di questo. Se invece riguardava l'agente per Windows, come la sola pagina esistente suggerisce, l'agente per Linux resta da documentare da zero e la conclusione qui sopra non cambia. La verifica costa una domanda e va fatta quando la voce si sblocca; fino ad allora nessuna delle due versioni va scritta come fatto.
+
+Chiusura del 2026-09-16, per lettura e non per domanda. La discrepanza si risolve nel primo dei due rami: l'esperienza su Linux esiste ed è documentata, ma non nella cartella della strategia di backup, dove era stata cercata. Sta nel censimento hardware del sottoprogetto di consolidamento, dove una delle due macchine Linux porta installati `veeam-libs` e `veeam-nosnap` alla versione `6.3.2.1307` insieme al pacchetto del repository ufficiale, e sta nel documento di passaggio dello stesso sottoprogetto, che dichiara il backup delle due macchine Linux eseguito e collaudato con un ripristino reale, con le macchine riavviate e verificate dall'interno. Il dettaglio riutilizzabile che conta è la variante `nosnap`, cioè quella che non compila alcun modulo del kernel, ed è la scelta giusta anche qui perché Ubuntu Studio porta un kernel proprio. Il racconto, con il compromesso che quella variante comporta, è in MS-117.
+
+## PA-013 - Escludere i backup Veeam dalla sincronizzazione giornaliera di sync-dev
+
+Data di apertura: 2026-09-15. Stato: COMPIUTA il 2026-09-30 con MS-169: `$ExcludeFiles` di `C:\Scripts\sync-dev\Config-sync-dev.ps1` esclude `*.vbk`, `*.vib` e `*.vbm`, verificato con una corsa a vuoto e il suo controllo negativo, e documentato nel README di quel repository. Il commit in `sync-dev` resta un gesto dell'utente.
+
+Che cosa va fatto. Dichiarare allo script `C:\Scripts\sync-dev` della postazione di ignorare i backup Veeam, sia quello di questa macchina sia gli altri che vi si accumuleranno suddivisi per macchina, finché il NAS domestico non sarà disponibile.
+
+Perché esiste, e perché non è un dettaglio. Lo script copia ogni giorno il contenuto di `E:` verso l'SSD esterno T7, cioè il volume `J:`. Un backup di macchina intera collocato sotto `E:` verrebbe quindi ricopiato integralmente ogni giorno verso `J:`, che è circa 30 GB di traffico e di scrittura quotidiani su un disco a stato solido, per duplicare una copia che non cambia. È il motivo per cui la destinazione scelta in PA-011 è la radice di `J:` e non una cartella di `E:`: si evita il problema invece di risolverlo.
+
+La voce resta aperta lo stesso, e non è una precauzione oziosa. La destinazione attuale è dichiaratamente provvisoria e cambierà quando il NAS esisterà; nel momento in cui un backup finisse sotto `E:`, anche solo di passaggio, l'esclusione diventerebbe necessaria e nessuno se ne ricorderebbe. La conoscenza che serve a scriverla, cioè che lo script esiste e che cosa copia, è disponibile adesso e va fissata adesso.
+
+Condizione di sblocco. Nessuna condizione esterna la blocca: è eseguibile in qualunque momento sulla postazione. Diventa obbligatoria quando una destinazione di backup cade sotto un percorso che `sync-dev` copia.
+
+Criterio di completamento. Lo script porta una regola di esclusione che nomina i backup Veeam per percorso o per estensione, la regola è verificata con una corsa a vuoto che mostra il backup non fra i file da copiare, e il comportamento è documentato nel repository che possiede lo script, che non è questo.
+
+Dove vive la decisione di fondo. Il consolidamento del NAS per la macchina privata è tracciato in `E:\home-lab-cybersec-networking\nas-consolidation`, ed è quello il progetto che chiuderà sia questa voce sia la provvisorietà della destinazione di PA-011. Qui resta il legame, perché una voce che dipende da un altro progetto senza nominarlo è una voce che nessuno sa chiudere.
+
+## PA-015 - Impedire meccanicamente agli strumenti tipografici di scrivere sotto .claude/templates/
+
+Data di apertura: 2026-09-16. Stato: compiuta. Costruita nel template il 2026-09-16 con MS-124, arrivata qui il 2026-09-17 con il riallineamento di MS-129, dove la sua efficacia è stata anche misurata.
+
+Che cosa va fatto. Aggiungere agli strumenti `fix-accents.py`, `fix-missing-accents.py` e `fix-dashes.py` un rifiuto esplicito a scrivere qualunque file che si trovi sotto `.claude/templates/`, con un messaggio che ne spieghi la ragione invece di fallire in silenzio.
+
+Perché esiste. `CLAUDE.md` vieta di correggere in questo repository i file che sono copie del template, perché farlo allarga la divergenza che PA-003 esiste per chiudere. Il divieto è oggi affidato all'attenzione di chi lancia il comando, ed è stato violato due volte nella stessa sessione del 2026-09-15 e 2026-09-16, la seconda meno di un'ora dopo averlo scritto come regola in MS-115. Il racconto della ripetizione e della conseguenza che se ne trae è in MS-123.
+
+Il principio non è nuovo in questo progetto ed è precisamente quello che rende affidabile `md-unwrap`, che si rifiuta di scrivere un file il cui rendering cambierebbe invece di fidarsi di chi lo lancia. Una convenzione che un comando può violare per distrazione va difesa dal comando.
+
+Condizione di sblocco. Nessuna condizione esterna la blocca, ma la modifica non va fatta in questo repository: quegli strumenti sono condivisi con `template-claude-developing` e una modifica locale allargherebbe proprio la divergenza in questione. Appartiene quindi alla propagazione all'indietro tracciata in PA-003, ed è una ragione in più per eseguirla.
+
+Criterio di completamento. I tre strumenti rifiutano un percorso sotto `.claude/templates/` con un messaggio esplicito, il rifiuto è coperto da un caso nella suite `tools/test-tipografia.py`, e la modifica è nel template e non soltanto qui.
+
+Esito del 2026-09-16. Tutti e tre i criteri sono soddisfatti nel template, con una aggiunta che la prova ha reso necessaria: il rifiuto ha un interruttore esplicito, `--includi-modelli`, perché dentro il template quei file sono gli originali e una guardia senza scavalcamento avrebbe impedito la manutenzione tipografica del template stesso. La prova nuova lancia gli strumenti come processi, perché la guardia vive nella raccolta dei file e non nella funzione di trasformazione, ed è stata sottoposta alla verifica di non vacuità prescritta da `prove-che-misurano.md`.
 
 ## PA-016 - Riallineare il progetto al template dopo i sei commit dal 2026-09-15
 
@@ -558,76 +826,6 @@ Due dichiarazioni restano al posto di due lavori, e vanno lette come chiusura e 
 
 Resta registrato un residuo trovato dalla stessa lettura e non da una ricerca: il file `default-routes`, datato 14 novembre 2025 e sopravvissuto dentro `/home` alla reinstallazione, registra i volumi di `hdmi-output-0` a zero senza silenziamento. È inerte finché l'HDMI non è in uso, e la sua voce di troubleshooting sta in `docs/10-ambiente/catena-audio-pipewire.md` perché il modo in cui si manifesterebbe, cioè una uscita muta che sembra guasta, porta a cercare la causa nel cavo.
 
-## PA-020 - Scegliere come rilevare la geometria della stanza, e rilevarla
-
-Data di apertura: 2026-09-21, da una domanda dell'utente. Stato: aperta, con una condizione di sblocco che dipende da un dato non ancora noto. Dal 2026-10-01 il metro laser si compera alla fine insieme agli altri acquisti, per ADR-027; le tabelle B, C, D ed E del protocollo, che chiedono un metro a nastro, restano eseguibili adesso.
-
-Che cosa va fatto. Scegliere fra le quattro vie descritte in `docs/30-stanza/30-modellazione-e-simulazione.md`, eseguire il rilievo della stanza, verificarne la scala con il metro laser, e ricalcare in Blender il modello pulito a poche facce che la fase 2 richiede, con pareti, soffitto spiovente, mobili, schermo, scrivania, seduta e le posizioni candidate dei monitor.
-
-Perché esiste. La pagina della fase 2 prescriveva che cosa il modello debba contenere e con quale strumento si costruisca, e taceva su da dove escano le dimensioni. Il rilievo si fa una volta sola e rifarlo costa quanto farlo, quindi la scelta del metodo va fatta prima e non durante. La sezione che colma la lacuna è stata scritta lo stesso giorno.
-
-Condizione di sblocco soddisfatta il 2026-09-21: il dispositivo è un Samsung Galaxy S25 Ultra con sistema aggiornato. Da qui discende la via, e la scelta merita tre righe perché non è quella che il titolo della voce faceva prevedere.
-
-Il dato sul sensore, promosso da inferenza a fatto il 2026-09-21 con una ricerca. Il Galaxy S25 Ultra non ha un sensore LiDAR né un sensore a tempo di volo dedicato: Samsung ha abbandonato l'hardware di profondità dedicato dopo la serie S20, e sui modelli Ultra successivi la profondità si ricava dall'autofocus laser e dall'elaborazione su più fotocamere. Il dispositivo supporta però l'interfaccia di profondità di ARCore, che è il requisito che le applicazioni di scansione pongono davvero. Le fonti sono nel registro, e resta valida la verifica da trenta secondi sul dispositivo, che costa meno di quanto costi discutere se la fonte sia aggiornata.
-
-L'applicazione scelta, con il motivo della scelta e quello delle esclusioni. Si usa *Scaniverse*, di Niantic Spatial, per tre ragioni che la documentazione del produttore dichiara: i requisiti su Android sono Android 7 o superiore, 4 GB di memoria e il supporto ad ARCore con l'interfaccia di profondità, che questo dispositivo soddisfa; la modalità fotogrammetrica esiste ed è dichiarata per i dispositivi privi di sensore di profondità; e l'esportazione delle mesh comprende OBJ, con elaborazione interamente sul dispositivo, quindi senza crediti né code di rendering. Polycam è esclusa perché il suo piano gratuito esporta soltanto in GLTF e OBJ richiede un abbonamento, e perché il suo supporto Android è dichiarato meno curato di quello iOS. KIRI Engine resta come riserva, con tre esportazioni gratuite a settimana, che per una stanza bastano. RealityScan è esclusa perché è orientata agli oggetti con molta trama e non agli ambienti.
-
-Due accorgimenti pratici che pesano più della scelta dell'applicazione. Il primo rimedia al difetto strutturale della fotogrammetria, cioè che una parete tinteggiata non offre punti riconoscibili e il modello ne esce bucato proprio dove servono le superfici: si attaccano temporaneamente sulle pareti lisce qualche decina di elementi visibili e irregolari, per esempio foglietti adesivi o crocette di nastro di carta, distribuiti e non allineati, e si tolgono dopo. Il secondo è che il soffitto spiovente va inquadrato deliberatamente, perché è la parte che si tende a saltare ed è quella da cui dipende il comportamento modale.
-
-La conseguenza buona è che questo non riporta il caso alla fotogrammetria pura. ARCore ricostruisce la posa della fotocamera combinando le immagini con i sensori inerziali, quindi la scala esce metrica e non arbitraria, e non serve includere un oggetto di lunghezza nota nell'inquadratura. Resta la deriva di scala su una scansione lunga, che è precisamente ciò che la verifica con il metro laser esiste per cogliere.
-
-Il limite specifico di questa stanza, che non vale in generale e che decide quale applicazione usare. Le applicazioni che producono planimetrie modellano una stanza come pareti estruse verticalmente con un soffitto piano: sono le più comode e sbagliano proprio la caratteristica che qui conta, dato che il soffitto è spiovente e la sua pendenza è ciò che distingue il comportamento modale di questa stanza da quello di una scatola. Serve quindi uno scanner che produca una mesh e non una planimetria.
-
-La via scelta è ibrida e non sceglie fra le due. Il telefono cattura la disposizione reale, cioè dove stanno scrivania, schermo, seduta e mobili, che è la parte che a mano costa ore. Il metro laser prende il guscio, cioè le tre dimensioni principali, le due altezze del soffitto spiovente e la sua pendenza, che sono le quote da cui dipendono le frequenze modali. In Blender si ricalca il modello pulito usando la scansione come sagoma e le quote laser come vincoli. Il metro laser resta un acquisto necessario in ogni caso.
-
-La formulazione generale della condizione, che resta valida per un'altra macchina o un altro dispositivo, era la seguente. Sapere quale dispositivo mobile sia disponibile, perché è il dato che decide la via. Serve sapere se abbia un sensore a tempo di volo e se supporti l'interfaccia di profondità di ARCore: senza almeno la seconda, la scansione degrada a fotogrammetria e conviene valutare il rilievo manuale. La condizione originaria, che resta la formulazione generale, era la seguente. Sapere quale dispositivo mobile sia disponibile, perché è il dato che decide la via. Un iPhone o un iPad Pro dal 12 Pro in avanti porta un sensore LiDAR e rende la scansione la via migliore, con scala metrica per costruzione; un dispositivo Android rende la via possibile ma di resa variabile; l'assenza di entrambi lascia la fotogrammetria, che al chiuso è il caso peggiore del metodo, oppure il rilievo manuale con il metro laser. Il metro laser serve comunque in tutti e quattro i casi per la verifica di scala, quindi il suo acquisto non dipende da questa scelta.
-
-Criterio di completamento. Esiste in Blender un modello a poche facce della stanza, tracciato e non importato grezzo; tre o quattro distanze lunghe prese con il metro laser sono state confrontate con il modello e lo scarto è scritto accanto a esso; e le posizioni candidate dei monitor sono nel modello. La verifica di scala va registrata con i numeri, perché una verifica non ripetibile vale quanto una non fatta.
-
-Protocollo scritto il 2026-09-21, ed è MS-158. La parte di questa voce che non richiede la stanza è fatta: `docs/30-stanza/35-rilievo-geometrico.md` porta la convenzione di origine e assi, la sequenza con i suoi due punti fragili, le sei tabelle da riempire e il ricalco in Blender, e i suoi campi sono l'unione di ciò che le fasi 1, 2 e 3 pretendono invece di un elenco plausibile. Ne è emerso il campo che si dimentica, cioè il materiale di ogni superficie, che serve al calcolo di Sabine nella fase 3 e è il solo non ricostruibile dopo essere usciti dalla stanza. Restano due cose e nessuna è documentale: il metro laser, che serve alla sola tabella A, e la verifica da trenta secondi di Scaniverse sul dispositivo. Le tabelle da B a E si possono riempire con un metro a nastro prima che il laser arrivi.
-
-Due criteri aggiunti il 2026-09-21 dopo il primo tratto della verifica sul dispositivo, perché questa voce non contemplava né il caso del dispositivo non supportato né quello dell'esportazione a pagamento, ed è MS-159. Il primo è che l'applicazione parta e offra una modalità di cattura che produca una mesh e non soltanto splat gaussiani, dato che all'avvio propone due esperienze e la nuova dichiara le funzioni di `Classic` come non ancora presenti: uno splat non è una mesh e da esso non si ricavano superfici a cui assegnare un assorbimento. Soddisfatto lo stesso 2026-09-21: il selettore di cattura offre `Mesh`, descritta dall'applicazione come modalità classica con più opzioni di esportazione, accanto a `Splat`. Il secondo è che l'esportazione in OBJ sia disponibile senza pagare; l'account non serve, perché lo dichiara l'applicazione stessa per `Classic`, mentre sull'esportazione nessuna fonte del progetto si pronuncia. Se il secondo criterio cade, cambia l'applicazione e non il metodo, con KIRI Engine come riserva già annotata.
-
-Misurato il 2026-09-21 e registrato in MS-161, con una conseguenza sulla scelta della modalità. L'applicazione offre due modalità di elaborazione, cioè `Area` per fusione di profondità, dichiarata migliore per stanze e spazi, e `Detail` per fotogrammetria, dichiarata migliore per oggetti con trama e raccomandata dall'applicazione. Ne segue che su questo dispositivo la via per profondità esiste e la scansione non degrada a fotogrammetria, il che conferma per misura il supporto all'interfaccia di profondità di ARCore; e ne segue che per la stanza va scelta `Area` e non la raccomandata, perché la raccomandazione vale per l'oggetto tipico e non per un ambiente. La domanda con cui questa voce era nata, cioè se ci fosse una modalità basata su sensore, era mal posta: il sensore dedicato non c'è e una via per profondità c'è comunque.
-
-Via della scansione abbandonata il 2026-09-22 per decisione dell'utente, ed è MS-162. Resta da accertare se l'applicazione non funzioni su quel dispositivo, perché il rimedio identificato non è stato provato e nessun testo di errore è stato raccolto: risulta soltanto che non ha funzionato nei tentativi fatti. La voce non resta bloccata, perché la scansione era un accorciamento e non un requisito, e il rilievo torna alla quarta via della pagina della fase 2, cioè quella manuale, che il protocollo copre già senza modifiche. Cambia però la natura della voce: non attende più una verifica ma un acquisto, cioè il metro laser, e diventa in questo simile a PA-012. I due criteri aggiunti il 2026-09-21 sulla scala e sull'esportazione decadono con la via che li richiedeva e vanno letti come non più pertinenti invece che come non soddisfatti. KIRI Engine resta la riserva annotata, da valutare solo se il rilievo manuale degli arredi si rivelerà più oneroso del previsto.
-
-Un vincolo di ordine, da non invertire. Il modello non va validato prima della fase 1: il suo criterio di validazione è l'accordo fra i modi che l'analisi in Octave prevede e i picchi che la misura in REW mostra, quindi il modello si costruisce adesso e si valida quando la misura esisterà. Costruirlo adesso è comunque giusto, perché non dipende da alcun acquisto ed è l'unico lavoro di progetto eseguibile mentre PA-012 resta aperta.
-
-## PA-021 - Studio della catena di ingresso e report sul gain staging in LaTeX
-
-Data di apertura: 2026-09-21, su richiesta esplicita dell’utente. Metodo disponibile nel [report LaTeX](latex/pdf/gain-staging.pdf), con fonti nominali, ipotesi dichiarate, formule e protocollo di misura. La qualifica resta aperta per i dati delle sorgenti e i riscontri della catena scelta.
-
-Il metodo copre impedenze, livelli, headroom, taratura della scala digitale, rumore e somma sul bus. Il calcolo è ripetibile con `tools/gain_staging.py`. I valori di prova illustrano il procedimento. Per la scelta finale si registrano valori di scheda o misura per ogni apparecchio.
-
-Il banco WAV verifica identità, polarità e scarto temporale delle esportazioni. La [sessione Ardour a cinque tracce](home-recording/README.md#sessione-ardour-a24) è stata generata e riaperta con backend virtuale. Il [confronto del master](home-recording/README.md#dal-banco-a-cinque-wav-al-master-stereo) verifica sul PCM l'instradamento delle playlist, il panorama e i livelli di riferimento. Per chiudere PA-021 servono i collegamenti verificati, la taratura e le misure sui singoli ingressi della catena scelta.
-
-MS-392 rende disponibile il collaudo prima della scrittura del master di banco. La ricevuta include le impronte delle tracce, della sessione e del WAV finale.
-
-Perché esiste. La scelta dell'interfaccia e del mixer non si fa su una tabella comparativa ma su un calcolo, e il calcolo va scritto perché è la parte che si dimentica e che serve di nuovo a ogni cambio di apparecchio. Il gain staging in particolare è la sequenza dei guadagni che determina dove il rumore entra e dove il segnale satura, e si sbaglia in silenzio.
-
-ADR-022 documenta l’adozione del pacchetto LaTeX il 21 settembre 2026. ADR-064 trasferisce il report sul gain staging nell’impianto LaTeX unificato. Il paragrafo seguente conserva la proposta originaria.
-
-Proposta storica del 21 settembre. Il contenuto era assegnato a `home-recording-training-mixing-setup`, perché là vive la valutazione dell'interfaccia e là stanno gli strumenti musicali; questo progetto ne consuma il solo esito relativo alla catena di misura. La proposta è quindi istanziare il pacchetto `latex` nel progetto gemello e tenere qui la voce già prevista dalla roadmap per il report di progetto dei monitor, che ha un innesco dichiarato alle fasi 4 e 5 e non va anticipato. La decisione resta dell'utente e va scritta qui qualunque sia.
-
-Condizione di sblocco. La stessa di PA-012 per la parte di scelta, cioè il numero di ingressi simultanei, il tetto di spesa e il modello del modulo della batteria elettronica. La taratura richiede l’esemplare e il routing di registrazione e ascolto qualificato.
-
-Criterio di completamento. Compilazione LaTeX verificata. Per chiudere la qualifica, documentare i numeri reali della catena scelta e rifare i calcoli. Per ogni livello e impedenza conservare la scheda tecnica o la misura.
-
-## PA-022 - Indirizzo stabile e accesso alla macchina nella rete di casa, dopo il trasloco
-
-Data di apertura: 2026-10-01, da una precisazione dell'utente. Stato: aperta, bloccata dal trasloco della macchina.
-
-Che cosa va fatto. Quando la macchina Ubuntu sarà nella rete di casa, dove vivrà, dare all'indirizzo una forma stabile e rifare il collegamento per nome dalla postazione da cui la si raggiungerà.
-
-Perché esiste. La sottofase 10.4 della procedura di installazione prescrive una prenotazione DHCP sul router per l'indirizzo `192.0.2.22` e il MAC `AA:BB:CC:00:00:01`. Il 2026-10-01 l'utente ha precisato che la rete attuale è quella dell'azienda e non quella finale: la macchina andrà a casa. Una prenotazione fatta oggi starebbe su un router che la macchina lascerà, quindi la sottofase non si esegue adesso. Il MAC resta valido, perché è della scheda e non della rete; l'indirizzo e la sottorete cambieranno.
-
-Conseguenza da non dimenticare. L'alias `studio` nel file `~/.ssh/config` della postazione punta oggi a `192.0.2.22`, e con esso ogni comando di questo progetto che dice `ssh studio`. Nella rete di casa quell'indirizzo non varrà più, e va riletto da quale postazione si raggiungerà la macchina, perché la postazione Windows attuale è in azienda.
-
-Condizione di sblocco. La macchina accesa e collegata nella rete di casa.
-
-Criterio di completamento. Una prenotazione DHCP sul router di casa per il MAC `AA:BB:CC:00:00:01`, oppure un indirizzo statico configurato sulla macchina, con l'indirizzo scritto nella procedura; l'alias `studio` aggiornato sulla postazione da cui la si raggiunge; `ssh studio` verificato con la sola chiave.
-
 ## PA-023 - Configurare le credenziali dei tre strumenti di ricerca
 
 Data di apertura: 2026-10-01. Stato: CHIUSA lo stesso giorno per rinuncia, ADR-031: l'utente ha deciso di non usare strumenti a consumo, quindi le tre configurazioni non si fanno, `.mcp.json` e `.venv` sono tolti e Feynman è disinstallato. Il testo che segue descrive che cosa sarebbe servito.
@@ -644,35 +842,12 @@ Condizione di sblocco. Nessuna: dipende da azioni dell'utente.
 
 Criterio di completamento. Le tre verifiche riuscite, con versione, provider e modello di ciascuno annotati nel registro delle licenze e registrazioni, e nessuna credenziale in un file tracciato.
 
-## PA-024 - Scegliere il modulo di amplificazione e processore per i cabinet attivi, verificandone il software su Linux
-
-Data di apertura: 2026-10-02, da ADR-033. Stato: aperta. La ricerca è fatta il 2026-10-06 con MS-222 ed è in `docs/60-dsp/54-amplificazione-e-dsp.md`, con il criterio dell'utente di costo minimo e soluzione open source; resta la scelta dell'utente, a partire dalla via d'ingresso del segnale. L'acquisto si fa alla fine con gli altri, per ADR-027.
-
-Che cosa va fatto. Scegliere, per ciascun cabinet, due canali di amplificazione e un processore digitale per il crossover, separati oppure integrati in un modulo da montare sul retro. Dimensionare la potenza sugli altoparlanti che la fase 4a sceglierà.
-
-Il vincolo che pesa più degli altri. Il processore si configura di solito con un programma del costruttore, e la macchina di progetto è Linux. Per ogni candidato va accertato, su fonte primaria, come si caricano i coefficienti biquad esportati da VituixCAD: programma nativo per Linux, programma per Windows che giri sotto Wine, configurazione da un'altra macchina, oppure formato aperto. È lo stesso tipo di verifica fatto per l'interfaccia audio in PA-012.
-
-Condizione di sblocco. Nessuna per la ricerca; la scelta definitiva della potenza dipende dagli altoparlanti della fase 4a.
-
-Criterio di completamento. Un confronto scritto dei candidati con le fonti lette, la verifica della configurazione da Linux per ciascuno, la scelta dell'utente registrata come ADR, e la voce nella lista degli acquisti finali.
-
-## PA-025 - Scaricare i PDF delle fonti selezionate per la tesi
-
-Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato nel browser dall'utente con MS-195.
-
-Che cosa va fatto. Scaricare con i propri accessi, cioè AES E-Library, IEEE Xplore, ASA e open access, i PDF delle fonti selezionate e salvarli in `research-vault/papers/` con il nome uguale alla chiave. L'elenco aggiornato, con i collegamenti, è la nota generata `research-vault/04-Paper-da-scaricare.md`; dopo ogni gruppo di file si rilancia `python tools/registro-fonti.py`, che li registra con l'impronta in `papers/manifest.json` e li toglie dall'elenco. Poi l'agente verifica ciascun PDF, cioè titolo, autori, sede e pagine, lo promuove a verificata e lo porta in `research-vault/bibliography.bib`. I PDF della libreria JabRef non esistono, come l'utente ha chiarito il 2026-10-02: i paper della libreria che servono alla tesi si aggiungono alla selezione e si scaricano allo stesso modo.
-
-Condizione di sblocco. Nessuna: dipende dall'utente.
-
-Criterio di completamento. Nessuna voce in `04-Paper-da-scaricare.md`, e ogni fonte selezionata verificata o scartata con il motivo.
-
-Il 3 dicembre è stata acquisita e riscontrata l'edizione pubblicata di Müller e Massarani. Le pp. 444 e 452 entrano nel protocollo di misura e nella relazione. Il [manifesto dei paper](../research-vault/papers/manifest.json) conserva l'impronta. La lista generata ha ancora tredici PDF e riporta il residuo dell'acquisizione, distinto dai riferimenti già citati nella relazione.
-
-MS-349 acquisisce anche i due articoli di Toole del 2006 e del 2015. Il [criterio di uscita](50-progettazione/50-progettazione-monitor.md#il-criterio-di-uscita) usa i passaggi riscontrati per definire banda valida, verifica del diffusore e riscontro in ambiente. La lista generata scende a dodici PDF.
-
-MS-350 recupera quattro delle dodici edizioni richieste, con esiti e localizzatori nelle schede di D'Appolito, Olive, Struck e Temme, e Putzeys. Dalla copia su J è stata verificata anche la prima edizione del libro di Toole. Recuperato l'Olson originale del 1951. La ristampa del 1969 mantiene la propria voce in elenco. L'articolo sulla linearizzazione di fase del 1984 è AES 4468, mentre 11899 è il preprint del 1981. Gli otto PDF ancora mancanti sono elencati con il riscontro bibliografico in `fonti-proposte.json`. Il protocollo A24 usa i passaggi già verificati e può essere applicato al prototipo quando saranno riaperte le prove.
-
 ## PA-026 - Indicizzare e convertire i lotti dal 02 al 09 del materiale di studio
+
+Stato corrente al 16 dicembre 2026: compiuta sul perimetro storico dichiarato, con esiti MS-344/345 del 3 dicembre e riscontro MS-413. Recupero OCR concluso; 66 estratti brevi registrati e 13 PDF protetti esclusi dal proprietario. Nuove letture tematiche e manutenzione del vault appartengono a PA-027 e PA-033, non a una ripetizione del recupero storico.
+
+### Cronologia conservata
+
 
 Data di apertura: 2026-10-02, da MS-188; riformulata lo stesso giorno da ADR-036. Stato: indicizzazione compiuta il 2026-10-02 (MS-189, MS-190), conversione in corso. Al 2026-10-05 sera sono indicizzati e convertiti undici lotti, con 4357 documenti nel manifesto, di cui 431 sotto le 50 parole; l'OCR prioritario ha reso leggibili 12 documenti, cioè Dickason, le due copie scansionate di Colloms, i due Griffiths, Proakis, le due parti di Small sulla cassa chiusa e Kinsler, mentre Izadian falliva perché il suo percorso supera i 260 caratteri, e dal 2026-10-05 sera, con MS-206, lo strumento legge i percorsi lunghi da una copia a percorso corto. L'OCR delle 424 scansioni restanti gira in locale e senza token, e attende il disco `J:` collegato. Il 2026-10-05, con MS-196, è stato aggiunto il lotto 10: tutte le sottocartelle di `J:\MAIN\LOUDSPEAKERS & ELECTROACOUSTIC`, con 499 documenti nuovi per impronta e 21 archivi da aprire, per i quali serve il permesso di scrittura su `J:`.
 
@@ -688,40 +863,17 @@ MS-344 completa l’OCR dei 58 PDF residui e toglie dal censimento sei impronte 
 
 Esito corrente. La conversione e il recupero OCR del perimetro storico sono conclusi con le eccezioni registrate. Il conteggio per impronta di una cache su tutti gli inventari comprende anche voci superate ed esclusioni. La chiusura del lotto si riscontra nelle [ricevute del recupero](90-riferimenti/biblioteca-e-vault-fonti.md#recupero-degli-estratti-storici).
 
-## PA-027 - Censimento completo di `J:`, biblioteca delle fonti alla maniera di JabRef, vault su `J:`
+## PA-028 - Titoli di documenti personali nel registro pubblico delle fonti
 
-Data di apertura: 2026-10-05, da MS-197. Stato: aperta. Forma decisa in ADR-038; il 2026-10-05, con MS-201, biblioteca e vault sono generati su `J:` da `tools/biblioteca.py`, con 8194 fonti e 208 ancora da classificare. Il 2026-10-05 sera, con MS-206, le voci da classificare sono zero e le fonti 7755, con 439 non pertinenti escluse; il 2026-10-06, con MS-208, il materiale sui pedali per chitarra ha un ramo proprio di nove sottogruppi; la rigenerazione del vault attende il disco `J:`. Restano la classificazione dei residui, l'OCR delle scansioni e la decisione dell'utente sui nomi di persona nei file di `J:`.
+Data di apertura: 2026-10-05, da MS-201. Stato: compiuta il 2026-10-05, con MS-205: storia riscritta, repository ricreato e di nuovo pubblico, verificato. In precedenza aperta per la sola storia pubblicata. Il 2026-10-05, con MS-202 e ADR-040, il registro tracciato non contiene più le copie locali e ogni commit passa da `tools/check-privato.py`; il repository è privato e il commit della mattina è sostituito da `57ae7f8` (MS-203), ma GitHub lo conserva raggiungibile per hash, quindi prima di tornare pubblici serve la richiesta al supporto di GitHub oppure la ricreazione del repository; restano inoltre le frasi sulla provenienza dei libri nei commit da `1d7c7f9` a `fe303ef` e due nomi di archivi di backup in `9022f68`. La riscrittura è provata su una copia con zero occorrenze in 84 commit (MS-204), e la sequenza per il repository vero, con la ricreazione su GitHub, è consegnata all'utente.
 
-Che cosa va fatto. Le richieste dell'utente sono tre.
-- Analizzare le fonti, oltre a quelle web, controllando tutte le sottocartelle pertinenti di `J:\MAIN` e di `J:\_____da sistemare ancora`. Il conteggio di partenza per cartella è in MS-197.
-- Costruire una biblioteca completa, con tutti i paper e i punti presi nel progetto, suddivisa come l'albero dei gruppi di `ELE_Technical_Library.bib`.
-- Costruire dentro `J:\MAIN\LOUDSPEAKERS & ELECTROACOUSTIC` il vault completissimo delle fonti che arrivano da tutte le parti.
+Che cosa va fatto. `research-vault/fonti.json` è tracciato, e il repository è pubblico. Il file contiene i titoli di tutte le copie locali indicizzate su `J:`, compresi documenti personali e amministrativi. Le vie sono due, e si possono combinare.
+- Togliere dal registro tracciato le voci locali, o i loro titoli, e tenerle in un registro locale ignorato.
+- Ripulire la storia pubblicata con una riscrittura e un push forzato, che sono gesti dell'utente.
 
-Condizione di sblocco. Il disco `J:` collegato, la conferma dell'utente su quali cartelle siano pertinenti, e il suo permesso per scrivere il vault su `J:`. Su `J:` nessun file esistente si cancella o si sovrascrive.
+Condizione di sblocco. La scelta dell'utente.
 
-Criterio di completamento. Ogni cartella pertinente indicizzata e convertita. La biblioteca generata da uno strumento, con ogni fonte in almeno un gruppo. Il vault su `J:` aperto in Obsidian, con le note delle fonti e i collegamenti ai capitoli della tesi.
-
-Al 3 dicembre il perimetro storico è indicizzato e il primo spoglio GPU è concluso. Il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato) collega i materiali locali alla lettura nel progetto. Restano la verifica dei passaggi richiesti dalle nuove sezioni e la manutenzione del vault su disco.
-
-## PA-029 - Portare nei progetti di acustica il rimando al vault delle fonti
-
-Data di apertura: 2026-10-05, da ADR-039. Stato: aperta.
-
-Che cosa va fatto. In ciascun progetto attinente all'acustica si aggiunge al `CLAUDE.md`, o alla regola che governa le fonti, il rimando al vault `J:\MAIN\LOUDSPEAKERS & ELECTROACOUSTIC\_VAULT FONTI\` come base bibliografica comune, con la consegna di ADR-039. I candidati, riconosciuti dal nome della cartella su `E:` il 2026-10-05 e da confermare con l'utente, sono `home-recording-training-mixing-setup`, `feature-based_characterization_loudspeakers`, `rodrainaudio-reverse-eng`, `harmonic-tension-vst3` e `thesis`. Il 2026-10-06 l'utente ha aggiunto il progetto della pedaliera analogica per chitarra, ancora da creare, che è PA-030: userà il ramo Guitar and effects engineering. La regola generale va anche al template, come voce di PA-003.
-
-Condizione di sblocco. Una sessione aperta in ciascun progetto, e la conferma dell'utente sull'elenco.
-
-Criterio di completamento. Ogni progetto confermato porta il rimando, e il template porta la regola generale.
-
-## PA-030 - Creare il progetto della pedaliera analogica per chitarra
-
-Data di apertura: 2026-10-06, da MS-209. Stato: aperta, il momento lo decide l'utente.
-
-Che cosa va fatto. L'utente vuole progettare una pedaliera analogica per chitarra completa, dal circuito al PCB fino all'ordine dei componenti, riprendendo il lavoro avviato con un amico. Quel lavoro sta nella cartella `ragionamenti_MUSIC` di `ANALOG (AUDIO) ELECTRONICS`, con gli appunti sugli amplificatori, la pedaliera con un controller MIDI autocostruito e un documento sui pedali e sulle risposte all'impulso. Il progetto si crea dal template come repository a sé, con la sua ricerca bibliografica, che parte dal ramo Guitar and effects engineering del vault su `J:`, dalla pagina della wiki sul TS808 e dal criterio dello stadio per stadio scritto in `research-vault/08-Piano-ricerca-online.md`.
-
-Condizione di sblocco. L'indicazione dell'utente di creare il progetto, e il nome che vuole dargli.
-
-Criterio di completamento. Il repository esiste, istanziato dal template, con il rimando al vault delle fonti di ADR-039 e la prima ricerca bibliografica sul filone dei pedali.
+Criterio di completamento. Nessun titolo di documento personale in un file tracciato, e la decisione sulla storia registrata come ADR.
 
 ## PA-031 - Le copie in testo dei documenti personali già nella cache
 
@@ -732,30 +884,6 @@ Che cosa va fatto. Gli schemi di `_notes/privacy/esclusi-personali.txt` riconosc
 Condizione di sblocco. La decisione dell'utente dopo aver riletto l'elenco.
 
 Criterio di completamento. Le copie sono cancellate o tenute per scelta registrata, e gli schemi sono corretti secondo la rilettura.
-
-## PA-032 - Ripartire dalla stanza sistemata: misure, modello in Blender e i tre numeri della fase 4a
-
-Aggiornamento 2026-11-17, MS-233 e MS-234: tavolo ST-120 acquistato e montato; proposta in `docs/home-recording/55-proposta-sistema-home-recording.md`. Ripiano superiore nominale 118 × 30 cm e quota 93 cm verificati sulle fonti ufficiali: chiedere soltanto disposizione, schermo e seduta. Il cabinet esplorativo da 23 × 30 cm di base supera la profondità del ripiano se ruotato di 30°; forma e posizione restano da rivedere. PA-036 conserva il seguito operativo.
-
-Data di apertura: 2026-10-06, da MS-226. Stato: aperta, in attesa che l'utente finisca di sistemare fisicamente la stanza.
-
-Che cosa va fatto. Quando i mobili sono al loro posto, la sessione riparte da qui, in quest'ordine. Primo, i tre numeri dei requisiti della fase 4a, cioè distanza d'ascolto, pressione sonora massima al punto d'ascolto e frequenza più bassa, con la posizione possibile dei monitor che la stanza sistemata consente. Secondo, il protocollo con cui l'utente consegna le misure della stanza: che cosa misurare, con quale strumento, in che unità, rispetto a quale origine e in quale formato di file, così che il rilievo geometrico di PA-020 e il modello della fase 2 partano da dati coerenti. Terzo, il lavoro sulla macchina Ubuntu Studio via SSH con l'alias `studio`: la verifica e il setup degli strumenti della catena che lì sono configurabili, a partire da Blender per il modello della stanza, poi Octave con MATAA, REW e gli strumenti sotto Wine già documentati in `docs/10-ambiente/`.
-
-Condizione di sblocco. L'utente comunica che la stanza è sistemata.
-
-Criterio di completamento. I tre numeri scritti nella pagina della fase 4a, il protocollo di consegna delle misure scritto come pagina prescrittiva sotto `docs/`, il modello della stanza avviato in Blender sulla macchina, e da lì il primo passo dei requisiti calcolati.
-
-## PA-033 - Le fonti di produzione musicale per il progetto
-
-Data di apertura: 2026-10-07, da MS-228. MS-342 consegna il primo lotto e il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato). MS-403 riconcilia le cinque letture parziali e il campione di preset con impronte, copertura e usi nella [ricevuta](../research-vault/letture-mixing-pa033.json). La cache del lotto passa il controllo offline. MS-404 identifica per ISBN le edizioni dei tre libri, con frontespizi, colophon e riscontro LoC; distingue data online e anno del volume per Izhaki. Le letture tecniche restano parziali. I prossimi lotti seguono il protocollo di ricerca e gli schemi privati di esclusione. La cartella degli acquisti rimane esclusa.
-
-Che cosa va fatto. L'utente ha indicato come fonti locali del progetto gemello `home-recording-training-mixing-setup` la cartella `PRODUCTION AND TECHNOLOGIES` sotto `MUSIC` in `J:\MAIN`. Un censimento a soli nomi e dimensioni, fatto il 2026-10-07 senza aprire alcun file, conta 3074 file per 15,90 GB. Sono in gran parte audio: 2174 `.mp3`, 209 `.wav`, 74 `.peak` e 21 sessioni `.ptx`. I documenti sono 133 `.pdf`, 232 `.xps`, 19 `.docx` e 19 `.txt`. Le sottocartelle principali sono MIXING con 2212 file, i tutorial pratici di produzione con 625, il corso Music Production technologies di Milano del 2019 con 146, poi DAWs, un corso Berklee sul music business, i libri utili, una masterclass e una cartella `[ACQUISTI]`. Gli schemi di ADR-042 non riconoscono documenti personali, ma la cartella degli acquisti potrebbe contenere ricevute, e prima di indicizzarla va chiesto all'utente. Il lavoro è indicizzare e convertire i soli documenti con gli strumenti dei lotti, cioè non l'audio, portare le fonti nella biblioteca e nel vault comuni di ADR-039, e poi schedarle con il metodo di ADR-041 al passo dei capitoli del gemello.
-
-Indicazione storica del 7 ottobre 2026, prima di ADR-064. L'impianto previsto viveva nel gemello, con la sua cache, la sua wiki e le sue schede, e il solo rimando al vault comune di ADR-039. Il lavoro si fa in una sessione aperta nel gemello. La cartella `[ACQUISTI]` è esclusa dagli schemi rafforzati di MS-229 e non si apre senza un permesso espresso. Il prompt di avvio della sessione nel gemello, da incollare là, è questo: "Dobbiamo costruire in questo progetto l'impianto per le fonti di produzione musicale in J:\MAIN\MUSIC\PRODUCTION AND TECHNOLOGIES, descritto in PA-033 del progetto diy-2way-monitors-home. In ordine: allinea il progetto al template E:\template-claude-developing con la procedura di allineamento, così arrivano la regola documenti-personali.md, doc-ingest.py con l'opzione --esclusi e gli strumenti del pacchetto lavoro-a-lotti; istanzia i pacchetti knowledge-wiki, doc-ingest e lavoro-a-lotti; crea il file locale degli schemi dei documenti personali partendo da esclusi-personali.esempio.txt; indicizza e converti i soli documenti della cartella, non l'audio, verificando prima come convertire i 232 file .xps; aggiungi il rimando al vault comune delle fonti di ADR-039, che è PA-029; poi proponi il primo lotto di schede, con il permesso per ogni lancio."
-
-Condizione di sblocco. Disponibilità del corpus e autorizzazione del lotto secondo il protocollo del vault. Dalla sezione home recording si aggiorna la bibliografia comune del progetto.
-
-Criterio di completamento. Documenti ammessi indicizzati nel vault comune e prime schede di lettura collegate ai capitoli di registrazione e mixing.
 
 ## PA-034 - SoundCraft sulla macchina Ubuntu Studio: valutare, poi decidere se serve un fork
 
@@ -791,52 +919,6 @@ Criterio di completamento. `doc-ingest.py --autotest` verde dentro `chiudi`, e `
 
 Esito del 2026-10-26. La copia locale coincideva con una versione storica del pacchetto, quindi non portava adattamenti, ed è stata sostituita con quella del pacchetto, uguale alla testa del template. Insieme sono arrivati `tools/cache-storage.py`, che la versione nuova carica dalla propria cartella, e `tools/esclusi-personali.esempio.txt`, che serve al suo autotest. `doc-ingest.py --autotest` dà 21 file e 0 errori, `converti-fonti.py` carica il modulo nuovo con le quattro funzioni che usa, e `chiudi -SoloControlli` è verde. Gravità valutata sulle date e sul codice, senza aprire documenti. La via ordinaria di conversione, `converti-fonti.py`, applicava già l'esclusione per conto proprio prima di convertire (ADR-042). Le cache di `_notes/.tmp-doc-cache/` hanno l'ultima scrittura il 2026-10-07 alle 13:45, e i lotti risalgono a prima della regola, il che è materia di PA-031. Non risulta quindi nessuna conversione senza esclusione dopo l'introduzione della regola, e la falla era latente sulla sola chiamata diretta dello strumento. La causa è nel template: l'allineamento aggiorna soltanto gli strumenti che nel pacchetto stanno in una cartella `tools/`, mentre `doc-ingest.py` sta nella radice del pacchetto. È registrata come lezione L-007 nel progetto della rete.
 
-## PA-036 - Chiudere macchina e progetto costruttivo della catena condivisa
-
-Aggiornamento 2026-11-19 dopo il riavvio dell'utente: CPU e disponibilità CAD/DSP dopo nuovo boot e accesso utente verificate, compresi tre modelli riaperti, GUI e intero banco virtuale. Non chiedere di ripetere il riavvio o le installazioni già riuscite. PA-036 resta aperta per hardware, target/stanza, progetto esecutivo e backup finale; il servizio MIDI fallito è PA-040. Procedura e limiti in `docs/10-ambiente/collaudo-dopo-riavvio-2026-11.md`.
-
-Aggiornamento MS-273/274 dello stesso giorno: PA-040 compiuta, MIDI corretto e verificato con nuovo manager della sessione utente; zero unità fallite. Nuovo Full finale avviato alle 17:41:11 con limite quattro per preservare i tre precedenti: attendere e rileggere questa corsa, poi copia nuova e verifica su J. La sostituzione dei due file esterni del 18 novembre richiede autorizzazione nominativa dopo la verifica; niente è stato eliminato. Procedura in `docs/10-ambiente/backup-finale-setup-2026-11.md`.
-
-Aggiornamento MS-275/276: backup finale Success, quattro Full locali conservati; otto file del setup e 82 voci CAD riletti, mount chiuso. Copia esterna del 19 novembre verificata alle 17:59:32. L'utente risponde sì alla sostituzione dei due file del 18 ma deve staccare subito J: nessuna cancellazione e pulizia rinviata al prossimo collegamento. Non avviare altre operazioni sul supporto; indicata espulsione sicura Windows, non eseguita dall'agente. PA-036 resta aperta per hardware, carico DAW, stanza/target e progetto esecutivo, senza chiedere di rifare backup, riavvio o installazioni riusciti.
-
-Aggiornamento 2026-11-20, MS-277/278: supporto ricollegato e pulizia esatta già autorizzata conclusa dopo nuovo controllo SHA-256; un solo pieno esterno completo corrente e ricevuta precedente conservata, 18,54 GiB recuperati. CamillaDSP interrogato via SSH: 4.1.3, Inactive, mute true, -60 dB. Guida d'uso nella catena condivisa in `docs/10-ambiente/camilladsp-uso-quotidiano.md`. Il motore e il banco sono collaudati, mentre profili mix/ascolto, routing fisico, hardware e taratura acustica restano da realizzare; non scambiare il filtro di laboratorio per il crossover dei monitor.
-
-Aggiornamento MS-244, giro 18/19 novembre: FreeCAD 1.1.4 preparato e collaudato su file e GUI, con comando e menu utente; campione persistente. Non richiedere di ripetere l'installazione CAD o il comando CPU già riusciti. Restano installazione persistente DSP, prova dopo riavvio, catena hardware e progetto dei monitor; gli strumenti posseduti aggiunti sono PA-038 e PA-039.
-
-Aggiornamento MS-241 e MS-242, 2026-11-18: copia esterna del nuovo backup verificata per entrambe le impronte; rimossi solo i tre vecchi file esterni autorizzati, punti locali preservati. Aggiornamento del solo cpupower-gui eseguito dall'utente e verificato via SSH: versione corretta, unità config -a, servizio abilitato e riuscito. Restano CAD, prova dopo riavvio e preparazione persistente DSP; il comando APT non va richiesto di nuovo.
-
-Direttiva 2026-11-18, MS-240: sviluppo dalla postazione e interventi sulla macchina via SSH; ogni modifica conserva motivo, stato precedente, comandi, prova e ripristino. Preparata la procedura `docs/10-ambiente/lavoro-remoto-e-tracciabilita.md`. Il nuovo backup è nel deposito locale `/home/veeam-repo`, circa 18,54 GiB più descrittore; copia esterna non ancora eseguita. Comandi compilati conservati nel livello privato e da eseguire dall'utente dalla postazione.
-
-Aggiornamento 2026-11-18: nuovo backup pieno concluso Success e riletto, con cinque impronte e due conteggi coincidenti; punti di settembre preservati e montaggio chiuso. Resta la copia del nuovo punto fuori macchina. La correzione CPU richiede ancora sudo manuale. Le firme storiche sono state ricollegate tramite la mappa della riscrittura, senza falsa nuova verifica del contenuto.
-
-Aggiornamento 2026-11-18, MS-237: lo schermo è differito. Collaudo elettrico DSP su file riuscito su Windows e Ubuntu, con prove negative non vacue; nessun servizio o percorso hardware installato. Prima dell'aggiornamento CPU occorre un backup nuovo riletto: gli ultimi archivi visibili risalgono a settembre. FreeCAD portabile ufficiale individuato, ancora da collaudare. Il confronto teorico ed esecutivo avrà il supporto già indicato in PA-037.
-
-Data di apertura: 2026-11-17, MS-233. Stato: aperta. Schermo da acquistare, MS-235: l'utente richiede il minimo sufficiente, con costo, energia e comodità prioritari e nessun gaming. Full HD proposto come minimo; confrontare 23,8-24 Full HD e 27 Full HD. QHD rimane opzionale, non un vincolo. Preparata richiesta di preventivo per il fornitore; prezzi e disponibilità Esprinet non verificati. Aggiornamento dello stesso giro: l'utente chiede di rivedere tutto prima dell'approvazione e precisa che le casse saranno sul ripiano superiore dello ST-120. Le quote pubbliche del ripiano sono state verificate: pezzo 2, 118 × 30 cm, superficie a 93 cm da terra (MS-234); non vanno richieste di nuovo all'utente. Restano ingombro e posizione dello schermo, altezza delle orecchie e disposizione nella stanza. Cabinet, driver e spesa restano esplorativi. Nessun progetto costruttivo da congelare prima di questi dati. Proposta completa in `docs/home-recording/55-proposta-sistema-home-recording.md`; la ricognizione macchina è nel blocco ambiente condiviso. L'utente ha già montato ST-120 e delegato una proposta per home recording e ascolto personale.
-
-Che cosa serve dall'utente: rivedere i requisiti proposti, consegnare distanza e geometria effettive quando disponibili, confermare il perimetro delle registrazioni simultanee prima dell'acquisto e lanciare manualmente le modifiche privilegiate preparate dopo backup. La proposta mantiene otto ingressi e propone UMC1820; non modifica automaticamente ADR-046. Per contenere il costo propone inizialmente un'unica coppia con due profili.
-
-Lavoro ancora dell'agente: simulare driver e volume, congelare il progetto, produrre CAD nativo/STEP/DXF e distinta verificata, qualificare l'amplificazione nel prezzo completo, preparare il singolo aggiornamento CPU e il collaudo dei profili audio. FreeCAD non ha candidato negli indici APT locali: scegliere un canale ufficiale dopo verifica, senza presentare un comando d'installazione non provato come riuscito.
-
-Criterio di completamento: per la macchina apertura e salvataggio dei progetti, servizio CPU corretto, backup riletto e routing DSP controllato; con l'interfaccia, loopback e stabilità sul carico di registrazione. Per i monitor, simulazione e modello fabbricabile, poi misure del prototipo. Una pagina di proposta non chiude nessuno dei due traguardi.
-
-## PA-037 - Confrontare il progetto teorico con il supporto alla realizzazione
-
-Data di apertura: 2026-11-18, MS-236. Stato: supporto disponibile, dichiarato dall'utente; confronto esecutivo da fare al completamento teorico. Il contatto aiuterà con il progetto dei monitor due vie e con un falegname. Nomi e recapiti sono conservati solo nel livello privato.
-
-Condizione di sblocco: requisiti e progetto teorico dei monitor verificati. Preparare assieme CAD, tavole quotate, distinta pannelli, fresature, materiali, tolleranze e collegamenti da discutere con questo supporto prima di ordinare i tagli. Il contatto è già individuato: non riproporne la ricerca come lavoro ancora mancante. Le comunicazioni restano dell'utente.
-
-## PA-038 - Amplificatori posseduti e caratterizzazione per home recording
-
-Data di apertura: 2026-11-18. Stato: aperta. L'utente include nel progetto Marshall MG15 e Fender Frontman 65R, con studio circuitale, modelli lineari e non lineari e integrazione nella catena audio. Inventario e schede in `docs/80-strumenti-posseduti/`, dati in `data/strumenti-posseduti.json`. Manuale Marshall acquisito e controllato sulle immagini; esportazione dello studio Fender assorbita con correzioni, manuale ufficiale consultato. Revisioni fisiche e schemi restano da identificare; nessuna misura compiuta. L'utente annuncia ulteriori scansioni.
-
-Condizione di avanzamento: collegare manuali, schemi e targhette all'esemplare, definire i punti di accesso e il protocollo dei livelli, poi simulare e misurare. Il modello teorico non va presentato come risposta misurata del prodotto. La preparazione Ubuntu e il progetto dei monitor proseguono; i combo sono risorse per suonare e registrare da caratterizzare.
-
-## PA-039 - Sostituire lo speaker dell'amplificatore EKO per basso
-
-Data di apertura: 2026-11-18. L'utente dichiara necessario il cambio altoparlante e lo farà seguire dal contatto già individuato per i due vie. Modello dell'amplificatore, impedenza, sigla del cono, quote, cabinet e documentazione sono in attesa. Prima dell'ordine vanno verificati compatibilità elettrica, meccanica e acustica e preventivo; la scheda `docs/80-strumenti-posseduti/eko-basso.md` conserva i dati richiesti e il perché. Nessun ricambio scelto.
-
-Aggiornamento 2026-11-20: manuale XL/XB di undici pagine fornito, versione basso da 30 W dichiarata. Corrispondenza documentale XB30, speaker 10″ 8 Ω, 30 W nelle condizioni 8 Ω/1 kHz/1% THD; valori riscontrati sulla tabella, non dal suo OCR inaffidabile. Lo speaker è sospettato guasto perché il suono è percepito come rotto; diagnosi ancora da eseguire. Restano riscontro di targhetta e trasduttore montato, prova del guasto col tecnico, quote interne/fissaggi e confronto del preventivo. Non chiedere nuovamente il manuale o quale versione in watt l'utente abbia dichiarato.
-
 ## PA-040 - Correggere l'avvio del servizio MIDI FluidSynth
 
 Data di apertura: 2026-11-19. Compiuta il 2026-11-19, MS-270/273. Causa riprodotta e isolata: ProtectKernelModules e ProtectKernelLogs con PrivateUsers provocano rifiuto setpcap nel profilo AppArmor unprivileged_userns. Nuovo drop-in dell'utente con quelle sole opzioni disattivate, unità distribuita identica e policy globale invariata. Prova MIDI con nota e controllo silenzioso riuscita su istanza isolata; servizio originale attivo e abilitato anche con nuovo manager della sessione utente. Zero unità fallite nella lettura finale.
@@ -844,56 +926,4 @@ Data di apertura: 2026-11-19. Compiuta il 2026-11-19, MS-270/273. Causa riprodot
 Sono rinunciate due restrizioni supplementari della sola unità, senza attribuire al workaround equivalenza con tutte le protezioni originali. Restano avviso UTS e avvisi GLib non bloccanti, prestazioni sotto DAW e periferiche fisiche da qualificare nei relativi collaudi. Non è necessario un altro riavvio per chiudere questa azione.
 
 Criterio di completamento soddisfatto: avvio corretto con motivo documentato, prova funzionale MIDI pertinente e verifica alla nuova sessione utente. Dettaglio, comandi, limiti e ripristino in `docs/10-ambiente/fluidsynth-diagnosi-e-collaudo.md`; evidenze private e copia persistente sulla macchina. La diagnosi iniziale rimane nel collaudo dopo riavvio, come stato precedente alla correzione.
-
-## PA-041 - Qualificare le due modalità PC e Raspberry Pi sull'hardware
-
-Il controllo dei riferimenti identificanti nelle revisioni precedenti è una pendenza distinta, PA-042 sotto; non riguarda il collaudo audio.
-
-Data di apertura: 2026-11-20, ADR-051. L'ascolto a PC spento è requisito esplicito: sviluppati architettura, componenti, modello dei driver, dodici profili dimostrativi su file e protocollo nel documento 63. Restano acquisto/disponibilità di interfaccia e Pi, identificazione ALSA, mappa delle quattro uscite, clock da CD, volume comune, installazione e avvio autonomi, hotplug e carico DAW. Aggiornamento 2026-11-23: controllo e pannello implementati, 46 metodi di test e banco motore reale file 44,1/48 kHz. MS-317: installazione manuale e servizio in esercizio verificati; rimangono abilitazione al login e qualifica fisica PC/Pi sospesa. L'API e le fixture non attestano i jack o le protezioni.
-
-## PA-042 - Valutare i riferimenti identificanti nelle revisioni Git precedenti
-
-Data di apertura: 2026-11-20, MS-297. Il controllo mirato ha rilevato tre riferimenti storici a un percorso esterno nei documenti correnti: ADR, microstep e timeline. Sono stati anonimizzati senza importare documenti o dati aziendali e senza alterare la motivazione tecnica. L'eccezione alla cronologia append-only è limitata alla rimozione dell'identificatore e viene registrata apertamente. I tre riferimenti sono presenti anche in HEAD: le revisioni precedenti non sono state riscritte.
-
-Resta da valutare con l'utente la bonifica delle revisioni precedenti e dell'eventuale remoto, identificando ambito, cloni e copie prima di proporre una riscrittura. Commit, push e modifiche della storia restano manuali. L'anonimizzazione dell'albero corrente non certifica l'assenza degli stessi riferimenti nella storia; nessuna cancellazione di repository o pubblicazione forzata eseguita.
-
-Aggiornamento del 14 dicembre 2026, MS-405. Il primo audit di anonymization estende la ricognizione agli identificativi locali presenti nella documentazione e nei vecchi strumenti di trasferimento. Il contenuto corrente è corretto e i valori restano nella mappa privata; le revisioni precedenti non sono bonificate. Verificare anche la conservazione separata di pattern, mappa, sostituzioni e configurazione privata della macchina: il piano corrente di backup_ricerca non li include. Nessun backup esterno creato in questa passata.
-
-Condizione di sblocco. Decisione esplicita sull'ambito storico, sui cloni e sulle copie, prima di preparare una bonifica; eventuali operazioni Git e sul remoto restano manuali. Questa voce non dipende da hardware, taratura o rete di casa.
-
-Criterio di completamento. Ambito delle revisioni e delle copie verificato, decisione sulla storia e procedura di conservazione privata documentate con riscontri. La scansione verde dell'albero corrente copre soltanto i testi e i pattern dichiarati; non certifica binari o storia.
-
-## Azioni compiute
-
-## PA-043 - Analizzatore di spettro con Raspberry Pi Pico
-
-Origine: PA-004 del precedente progetto home recording, importata in MS-339.
-
-Data di apertura: 2026-10-26. Stato: proposto dall'utente come sottoprogetto, con la valutazione che segue, e in attesa della sua decisione.
-
-Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingresso è portato a metà della tensione di alimentazione da due resistenze, con un condensatore che toglie la componente continua. Il segnale passa per la finestra di Blackman e la FFT, con N da 1024 a 16384. I dati vanno al PC in seriale a 115200 baud, con funzioni di media e MAXHOLD; un display LCD lo rende autonomo, e con un ADC esterno si arriva a 50 MS/s. Il software si scarica dalla pagina Elektor dell'articolo, `https://www.elektormagazine.com/magazine/elektor-312/62150`, non ancora letta, quindi licenza e linguaggio non sono verificati. Gli esempi dell'articolo sono segnali radio a onde lunghe, non audio.
-
-Se ha senso qui. Sì, come progetto di elettronica e di formazione, non come strumento di misura audio, e la distinzione decide come lo si costruisce.
-
-Come strumento di misura perde contro ciò che la macchina ha già. Un ADC a 12 bit ha un rapporto segnale rumore teorico di quantizzazione di circa 74 dB, calcolato con 6,02 per 12 più 1,76 e non misurato: è molto sotto la Scarlett 2i2 a 24 bit. Per la stanza e i diffusori, poi, REW con il microfono di misura del progetto dei monitor resta lo strumento giusto.
-
-Ha però tre usi che nessuna scheda audio copre. Vede fino a 250 kHz, cioè residui ultrasonici che una scheda audio taglia: la portante di commutazione di un amplificatore in classe D, come quelli valutati per i monitor attivi, oppure un'oscillazione parassita in un circuito analogico. È proprio lo strumento da banco che servirebbe alla pedaliera analogica di PA-030 del progetto dei monitor. Insegna poi in modo concreto finestre, risoluzione in frequenza, aliasing e filtro anti-aliasing, cioè i concetti che stanno dietro ogni analizzatore di una DAW, e in un progetto di training sono contenuto e non contorno. Infine, con il display diventa un analizzatore visivo autonomo da tenere in studio.
-
-Due avvertenze prima di collegarlo a una catena audio. La prima riguarda il livello. Con il punto medio a metà dei 3,3 V la dinamica è di circa ±1,65 V, mentre un'uscita professionale a +4 dBu ha picchi di circa 1,74 V; un'uscita per altoparlante è molto più alta. Serve quindi un partitore o uno stadio di adattamento, e il valore dei 3,3 V è una deduzione dallo schema, non letta nell'articolo. La seconda riguarda il collegamento seriale: a 115200 baud passano circa 11 500 byte al secondo, quindi il PC riceve qualche migliaio di campioni al secondo e il refresh resta lento. Va bene per guardare, non per un uso dal vivo. Anche questo è un calcolo, non una misura.
-
-Condizione di sblocco. La decisione dell'utente di aprirlo. Il primo passo è leggere la pagina Elektor del software, per licenza, linguaggio e formato dei dati.
-
-Criterio di completamento. Il sottoprogetto aperto con il proprio perimetro, cioè strumento da banco per la pedaliera, didattica o display da studio, oppure la decisione motivata di non farlo.
-
-## PA-028 - Titoli di documenti personali nel registro pubblico delle fonti
-
-Data di apertura: 2026-10-05, da MS-201. Stato: compiuta il 2026-10-05, con MS-205: storia riscritta, repository ricreato e di nuovo pubblico, verificato. In precedenza aperta per la sola storia pubblicata. Il 2026-10-05, con MS-202 e ADR-040, il registro tracciato non contiene più le copie locali e ogni commit passa da `tools/check-privato.py`; il repository è privato e il commit della mattina è sostituito da `57ae7f8` (MS-203), ma GitHub lo conserva raggiungibile per hash, quindi prima di tornare pubblici serve la richiesta al supporto di GitHub oppure la ricreazione del repository; restano inoltre le frasi sulla provenienza dei libri nei commit da `1d7c7f9` a `fe303ef` e due nomi di archivi di backup in `9022f68`. La riscrittura è provata su una copia con zero occorrenze in 84 commit (MS-204), e la sequenza per il repository vero, con la ricreazione su GitHub, è consegnata all'utente.
-
-Che cosa va fatto. `research-vault/fonti.json` è tracciato, e il repository è pubblico. Il file contiene i titoli di tutte le copie locali indicizzate su `J:`, compresi documenti personali e amministrativi. Le vie sono due, e si possono combinare.
-- Togliere dal registro tracciato le voci locali, o i loro titoli, e tenerle in un registro locale ignorato.
-- Ripulire la storia pubblicata con una riscrittura e un push forzato, che sono gesti dell'utente.
-
-Condizione di sblocco. La scelta dell'utente.
-
-Criterio di completamento. Nessun titolo di documento personale in un file tracciato, e la decisione sulla storia registrata come ADR.
 

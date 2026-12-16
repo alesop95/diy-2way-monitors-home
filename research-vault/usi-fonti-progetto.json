@@ -2,7 +2,7 @@
   "schema": "fonti-usi-audio-1",
   "data": "2026-12-11",
   "perimetro": {
-    "file": 169,
+    "file": 176,
     "radici": [
       "docs",
       ".claude/context",
@@ -923,7 +923,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 874,
+          "riga": 470,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -3460,7 +3460,7 @@
       "usi": [
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 61,
+          "riga": 67,
           "sezione": "Che cosa si può recuperare",
           "contesto": "Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux"
         }
@@ -3547,7 +3547,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 661,
+          "riga": 318,
           "sezione": "PA-025 - Scaricare i PDF delle fonti selezionate per la tesi",
           "contesto": "Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato "
         },
@@ -4388,7 +4388,7 @@
       "usi": [
         {
           "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
-          "riga": 49,
+          "riga": 53,
           "sezione": "Piano di manutenzione",
           "contesto": "Ubuntu Studio esegue il proprio controllo attraverso il gestore systemd dell'utente, due minuti dopo il suo avvio e poi a calendario giornaliero. Il timer recupera le corse saltate durante spegnimento o sospensione. Ogni esecuzione ricalcola le date a partire dall'ultimo intervento verificato. Aprire **Agenda Studio** "
         }
@@ -5164,7 +5164,7 @@
         },
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 78,
+          "riga": 84,
           "sezione": "Come procedere",
           "contesto": "- **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la [procedura già provata](10-ambiente/veeam-agent-linux.md). Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restor"
         }
@@ -5397,7 +5397,7 @@
       "usi": [
         {
           "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
-          "riga": 164,
+          "riga": 168,
           "sezione": "Dalla sessione Claude o Codex su Studio",
           "contesto": "La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento "
         }
@@ -6628,13 +6628,13 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 157,
+          "riga": 161,
           "sezione": "Edizioni identificate nel lotto PA-033-01",
           "contesto": "Per Izhaki, colophon e catalogo del volume riportano 2018. L’ebook identificato da ISBN `9781315716947` e DOI `10.4324/9781315716947` ha data online 12 ottobre 2017 nei [metadati Crossref](https://api.crossref.org/works/10.4324/9781315716947). La ricevuta conserva formato ed evento per entrambe le date. La chiave `izha"
         },
         {
           "file": "docs/home-recording/README.md",
-          "riga": 167,
+          "riga": 171,
           "sezione": "Edizioni identificate nel lotto PA-033-01",
           "contesto": "curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output \"_notes/fonti/pa033-bibliografia-20261211/crossref-izhaki.json\" \"https://api.crossref.org/works/10.4324/9781315716947\""
         }
@@ -7452,7 +7452,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 874,
+          "riga": 470,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -7987,7 +7987,7 @@
       "usi": [
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 61,
+          "riga": 67,
           "sezione": "Che cosa si può recuperare",
           "contesto": "Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux"
         }
@@ -8415,7 +8415,7 @@
       "usi": [
         {
           "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
-          "riga": 135,
+          "riga": 139,
           "sezione": "Full e copia esterna dalla stessa macchina",
           "contesto": "MS-389 serializza le consegne avviate da Studio tramite un file di blocco nella cartella locale dello stato di Agenda. Il blocco si libera quando il processo chiude il descrittore. La prova della condivisione SMB comprende la pubblicazione dei due file, la rilettura delle impronte, il controllo dei permessi di accesso "
         },
@@ -8449,13 +8449,13 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 155,
+          "riga": 159,
           "sezione": "Edizioni identificate nel lotto PA-033-01",
           "contesto": "| William Moylan, *Understanding and Crafting the Mix: The Art of Recording* | 2ª nel catalogo, copyright 2007 nel volume | `9780240807553` | 4-5 | [LoC 2006032818](https://lccn.loc.gov/2006032818/marcxml) |"
         },
         {
           "file": "docs/home-recording/README.md",
-          "riga": 166,
+          "riga": 170,
           "sezione": "Edizioni identificate nel lotto PA-033-01",
           "contesto": "curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output \"_notes/fonti/pa033-bibliografia-20261211/loc-moylan.xml\" \"https://lccn.loc.gov/2006032818/marcxml\""
         }
@@ -8483,13 +8483,13 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 154,
+          "riga": 158,
           "sezione": "Edizioni identificate nel lotto PA-033-01",
           "contesto": "| Mike Senior, *Mixing Secrets for the Small Studio* | 2011; numero di edizione non dichiarato nei passi esaminati | `9780240815800` | 2-3 | [LoC 2010045009](https://lccn.loc.gov/2010045009/marcxml) |"
         },
         {
           "file": "docs/home-recording/README.md",
-          "riga": 165,
+          "riga": 169,
           "sezione": "Edizioni identificate nel lotto PA-033-01",
           "contesto": "curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output \"_notes/fonti/pa033-bibliografia-20261211/loc-senior.xml\" \"https://lccn.loc.gov/2010045009/marcxml\""
         }
@@ -8517,13 +8517,13 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 153,
+          "riga": 157,
           "sezione": "Edizioni identificate nel lotto PA-033-01",
           "contesto": "| Roey Izhaki, *Mixing Audio: Concepts, Practices, and Tools* | 3ª, 2018 | `9781138859784` | 4-5 | [LoC 2016039166](https://lccn.loc.gov/2016039166/marcxml) |"
         },
         {
           "file": "docs/home-recording/README.md",
-          "riga": 164,
+          "riga": 168,
           "sezione": "Edizioni identificate nel lotto PA-033-01",
           "contesto": "curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output \"_notes/fonti/pa033-bibliografia-20261211/loc-izhaki.xml\" \"https://lccn.loc.gov/2016039166/marcxml\""
         }
@@ -10033,7 +10033,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 214,
+          "riga": 218,
           "sezione": "Verifica incrociata con Ubuntu Studio",
           "contesto": "Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://gi"
         }
@@ -10061,7 +10061,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 179,
+          "riga": 183,
           "sezione": "Bounce didattico ripetibile",
           "contesto": "Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. [SoundCraft 0.21.0, For agents and scripts](https://github.com/storytold/soundcraft/blob/v0.21.0/README.md#for-agents-and-scripts)."
         }
@@ -10089,7 +10089,7 @@
       "usi": [
         {
           "file": "docs/home-recording/README.md",
-          "riga": 187,
+          "riga": 191,
           "sezione": "Esercizio su fader ed EQ",
           "contesto": "Il [banco su file](../../tools/esercizio_mixing.py) usa SoundCraft CLI 0.21.0 e la stessa finestra di quattro secondi. Prepara base, solo fader, solo EQ e interventi combinati. In tutti i casi inserisce l'EQ nello stesso slot libero del Bass e fissa centro a 110 Hz e Q a 1. Nella variante EQ cambia il guadagno della ba"
         }
@@ -10507,7 +10507,7 @@
         },
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 142,
+          "riga": 148,
           "sezione": "Componenti, mobile e schermo: che cosa è una proposta",
           "contesto": "L'obiettivo storico del diffusore montato è 60 Hz-20 kHz entro ±2 dB, con verifica in asse e a ±10° nei due piani. Il confronto alla scrivania usa misure per canale e un bersaglio in ambiente dichiarato. I risultati restano da misurare sul prototipo. [Criterio di collaudo](70-realizzazione/70-realizzazione-e-verifica.m"
         }
@@ -10535,7 +10535,7 @@
       "usi": [
         {
           "file": "docs/10-ambiente/lavoro-remoto-e-tracciabilita.md",
-          "riga": 106,
+          "riga": 110,
           "sezione": "Full e copia esterna dalla stessa macchina",
           "contesto": "Il Full locale e il recupero del campione del 7 dicembre sono già stati provati. Il clone Studio contiene gli strumenti aggiornati a `0225995` dal 10 dicembre. Per la consegna periodica è scelto il TrueNAS domestico, con dataset cifrato, condivisione SMB dedicata e account con accesso limitato alla condivisione. Il pun"
         },

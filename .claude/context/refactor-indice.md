@@ -1,0 +1,30 @@
+# Indice delle schede didattiche
+
+> **File generato da `tools/indice-refactor.py`. Non si modifica a mano**: una modifica manuale sparisce alla prossima esecuzione, e un indice scritto a mano è una seconda fonte di verità che diverge dai titoli al primo rinominamento senza che nessuno se ne accorga, perché nessuna prova guarda un indice.
+
+Questo indice risponde alla domanda **"dov'è la scheda su X"**. La domanda diversa, **"come si è evoluto il progetto"**, ha un altro proprietario ed è il racconto in `studio-didattico-master.md`, che collega le stesse schede in ordine narrativo invece che per argomento. Nessuno dei due sostituisce l'altro: un indice non racconta niente, e un racconto non si consulta.
+
+Schede presenti: **18**.
+
+| N | Argomento | Scheda | Percorsi coperti |
+|---|---|---|---|
+| 1 | Deep-dive 01: le quattro architetture di Wine, e perché tre su quattro non bastano | [refactor-01-wine-32-bit-su-ubuntu.md](refactor-01-wine-32-bit-su-ubuntu.md) | - |
+| 2 | Un prefix non è una cartella: anatomia di ciò che Wine costruisce, e perché tre comandi sono falliti | [refactor-02-il-prefix-non-e-una-cartella.md](refactor-02-il-prefix-non-e-una-cartella.md) | - |
+| 3 | Come si legge l'architettura di un programma, e perché per .NET il modo ovvio dà la risposta sbagliata | [refactor-03-file-non-basta-per-dotnet.md](refactor-03-file-non-basta-per-dotnet.md) | - |
+| 4 | 04. Provare il DSP e rispettare la proprietà della pipeline | [refactor-04-dsp-prove-e-proprieta.md](refactor-04-dsp-prove-e-proprieta.md) | - |
+| 5 | 5. Filtro, calcolatore e diffusore sono tre livelli diversi | [refactor-05-crossover-modello-e-misure.md](refactor-05-crossover-modello-e-misure.md) | - |
+| 6 | 6. L'autonomia richiede un percorso, la prova un risultato leggibile | [refactor-06-autonomia-clock-e-prove-leggibili.md](refactor-06-autonomia-clock-e-prove-leggibili.md) | - |
+| 7 | Dalla raccolta di link a una catena di evidenze | [refactor-07-fonti-lezioni-e-prove-conservate.md](refactor-07-fonti-lezioni-e-prove-conservate.md) | - |
+| 8 | Dal nucleo finto al controllo del motore reale | [refactor-08-controllo-ascolto.md](refactor-08-controllo-ascolto.md) | - |
+| 9 | 9. Conservare fase, volume e provenienza nello stesso progetto | [refactor-09-fase-volume-e-consegna.md](refactor-09-fase-volume-e-consegna.md) | - |
+| 10 | 10. Il verde della postazione e la ricostruzione del progetto | [refactor-10-sorgenti-e-risorse.md](refactor-10-sorgenti-e-risorse.md) | - |
+| 11 | 11. Un file valido non è ancora un diffusore conforme | [refactor-11-dati-e-verdetti.md](refactor-11-dati-e-verdetti.md) | - |
+| 12 | 12. La somma ha una fase | [refactor-12-la-somma-ha-una-fase.md](refactor-12-la-somma-ha-una-fase.md) | - |
+| 13 | 13. Una distinta non è ancora una catena compatibile | [refactor-13-distinta-e-compatibilita.md](refactor-13-distinta-e-compatibilita.md) | - |
+| 14 | Eccezioni che scadono quando cambia il contenuto | [refactor-14-eccezioni-che-scadono.md](refactor-14-eccezioni-che-scadono.md) | - |
+| 15 | Un percorso di studio con prerequisiti e progresso osservato | [refactor-15-tutor-e-prove-di-apprendimento.md](refactor-15-tutor-e-prove-di-apprendimento.md) | - |
+| 16 | Verificare anche la configurazione del controllo | [refactor-16-la-configurazione-del-controllo.md](refactor-16-la-configurazione-del-controllo.md) | - |
+| 17 | Lavoro svolto, chiusura registrata e residuo operativo | [refactor-17-lavoro-chiusura-e-residuo.md](refactor-17-lavoro-chiusura-e-residuo.md) | `- tools/lint-memoria.py` |
+| 18 | Una norma documentata e un programma installato | [refactor-18-norme-e-istanze.md](refactor-18-norme-e-istanze.md) | `- .claude/templates/tools/verifica-pacchetti.py` |
+
+**Schede senza `covers-paths` dichiarati: 16** (numeri 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16). La colonna vuota non è un difetto dell'indice ma una sua uscita: dice quali schede non sono agganciate a nessun file, quindi quali non verranno mai segnalate come da riverificare quando quel file cambia.

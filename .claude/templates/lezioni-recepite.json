@@ -967,6 +967,22 @@
     "parita": "skill"
   },
   {
+    "progetto": "941bd9d8c31a",
+    "id": "L-023",
+    "commit": "",
+    "data": "2026-12-16",
+    "dove": ".claude/templates/memoria-di-progetto/README.md: Registrare la chiusura osservata",
+    "parita": "istruzioni"
+  },
+  {
+    "progetto": "941bd9d8c31a",
+    "id": "L-024",
+    "commit": "",
+    "data": "2026-12-16",
+    "dove": ".claude/templates/pacchetti-istanza.json: documentazione-didattica; .claude/templates/documentazione-didattica/README.md: Verificare l’istanza eseguita",
+    "parita": "risoluzioni-pacchetti"
+  },
+  {
     "progetto": "9546cca6109b",
     "id": "L-001",
     "commit": "",
@@ -1839,5 +1855,21 @@
     "commit": "",
     "data": "2026-11-12",
     "dove": ".claude/skills/prove-che-misurano/RIFERIMENTO.md: una scrittura da script dichiara lo stato che deve risultare"
+  },
+  {
+    "progetto": "941bd9d8c31a",
+    "id": "L-025",
+    "commit": "",
+    "data": "2026-12-16",
+    "dove": ".claude/templates/tools/verifica-pacchetti.py; allinea-dal-template.py; tests/test_adopzioni_normative.py; tests/test_package_instances.py; micro-passi/README.md; pacchetti-istanza.json",
+    "parita": "adozioni-normative"
+  },
+  {
+    "progetto": "941bd9d8c31a",
+    "id": "L-026",
+    "commit": "",
+    "data": "2026-12-16",
+    "dove": ".claude/norme/git-commands-format.md: codifica di trasporto PowerShell, controprova con carattere non ASCII e controllo della destinazione",
+    "parita": "istruzioni"
   }
 ]

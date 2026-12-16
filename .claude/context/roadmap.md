@@ -4,12 +4,28 @@ generated-from-branch: main
 generated-date: 2026-09-04
 covers-paths:
   - docs/**
-last-verified-commit: 4c8c7721dc942f5b5327630f5d74ac83adcce23a
+last-verified-commit: 776bbb86e9ff057115d8e1b14af8dfaccaaf928b
 ---
 
 # Roadmap
 
-## Direzione corrente
+## Consegna fino alla rete di casa, MS-413/415
+
+Il lavoro locale autorizzato è preparato: registri riconciliati, gate in pari sulle 107 voci del catalogo consegnato, lotto PA-033-01 concluso per il banco su file e procedura operativa della prima connessione domestica scritta. Il tutor è sospeso. I tre censimenti di pratiche già adottate o confermate portano il registro a 24 adozioni, 80 rinvii e tre rifiuti. L’audit delle istanze passa; il vault ha zero problemi alla verifica locale. La lezione L-025 distingue norme documentate e istanze materiali, con controprove e rapporto effettivo.
+
+La sequenza da eseguire è in [arrivo sulla rete di casa](../../docs/10-ambiente/arrivo-sulla-rete-di-casa.md): chiusura locale, trasferimento, console e DHCP, SSH dal client effettivo, Agenda e pannello. TrueNAS va preparato nel proprio progetto prima della qualifica della copia esterna, senza bloccare il primo collegamento LAN. Interfaccia, Pi, clock e catena acustica restano sospesi. La conservazione privata e la decisione sulla storia sono ancora PA-042; i nuovi lotti di fonti sono differiti. Nessun commit, push o deploy eseguito dall’agente.
+
+L-023, L-024, L-025 e L-026 sono trasferite alla fonte canonica con ricevute; commit del template e distribuzione agli altri progetti restano manuali. Timeline e livello tecnico-didattico conservano le decisioni e le prove, compreso ciò che è uscito dall’agenda attiva. Le sezioni sotto sono cronologia, non una nuova lista da eseguire.
+
+
+## Sviluppo fino alla rete di casa, MS-413
+
+ADR-070 recepisce l’ordine del proprietario del 16 dicembre: prima registri e controlli, poi gate pertinente, poi fonti ed esercizi di mixing autorizzati. Il tutor è sospeso e non è un prerequisito della consegna. L’obiettivo è un percorso operativo con prerequisiti, passi ed esiti attesi dalla postazione attuale alla prima connessione di Studio sulla rete di casa. La preparazione di TrueNAS resta nel suo progetto; nessuna verifica fisica è riaperta.
+
+Le chiusure sono riscontrate: progetto 776bbb8, ventidue lezioni nel template da 294e844 e correzione del template adce611. MS-412 registra date, perimetri e prove. MS-413 riconcilia agenda e archivio; il piano vive in docs/superpowers/plans/2026-12-16-consegna-prima-della-rete-di-casa.md. Le sezioni precedenti sotto conservano la storia e non riaprono attività concluse.
+
+
+## Direzione registrata prima di MS-413, cronologia
 
 MS-405 adotta anonymization, micro-passi e tutti i sedici comandi-ragionamento su conferme separate. Controllo effettivo, prove locali e parità verificati. La tornata resta aperta su 94 voci senza decisione; PA-033 riprende dopo il gate. PA-042 comprende la storia degli identificativi e la conservazione separata della configurazione privata. Nessuna prova fisica riaperta.
 

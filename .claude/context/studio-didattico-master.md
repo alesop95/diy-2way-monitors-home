@@ -177,3 +177,23 @@ Com'era e perché era fragile. La bozza ignorava registri esistenti e nascondeva
 Il salto di qualità. Consumare la configurazione reale con Git isolato e verificare fonte sconosciuta, eccezione nel proprio ambito e mutazione delle esclusioni. Sette prove verdi e tre fallimenti pertinenti sulla copia alterata distinguono i comportamenti.
 
 Dove leggere il dettaglio: [La configurazione del controllo](refactor-16-la-configurazione-del-controllo.md).
+
+## 17. Distinguere il risultato dalla chiusura e dal residuo
+
+Contesto. Il proprietario chiede di concludere lo sviluppo conservando nella timeline e nella documentazione tecnica tutto il percorso, e sospende il tutor.
+
+Com’era e perché era fragile. Le verifiche del 15 dicembre erano nel corpo di una voce intestata al 14. Il controllo della memoria segnalava il commit come successivo al lavoro registrato; alcuni riepiloghi continuavano inoltre a proporre OCR, ricezione delle lezioni e avvio al login già completati.
+
+Il salto di qualità. Registrare la chiusura osservata con data e perimetro, conservare il testo storico e mostrare nell’agenda soltanto il residuo. La sospensione del tutor conserva la decisione e non simula progresso di apprendimento. Il sensore cronologico resta distinto dal controllo dei contenuti e delle prove.
+
+Dove leggere il dettaglio: [Lavoro, chiusura e residuo](refactor-17-lavoro-chiusura-e-residuo.md).
+
+## 18. Verificare una norma e verificare una istanza
+
+Contesto. Il gate segnalava micro-passi come non verificabile anche se era adottato con ADR e non prevedeva file da installare.
+
+Com’era e perché era fragile. Il sensore assumeva che ogni capacità avesse una istanza materiale. Svuotare l’elenco o ignorare il caso avrebbe nascosto errori veri; il rapporto dell’allineatore conservava inoltre una seconda assunzione sul solo stato completo.
+
+Il salto di qualità. Una ricetta normativa esplicita richiede un riferimento documentale reale nel progetto. Il controllo dei file rimane per le ricette materiali, e una prova della CLI verifica anche il rapporto letto dall’utente. Il riscontro dell’ADR resta distinto dall’osservanza umana della regola.
+
+Dove leggere il dettaglio: [Norme e istanze](refactor-18-norme-e-istanze.md).

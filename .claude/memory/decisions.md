@@ -803,3 +803,17 @@ Conseguenze: nessun modulo completato finché non viene posta e valutata una dom
 Data: 2026-12-14. Stato: accettata, istruzione esplicita del proprietario.
 
 La correzione di un caso locale e la registrazione di una lezione comportano la propagazione alla fonte canonica del template. Il trasferimento comprende codice o norma e il relativo riscontro; una patch pronta o una copia nel bundle locale non equivalgono alla ricezione. Per una lezione già attuata si verifica il punto che la copre e lo si registra, evitando duplicazioni. L'autorizzazione alle modifiche non cambia la chiusura manuale di ciascun repository o la distribuzione manuale agli altri progetti.
+
+## ADR-070 - Concludere lo sviluppo e consegnare il percorso fino alla rete di casa
+
+Data: 2026-12-16. Stato: accettata, ordine esplicito del proprietario.
+
+Decisione: riallineare prima registri e controlli, poi concludere il gate dei soli pacchetti pertinenti e proseguire con le fonti e gli esercizi di mixing autorizzati. Il tutor è sospeso e non appartiene alla consegna di sviluppo corrente. Le attività concluse escono dall’agenda attiva conservando data, riscontro, timeline e spiegazione tecnico-didattica.
+
+Il traguardo è una consegna operativa: cosa preparare prima del trasferimento, quali prerequisiti servono per la rete domestica, quali passi eseguire alla prima connessione e quali esiti verificare. La preparazione di TrueNAS resta nel suo progetto e precede il collaudo del deposito. Le verifiche fisiche restano sospese; nessun acquisto, nuovo servizio, modifica remota o nuova adozione viene dedotto dal solo ordine di continuare.
+
+Conseguenze: profilo e adozione del tutor restano nella storia, senza lezioni avviate; le pendenze di altri progetti e le manutenzioni ricorrenti sono distinte dai criteri di chiusura del software dei monitor. Piano in docs/superpowers/plans/2026-12-16-consegna-prima-della-rete-di-casa.md.
+
+## ADR-071 - Distinguere il contratto normativo dalla istanza materiale
+
+Data: 2026-12-16, MS-413. Micro-passi era già approvato in ADR-067 e non prevedeva file da installare; il gate lo marcava non verificabile. Si conserva il controllo delle istanze materiali e si riconoscono le sole ricette normative esplicite tramite documento e titolo reali nel progetto. Il rapporto dell’allineatore usa gli stessi stati. Le controprove rifiutano una ricetta materiale con elenco svuotato e un titolo presente soltanto in prosa. Questa verifica attesta la decisione scritta, non il comportamento umano. L-025 trasferisce il contratto al template con codice, prove e parità.

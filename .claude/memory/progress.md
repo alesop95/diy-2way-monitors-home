@@ -1,4 +1,34 @@
+## 2026-12-16 - Gate concluso e consegna fino alla rete di casa, MS-413/415
+
+**Didattica:** voci 17 e 18 del master; i capitoli spiegano data della chiusura, istanza nativa e distinzione tra norma documentata e installazione. Formule e limiti del banco in docs/home-recording/lotto-pa033-consegna.md, senza tutor personale.
+
+**Template:** L-023/L-024/L-025/L-026 trasferite alla fonte con ricevute: data del riscontro, guardia didattica effettiva, adozioni normative. Codice e prove includono il rapporto reale e conservano la controprova sulle origini assenti pubblicata a monte; modifiche estranee e stage del template preservati. La pubblicazione e la passata restano manuali.
+
+Gate in pari, 107 decisioni: 24 adozioni, 80 rinvii e tre rifiuti. Audit valido e verifica del vault a zero problemi; nessun plugin aggiornato. Sei elementi del lotto PA-033-01 e archivi Windows/Ubuntu riletti: fase documentale del banco conclusa, nuove letture differite. R41 e R45 escono dall’agenda attiva; i corpi storici e PA-033 ampia rimangono. Procedura MS-415 consegnata con prerequisiti, comandi futuri, esiti e arresti fino alla LAN di casa; TrueNAS e qualifica fisica distinti e sospesi. Nessun rilascio, commit o push eseguito.
+
+File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due consegne Markdown, ricevuta delle letture, capitoli didattici e strumenti/ricette del gate. Prove grezze e ripresa sotto _notes/chiusura-sviluppo-20261216. Riscontri conclusivi in MS-415: 21 prove dei pacchetti, 18 schede didattiche, verifica delle sorgenti di cinque PDF e cinque test del fascicolo. PDF di stato rigenerato, viste le sole pagine 1, 2, 3 e 10. Chiusura completa ripetuta sull’ultimo perimetro. Il generatore dell’indice è corretto anche alla fonte, senza cambiare la logica.
+
 # Work-log
+
+## 2026-12-16 - Sviluppo fino alla consegna sulla rete di casa, MS-413, avvio del piano
+
+**Didattica:** voce 17 e refactor-17-lavoro-chiusura-e-residuo.md; risultato, chiusura e residuo hanno riscontri distinti.
+
+**Template:** le eventuali lezioni nuove seguono ADR-069; la storia del lavoro concluso resta nel registro operativo, nella timeline e nel livello tecnico-didattico. Il proprietario approva il riordino, poi il gate pertinente e le fonti di mixing. Sospende espressamente il tutor e chiede una consegna che renda verificabile che cosa fare fino alla prima connessione di Studio sulla rete di casa. Nessuna prova fisica riaperta.
+
+Riprodotto il rilievo di lint-memoria: ultima intestazione del 14 dicembre, commit 776bbb8 del 15, mentre i riscontri conclusivi erano scritti nel corpo. Il nuovo riscontro datato registra la chiusura osservata e conserva integralmente MS-410/411. Il controllo non viene indebolito. Piano approvato in docs/superpowers/plans/2026-12-16-consegna-prima-della-rete-di-casa.md.
+
+File toccati: .claude/memory/progress.md, .claude/memory/decisions.md, docs/OPERATIONS-LOG.md, piano di consegna; gli ulteriori aggiornamenti vengono registrati nel medesimo giro.
+
+## 2026-12-15 - Chiusure del proprietario verificate, MS-412
+
+**Didattica:** voce 17 e refactor-17-lavoro-chiusura-e-residuo.md; risultato, chiusura e residuo hanno riscontri distinti.
+
+**Template:** le ventidue lezioni L-001 a L-022 sono ricevute e versionate dal commit 294e844. Il proprietario chiude il progetto a 776bbb8, con esattamente i trentasei file preparati e albero pulito. La successiva correzione del template è chiusa in adce611 con tre file collaudati; distanza dal riferimento locale origin/main zero/zero. Le impronte dei contenuti coincidono con quelle verificate. La variazione preesistente estranea alla correzione resta fuori dal perimetro.
+
+La chiusura del template risolve E731 in un autotest e il censimento di un repository fittizio come fonte. Il generatore passa trentotto prove, la deriva otto e il preflight completo restituisce Controlli verdi. Sono conservati anche il primo riscontro di permessi delle fixture e il preflight fermato dall’accento nel commento, corretto prima della ripetizione. Non è stata effettuata alcuna distribuzione agli altri progetti dall’agente.
+
+File toccati: .claude/templates/analisi-codice/README.md, .claude/templates/analisi-codice/tools/documento-genera.py e .claude/templates/analisi-codice/tools/ricerca.py nel template; ricevute e riprese private nei rispettivi repository. Questo riscontro pubblico del 16 dicembre indicizza le chiusure osservate il 15, senza riscrivere le voci originarie.
 
 ## 2026-11-25 - Commit del proprietario e sviluppo dei modelli, in corso
 

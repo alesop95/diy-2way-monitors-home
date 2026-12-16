@@ -2,7 +2,7 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-11. La mappa contiene 359 identità e 584 punti d’uso nei 169 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-11. La mappa contiene 359 identità e 584 punti d’uso nei 176 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
 Letture documentate: 155 (1 a copertura integrale, 154 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
@@ -1013,7 +1013,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 874.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 470.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -2856,7 +2856,7 @@ Lettura: parziale. Prerequisito del backup a livello di volume per recuperare un
 
 Usi progettuali dichiarati: MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 61.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 67.
 
 Contesto locale: Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux
 
@@ -2925,7 +2925,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 661.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 318.
 
 Contesto locale: Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato
 
@@ -3533,7 +3533,7 @@ Lettura: parziale. OnStartupSec, OnUnitActiveSec e attivazione del servizio asso
 
 Usi progettuali dichiarati: MS-378, timer utente dopo il login su Studio e nuova verifica a macchina accesa.
 
-Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Piano di manutenzione», riga 49.
+Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Piano di manutenzione», riga 53.
 
 Contesto locale: Ubuntu Studio esegue il proprio controllo attraverso il gestore systemd dell'utente, due minuti dopo il suo avvio e poi a calendario giornaliero. Il timer recupera le corse saltate durante spegnimento o sospensione. Ogni esecuzione ricalcola le date a partire dall'ultimo intervento verificato. Aprire **Agenda Studio**
 
@@ -4094,7 +4094,7 @@ Uso in [docs/10-ambiente/backup-finale-setup-2026-11.md](../../docs/10-ambiente/
 
 Contesto locale: Il risultato JSON riporta dimensione, impronta e permessi per ruolo. Conservare il risultato accanto alla ricevuta del punto. Il campione dimostra la copia di quei file e il comando non li esegue. La ricostruzione dell'intero sistema su un disco vuoto richiede l'installazione di Ubuntu, il recupero dei file e una prova
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Come procedere», riga 78.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Come procedere», riga 84.
 
 Contesto locale: - **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la procedura già provata. Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restor
 
@@ -4275,7 +4275,7 @@ Lettura: parziale. Opzioni --simulate, --no-download e --no-remove.
 
 Usi progettuali dichiarati: MS-381, revisione software in sola lettura.
 
-Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Dalla sessione Claude o Codex su Studio», riga 164.
+Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Dalla sessione Claude o Codex su Studio», riga 168.
 
 Contesto locale: La revisione usa `apt-get --simulate --no-remove upgrade` e legge il marcatore `/var/lib/apt/periodic/update-success-stamp` di Ubuntu. La data dei singoli file Release può coincidere con quella di pubblicazione della distribuzione. Con un marcatore assente o scaduto, il piano resta nella ricevuta locale e l'intervento
 
@@ -5179,11 +5179,11 @@ Lettura: parziale. Campi di identificazione, edizione e published-online. I meta
 
 Usi progettuali dichiarati: MS-404, distinzione fra anno del volume e data online dell’ebook.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 157.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 161.
 
 Contesto locale: Per Izhaki, colophon e catalogo del volume riportano 2018. L’ebook identificato da ISBN `9781315716947` e DOI `10.4324/9781315716947` ha data online 12 ottobre 2017 nei metadati Crossref. La ricevuta conserva formato ed evento per entrambe le date. La chiave `izha
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 167.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 171.
 
 Contesto locale: curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/crossref-izhaki.json" "https://api.crossref.org/works/10.4324/9781315716947"
 
@@ -5783,7 +5783,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 874.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 470.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -6182,7 +6182,7 @@ Lettura: parziale. Perimetro dei file, directory incluse ed esclusioni.
 
 Usi progettuali dichiarati: MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 61.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 67.
 
 Contesto locale: Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux
 
@@ -6500,7 +6500,7 @@ Lettura: parziale. Sezioni DESCRIPTION, VERSIONS e HISTORY per vita del blocco e
 
 Usi progettuali dichiarati: MS-389, posizione locale del blocco delle consegne avviate da Studio.
 
-Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Full e copia esterna dalla stessa macchina», riga 135.
+Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Full e copia esterna dalla stessa macchina», riga 139.
 
 Contesto locale: MS-389 serializza le consegne avviate da Studio tramite un file di blocco nella cartella locale dello stato di Agenda. Il blocco si libera quando il processo chiude il descrittore. La prova della condivisione SMB comprende la pubblicazione dei due file, la rilettura delle impronte, il controllo dei permessi di accesso
 
@@ -6527,11 +6527,11 @@ Lettura: parziale. Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di
 
 Usi progettuali dichiarati: MS-404, dati bibliografici delle letture di mixing già autorizzate.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 155.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 159.
 
 Contesto locale: / William Moylan, *Understanding and Crafting the Mix: The Art of Recording* / 2ª nel catalogo, copyright 2007 nel volume / `9780240807553` / 4-5 / LoC 2006032818 /
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 166.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 170.
 
 Contesto locale: curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/loc-moylan.xml" "https://lccn.loc.gov/2006032818/marcxml"
 
@@ -6554,11 +6554,11 @@ Lettura: parziale. Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di
 
 Usi progettuali dichiarati: MS-404, dati bibliografici delle letture di mixing già autorizzate.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 154.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 158.
 
 Contesto locale: / Mike Senior, *Mixing Secrets for the Small Studio* / 2011; numero di edizione non dichiarato nei passi esaminati / `9780240815800` / 2-3 / LoC 2010045009 /
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 165.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 169.
 
 Contesto locale: curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/loc-senior.xml" "https://lccn.loc.gov/2010045009/marcxml"
 
@@ -6581,11 +6581,11 @@ Lettura: parziale. Campi MARC 020, 100, 245, 250 se presente, 260 o 264. Dati di
 
 Usi progettuali dichiarati: MS-404, dati bibliografici delle letture di mixing già autorizzate.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 153.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 157.
 
 Contesto locale: / Roey Izhaki, *Mixing Audio: Concepts, Practices, and Tools* / 3ª, 2018 / `9781138859784` / 4-5 / LoC 2016039166 /
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 164.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 168.
 
 Contesto locale: curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/loc-izhaki.xml" "https://lccn.loc.gov/2016039166/marcxml"
 
@@ -7755,7 +7755,7 @@ Lettura: parziale. Voce del tarball Linux x86-64, con nome, architettura e impro
 
 Usi progettuali dichiarati: MS-358, provenienza del binario Linux per il confronto dei bounce con Windows.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Verifica incrociata con Ubuntu Studio», riga 214.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Verifica incrociata con Ubuntu Studio», riga 218.
 
 Contesto locale: Il 4 dicembre 2026 lo stesso banco ha usato il binario Linux x86-64 di SoundCraft 0.21.0 in una cartella temporanea. Prima di aprire il tarball è stato verificato lo SHA-256 pubblicato. Il comando ha esportato la stessa finestra, da 10 a 14 s a 48 kHz, in circa 5,48 s. [Asset del rilascio SoundCraft v0.21.0](https://gi
 
@@ -7778,7 +7778,7 @@ Lettura: parziale. For agents and scripts, avvio demo, modifica del mixer, bounc
 
 Usi progettuali dichiarati: PA-034, esercizio offline con differenza rispetto alla base e ripetibilità a pari impostazioni.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 179.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Bounce didattico ripetibile», riga 183.
 
 Contesto locale: Il rilascio ufficiale SoundCraft 0.21.0 basta per il primo esercizio offline. Il README descrive l'avvio headless e i comandi sul mixer. Ardour resta la DAW prevista per registrare. SoundCraft 0.21.0, For agents and scripts.
 
@@ -7801,7 +7801,7 @@ Lettura: parziale. Command-line tool, sottocomandi, Output and exit codes. Param
 
 Usi progettuali dichiarati: PA-034, banco ripetibile che separa fader ed EQ, controlla il mixer e misura il PCM di ciascun bounce.
 
-Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Esercizio su fader ed EQ», riga 187.
+Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Esercizio su fader ed EQ», riga 191.
 
 Contesto locale: Il banco su file usa SoundCraft CLI 0.21.0 e la stessa finestra di quattro secondi. Prepara base, solo fader, solo EQ e interventi combinati. In tutti i casi inserisce l'EQ nello stesso slot libero del Bass e fissa centro a 110 Hz e Q a 1. Nella variante EQ cambia il guadagno della ba
 
@@ -8139,7 +8139,7 @@ Uso in [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-real
 
 Contesto locale: Per la verifica alla scrivania, conservare le misure di sinistra e destra, la posizione nominale della testa e almeno due posizioni vicine dichiarate. Registrare la ripetibilità dei picchi e delle valli nel basso e lo scostamento dal bersaglio in ambiente scelto prima del confronto. Usare il target storico come riferim
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Componenti, mobile e schermo: che cosa è una proposta», riga 142.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Componenti, mobile e schermo: che cosa è una proposta», riga 148.
 
 Contesto locale: L'obiettivo storico del diffusore montato è 60 Hz-20 kHz entro ±2 dB, con verifica in asse e a ±10° nei due piani. Il confronto alla scrivania usa misure per canale e un bersaglio in ambiente dichiarato. I risultati restano da misurare sul prototipo. [Criterio di collaudo](70-realizzazione/70-realizzazione-e-verifica.m
 
@@ -8162,7 +8162,7 @@ Lettura: parziale. Creazione della condivisione SMB, utente Samba e ACL di share
 
 Usi progettuali dichiarati: ADR-065 e MS-389, deposito domestico dedicato per la copia Veeam.
 
-Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Full e copia esterna dalla stessa macchina», riga 106.
+Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambiente/lavoro-remoto-e-tracciabilita.md), sezione «Full e copia esterna dalla stessa macchina», riga 110.
 
 Contesto locale: Il Full locale e il recupero del campione del 7 dicembre sono già stati provati. Il clone Studio contiene gli strumenti aggiornati a `0225995` dal 10 dicembre. Per la consegna periodica è scelto il TrueNAS domestico, con dataset cifrato, condivisione SMB dedicata e account con accesso limitato alla condivisione. Il pun
 

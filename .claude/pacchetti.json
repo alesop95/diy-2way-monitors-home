@@ -176,7 +176,11 @@
     "micro-passi": {
       "stato": "adottato",
       "data": "2026-12-14",
-      "motivo": "Approvazione esplicita del proprietario. Adozione normativa senza file, come previsto dal README; ADR-067 governa un passo operativo per volta con esito atteso e decisioni motivate."
+      "motivo": "Approvazione esplicita del proprietario. Adozione normativa senza file, come previsto dal README; ADR-067 governa un passo operativo per volta con esito atteso e decisioni motivate.",
+      "riscontro_normativo": {
+        "percorso": ".claude/memory/decisions.md",
+        "titolo": "ADR-067"
+      }
     },
     "comandi-ragionamento": {
       "stato": "adottato",
@@ -612,6 +616,473 @@
           "destinazione": "tools/verifica-link-progetto.json"
         }
       ]
+    },
+    "documentazione-didattica": {
+      "stato": "adottato",
+      "data": "2026-12-16",
+      "motivo": "Pratica adottata esplicitamente il 9 settembre e prescritta in CLAUDE; il proprietario ne ribadisce la continuita il 16 dicembre. Istanziati i tre strumenti gia previsti dal pacchetto, senza cambiare il codice dei modelli.",
+      "file": [
+        {
+          "origine": ".claude/templates/documentazione-didattica/tools/lint-didattica.py",
+          "destinazione": "tools/lint-didattica.py"
+        },
+        {
+          "origine": ".claude/templates/documentazione-didattica/tools/indice-refactor.py",
+          "destinazione": "tools/indice-refactor.py"
+        },
+        {
+          "origine": ".claude/templates/documentazione-didattica/tools/proponi-covers-paths.py",
+          "destinazione": "tools/proponi-covers-paths.py"
+        }
+      ],
+      "configurazione": {
+        "percorso": "tools/didattica.json",
+        "dichiarazione_formale_dal": "2026-12-16",
+        "motivo_data": "Avvio del nuovo controllo formale; la pratica e la storia didattica precedenti restano conservate."
+      }
+    },
+    "code-simplifier": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non è richiesto un refactor generale del codice; le correzioni restano limitate ai difetti riprodotti. Rivalutare per una complessità concreta che ostacoli manutenzione o collaudo."
+    },
+    "veeam-linux": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Studio ha già installazione, Full, rilettura e recupero isolato qualificati con strumenti propri (MS-375 e successivi); non si reinstalla il sistema. Rivalutare per una nuova macchina da allestire."
+    },
+    "cyber-lab": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Il traguardo è consegnare Studio, non un percorso di laboratorio di sicurezza; hardening e recupero sono già documentati. Rivalutare per un laboratorio isolato richiesto esplicitamente."
+    },
+    "humanizer": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Prosa e controlli anti-slop sono già adottati; una seconda riscrittura può introdurre dettagli assenti dalle prove. Rivalutare se emerge un difetto editoriale non coperto."
+    },
+    "community-sources": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Il lotto autorizzato residuo usa documenti locali; non richiede cronologie Discord, bot o raccolte comunitarie. Rivalutare per una fonte comunitaria concreta non recuperabile."
+    },
+    "discord-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Nessun agente residente o canale Discord nel lavoro autorizzato; non serve un server permanente. Rivalutare quando esiste quel flusso."
+    },
+    "notebooklm-bridge": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Il lotto finito è consultabile localmente con ingestione e copertura per pagine; non richiede di trasferire un corpus a un account Google. Rivalutare per un corpus che superi il flusso locale."
+    },
+    "arxiv-cli": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "La ricerca e la bibliografia sono già operative; questo lotto non richiede monitoraggio dei nuovi paper arXiv. Rivalutare per una ricerca arXiv ripetuta."
+    },
+    "grobid": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "PDF locali già indicizzati e strumenti di estrazione presenti; non c’è un requisito TEI o parsing massivo delle bibliografie. Rivalutare per quel requisito misurabile."
+    },
+    "academix": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Ricerca manuale e registro bibliografico già adottati; non si apre una nuova campagna di scoperta aggregata per chiudere il lotto. Rivalutare per un nuovo scope bibliografico."
+    },
+    "semantic-scholar-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non serve una seconda integrazione di scoperta per i documenti locali già selezionati. Rivalutare insieme alle alternative quando si apre una nuova ricerca."
+    },
+    "refchecker-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Titoli, edizioni e citazioni del lotto hanno verifiche tracciate e fallback manuale; nessun controllo massivo nuovo da automatizzare. Rivalutare per un volume di citazioni che lo giustifichi."
+    },
+    "voicestudio": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non restano fonti parlate da trascrivere nel lotto; gli esercizi producono segnali audio, non sintesi vocale. Rivalutare per un audio o video concreto senza testo."
+    },
+    "diagram-design": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "La consegna usa procedure e diagrammi mantenuti nel repository; non è richiesta una nuova figura editoriale autonoma. Rivalutare per un artefatto visivo specifico."
+    },
+    "anatomy": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Nessuna nuova figura isometrica interattiva richiesta; tavole CAD e spiegazioni esistenti coprono la consegna. Rivalutare per un meccanismo che richieda quella rappresentazione."
+    },
+    "drawio-skill": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non esiste un requisito di layout draw.io modificabile o sincronizzazione da un modello di rete; il percorso operativo si esprime con documenti e Mermaid. Rivalutare per quel requisito."
+    },
+    "blender-skills": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Il CAD nominale è già consegnato; modello della stanza e misure fisiche sono sospesi. Craft CAD è disponibile. Rivalutare quando si riapre il lavoro reale in Blender."
+    },
+    "scientific-skills": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "EEASE, modelli numerici, bibliografia e LaTeX coprono il lotto attivo; non è emerso un metodo scientifico mancante che richieda la raccolta esterna. Rivalutare per una lacuna concreta."
+    },
+    "code-context": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Schede tecniche e navigazione locale sono già presenti; non si sta mappando un nuovo sistema sconosciuto. Rivalutare se la ricerca strutturale diventa un requisito."
+    },
+    "serena": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Nessun flusso LSP o codebase-learning attivo e nessun caso di navigazione fallito da risolvere. Rivalutare su un caso concreto non coperto dalla ricerca corrente."
+    },
+    "codebase-memory-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non è richiesto un nuovo grafo strutturale per la consegna dei moduli già noti; nessun guadagno è stato misurato su query reali. Rivalutare per navigazione strutturale frequente."
+    },
+    "graphify": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Wiki, cataloghi, fonti e schede curate sono già disponibili; non si introduce un secondo grafo per terminare il lavoro noto. Rivalutare per una domanda trasversale non risolta."
+    },
+    "dev-skills": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Prove su difetti reali e procedure di revisione sono già prescritte; nessun tool MCP da costruire. Rivalutare separatamente i quattro moduli per una capacità realmente mancante."
+    },
+    "pipeline-app": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Rilascio manuale tramite bundle verificato e prove di consegna già operativi; nessun nuovo hosting o pipeline CI richiesti. Rivalutare se cambia il percorso di distribuzione."
+    },
+    "matt-pocock-skills": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Diagnosi, piano, prove e micro-passi sono già coperti; non c’è un tracciatore di issue attivo. Rivalutare la singola skill quando compare un bisogno scoperto."
+    },
+    "andrej-karpathy-skills": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Le norme locali già prescrivono perimetro, assunzioni esplicite e intervento minimo; non si aggiunge una seconda regola generale per chiudere il lotto."
+    },
+    "superpowers": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Il plugin è già disponibile a livello di account e usato secondo le regole del progetto; non serve una seconda installazione nel repository. Rivalutare soltanto la distribuzione se cambia l’ambiente."
+    },
+    "impeccable": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Nessun rifacimento dell’interfaccia richiesto; il pannello esistente ha collaudo browser e design dichiarato. Rivalutare per un intervento UI concreto."
+    },
+    "taste-skill": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Frontend già consegnato e nessuna nuova direzione estetica richiesta; non si sovrappongono sistemi di stile. Rivalutare insieme alle alternative se si ridisegna la UI."
+    },
+    "hallmark": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Nessuna pagina nuova o redesign esplicito; design di progetto già selezionato. Rivalutare per una richiesta visiva concreta."
+    },
+    "playwright-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "La verifica browser è già implementata con il collaudo locale del progetto; non occorre un secondo accesso MCP al browser. Rivalutare se il controllo esistente non copre un flusso reale."
+    },
+    "context7": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Il lotto non introduce framework web a rapida evoluzione; nessuna lacuna documentale corrente di quel tipo. Rivalutare con una nuova dipendenza."
+    },
+    "github-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Commit e push sono manuali, senza flusso attivo di issue o PR da automatizzare. Rivalutare se viene adottato quel flusso."
+    },
+    "knowledge-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Il tutor è sospeso per richiesta esplicita e la wiki locale è già attiva. Rivalutare se il tutor viene riaperto e richiede interrogazioni RAG."
+    },
+    "anki-mcp": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Ripassi personali e tutor sono sospesi; non si installano Anki e AnkiConnect per lo sviluppo. Rivalutare solo alla riapertura dello studio guidato."
+    },
+    "ccusage": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Misure di account e launcher appartengono alla catena di macchina già prevista, non a una nuova istanza nel progetto; qui non si installano ottimizzatori né si dichiarano risparmi senza baseline. Rivalutare prima di una loro adozione."
+    },
+    "instradamento-modelli": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Nessuna configurazione di instradamento nel progetto e nessun lotto delegato ripetitivo attivo; i vincoli sui subagent restano. Rivalutare su un carico misurabile."
+    },
+    "mods-claude-code": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non è richiesta una capacità di interfaccia o ciclo di vita scoperta dalla catena attuale. Rivalutare su un difetto concreto del client."
+    },
+    "caveman": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "La consegna deve conservare spiegazioni tecnico-didattiche; micro-passi governa già le sole sequenze eseguite dall’utente. Non serve un secondo registro telegrafico."
+    },
+    "ponytail": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Perimetro minimo e uso degli strumenti esistenti sono già prescritti; nessun problema specifico di generazione eccessiva giustifica un’altra skill generale."
+    },
+    "rtk": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non si apre una campagna di ottimizzazione del runner; gli output delle prove vengono già salvati e riassunti. Rivalutare dopo una baseline che mostri un costo residuo concreto."
+    },
+    "context-mode": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Il lavoro usa file locali circoscritti e log su disco; nessun flusso ricorrente di grandi dump da indicizzare. Rivalutare dopo misura del problema."
+    },
+    "headroom": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non esiste una misura che dimostri insufficienza dell’igiene degli output; non serve un proxy aggiuntivo per la consegna. Rivalutare dopo una baseline."
+    },
+    "claude-code-router": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Nessun obiettivo di instradamento API o nuovo provider nel lotto; la gestione degli account resta nella catena di macchina. Rivalutare con un requisito economico misurato."
+    },
+    "claude-mem": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "La memoria legittima è nel progetto per istruzione del proprietario; non si introduce uno store trasversale nascosto. Rivalutare solo se il proprietario cambia quella disciplina."
+    },
+    "llm-local": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non resta un nuovo lotto meccanico massivo da affidare a un modello; il pregresso spoglio locale è già conservato. Rivalutare per un lotto autorizzato e verificabile."
+    },
+    "agenti-terminale": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "La catena è già usata e amministrata dal progetto di macchina; questo repository non ne diventa il gestore né duplica installazioni di account."
+    },
+    "agent-catalog": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Nessuna competenza specialistica da delegare scoperta; il lavoro resta inline secondo token-economy. Rivalutare per un compito delimitato che lo richieda."
+    },
+    "wshobson-agents": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non si richiede un intero dominio di agenti e skill; i ruoli esistenti e il lavoro inline coprono il lotto. Rivalutare su un dominio concretamente mancante."
+    },
+    "voltagent-subagents": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non serve installare un dominio completo di subagent per questa consegna. Rivalutare per una necessità di delega autorizzata."
+    },
+    "multiclaude": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Un solo ramo operativo, nessuna terna di feature branch paralleli; supervisione e merge automatici non appartengono al flusso manuale."
+    },
+    "hermes-agent": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Agenda Studio usa servizi deterministici già consegnati; nessun requisito di agente LLM residente o gateway di messaggistica."
+    },
+    "nimbalyst": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Rilevamento locale negativo e nessuna terna di rami o sessioni sul progetto; non si introduce un workspace desktop per questa consegna."
+    },
+    "psmux": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Non ci sono tre sessioni Claude Code parallele da gestire in pannelli; nessun nuovo multiplexer richiesto."
+    },
+    "tmux-claude-hatch": {
+      "stato": "rimandato",
+      "data": "2026-12-16",
+      "motivo": "Nessun setup tmux con tre sessioni attive richiesto da questo progetto; non è un prerequisito della consegna di Studio."
+    },
+    "academic-researcher": {
+      "stato": "adottato",
+      "data": "2026-12-16",
+      "motivo": "Censimento della adozione esplicita MS-179, CLAUDE e ADR-031/034: nove skill gia in uso, conservate senza modifiche. Restano esclusi i tre strumenti a consumo rifiutati; il censimento non qualifica i moduli dichiarati incompleti dal README.",
+      "file": [
+        {
+          "origine": ".claude/templates/academic-researcher/skills/bib-sync/SKILL.md",
+          "destinazione": ".claude/skills/bib-sync/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/academic-researcher/skills/citation-tracker/SKILL.md",
+          "destinazione": ".claude/skills/citation-tracker/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/academic-researcher/skills/corpus-analysis/SKILL.md",
+          "destinazione": ".claude/skills/corpus-analysis/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/academic-researcher/skills/deep-paper-reading/SKILL.md",
+          "destinazione": ".claude/skills/deep-paper-reading/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/academic-researcher/skills/gap-analysis/SKILL.md",
+          "destinazione": ".claude/skills/gap-analysis/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/academic-researcher/skills/literature-search/SKILL.md",
+          "destinazione": ".claude/skills/literature-search/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/academic-researcher/skills/research-scoping/SKILL.md",
+          "destinazione": ".claude/skills/research-scoping/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/academic-researcher/skills/senior-researcher/SKILL.md",
+          "destinazione": ".claude/skills/senior-researcher/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/academic-researcher/skills/skill-autogen/SKILL.md",
+          "destinazione": ".claude/skills/skill-autogen/SKILL.md"
+        }
+      ]
+    },
+    "vault-di-progetto": {
+      "stato": "adottato",
+      "data": "2026-12-16",
+      "motivo": "Conferma esplicita al censimento del vault esistente. Conservati i cinque collegamenti, la configurazione e i plugin; istanziata soltanto la CLI locale dal modello per rendere verificabile la presenza, senza creare o aggiornare il vault. La verifica del catalogo plugin resta distinta dalla presenza e non blocca la LAN.",
+      "file": [
+        {
+          "origine": ".claude/templates/vault-di-progetto/tools/vault-progetto.py",
+          "destinazione": "tools/vault-progetto.py"
+        }
+      ]
     }
-  }
+  },
+  "tornate": [
+    {
+      "data": "2026-12-16",
+      "catalogo": [
+        "academic-researcher",
+        "academix",
+        "agent-catalog",
+        "agenti-terminale",
+        "alignment",
+        "anatomy",
+        "andrej-karpathy-skills",
+        "anki-mcp",
+        "anonymization",
+        "anti-slop",
+        "arxiv-cli",
+        "automation-starter",
+        "blender-skills",
+        "book-bib-extract",
+        "book-to-skill",
+        "caveman",
+        "ccusage",
+        "claude-code-handoff",
+        "claude-code-router",
+        "claude-mem",
+        "claude-seo",
+        "code-context",
+        "code-simplifier",
+        "codebase-learning",
+        "codebase-memory-mcp",
+        "comandi-ragionamento",
+        "community-sources",
+        "context-mode",
+        "context7",
+        "craft-apps",
+        "cyber-lab",
+        "deepwiki-mcp",
+        "deepwiki-skill",
+        "dev-skills",
+        "diagram-design",
+        "diagrams",
+        "discord-mcp",
+        "doc-ingest",
+        "documentazione-didattica",
+        "docx-to-docs",
+        "drawio-skill",
+        "feynman",
+        "figma-mcp",
+        "fix-typography",
+        "gancio-globale",
+        "github-mcp",
+        "graphify",
+        "grc-skills",
+        "grobid",
+        "guardia-pubblicazione",
+        "hallmark",
+        "headroom",
+        "hermes-agent",
+        "hooks-starter",
+        "humanizer",
+        "impeccable",
+        "instradamento-modelli",
+        "knowledge-mcp",
+        "knowledge-wiki",
+        "latex",
+        "lavoro-a-lotti",
+        "learning-agent",
+        "linear-mcp",
+        "llm-local",
+        "matt-pocock-skills",
+        "md-unwrap",
+        "memoria-di-progetto",
+        "micro-passi",
+        "mods-claude-code",
+        "multiclaude",
+        "nimbalyst",
+        "notebooklm-bridge",
+        "openalex",
+        "operations-log",
+        "paperqa2",
+        "pipeline-app",
+        "playwright-mcp",
+        "ponytail",
+        "psmux",
+        "rea",
+        "readme-sync",
+        "refchecker-mcp",
+        "repomix",
+        "roadmap",
+        "rtk",
+        "scientific-skills",
+        "security-audit",
+        "semantic-scholar-mcp",
+        "sentry-mcp",
+        "serena",
+        "stack-profiles",
+        "stratega-impresa",
+        "subagent-template",
+        "superpowers",
+        "taste-skill",
+        "timeline-progetto",
+        "tmux-claude-hatch",
+        "vault-di-progetto",
+        "veeam-linux",
+        "vercel-mcp",
+        "verifica-link",
+        "voicestudio",
+        "voicestudio-mcp",
+        "voltagent-subagents",
+        "vps-baseline",
+        "wshobson-agents",
+        "zotero-mcp"
+      ]
+    }
+  ]
 }

@@ -5,10 +5,14 @@ generated-date: 2026-09-04
 covers-paths:
   - tools/**
   - docs/**
-last-verified-commit: 4c8c7721dc942f5b5327630f5d74ac83adcce23a
+last-verified-commit: 776bbb86e9ff057115d8e1b14af8dfaccaaf928b
 ---
 
 # Stack del progetto
+
+## Consegna applicativa del 16 dicembre 2026
+
+Il progetto sviluppa runtime Python, pannello, Agenda e strumenti di collaudo: le descrizioni del solo progetto documentale più sotto conservano l’ambito iniziale. MS-413 istanzia i tre controlli didattici e la CLI del vault; l’indice generato ora rispetta anche la tipografia del progetto. MS-414 conclude il lotto di fonti del banco; MS-415 consegna la procedura fino alla LAN. Nessuna nuova libreria o installazione remota in questa passata.
 
 MS-410 aggiunge `tools/verifica-link-progetto.py` e `tools/test_verifica_link_progetto.py`: consumatore del pacchetto e sette controprove sulla configurazione reale. La CLI offline usa la libreria standard, registri esistenti ed eccezioni URL per file; le prove usano Git e fixture temporanee isolate. Il controllo si attiva nella chiusura quando trova `tools/verifica-link-progetto.json`. Le misure riguardano classificazione e perimetro dei file tracciati, senza attestare lettura o disponibilità web. [Guida e limiti](../../docs/10-ambiente/verifica-dei-collegamenti.md).
 
@@ -269,3 +273,11 @@ Dal 14 dicembre 2026 tools/Test-Anonymization.py controlla i testi pubblicabili 
 ## Tutor locale, MS-407
 
 Learning-agent installa i ruoli tutor, kb-retriever ed examiner, le skill build-roadmap, learn-topic e review-session e i comandi /profile, /learn e /review. In Codex si richiamano le tre skill con $ e si usano i ruoli generati da codex-parita. LEARNER_PROFILE.md e lo stato didattico; il riferimento pedagogico e in learning-agent-reference.md. Nessun server aggiunto. Configurazione e progresso osservato restano distinti; il tempo non noto e dichiarato esplicitamente.
+
+## Controllo della documentazione tecnico-didattica
+
+Dal 16 dicembre 2026 la pratica già adottata ha tre strumenti nativi: `tools/lint-didattica.py` verifica dichiarazioni, rimandi e promesse; `tools/indice-refactor.py` genera l’indice; `tools/proponi-covers-paths.py` estrae candidati dai percorsi realmente citati. Le copie coincidono con il pacchetto documentazione-didattica. `tools/didattica.json` dichiara percorsi e data di avvio del controllo formale; la storia precedente resta conservata. La chiusura ordinaria trova ora il linter in tools e lo esegue per il master presente.
+
+## Censimento del vault, MS-413
+
+`tools/vault-progetto.py` è l’istanza della CLI già prevista dal pacchetto. Il censimento è confermato dal proprietario; la verifica locale rileva zero problemi. Nessun comando crea o aggiorna i plugin e le cinque giunzioni restano conservate. La presenza dei file è distinta dalla costruzione di nuove capacità.

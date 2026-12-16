@@ -1,5 +1,7 @@
 # Percorso di apprendimento: acustica e mixing
 
+Stato dal 16 dicembre 2026: percorso sospeso per decisione esplicita del proprietario, ADR-070. Nessuna unità erogata o superata; lo sviluppo e la consegna operativa hanno la priorità.
+
 Preferenze dichiarate dal proprietario il 14 dicembre 2026: partire dalle basi, dimostrare matematicamente i risultati senza saltare i prerequisiti e arrivare al livello avanzato. Usare spiegazioni, formalizzazione, schemi ed esercizi. Tempo per sessione e frequenza non sono noti: il percorso procede a richiesta, per unità logiche, senza calendario o durata inventati.
 
 ```yaml

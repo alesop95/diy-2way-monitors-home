@@ -348,6 +348,33 @@
         "no:cacheprovider",
         ".claude/templates/tools/tests/test_package_instances.py"
       ]
+    },
+    {
+      "id": "adozioni-normative",
+      "nome": "Adozioni normative con riscontro documentale e rapporto coerente",
+      "claude": "CLI Python condivisa: norma con ADR, istanze materiali ancora obbligatorie",
+      "codex": "La stessa CLI e le stesse controprove su file e rapporto reale",
+      "wrapper": false,
+      "prova_claude": [
+        "python",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        ".claude/templates/tools/tests/test_adopzioni_normative.py",
+        ".claude/templates/tools/tests/test_package_instances.py"
+      ],
+      "prova_codex": [
+        "python",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        ".claude/templates/tools/tests/test_adopzioni_normative.py",
+        ".claude/templates/tools/tests/test_package_instances.py"
+      ]
     }
   ],
   "copertura_speciale": {

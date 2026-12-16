@@ -854,13 +854,20 @@ def main():
     ricette = json.loads(leggi_blob(tpl, testa[pacchetti.RICETTE])) if pacchetti.RICETTE in testa else {}
     catalogo_rel = ".claude/templates/PACKAGES.md"
     catalogo = leggi_blob(tpl, testa[catalogo_rel]).decode("utf-8") if catalogo_rel in testa else ""
-    for nome, origine, destinazione in pacchetti.piano(prj, ricette, testa):
+    assenti = []
+    for nome, origine, destinazione in pacchetti.piano(prj, ricette, testa, assenti):
         precedenti = [e for e in esiti if e["file"] == destinazione]
         if any(e.get("template") not in (None, origine) for e in precedenti):
             raise ValueError("destinazione del pacchetto già gestita da un'altra origine: " + destinazione)
         if not precedenti or any(e.get("template") is None for e in precedenti):
             esiti[:] = [e for e in esiti if e["file"] != destinazione]
             valuta(destinazione, origine, blob.get(origine, set()))
+
+    # Un pacchetto la cui origine non e' piu' pubblicata non rende il progetto non misurabile:
+    # il file resta com'e' e si segnala come conflitto da decidere a mano (L-118, 2026-12-15).
+    for nome, origine, destinazione in assenti:
+        esiti.append({"file": destinazione, "esito": "CONFLITTO", "template": origine,
+                      "nota": "origine del pacchetto " + nome + " assente dalla versione pubblicata: il file resta com'e'"})
 
     # 6b. il ponte Codex appartiene al rapporto della passata in ogni progetto. Fino al
     # 2026-11-30 si valutava solo dove il progetto aveva gia' AGENTS.md o .agents/skills, e
@@ -1012,7 +1019,7 @@ def main():
     stato_pacchetti = pacchetti.audit(prj, ricette, catalogo)
     if stato_pacchetti:
         non_censiti = sum(p["decisione"] == "non-censito" for p in stato_pacchetti)
-        incompleti = sum(p["decisione"] == "adottato" and p["istanza"] != "completo" for p in stato_pacchetti)
+        incompleti = sum(p["decisione"] == "adottato" and p["istanza"] not in ("completo", "normativa-documentata") for p in stato_pacchetti)
         anon = next((p for p in stato_pacchetti if p["pacchetto"] == "anonymization"), {})
         esiti.append({"file": pacchetti.REGISTRO, "esito": "PACCHETTI", "pacchetti": stato_pacchetti,
                       "nota": f"{non_censiti} scelte non censite; {incompleti} istanze adottate incomplete; anonymization: {anon.get('istanza', 'non-verificabile')}, {anon.get('configurazione', 'non-verificabile')}. Modelli distribuiti e pacchetti attivi sono stati distinti."})

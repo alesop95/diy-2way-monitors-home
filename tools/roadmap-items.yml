@@ -10,6 +10,7 @@
 # 2026-09-30 perché compiute (MS-167, MS-168, MS-169, MS-170), le voci 10 e 12 il 2026-10-01
 # (MS-173, MS-174) la 5 lo stesso giorno (MS-176) la 6 (MS-178) la 17 il 2026-10-02 (MS-183) e la 21 il 2026-10-05 (MS-205): i loro id non si riusano. Il dettaglio del perché di ciascuna resta nel
 # documento indicato in `fonte`: qui sta il costo e il passo che la chiude.
+# La voce 46 e differita il 2026-12-16 per ADR-070: tutor sospeso; storia e adozione conservate.
 
 titolo: Roadmap operativa di diy-2way-monitors-home
 
@@ -103,9 +104,9 @@ voci:
   - id: 14
     livello: 3
     dove: template-claude-developing
-    titolo: PA-003, propagare al template le correzioni nate qui
-    stato: "Lezioni L-008–L-010 sulla ricerca registrate e rilevate dal raccoglitore del template il 3 dicembre. Le voci precedenti restano nel registro."
-    passo: "Valutazione delle lezioni e ricevuta di recepimento nel template. La raccolta è già verificata."
+    titolo: PA-003, residui storici del template e distribuzione
+    stato: "Ventidue lezioni ricevute e versionate nel template, MS-412. Restano i requisiti generici storici distinti dalla consegna dei monitor."
+    passo: "Verificare i residui generici elencati in PA-003 e la distribuzione manuale; le ventidue lezioni ricevute non sono da ripetere."
     fonte: "docs/PENDING-ACTIONS.md"
 
   - id: 15
@@ -178,7 +179,7 @@ voci:
   - id: 29
     livello: 2
     dove: "macchina Ubuntu e catena audio"
-    titolo: "03. Avvio al login e collaudo hardware di CamillaDSP"
+    titolo: "03. Collaudo fisico del DSP e del carico DAW"
     stato: "Ascolto autonomo obbligatorio ADR-051: sviluppati percorsi PC/Pi con interfaccia condivisa fra host, manuale e relazione LaTeX. Dodici profili su file verificati a 44,1/48 kHz, non calibrazione acustica o prova ARM/ALSA. Base driver SB16/SB26 in A24, finali due V3 proposti e alternativa SB15/B27 simulata; hardware e carico DAW da qualificare."
     passo: "MS-374 aggiorna il pannello su Studio, verifica l'API in mute e l'unità abilitata al login. MS-376 verifica l'impronta in esercizio. Carico DAW e routing fisico sospesi."
     fonte: "docs/latex/sorgenti/63-sistema-autonomo-driver-e-collaudo.md"
@@ -213,9 +214,9 @@ voci:
   - id: 34
     livello: 4
     dove: "macchina Ubuntu e rete di casa"
-    titolo: "Traguardo intermedio: macchina pronta da portare a casa"
-    stato: "CPU, CAD e DSP collaudati dopo riavvio, MIDI corretto. Cinque Full locali. Il Full del 7 dicembre include il pannello aggiornato e le due impronte su J coincidono con le sorgenti. CamillaDSP interrogabile, in attesa silenziata."
-    passo: "MS-397 registra il rilascio su Studio a 7915d59. MS-403 chiarisce che TrueNAS deve ancora essere preparato; il collaudo richiede poi anche la rete di casa. Nessuna verifica fisica richiesta adesso. Il banner si riscontra quando il proprietario riprende la sessione grafica."
+    titolo: "Arrivo sulla rete domestica e deposito TrueNAS"
+    stato: "MS-415 consegna la procedura: console, DHCP, client reale, identità SSH, Agenda; prima LAN distinta dal futuro deposito TrueNAS. Nessuna prova domestica eseguita."
+    passo: "Quando Studio sarà a casa, partire dalla console con ip -4 -br address e seguire docs/10-ambiente/arrivo-sulla-rete-di-casa.md. TrueNAS resta nel proprio progetto."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35
     livello: 4
@@ -252,13 +253,6 @@ voci:
     stato: "MS-405 estende la correzione corrente agli identificativi locali rilevati da anonymization. Storia non riscritta; conservazione separata dei pattern e della mappa da verificare. Nessuna dipendenza da hardware."
     passo: "Con l'utente definire ambito e copie prima di preparare l'eventuale bonifica delle revisioni e del remoto; operazioni Git manuali."
     fonte: "docs/PENDING-ACTIONS.md"
-  - id: 41
-    livello: 2
-    dove: biblioteca della produzione musicale e vault del progetto
-    titolo: "PA-033, fonti di registrazione, produzione e mixing"
-    stato: "MS-403 riconcilia cinque letture parziali e un preset. MS-404 verifica frontespizi e colophon dei tre libri dello stesso lotto e riscontra ISBN ed edizioni con LoC. Dati del volume e data online distinti; lettura tecnica ancora parziale."
-    passo: "Aprire le prossime selezioni autorizzate per tema. Riconciliare letture già fatte, classificare XPS per formato e conservare copertura e uso."
-    fonte: "docs/PENDING-ACTIONS.md"
   - id: 43
     livello: 2
     dove: home recording e laboratorio di elettronica
@@ -273,17 +267,3 @@ voci:
     stato: "MS-355 verifica copia locale, lettura delle impronte, recupero di 4.979 file, riapertura di SQLite e ricompilazione della tesi con J scollegato."
     passo: "Usare la procedura verificata sul supporto separato scelto per la conservazione."
     fonte: "docs/90-riferimenti/biblioteca-e-vault-fonti.md"
-  - id: 45
-    livello: 2
-    dove: sistema di progetto e catalogo del template
-    titolo: Gate dei pacchetti opzionali
-    stato: "MS-405: adottati e collaudati anonymization e i sedici comandi-ragionamento; adottata la modalità micro-passi. MS-407 configura il tutor matematico locale. MS-408 recupera i rifiuti ADR-031 e registra i rinvii da fatti. MS-409 censisce quattro pacchetti in uso su conferma; MS-410 adotta e collauda verifica-link: 49 decisioni, 58 voci ancora prive di decisione; tornata complessiva aperta."
-    passo: "Continuare la valutazione per settore, conservando i rifiuti precedenti; chiedere soltanto le nuove capacità pertinenti. PA-033 riprende dopo il gate."
-    fonte: ".claude/pacchetti.json"
-  - id: 46
-    livello: 2
-    dove: percorso personale di acustica e mixing
-    titolo: Tutor dalle basi al livello avanzato
-    stato: "MS-407: profilo e mappa delle dipendenze pronti, tutti i formati, rigore matematico. Tempo non noto; nessuna unita già superata."
-    passo: "Aprire R00.1 a richiesta: definizioni, ipotesi, dimostrazione, modello e misura; avanzare dopo una risposta verificata."
-    fonte: "LEARNER_PROFILE.md"

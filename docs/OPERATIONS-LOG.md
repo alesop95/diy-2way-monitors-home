@@ -6760,6 +6760,28 @@ Verifiche conclusive del 15 dicembre 2026: Controlli verdi su entrambi i reposit
 
 Ultimo riscontro di pubblicabilità, 15 dicembre: un solo avviso manuale proveniva dal percorso personale fittizio scritto letteralmente nel sorgente della nuova prova generica. Il test nel template e nella copia locale compone ora il dato a runtime, lo scrive completo nella fixture e continua a richiedere il suo rilevamento dalla CLI. Le dieci regressioni passano per entrambi i client; la struttura della matrice resta verde. Nessuna eccezione o esclusione privata aggiunta. La regola riusabile è documentata nel README canonico di anonymization, nel perimetro di L-016/L-018.
 
+## MS-412 - 2026-12-15 - Chiusure del progetto e del template riscontrate
+
+Fase servita: tracciabilità della consegna software e delle lezioni. Dipendenza: i riscontri permettono di togliere il lavoro concluso dall’agenda senza perdere il percorso. Stato: fatto; questo riscontro aggiunto il 16 dicembre indicizza le verifiche osservate il 15.
+
+Commit progetto 776bbb8: trentasei file attesi, nessun file estraneo, impronte coincidenti e albero pulito. Commit 294e844 nel template: ventidue lezioni recepite. Correzione del template adce611: tre file, generatore trentotto prove, deriva otto e preflight completo verde. La distanza HEAD/riferimento locale origin/main e zero/zero. Il perimetro conserva fuori la variazione preesistente estranea al lavoro. Nessun commit, push o deploy eseguito dall’agente.
+
+Si conservano anche i riscontri intermedi: E731 nell’autotest, identità sintetica censita come fonte, permessi delle fixture nella sandbox e accento mancante nel nuovo commento. Le correzioni mantengono lo stesso ingresso del test e il comportamento verificato; il documento delle fonti rigenerato coincide con quello versionato. Le ricevute private conservano i dettagli di esecuzione. MS-410/411 restano la storia dell’implementazione.
+
+## MS-413 - 2026-12-16 - Riordino approvato e consegna verso la rete domestica
+
+Fase servita: chiusura dello sviluppo locale. Dipendenza: registri coerenti, gate pertinente, fonti di mixing e procedura di prima connessione. Stato: registri e gate riconciliati; piano proseguito in MS-414/415.
+
+Il proprietario conferma l’ordine: prima registri e controlli, poi pacchetti pertinenti, poi fonti ed esercizi su file. Il tutor resta sospeso. Il lavoro concluso deve uscire dai registri attivi mantenendo riscontri, timeline e documentazione tecnico-didattica. ADR-070 registra il criterio di consegna.
+
+Rilievo riprodotto: lint-memoria considera le intestazioni datate; MS-410/411 ha intestazione del 14 dicembre e contiene nel corpo le verifiche del 15. Il commit è del 15, quindi il sensore segnala il divario. Il nuovo riscontro datato conserva la cronologia e il collegamento al commit, senza cambiare il controllo. Gli esiti della riconciliazione e gli ulteriori file scritti vengono aggiunti a questa voce prima della chiusura.
+
+Riconciliazione MS-413: quarantatre corpi storici conservati, ventidue azioni aperte o differite e ventuno archiviate. R46 e differita per ADR-070; installazione e login del PC restano verificati. La lezione L-023 e scritta nel README canonico di memoria-di-progetto e ricevuta con parità istruzioni. Il primo tentativo di ricevuta usava l’impronta come argomento invece del nome atteso dalla CLI: corretta la sola associazione generata, conservando tutte le altre ricevute. Approfondimento: [lavoro, chiusura e residuo](../.claude/context/refactor-17-lavoro-chiusura-e-residuo.md).
+
+Aggancio didattico verificato: mancavano gli strumenti nativi prescritti dalla pratica adottata. Copiati senza modifiche lint-didattica.py, indice-refactor.py e proponi-covers-paths.py; configurazione pubblica in tools/didattica.json. Il primo avvio nativo rileva una dichiarazione mancante, il secondo passa dopo il rimando alla voce 17. Quindici autotest passano. Controprove sulla ricetta: assenza dei file uscita 1, istanza completa uscita 0, un file rimosso uscita 1. L-024 ricevuta alla fonte con ricetta, norma e parità. La nuova data del controllo formale è distinta dalla data storica della pratica.
+
+File aggiunti in questo giro: i tre strumenti nativi, tools/didattica.json e approfondimento 17; aggiornati registro dei pacchetti, ricetta condivisa, controlli del progetto e inventario dello Stack. Riscontri in _notes/chiusura-sviluppo-20261216.
+
 ## Che cosa resta da fare, e da che cosa dipende
 
 Nota di lettura corrente: il testo seguente conserva un riepilogo storico anteriore al setup e al controllo attuali. Le pendenze correnti si leggono soltanto in PENDING-ACTIONS.md e il percorso documentale in STATO-PROGETTO.md; le priorità storiche sotto non riaprono attività concluse o verifiche fisiche sospese.
@@ -6783,3 +6805,33 @@ La fase 10, cioè l'igiene post-installazione, è compiuta nelle sue parti che c
 La fase 11, cioè la fotografia finale e il confronto con quella iniziale, che si fa a fase 8 chiusa.
 
 Fuori da questa sequenza restano le azioni differite di `docs/PENDING-ACTIONS.md`, che non dipendono dal lavoro qui elencato. Due meritano di essere nominate perché il loro ordine rispetto al resto conta. PA-010, cioè l'inventario per impronta fra le copie esterne e `/home`, va compiuta prima di cancellare qualunque copia esterna di materiale personale, e i due controlli fatti finora coprono un perimetro molto più stretto di quello che serve. PA-011, cioè il backup completo della macchina, va preso a fase 8 chiusa e verificata, e la sua priorità è salita rispetto a quando fu aperta perché la ricostruzione è costata più di un giorno di lavoro. Lo strumento `python tools/check-pending-actions.py` dice quali condizioni sono soddisfatte, così che il controllo sia un comando invece di un ricordo, e le sue condizioni per PA-011 sono state riallineate ai fatti il 2026-09-10, perché riportavano ancora Wine non installato e i limiti realtime da correggere.
+
+Gate conclusivo MS-413: 107 decisioni, 24 adozioni, 80 rinvii e tre rifiuti; zero voci senza decisione e tornata registrata. Pratica didattica e nove skill di ricerca già approvate sono censite; il proprietario conferma il vault presente, verificato con zero problemi e senza aggiornare plugin. La valutazione motivata dei 55 nuovi rinvii è in [valutazione pacchetti](10-ambiente/valutazione-pacchetti-20261216.md). R45 esce dall’agenda. La storia dei consensi e delle adozioni precedenti è conservata.
+
+L-025 corregge il falso incompleto di micro-passi: ricetta normativa esplicita, titolo Markdown reale nel progetto e stati distinti nel verificatore e nel rapporto dell’allineatore. Venti prove prima dell’inclusione della prova L-118 già pubblicata passano; sei controprove falliscono sulla copia del verificatore precedente e il rapporto precedente fallisce il nuovo test. Codice, prove, norma e riga di parità trasferiti al template. La prova L-118 è conservata anche nella copia locale. Il [capitolo didattico 18](../.claude/context/refactor-18-norme-e-istanze.md) spiega il contratto. Nessuna conclusione sul comportamento umano è dedotta dalla sola presenza dell’ADR.
+
+File del giro: registro e ricette dei pacchetti, verificatore e allineatore, due file di prove, norma micro-passi, matrice e ricevute del template, CLI del vault, memoria, capitoli 17/18 e relativi derivati. Commit e distribuzione sono manuali; le modifiche estranee e lo stage già presenti nel template sono preservati.
+
+## MS-414 - 2026-12-16 - Lotto PA-033 concluso per il banco su file
+
+Fase servita: consegna del mixing nominale. Dipendenza: lotto già autorizzato, cache e archivi esistenti. Stato: concluso sul perimetro documentale e su file; qualifica fisica sospesa.
+
+Selezione e manifesto contengono sei elementi, cinque documenti e un preset. Riletti il guadagno Soundcraft a pagina PDF 11 e le sezioni Main related problems e Structure of a DAW degli appunti autorizzati. La copertura nuova è dichiarata per titoli, senza attribuire pagine al DOCX. La cache rilegge sei estratti per 1.097.301 byte. I due archivi di schema 2 Windows/Ubuntu sono ricalcolati dai WAV: ripetizioni identiche e misure isolate realmente presenti. Non è una nuova esecuzione dei dispositivi.
+
+La [consegna tecnica](home-recording/lotto-pa033-consegna.md) deriva rapporto di ampiezza, somma, flusso PCM e durata dei blocchi, e distingue le indicazioni analogiche Soundcraft dai dBFS. Gli appunti non sono usati come prova di assenza di rumore, capacità dei dischi o latenza universale. R41 esce dall’agenda di sviluppo; PA-033 conserva il mandato ampio come differito. Nessun nuovo lotto, tutor o acquisto aperto.
+
+File scritti: docs/home-recording/lotto-pa033-consegna.md, README del blocco, research-vault/letture-mixing-pa033.json, registri e roadmap. Riscontri grezzi privati nella ricevuta di questa sessione.
+
+## MS-415 - 2026-12-16 - Percorso operativo fino alla rete di casa consegnato
+
+Fase servita: passaggio dallo sviluppo alla prima connessione domestica. Dipendenza: chiusura manuale e trasferimento; TrueNAS soltanto per il deposito definitivo. Stato: procedura preparata; nessun passo domestico o deploy eseguito.
+
+La [procedura](10-ambiente/arrivo-sulla-rete-di-casa.md) ordina console e lease DHCP, prenotazione, identità dell’host, client effettivo, accesso a chiave, sessione utente, Agenda e pannello. Distingue comandi storicamente osservati da quelli futuri sulla nuova rete; riporta esiti attesi e condizioni di arresto. Non riapre password SSH, accessi Internet o firewall per ipotesi. La configurazione mutante richiede il ritorno previsto dalla norma progetti-su-vm.
+
+TrueNAS va completato nel proprio progetto prima di montare e qualificare il deposito: VBK/VBM riletti e recupero separato. Sono espliciti il limite del Full a livello di file, i cinque punti osservati e la conservazione privata della postazione ancora aperta. Interfaccia, Pi, clock, misure e taratura restano sospesi; il tutor non è un prerequisito. Il primo gesto futuro sarà leggere ip -4 -br address alla console di Studio, quando sarà a casa.
+
+File scritti: procedura di arrivo, stato progetto, contesto di lavoro/deployment/roadmap, pendenze, piano e derivati. Le verifiche conclusive e la preparazione della chiusura vengono registrate dopo l’ultimo controllo del perimetro.
+
+Verifica della preparazione documentale MS-415: la pipe ASCII di Windows PowerShell ha perso caratteri prima di Python; testi riparati tramite script UTF-8 su file. L-026 propaga alla fonte la norma sul trasporto e conserva la controprova. La timeline finale usa aggiorna-timeline.py, il generatore del progetto che include le intestazioni operative: 324 voci, ultima data 16 dicembre. Il generatore generico non viene usato come sostituto.
+
+Riscontri conclusivi della preparazione MS-415: ventuno prove del contratto dei pacchetti passano; diciotto schede e diciotto voci didattiche sono collegate, con zero dichiarazioni formali mancanti. Il PDF di stato è rigenerato dopo il Markdown corrente: dieci pagine, ispezionate effettivamente 1, 2, 3 e 10, nessun taglio osservato in quelle pagine. La verifica delle sorgenti dei cinque PDF e i cinque test del fascicolo A24 passano. Corretto anche nella fonte del template l’accento della frase prodotta dall’indice: rigenerazione e controllo tipografico del derivato sono coerenti. La chiusura completa viene ripetuta sull’ultimo perimetro dopo questi riscontri.

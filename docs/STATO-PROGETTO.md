@@ -1,6 +1,12 @@
 # Progetto audio domestico: stato e documenti
 
-Aggiornamento del 2026-12-10. Il dossier riunisce stato, report e simulazioni. Controllo DSP, confronto reflex e direttività, cabinet nominali e tavola delle uscite laterali A24 sono verificati nel modello o su file. Agenda Studio è in esercizio e la copia Veeam del 7 dicembre ha permesso il recupero del campione. Il collaudo del deposito definitivo TrueNAS è sospeso fino al trasferimento di Studio sulla rete di casa. Costruzione, taratura e qualifica dei dispositivi si completano sul prototipo.
+Consegna documentale del 2026-12-16; ultimi riscontri su Studio fino al 10 dicembre. Il dossier riunisce stato, report e simulazioni. Controllo DSP, confronto reflex e direttività, cabinet nominali e tavola delle uscite laterali A24 sono verificati nel modello o su file. Agenda Studio è in esercizio e la copia Veeam del 7 dicembre ha permesso il recupero del campione. Il collaudo del deposito definitivo TrueNAS è sospeso fino al trasferimento di Studio sulla rete di casa. Costruzione, taratura e qualifica dei dispositivi si completano sul prototipo.
+
+## Consegna locale del 16 dicembre 2026, MS-413/415
+
+Registri attivi riconciliati e storia conservata; tutor sospeso; gate concluso sulle 107 voci consegnate; sei elementi del primo lotto di mixing utilizzabili offline e banco su file riletto. La [procedura fino alla rete di casa](10-ambiente/arrivo-sulla-rete-di-casa.md) indica ordine, comandi futuri, esiti attesi e arresti. Lo sviluppo locale previsto dal piano arriva alla consegna; la macchina e il NAS non sono stati collaudati sulla LAN domestica.
+
+Da fare fuori da questo sviluppo: chiusura manuale del lavoro; trasferimento e indirizzo/SSH dal PC effettivo; osservazione di Agenda e banner; preparazione TrueNAS nel proprio progetto e successiva copia/recupero; qualifica hardware e acustica quando disponibili. Copia permanente privata e scelta sulla storia restano PA-042 e le relative voci della roadmap. Le sezioni datate sotto conservano la storia.
 
 ## Fonti di verità: una per funzione
 
