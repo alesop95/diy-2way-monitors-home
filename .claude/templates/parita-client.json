@@ -276,6 +276,26 @@
       ]
     },
     {
+      "id": "controllo-craft",
+      "nome": "Controllo delle applicazioni Craft all'apertura",
+      "claude": "hook SessionStart di account con craft-apps.py rileva --hook, dalla copia del template, installato da Installa-Claude.ps1 con merge-claude-settings.js",
+      "codex": "hook SessionStart di account in hooks.json con craft-apps.py rileva --hook, dalla copia protetta in C:/ProgramData/craft-apps, installato da Installa-Codex.ps1 con codex-account.py",
+      "wrapper": false,
+      "limite": "In Codex l'hook punta a una copia che solo l'amministratore scrive, perche' Codex approva il testo del comando e non lo script: la copia si aggiorna da un terminale amministratore, e finche' manca l'installatore non scrive l'hook. Ogni radice Codex lo approva una volta con /hooks.",
+      "prova_claude": [
+        "python",
+        ".claude/templates/tools/test-parita.py",
+        "controllo-craft",
+        "claude"
+      ],
+      "prova_codex": [
+        "python",
+        ".claude/templates/tools/test-parita.py",
+        "controllo-craft",
+        "codex"
+      ]
+    },
+    {
       "id": "strumenti-condivisi",
       "nome": "Strumenti del template, chiusura compresa",
       "claude": "gli script sotto tools/ e .claude/templates/tools/, lanciati per percorso",
@@ -350,6 +370,26 @@
       ]
     },
     {
+      "id": "consegne-persistenti",
+      "nome": "Consegne e incarichi indipendenti dalle sessioni",
+      "claude": "verifica-ripresa e skill riprendi leggono il registro di progetto; CLI comune per deposito, incarichi e ricevute",
+      "codex": "stessa CLI e stessa lettura tramite AGENTS e skill riprendi, indipendente dallo store di account",
+      "wrapper": false,
+      "limite": "Nessun servizio residente; fra cloni trasferimento manuale e conflitti da riconciliare. Le prove CLI non attestano una collaborazione reale già avvenuta.",
+      "prova_claude": [
+        "python",
+        ".claude/templates/tools/test-parita.py",
+        "consegne-persistenti",
+        "claude"
+      ],
+      "prova_codex": [
+        "python",
+        ".claude/templates/tools/test-parita.py",
+        "consegne-persistenti",
+        "codex"
+      ]
+    },
+    {
       "id": "adozioni-normative",
       "nome": "Adozioni normative con riscontro documentale e rapporto coerente",
       "claude": "CLI Python condivisa: norma con ADR, istanze materiali ancora obbligatorie",
@@ -418,7 +458,10 @@
     ".claude/templates/agenti-terminale/tools/Recupera-DaShadow.ps1": "wipe",
     ".claude/templates/agenti-terminale/tools/Riapri-Sessione.ps1": "wipe",
     ".claude/templates/agenti-terminale/tools/riserva-agenti.py": "riserva",
-    ".claude/templates/agenti-terminale/tools/Consumo-Agenti.ps1": "riserva"
+    ".claude/templates/agenti-terminale/tools/Consumo-Agenti.ps1": "riserva",
+    ".claude/templates/tools/consegne-progetto.py": "consegne-persistenti",
+    ".claude/templates/tools/test_consegne.py": "consegne-persistenti",
+    ".claude/templates/tools/test-apertura-consegne.py": "consegne-persistenti"
   },
   "strumenti_condivisi": [
     ".claude/templates/tools/cerca-pacchetto.py",
@@ -446,6 +489,7 @@
     ".claude/templates/tools/lint-md-tables.py",
     ".claude/templates/tools/lint-strumenti.py",
     ".claude/templates/tools/misura-istruzioni.py",
+    ".claude/templates/tools/presidio-segreti.py",
     ".claude/templates/tools/render-diagrams.mjs",
     ".claude/templates/tools/retro-segnali.py",
     ".claude/templates/tools/riferimento.py",
@@ -453,9 +497,9 @@
     ".claude/templates/tools/riscrittura-storia.py",
     ".claude/templates/tools/stato-template.py",
     ".claude/templates/tools/stato-vulnerabilita.py",
+    ".claude/templates/tools/tema_progetto.py",
     ".claude/templates/tools/test-agenti-terminale.py",
     ".claude/templates/tools/test-documenti-personali.py",
-    ".claude/templates/tools/presidio-segreti.py",
     ".claude/templates/tools/test-identita-personali.py",
     ".claude/templates/tools/test_stato_vulnerabilita.py",
     ".claude/templates/tools/trasporto-ssh.ps1",

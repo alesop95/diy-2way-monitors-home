@@ -251,10 +251,56 @@ def strumenti_condivisi(client):
     return ".claude/skills/riprendi/SKILL.md" in testo and "chiudi" in testo, "riprendi e chiudi nominati dal file che il client legge"
 
 
-PROVE = {"istruzioni": istruzioni, "skill": skill, "hook-progetto": hook_progetto, "ripresa": ripresa,
+
+def consegne_persistenti(client):
+    modello = (TPL / ("CLAUDE.md" if client == "claude" else "AGENTS.md")).read_text(encoding="utf-8")
+    skill = (R / ".claude/skills/riprendi/SKILL.md").read_text(encoding="utf-8")
+    if "consegne-progetto.py" not in modello or ".claude/memory/consegne" not in skill or not (R / ".claude/skills/riprendi/CONSEGNE.md").is_file():
+        return False, "istruzioni del client prive della consegna persistente"
+    for suite in ("test_consegne.py", "test-apertura-consegne.py"):
+        ok, dettaglio = esegui([sys.executable, "-B", str(QUI / suite)])
+        if not ok:
+            return False, suite + ": " + dettaglio
+    with tempfile.TemporaryDirectory() as t:
+        root = Path(t)
+        (root / "prova.txt").write_text("prova", encoding="utf-8")
+        data = {"titolo": "Consegna senza sessione", "sintesi": "Riesame aperto", "file": ["prova.txt"], "prossimi_passi": ["Leggere la prova"]}
+        source = root / "input.json"
+        source.write_text(json.dumps(data), encoding="utf-8")
+        result = subprocess.run([sys.executable, str(QUI / "consegne-progetto.py"), "--radice", str(root), "deposita", "--file", str(source)], capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if result.returncode:
+            return False, result.stderr
+        deposited = json.loads(result.stdout)
+        reader = subprocess.run([sys.executable, str(QUI / "verifica-ripresa.py"), "--radice", str(root), "--hook"], capture_output=True, text=True, encoding="utf-8", errors="replace")
+        ok = reader.returncode == 0 and "Traceback" not in (reader.stderr + result.stderr) and deposited["percorso"] in reader.stdout and "da leggere e riconciliare" in reader.stdout
+        return ok, "nuovo processo senza cassetta vede la consegna tramite la ripresa"
+
+
+def controllo_craft(client):
+    """Il controllo delle applicazioni Craft all'apertura di ogni sessione dell'account, dal 2026-12-16."""
+    if client == "claude":
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / "settings.json"
+            f.write_text("{}", encoding="utf-8")
+            craft = str(TPL / "craft-apps" / "tools" / "craft-apps.py")
+            for _ in range(2):
+                ok, ultima = esegui(["node", str(AGENTI / "tools" / "merge-claude-settings.js"), str(f), "wipe.ps1", "posta-hook.py", craft])
+                if not ok:
+                    return False, ultima
+            gruppi = impostazioni(f)["hooks"]["SessionStart"]
+            nostri = [g for g in gruppi if "craft-apps.py" in json.dumps(g)]
+            ok = len(nostri) == 1 and nostri[0]["hooks"][0]["command"].endswith("rileva --hook")
+            return ok, "hook SessionStart di account con craft-apps.py rileva --hook, una voce dopo due corse"
+    ok, ultima = esegui([sys.executable, str(AGENTI / "tools" / "codex-account.py"), "--autotest"])
+    installa = (AGENTI / "tools" / "Installa-Codex.ps1").read_text(encoding="utf-8")
+    return ok and "C:/ProgramData/craft-apps/craft-apps.py" in installa, ultima + "; hook verso la copia protetta in ProgramData"
+
+
+PROVE = {"consegne-persistenti": consegne_persistenti, "istruzioni": istruzioni, "skill": skill, "hook-progetto": hook_progetto, "ripresa": ripresa,
          "subagent": subagent, "divieti": divieti, "scratchpad": scratchpad, "wipe": wipe,
          "installazione": installazione, "passata": passata, "riserva": riserva, "instradamento": instradamento,
-         "memoria-nascosta": memoria_nascosta, "avvio": avvio, "strumenti-condivisi": strumenti_condivisi}
+         "memoria-nascosta": memoria_nascosta, "avvio": avvio, "strumenti-condivisi": strumenti_condivisi,
+         "controllo-craft": controllo_craft}
 
 
 def main(argv: list[str]) -> int:
