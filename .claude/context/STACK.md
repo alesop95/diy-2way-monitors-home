@@ -5,7 +5,7 @@ generated-date: 2026-09-04
 covers-paths:
   - tools/**
   - docs/**
-last-verified-commit: 776bbb86e9ff057115d8e1b14af8dfaccaaf928b
+last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 ---
 
 # Stack del progetto
@@ -281,3 +281,5 @@ Dal 16 dicembre 2026 la pratica già adottata ha tre strumenti nativi: `tools/li
 ## Censimento del vault, MS-413
 
 `tools/vault-progetto.py` è l’istanza della CLI già prevista dal pacchetto. Il censimento è confermato dal proprietario; la verifica locale rileva zero problemi. Nessun comando crea o aggiorna i plugin e le cinque giunzioni restano conservate. La presenza dei file è distinta dalla costruzione di nuove capacità.
+
+MS-416 riceve le consegne persistenti e il controllo Craft dal template pubblicato db8c4ce; il nuovo modello documento-stampa è disponibile nel catalogo. La chiusura integrale richiesta usa una procedura privata verificata prima dell’uscita dal launcher; istruzioni pubbliche in docs/10-ambiente/chiusura-e-ripresa-sessione.md. Nessun nuovo servizio o libreria installato.

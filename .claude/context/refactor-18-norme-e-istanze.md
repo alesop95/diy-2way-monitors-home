@@ -7,7 +7,7 @@ covers-paths:
   - .claude/templates/tools/tests/test_adopzioni_normative.py
   - .claude/templates/tools/tests/test_package_instances.py
   - .claude/pacchetti.json
-last-verified-commit: 776bbb86e9ff057115d8e1b14af8dfaccaaf928b
+last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 ---
 
 # Una norma documentata e un programma installato

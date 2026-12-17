@@ -2171,3 +2171,23 @@ Riscontri intermedi MS-411: Il primo preflight completo si ferma sul progetto pe
 Verifiche conclusive del 15 dicembre 2026: Controlli verdi su entrambi i repository, 36 file nel progetto e 17 nel template. Le verifiche complete non cambiano i contenuti del perimetro e gli indici reali restano vuoti. Le tre firme delle schede, l'inventario dello Stack e l'istanza tipografica interna del template sono stati riconciliati dopo i riscontri intermedi conservati. La matrice del template passa su 18 funzionalità e 82 strumenti; il controllo delle lezioni del progetto riporta zero aperte e 22 recepite. Restano manuali commit, push e distribuzione agli altri progetti. Il gate resta aperto sulle 58 voci non ancora decise; nessuna tornata conclusa registrata.
 
 Ultimo riscontro di pubblicabilità, 15 dicembre: un solo avviso manuale proveniva dal percorso personale fittizio scritto letteralmente nel sorgente della nuova prova generica. Il test nel template e nella copia locale compone ora il dato a runtime, lo scrive completo nella fixture e continua a richiedere il suo rilevamento dalla CLI. Le dieci regressioni passano per entrambi i client; la struttura della matrice resta verde. Nessuna eccezione o esclusione privata aggiunta. La regola riusabile è documentata nel README canonico di anonymization, nel perimetro di L-016/L-018.
+
+## 2026-12-17 - Chiusura integrale preparata dopo il riscontro di 4f99da9
+
+MS-416 registra la chiusura osservata di MS-415: 51 file, main 4f99da9 e origin in pari all’apertura. La richiesta corrente è conservare la sessione e ripartire dopo la pulizia; non riapre sviluppo, tutor o verifiche fisiche. Modelli ricevuti dal pubblicato db8c4ce, conservando bozze e stage altrui nella fonte. Quattro conflitti preservati privatamente e risolti con firme; matrice unita a 21 funzioni. Fonte corretta soltanto per sys inutilizzato oltre al proprio perimetro delle lezioni.
+
+Il comando privato di archiviazione rilegge l’intero prefisso JSONL della sessione corrente e verifica l’archivio decompresso. Undici prove passano; il comando finale prematuro fallisce sul log reale come previsto. La prima fotografia è di 54.495.001 byte e 8.873 record. Il proprietario dovrà eseguire la copia dopo l’ultima risposta e prima di uscire: un archivio preliminare non comprende le risposte future. ADR-072 documenta la richiesta; L-027 ne porta la norma generale alla fonte. Procedura e approfondimento 19 conservano ordine, prove e limiti. Registro delle vulnerabilità assente: non è una certificazione di sicurezza. La prossima sessione deve verificare la ricevuta della chiusura e il proprio albero prima di leggere il prompt privato.
+
+**Didattica:** approfondimento 19, refactor-19-copia-prima-del-wipe.md; la copia precede il wipe e distingue fotografia preliminare e finale.
+
+**Template:** L-027 ricevuta nel pacchetto agenti-terminale; L-021 estesa nel README canonico di verifica-link per il perimetro dei file nuovi prima del commit. Pubblicazione manuale del proprio perimetro, distinta dai lavori concorrenti.
+
+## 2026-12-17 - Riparazione della consegna MS-417
+
+Il proprietario esegue il comando preparato: archivio finale verificato di 59.011.742 byte e 9.675 record, poi commit e push ae0197a dei 56 file di allineamento. I venti file propri restano modificati; chiudi si ferma prima del commit perché due Markdown privati scritti dopo il preflight richiedono una normalizzazione. Il guasto è riprodotto sul testo del generatore e sui due file, con tre fallimenti pertinenti. Comando racchiuso in blocco PowerShell nel produttore e negli output; entrambe le prove e la CLI sugli artefatti passano. Copia precedente conservata privatamente. Nuova qualifica finale dopo tutte le scritture, compresi prompt e capsule private. Il nuovo archivio deve includere il guasto e la correzione; il precedente resta conservato e non certifica messaggi successivi.
+
+**File:** registro MS-417, procedura di chiusura, approfondimento 19, memoria corrente, norma agenti-terminale nelle due copie, produttore privato, due Markdown di ripresa, prova del produttore e marcatore della nuova copia. Nessun commit o push dell’agente.
+
+**Didattica:** approfondimento 19, il controllo finale deve seguire l’ultimo produttore.
+
+**Template:** sviluppo L-027 trasferito alla norma canonica; ricevuta esistente conservata, pubblicazione manuale del template ancora da eseguire.

@@ -6855,3 +6855,15 @@ Cinque prove aggiuntive del comando privato di accompagnamento passano su reposi
 Il primo preflight MS-416 ha rilevato due difetti effettivi: tre trattini en nei testi nuovi e un prefisso tecnico non classificato in tools/vault-progetto.py, ora tracciato dal commit precedente. Corretti i soli tre testi e aggiunta l’eccezione esatta al solo file del prefisso, dopo la lettura del suo impiego nella costante RAW. La fonte documentale non è dichiarata consultata. Il caso estende L-021: prima del commit un nuovo file non compare nella selezione git ls-files; la qualifica finale deve includere anche i file da aggiungere, in una copia con stage isolato. Norma propagata nel README canonico di verifica-link. La voce giornaliera porta ora sia Didattica sia Template e una data ISO che il sensore riconosce.
 
 **Didattica:** [Salvare prima dell’evento distruttivo](../.claude/context/refactor-19-copia-prima-del-wipe.md), voce 19 del racconto.
+
+## MS-417 - 2026-12-17 - Riparata la consegna privata dopo il primo commit
+
+Fase servita: completamento della chiusura MS-416. Dipendenza: archivio finale prima dell’uscita, commit di progetto e nuova impronta. Stato: allineamento pubblicato dal proprietario; chiusura del progetto fermata dal controllo Markdown e riparazione preparata.
+
+Il proprietario riporta la copia verificata di 59.011.742 byte e 9.675 record, qualificata dopo il messaggio finale. La chiusura canonica committa e pubblica 56 file in ae0197a e lascia venti file propri. La chiusura successiva passa gli altri controlli ma si ferma prima del commit: md-unwrap segnala una riga da unire in ciascuno dei due Markdown privati di ripresa. Nessun file del progetto è cancellato; il commit precedente resta valido. L’albero e origin sono confrontati prima della riparazione.
+
+La causa è nel produttore della consegna: una riga di comando PowerShell era prosa immediatamente sotto la frase introduttiva. Il normalizzatore la unisce alla frase; i due file erano stati scritti dopo il preflight verde. Le cinque prove del perimetro non controllavano il formato prodotto. Una nuova regressione legge il letterale effettivo del produttore e i due file consegnati: inizialmente fallisce in tre punti, con una riga da unire in ciascun testo. Inserito il comando in un blocco di codice, le due prove passano e la CLI sui due artefatti conta zero righe da modificare. Il contenuto precedente e le vecchie ricevute sono conservati in una copia privata prima della correzione.
+
+La norma L-027 è estesa nel pacchetto canonico agenti-terminale per entrambi i client: produrre prima gli ultimi file privati, controllare poi il perimetro effettivo della chiusura. La nuova copia della conversazione deve includere anche questo guasto e la sua riparazione; un marcatore di consegna distinto impedisce di qualificarla usando la vecchia risposta finale. L’archivio precedente resta conservato. Nessun commit, push o deploy eseguito dall’agente; il residuo dello sviluppo resta quello di MS-415.
+
+**Didattica:** approfondimento 19, aggiornato con il difetto fra generazione e ultima verifica.

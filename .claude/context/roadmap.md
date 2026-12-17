@@ -4,7 +4,7 @@ generated-from-branch: main
 generated-date: 2026-09-04
 covers-paths:
   - docs/**
-last-verified-commit: 776bbb86e9ff057115d8e1b14af8dfaccaaf928b
+last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 ---
 
 # Roadmap
@@ -102,3 +102,5 @@ MS-333 aggiorna la timeline attraverso il registro operativo e riordina l’acce
 PENDING-ACTIONS è il solo registro corrente e roadmap-items.yml fornisce i dati della vista generata. I blocchi software sviluppati non vanno riaperti come lavoro mancante a ogni ripresa. Restano scelte esecutive e di spesa, fonti e attività nei progetti competenti. Le voci interamente fisiche sono sospese per ADR-055; nessuna scadenza o richiesta automatica di misure.
 
 Costruzione e collaudo dipendono dai componenti definitivi e dalla riapertura volontaria delle verifiche. La pipeline distingue coerenza del calcolo e rispetto del bersaglio sui campioni, e mantiene hardware_qualified falso. Commit, propagazione al template e valutazione della storia Git restano gesti manuali.
+
+MS-416 riscontra il commit di chiusura 4f99da9 e prepara una nuova sessione dopo pulizia con copia integrale privata. Il residuo generale resta di 27 voci; tutor e prove fisiche sospesi. La preparazione di TrueNAS resta nel proprio progetto e non blocca il primo collegamento LAN. Non riaprire il piano locale concluso. Il prossimo gesto è la chiusura canonica dell’allineamento e del progetto, poi riprendi.

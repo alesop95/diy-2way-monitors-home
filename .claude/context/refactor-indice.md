@@ -4,7 +4,7 @@
 
 Questo indice risponde alla domanda **"dov'è la scheda su X"**. La domanda diversa, **"come si è evoluto il progetto"**, ha un altro proprietario ed è il racconto in `studio-didattico-master.md`, che collega le stesse schede in ordine narrativo invece che per argomento. Nessuno dei due sostituisce l'altro: un indice non racconta niente, e un racconto non si consulta.
 
-Schede presenti: **18**.
+Schede presenti: **19**.
 
 | N | Argomento | Scheda | Percorsi coperti |
 |---|---|---|---|
@@ -26,5 +26,6 @@ Schede presenti: **18**.
 | 16 | Verificare anche la configurazione del controllo | [refactor-16-la-configurazione-del-controllo.md](refactor-16-la-configurazione-del-controllo.md) | - |
 | 17 | Lavoro svolto, chiusura registrata e residuo operativo | [refactor-17-lavoro-chiusura-e-residuo.md](refactor-17-lavoro-chiusura-e-residuo.md) | `- tools/lint-memoria.py` |
 | 18 | Una norma documentata e un programma installato | [refactor-18-norme-e-istanze.md](refactor-18-norme-e-istanze.md) | `- .claude/templates/tools/verifica-pacchetti.py` |
+| 19 | Salvare la conversazione prima dell'evento che la cancella | [refactor-19-copia-prima-del-wipe.md](refactor-19-copia-prima-del-wipe.md) | `- docs/10-ambiente/chiusura-e-ripresa-sessione.md` |
 
 **Schede senza `covers-paths` dichiarati: 16** (numeri 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16). La colonna vuota non è un difetto dell'indice ma una sua uscita: dice quali schede non sono agganciate a nessun file, quindi quali non verranno mai segnalate come da riverificare quando quel file cambia.

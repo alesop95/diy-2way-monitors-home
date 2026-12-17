@@ -5,7 +5,7 @@ generated-date: 2026-09-30
 covers-paths:
   - .claude/context/deployment.md
   - docs/10-ambiente/veeam-agent-linux.md
-last-verified-commit: 776bbb86e9ff057115d8e1b14af8dfaccaaf928b
+last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 ---
 
 # Deployment
@@ -61,3 +61,5 @@ Il punto di ripristino si prende e si rilegge con la sequenza di `docs/10-ambien
 ## Variabili d'ambiente e segreti
 
 Nessuna variabile d'ambiente di progetto e nessun `.env`. I dati di licenza di Akabak stanno fuori dal repository per ADR-017.
+
+MS-416 prepara soltanto la chiusura e la nuova sessione. Nessun rilascio o accesso remoto: l’ultimo Agenda osservato resta 7915d594. La verifica locale delle prove di vulnerabilità restituisce rapporto assente e non qualifica gli host. Procedura di conservazione prima della pulizia in docs/10-ambiente/chiusura-e-ripresa-sessione.md.

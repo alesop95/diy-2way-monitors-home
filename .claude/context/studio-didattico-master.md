@@ -197,3 +197,13 @@ Com’era e perché era fragile. Il sensore assumeva che ogni capacità avesse u
 Il salto di qualità. Una ricetta normativa esplicita richiede un riferimento documentale reale nel progetto. Il controllo dei file rimane per le ricette materiali, e una prova della CLI verifica anche il rapporto letto dall’utente. Il riscontro dell’ADR resta distinto dall’osservanza umana della regola.
 
 Dove leggere il dettaglio: [Norme e istanze](refactor-18-norme-e-istanze.md).
+
+## 19. Salvare prima dell’evento che cancella
+
+Contesto. Il proprietario chiede una nuova sessione pulita con trascrizione integrale e stato esatto del progetto.
+
+Com’era e perché era fragile. Uscire dal launcher prima di copiare può avviare il wipe e rendere indisponibile la sorgente. Una fotografia anticipata non include i messaggi successivi.
+
+Il salto di qualità. Copia privata prima dell’uscita, confronto dei byte decompressi, identità del progetto e della sessione e ricevuta distinta dopo il messaggio finale. Undici prove misurano anche crescita e modifica del prefisso e verifica senza sorgente. La memoria operativa conserva il prossimo passo senza imporre di rileggere l’intero archivio.
+
+Dove leggere il dettaglio: [La copia prima del wipe](refactor-19-copia-prima-del-wipe.md).

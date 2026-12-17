@@ -2,7 +2,7 @@
   "schema": "fonti-usi-audio-1",
   "data": "2026-12-11",
   "perimetro": {
-    "file": 176,
+    "file": 178,
     "radici": [
       "docs",
       ".claude/context",

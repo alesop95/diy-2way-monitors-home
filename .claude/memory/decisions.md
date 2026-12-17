@@ -817,3 +817,9 @@ Conseguenze: profilo e adozione del tutor restano nella storia, senza lezioni av
 ## ADR-071 - Distinguere il contratto normativo dalla istanza materiale
 
 Data: 2026-12-16, MS-413. Micro-passi era già approvato in ADR-067 e non prevedeva file da installare; il gate lo marcava non verificabile. Si conserva il controllo delle istanze materiali e si riconoscono le sole ricette normative esplicite tramite documento e titolo reali nel progetto. Il rapporto dell’allineatore usa gli stessi stati. Le controprove rifiutano una ricetta materiale con elenco svuotato e un titolo presente soltanto in prosa. Questa verifica attesta la decisione scritta, non il comportamento umano. L-025 trasferisce il contratto al template con codice, prove e parità.
+
+## ADR-072 - Conservazione privata della conversazione richiesta prima del wipe
+
+Data: 2026-12-17. Stato: accettata su richiesta esplicita del proprietario.
+
+La conversazione disponibile è copiata integralmente nel livello privato ignorato del progetto prima dell’uscita dal launcher; una ricevuta verifica identità, record e byte decompressi. La fotografia finale segue il messaggio conclusivo. Documentazione e memoria operative restano la fonte del punto di ripresa. La pulizia ordinaria degli store degli agenti resta affidata al launcher e agli strumenti canonici; nessuna cancellazione forzata della sessione attiva o copia delle credenziali. Il backup esterno dei file privati resta PA-042. La decisione riguarda questa richiesta e non attiva la conservazione automatica di ogni conversazione. Evidenze MS-416 e approfondimento 19; norma generale trasferita come L-027.

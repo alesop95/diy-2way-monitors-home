@@ -6,10 +6,22 @@ covers-paths:
   - docs/**
   - tools/**
   - .claude/**
-last-verified-commit: 776bbb86e9ff057115d8e1b14af8dfaccaaf928b
+last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 ---
 
 # Lavoro corrente
+
+## Chiusura interrotta e riparata, MS-417
+
+Il proprietario ha salvato la trascrizione finale e pubblicato i 56 file di allineamento in ae0197a. La chiusura dei venti file propri si è fermata prima del commit: due Markdown privati generati dopo il preflight richiedevano una normalizzazione. Produttore e artefatti sono corretti e la regressione è passata dal rosso al verde. La nuova qualifica segue tutte le scritture; la nuova copia deve comprendere il guasto e questa riparazione. L’archivio precedente resta conservato. L-027 è estesa alla fonte canonica; nessun nuovo sviluppo o collaudo fisico. Le sezioni sotto sono cronologia.
+
+## Chiusura e ripresa integrale preparate, MS-416
+
+Il 17 dicembre è riscontrata la chiusura precedente in 4f99da9: 51 file, albero pulito e origin in pari al controllo iniziale. Il proprietario richiede adesso la chiusura con pulizia degli store e conservazione integrale. La procedura è in docs/10-ambiente/chiusura-e-ripresa-sessione.md; comando privato, prove e ricevute in _notes/chiusura-sessione-20261217. La copia preliminare conserva 54.495.001 byte e 8.873 record; quella finale deve essere eseguita dopo il messaggio conclusivo e prima di uscire dal launcher. Undici prove passano, compreso il rifiuto della copia prematura sul log reale. La memoria operativa resta distinta dall’archivio della conversazione.
+
+Modelli allineati al commit pubblicato db8c4ce del template, con firme conservative dei conflitti. Le nuove consegne persistenti e il controllo Craft entrano nella parità. L-023-L-027 e la correzione della sola importazione sys inutilizzata sono alla fonte canonica; la loro pubblicazione è manuale e separata dai lavori concorrenti. Prima chiusura canonica dell’allineamento limitata a questo progetto, poi chiudi ordinario, poi nuovo launcher e /riprendi oppure $riprendi. Non aggirare il marcatore di allineamento e non pulire a forza lo store attivo.
+
+Lo sviluppo fino alla rete di casa resta consegnato, con 27 voci residue generali. Nessun tutor o collaudo fisico da avviare. TrueNAS va preparato nel proprio progetto prima della qualifica della copia esterna, senza bloccare la prima connessione LAN. PA-042 conserva backup privati e decisione sulla storia. Il controllo delle prove di vulnerabilità restituisce rapporto assente: nessuna qualifica di sicurezza dedotta. Le sezioni sotto sono cronologia.
 
 ## Consegna fino alla rete di casa, MS-413/415
 

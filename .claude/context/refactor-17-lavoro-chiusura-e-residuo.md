@@ -6,7 +6,7 @@ covers-paths:
   - tools/lint-didattica.py
   - tools/didattica.json
   - tools/roadmap-items.yml
-last-verified-commit: 776bbb86e9ff057115d8e1b14af8dfaccaaf928b
+last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 ---
 
 # Lavoro svolto, chiusura registrata e residuo operativo
