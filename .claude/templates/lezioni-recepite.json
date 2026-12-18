@@ -1903,5 +1903,13 @@
     "data": "2026-12-17",
     "dove": ".claude/templates/agenti-terminale/README.md",
     "parita": "istruzioni"
+  },
+  {
+    "progetto": "941bd9d8c31a",
+    "id": "L-028",
+    "commit": "",
+    "data": "2026-12-18",
+    "dove": ".claude/templates/agenti-terminale/README.md",
+    "parita": "economia-token"
   }
 ]

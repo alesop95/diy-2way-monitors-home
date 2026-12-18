@@ -415,6 +415,26 @@
         ".claude/templates/tools/tests/test_adopzioni_normative.py",
         ".claude/templates/tools/tests/test_package_instances.py"
       ]
+    },
+    {
+      "id": "economia-token",
+      "nome": "Misure dei token e stato dei plugin verificabili",
+      "claude": "Consumo-Agenti.ps1 con ccusage 20.1.3, JSON validato; installazione Claude verificata nel registro del client e su doppia esecuzione.",
+      "codex": "Stessa misura con sottocomando Codex; codex-plugin-stato.py legge pluginId/installed/enabled dalla CLI con timeout e profilo isolato.",
+      "wrapper": true,
+      "limite": "Le prove dei frontend usano profili e comandi di backend isolati. Non certificano hook approvati o plugin attivi negli account reali. La CLI del client puo aggiornare le proprie cache.",
+      "prova_claude": [
+        "python",
+        ".claude/templates/tools/test-parita.py",
+        "economia-token",
+        "claude"
+      ],
+      "prova_codex": [
+        "python",
+        ".claude/templates/tools/test-parita.py",
+        "economia-token",
+        "codex"
+      ]
     }
   ],
   "copertura_speciale": {
@@ -448,7 +468,7 @@
     ".claude/templates/agenti-terminale/tools/Installa-Agenti.ps1": "installazione",
     ".claude/templates/agenti-terminale/tools/Installa-Claude.ps1": "installazione",
     ".claude/templates/agenti-terminale/tools/Installa-Codex.ps1": "installazione",
-    ".claude/templates/agenti-terminale/tools/Installa-Plugin.ps1": "installazione",
+    ".claude/templates/agenti-terminale/tools/Installa-Plugin.ps1": "economia-token",
     ".claude/templates/agenti-terminale/tools/Progetti-Agenti.ps1": "installazione",
     ".claude/templates/agenti-terminale/tools/configura-progetti.py": "installazione",
     ".claude/templates/agenti-terminale/tools/merge-claude-settings.js": "installazione",
@@ -458,10 +478,11 @@
     ".claude/templates/agenti-terminale/tools/Recupera-DaShadow.ps1": "wipe",
     ".claude/templates/agenti-terminale/tools/Riapri-Sessione.ps1": "wipe",
     ".claude/templates/agenti-terminale/tools/riserva-agenti.py": "riserva",
-    ".claude/templates/agenti-terminale/tools/Consumo-Agenti.ps1": "riserva",
+    ".claude/templates/agenti-terminale/tools/Consumo-Agenti.ps1": "economia-token",
     ".claude/templates/tools/consegne-progetto.py": "consegne-persistenti",
     ".claude/templates/tools/test_consegne.py": "consegne-persistenti",
-    ".claude/templates/tools/test-apertura-consegne.py": "consegne-persistenti"
+    ".claude/templates/tools/test-apertura-consegne.py": "consegne-persistenti",
+    ".claude/templates/agenti-terminale/tools/codex-plugin-stato.py": "economia-token"
   },
   "strumenti_condivisi": [
     ".claude/templates/tools/cerca-pacchetto.py",

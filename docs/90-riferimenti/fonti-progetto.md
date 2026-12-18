@@ -2,9 +2,9 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-11. La mappa contiene 359 identità e 584 punti d’uso nei 178 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-18. La mappa contiene 362 identità e 587 punti d’uso nei 180 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
-Letture documentate: 155 (1 a copertura integrale, 154 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
+Letture documentate: 158 (1 a copertura integrale, 157 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -126,6 +126,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-6CB9BD7FF2F9EA6E](#src-6cb9bd7ff2f9ea6e) | www.audiophonics.fr | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-6D02F85079DC9245](#src-6d02f85079dc9245) | www.jameco.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-6D05335392EA8430](#src-6d05335392ea8430) | minidsp-rs.pages.dev | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-6D223E5462E07EA3](#src-6d223e5462e07ea3) | ccusage, CLI unificata e comandi per Claude e Codex | documentazione_software_primaria | verificata | 1 |
 | [SRC-6DF55CD9073433F7](#src-6df55cd9073433f7) | driver FCP | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-6E2399769B8039E0](#src-6e2399769b8039e0) | Minimum-Phase Filters | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-6EE018AAFD3AB1AD](#src-6ee018aafd3ab1ad) | dev.scaniverse.com | riferimento_storico_da_classificare | da_verificare | 1 |
@@ -155,6 +156,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-8396504DBEEE33D3](#src-8396504dbeee33d3) | TD-50 su Ubuntu Studio, forum | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-8716670BFA578979](#src-8716670bfa578979) | USB del TD-27, driver Vendor | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-877C355DF7546769](#src-877c355df7546769) | manuale ufficiale Fender | riferimento_storico_da_classificare | da_verificare | 2 |
+| [SRC-877F808E14B5A98F](#src-877f808e14b5a98f) | Codex 0.172.0: inventario CLI dei plugin | documentazione_software_primaria | verificata | 1 |
 | [SRC-882FDF6F0C7C1160](#src-882fdf6f0c7c1160) | www.minidsp.com | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-88C013940D746991](#src-88c013940d746991) | www.spectra.it | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-8AC2A5672D03EB53](#src-8ac2a5672d03eb53) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
@@ -242,6 +244,7 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-CC9468765819ECF1](#src-cc9468765819ecf1) | fonte Yamaha originale | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-CE06EB496CEDDADA](#src-ce06eb496ceddada) | ubuntustudio.org | riferimento_storico_da_classificare | da_verificare | 2 |
 | [SRC-CROSSREF-IZHAKI-9781315716947](#src-crossref-izhaki-9781315716947) | Crossref, metadati del libro Mixing Audio, DOI 10.4324/9781315716947 | metadati_bibliografici_editore | verificata | 2 |
+| [SRC-D07066251C23560C](#src-d07066251c23560c) | RTK: integrazioni dichiarate per client | documentazione_software_primaria | verificata | 1 |
 | [SRC-D19831452F6FB44B](#src-d19831452f6fb44b) | difetto del firmware 3.11 della 1824c | fonte_del_confronto_storico | registrata | 1 |
 | [SRC-D20936F2417ED73B](#src-d20936f2417ed73b) | github.com | riferimento_storico_da_classificare | da_verificare | 1 |
 | [SRC-D2D59820D89F0037](#src-d2d59820d89f0037) | forums.steinberg.net | riferimento_storico_da_classificare | da_verificare | 2 |
@@ -2682,6 +2685,29 @@ Uso in [docs/60-dsp/54-amplificazione-e-dsp.md](../../docs/60-dsp/54-amplificazi
 Contesto locale: - `https://minidsp-rs.pages.dev/` (letta in parte il 2026-10-06)
 
 
+## SRC-6D223E5462E07EA3
+
+ccusage, CLI unificata e comandi per Claude e Codex
+
+Selezione dei pacchetti e verifica dei riscontri per i due client.
+
+Fonte canonica: [https://github.com/ccusage/ccusage](https://github.com/ccusage/ccusage).
+
+Responsabile: ccusage.
+
+Versione: Consultazione 2026-12-18; versioni esplicite nel titolo e nella verifica.
+
+Verifica: verificata, data 2026-12-18. README consultato e pacchetto npm 20.1.3 verificato; help dei due sottocomandi e report Codex offline. Non viene attribuito costo fatturato ai valori nozionali.
+
+Lettura: parziale. Sottocomandi per agente, JSON e opzioni offline; non lettura integrale del repository.
+
+Usi progettuali dichiarati: MS-418, procedura pacchetti e token economy, approfondimento 20 e frontend della misura.
+
+Uso in [docs/10-ambiente/pacchetti-e-token-economy.md](../../docs/10-ambiente/pacchetti-e-token-economy.md), sezione «Correzioni e prove», riga 38.
+
+Contesto locale: Le evidenze e le baseline restano nel livello privato del progetto. Il catalogo è aggiornato sulla base della documentazione ccusage, del sorgente CLI Codex 0.172.0 e della [tabella dei client RTK]
+
+
 ## SRC-6DF55CD9073433F7
 
 driver FCP
@@ -3289,6 +3315,31 @@ Contesto locale: Il manuale ufficiale Fender, pagine italiane stampate 12-13, do
 Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezione «Strumenti posseduti e CAD, giro 2026-11-18/19», riga 165.
 
 Contesto locale: Manuale ufficiale Fender Frontman 65R, sezione italiana stampata 12-13, letto per i punti di accesso e le specifiche dichiarate; corrispondenza con l'esemplare da confermare. Julius O. Smith, [Minimum-Phase Filters](https://www.dsprelat
+
+
+## SRC-877F808E14B5A98F
+
+Codex 0.172.0: inventario CLI dei plugin
+
+Selezione dei pacchetti e verifica dei riscontri per i due client.
+
+Fonte canonica: [https://github.com/openai/codex/blob/rust-v0.172.0/codex-rs/cli/src/plugin_cmd.rs](https://github.com/openai/codex/blob/rust-v0.172.0/codex-rs/cli/src/plugin_cmd.rs).
+
+Alias dichiarati: [https://raw.githubusercontent.com/openai/codex/rust-v0.172.0/codex-rs/cli/src/plugin_cmd.rs](https://raw.githubusercontent.com/openai/codex/rust-v0.172.0/codex-rs/cli/src/plugin_cmd.rs).
+
+Responsabile: OpenAI.
+
+Versione: Consultazione 2026-12-18; versioni esplicite nel titolo e nella verifica.
+
+Verifica: verificata, data 2026-12-18. Sorgente della versione installata: JsonPluginListOutput e PluginListEntry; corrispondenza con lo schema installed/available della CLI su profilo isolato.
+
+Lettura: parziale. Campi pluginId, installed ed enabled e percorso di produzione del JSON; non audit dell’intero client.
+
+Usi progettuali dichiarati: MS-418, procedura pacchetti e token economy, approfondimento 20 e frontend della misura.
+
+Uso in [docs/10-ambiente/pacchetti-e-token-economy.md](../../docs/10-ambiente/pacchetti-e-token-economy.md), sezione «Correzioni e prove», riga 38.
+
+Contesto locale: Le evidenze e le baseline restano nel livello privato del progetto. Il catalogo è aggiornato sulla base della documentazione ccusage, del sorgente CLI Codex 0.172.0 e della [tabella dei client RTK]
 
 
 ## SRC-882FDF6F0C7C1160
@@ -5186,6 +5237,29 @@ Contesto locale: Per Izhaki, colophon e catalogo del volume riportano 2018. L’
 Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sezione «Edizioni identificate nel lotto PA-033-01», riga 171.
 
 Contesto locale: curl.exe --fail --location --silent --show-error --connect-timeout 10 --max-time 25 --output "_notes/fonti/pa033-bibliografia-20261211/crossref-izhaki.json" "https://api.crossref.org/works/10.4324/9781315716947"
+
+
+## SRC-D07066251C23560C
+
+RTK: integrazioni dichiarate per client
+
+Selezione dei pacchetti e verifica dei riscontri per i due client.
+
+Fonte canonica: [https://github.com/rtk-ai/rtk](https://github.com/rtk-ai/rtk).
+
+Responsabile: rtk-ai.
+
+Versione: Consultazione 2026-12-18; versioni esplicite nel titolo e nella verifica.
+
+Verifica: verificata, data 2026-12-18. Tabella primaria dei client consultata: Claude e Codex dichiarati. Binario e integrazione non eseguiti in questa passata.
+
+Lettura: parziale. Tabella installazione per client; nessuna percentuale di risparmio misurata sul progetto.
+
+Usi progettuali dichiarati: MS-418, procedura pacchetti e token economy, approfondimento 20 e frontend della misura.
+
+Uso in [docs/10-ambiente/pacchetti-e-token-economy.md](../../docs/10-ambiente/pacchetti-e-token-economy.md), sezione «Correzioni e prove», riga 38.
+
+Contesto locale: Le evidenze e le baseline restano nel livello privato del progetto. Il catalogo è aggiornato sulla base della documentazione ccusage, del sorgente CLI Codex 0.172.0 e della [tabella dei client RTK]
 
 
 ## SRC-D19831452F6FB44B

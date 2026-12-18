@@ -296,7 +296,11 @@ def controllo_craft(client):
     return ok and "C:/ProgramData/craft-apps/craft-apps.py" in installa, ultima + "; hook verso la copia protetta in ProgramData"
 
 
-PROVE = {"consegne-persistenti": consegne_persistenti, "istruzioni": istruzioni, "skill": skill, "hook-progetto": hook_progetto, "ripresa": ripresa,
+def economia_token(client):
+    return esegui([sys.executable, str(AGENTI / "tests" / "test_token_economy.py")])
+
+
+PROVE = {"economia-token": economia_token, "consegne-persistenti": consegne_persistenti, "istruzioni": istruzioni, "skill": skill, "hook-progetto": hook_progetto, "ripresa": ripresa,
          "subagent": subagent, "divieti": divieti, "scratchpad": scratchpad, "wipe": wipe,
          "installazione": installazione, "passata": passata, "riserva": riserva, "instradamento": instradamento,
          "memoria-nascosta": memoria_nascosta, "avvio": avvio, "strumenti-condivisi": strumenti_condivisi,

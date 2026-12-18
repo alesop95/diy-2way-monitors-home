@@ -6,10 +6,16 @@ covers-paths:
   - docs/**
   - tools/**
   - .claude/**
-last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
+last-verified-commit: ff2786ac575f38d5490d38bc76df56b3a720b957
 ---
 
 # Lavoro corrente
+
+## Pacchetti pertinenti e token economy, MS-418
+
+Il proprietario delega la selezione e chiede compatibilità e idempotenza anche per Codex. La misura resta nella catena di macchina già disponibile; RTK è il primo candidato a un pilota, senza hook attivati. I due frontend sono corretti e quindici prove isolate passano. Il registro distingue errori da zero e plugin attivo, disabilitato, assente o non verificabile. L-028, codice e prove sono alla fonte canonica, con pubblicazione manuale separata e lavori concorrenti preservati. La parità del sistema non certifica ogni plugin esterno o un hook non osservato in esercizio.
+
+Il prossimo sviluppo consigliato è completare conservazione e recupero dei dati privati esclusi dal backup attuale, con prova locale. La base fino alla prima LAN resta consegnata; TrueNAS nel proprio progetto, tutor e prove fisiche sospesi. Le sezioni sotto sono cronologia.
 
 ## Chiusura interrotta e riparata, MS-417
 

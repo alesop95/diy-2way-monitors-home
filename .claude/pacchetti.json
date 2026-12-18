@@ -818,8 +818,8 @@
     },
     "ccusage": {
       "stato": "rimandato",
-      "data": "2026-12-16",
-      "motivo": "Misure di account e launcher appartengono alla catena di macchina già prevista, non a una nuova istanza nel progetto; qui non si installano ottimizzatori né si dichiarano risparmi senza baseline. Rivalutare prima di una loro adozione."
+      "data": "2026-12-18",
+      "motivo": "Selezionato l’uso della catena di macchina gia presente, senza duplicare lo strumento nel progetto. MS-418 corregge Consumo-Agenti e verifica i due client: baseline Codex offline, errori distinti da zero. Il rinvio riguarda una nuova installazione locale, non l’utilita della misura."
     },
     "instradamento-modelli": {
       "stato": "rimandato",
@@ -843,18 +843,18 @@
     },
     "rtk": {
       "stato": "rimandato",
-      "data": "2026-12-16",
-      "motivo": "Non si apre una campagna di ottimizzazione del runner; gli output delle prove vengono già salvati e riassunti. Rivalutare dopo una baseline che mostri un costo residuo concreto."
+      "data": "2026-12-18",
+      "motivo": "Selezionato come primo pilota di compressione degli output dopo la baseline. La fonte corrente dichiara Claude e Codex; binario e hook non sono installati in questa passata. Qualificare Windows, conservazione degli output e doppia esecuzione prima dell’attivazione automatica."
     },
     "context-mode": {
       "stato": "rimandato",
-      "data": "2026-12-16",
-      "motivo": "Il lavoro usa file locali circoscritti e log su disco; nessun flusso ricorrente di grandi dump da indicizzare. Rivalutare dopo misura del problema."
+      "data": "2026-12-18",
+      "motivo": "La fonte corrente dichiara supporto Codex nativo. Conservato il rinvio a un servizio aggiuntivo finche il pilota CLI piu semplice non mostra il residuo; qualificare prima indice, conservazione dello stato nel progetto e costo degli strumenti connessi."
     },
     "headroom": {
       "stato": "rimandato",
-      "data": "2026-12-16",
-      "motivo": "Non esiste una misura che dimostri insufficienza dell’igiene degli output; non serve un proxy aggiuntivo per la consegna. Rivalutare dopo una baseline."
+      "data": "2026-12-18",
+      "motivo": "La fonte corrente dichiara un wrapper Codex. Conservato il rinvio al proxy e alla compressione della storia: il progetto richiede memoria ispezionabile locale e una baseline prima di cambiare il percorso dei dati. Nessun provider o store globale nuovo."
     },
     "claude-code-router": {
       "stato": "rimandato",

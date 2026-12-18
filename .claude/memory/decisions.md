@@ -823,3 +823,9 @@ Data: 2026-12-16, MS-413. Micro-passi era già approvato in ADR-067 e non preved
 Data: 2026-12-17. Stato: accettata su richiesta esplicita del proprietario.
 
 La conversazione disponibile è copiata integralmente nel livello privato ignorato del progetto prima dell’uscita dal launcher; una ricevuta verifica identità, record e byte decompressi. La fotografia finale segue il messaggio conclusivo. Documentazione e memoria operative restano la fonte del punto di ripresa. La pulizia ordinaria degli store degli agenti resta affidata al launcher e agli strumenti canonici; nessuna cancellazione forzata della sessione attiva o copia delle credenziali. Il backup esterno dei file privati resta PA-042. La decisione riguarda questa richiesta e non attiva la conservazione automatica di ogni conversazione. Evidenze MS-416 e approfondimento 19; norma generale trasferita come L-027.
+
+## ADR-073 - Selezione delegata e compatibilità verificata dei pacchetti
+
+Data: 2026-12-18. Stato: accettata sulla delega esplicita del proprietario.
+
+L’agente sceglie i pacchetti pertinenti al lavoro, includendo token economy, e documenta motivo, ambito e prova per client. La scelta distingue l’uso della catena di macchina da una nuova installazione nel progetto. La compatibilità dichiarata dal produttore non basta per attivare hook, proxy o memorie ulteriori; idempotenza e stato in esercizio hanno prove separate. Prima misura con ccusage esistente, poi pilota RTK; metodi e diagrammi sul requisito concreto. Nessun nuovo provider a consumo o store nascosto introdotto per deduzione. Commit, push e deploy restano manuali; tutor e prove fisiche sospesi. La delega non modifica le regole sulle credenziali. Riscontri in MS-418 e nella procedura dei pacchetti.

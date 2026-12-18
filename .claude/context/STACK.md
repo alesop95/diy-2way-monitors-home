@@ -283,3 +283,5 @@ Dal 16 dicembre 2026 la pratica già adottata ha tre strumenti nativi: `tools/li
 `tools/vault-progetto.py` è l’istanza della CLI già prevista dal pacchetto. Il censimento è confermato dal proprietario; la verifica locale rileva zero problemi. Nessun comando crea o aggiorna i plugin e le cinque giunzioni restano conservate. La presenza dei file è distinta dalla costruzione di nuove capacità.
 
 MS-416 riceve le consegne persistenti e il controllo Craft dal template pubblicato db8c4ce; il nuovo modello documento-stampa è disponibile nel catalogo. La chiusura integrale richiesta usa una procedura privata verificata prima dell’uscita dal launcher; istruzioni pubbliche in docs/10-ambiente/chiusura-e-ripresa-sessione.md. Nessun nuovo servizio o libreria installato.
+
+MS-418 qualifica i frontend Consumo-Agenti.ps1 e Installa-Plugin.ps1 e aggiunge codex-plugin-stato.py al pacchetto condiviso. La suite test_token_economy.py passa con quindici casi isolati, compresa cache orfana e timeout con figlio. Versione ccusage 20.1.3 fissata; nessun programma o hook installato negli account reali. Ambiti e limiti in docs/10-ambiente/pacchetti-e-token-economy.md.

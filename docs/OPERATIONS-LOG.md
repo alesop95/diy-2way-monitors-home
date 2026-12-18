@@ -6867,3 +6867,17 @@ La causa è nel produttore della consegna: una riga di comando PowerShell era pr
 La norma L-027 è estesa nel pacchetto canonico agenti-terminale per entrambi i client: produrre prima gli ultimi file privati, controllare poi il perimetro effettivo della chiusura. La nuova copia della conversazione deve includere anche questo guasto e la sua riparazione; un marcatore di consegna distinto impedisce di qualificarla usando la vecchia risposta finale. L’archivio precedente resta conservato. Nessun commit, push o deploy eseguito dall’agente; il residuo dello sviluppo resta quello di MS-415.
 
 **Didattica:** approfondimento 19, aggiornato con il difetto fra generazione e ultima verifica.
+
+## MS-418 - 2026-12-18 - Selezione delegata dei pacchetti e riscontri della token economy
+
+Fase servita: strumenti per proseguire lo sviluppo locale. Dipendenza: misure attendibili, compatibilità per client e conservazione delle preferenze. Stato: correzioni dei frontend qualificate su profili isolati; trasferimento alla fonte canonica e pubblicazione manuale distinti.
+
+Il proprietario chiede perché siano rimandati ottanta pacchetti e delega la selezione di quelli pertinenti, inclusa token economy. Il rinvio nel progetto comprende casi diversi: capacità già fornite dalla macchina, duplicazioni, tutor o lavoro fisico sospesi, nuovo requisito assente e incompatibilità da qualificare. La scelta corrente usa ccusage già previsto dalla catena e mette RTK come primo candidato per un pilota. Proxy e memorie ulteriori restano rinviati; metodi scientifici e diagrammi si valutano sul prossimo lavoro concreto. Nessuna installazione negli account reali e nessun subagent avviato.
+
+Rilette le fonti primarie e il sorgente Codex 0.172.0. RTK, ccusage e context-mode dichiarano supporto Codex; il catalogo locale descriveva soprattutto Claude. Una baseline Codex offline su sei giornate mostra che la somma del lettore precedente coincide con totalTokens sui dati validi. Il rapporto del solo ultimo giorno era vuoto: una finestra senza eventi non è una prova di guasto. La lettura non limitata del catalogo plugin sul profilo acceso resta in attesa ed è interrotta; non viene dichiarata riuscita.
+
+Riprodotti due difetti: Consumo-Agenti può trasformare un errore o uno schema inatteso in zero e mescola un titolo al modo JSON; Installa-Plugin può trattare come installazione una directory cache Codex. I dieci casi iniziali producono otto fallimenti e due controlli di doppia esecuzione già verdi. Dopo la correzione quindici prove passano, compresi riparazione della cache senza forzatura, schema inatteso, stato disabilitato conservato, file di account finti invariati e processo figlio terminato al timeout. Il frontend usa ccusage 20.1.3 fissato, sottocomandi per flotta e output strutturato. Il registro CLI distingue attivo, disabilitato, assente e non verificabile.
+
+La documentazione chiarisce la separazione fra compatibilità, idempotenza ed efficacia nella sessione accesa. La riga economia-token porta le prove dei due client; non è una certificazione di tutti i plugin esterni. Le correzioni e L-028 sono trasferite alla fonte canonica preservando bozze, stage e slot globali altrui. La prossima capacità progettuale consigliata è conservazione e recupero dei dati privati esclusi dai sei gruppi del backup, collaudabile localmente senza TrueNAS. L’evoluzione di Agenda è facoltativa; la base per il primo collegamento LAN resta consegnata. Commit, push e deploy manuali.
+
+**Didattica:** approfondimento 20, stato misurato e fallimenti che sembrano zeri.

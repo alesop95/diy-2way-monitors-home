@@ -1,5 +1,11 @@
 # Snapshot di sincronizzazione
 
+## Pacchetti pertinenti e token economy, MS-418
+
+Il proprietario delega la selezione e chiede compatibilità e idempotenza anche per Codex. La misura resta nella catena di macchina già disponibile; RTK è il primo candidato a un pilota, senza hook attivati. I due frontend sono corretti e quindici prove isolate passano. Il registro distingue errori da zero e plugin attivo, disabilitato, assente o non verificabile. L-028, codice e prove sono alla fonte canonica, con pubblicazione manuale separata e lavori concorrenti preservati. La parità del sistema non certifica ogni plugin esterno o un hook non osservato in esercizio.
+
+Il prossimo sviluppo consigliato è completare conservazione e recupero dei dati privati esclusi dal backup attuale, con prova locale. La base fino alla prima LAN resta consegnata; TrueNAS nel proprio progetto, tutor e prove fisiche sospesi. Le sezioni sotto sono cronologia.
+
 ## Chiusura interrotta e riparata, MS-417
 
 Il proprietario ha salvato la trascrizione finale e pubblicato i 56 file di allineamento in ae0197a. La chiusura dei venti file propri si è fermata prima del commit: due Markdown privati generati dopo il preflight richiedevano una normalizzazione. Produttore e artefatti sono corretti e la regressione è passata dal rosso al verde. La nuova qualifica segue tutte le scritture; la nuova copia deve comprendere il guasto e questa riparazione. L’archivio precedente resta conservato. L-027 è estesa alla fonte canonica; nessun nuovo sviluppo o collaudo fisico. Le sezioni sotto sono cronologia.

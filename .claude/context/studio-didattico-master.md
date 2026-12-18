@@ -207,3 +207,13 @@ Com’era e perché era fragile. Uscire dal launcher prima di copiare può avvia
 Il salto di qualità. Copia privata prima dell’uscita, confronto dei byte decompressi, identità del progetto e della sessione e ricevuta distinta dopo il messaggio finale. Undici prove misurano anche crescita e modifica del prefisso e verifica senza sorgente. La memoria operativa conserva il prossimo passo senza imporre di rileggere l’intero archivio.
 
 Dove leggere il dettaglio: [La copia prima del wipe](refactor-19-copia-prima-del-wipe.md).
+
+## 20. Distinguere una misura dallo stato che manca
+
+Contesto. Il proprietario chiede pacchetti pertinenti e ottimizzazioni utilizzabili anche in Codex.
+
+Com’era e perché era fragile. Un errore del lettore poteva restare zero; una directory cache poteva essere trattata come installazione. I due controlli ordinari di doppia esecuzione passavano già e non distinguevano questi casi.
+
+Il salto di qualità. Validare il report, distinguere stato indeterminato e disabilitato, riparare una cache orfana e provare il vero frontend su profili isolati. Quindici prove misurano il contratto senza attribuirgli l’efficacia di un hook non osservato nella sessione reale.
+
+Dove leggere il dettaglio: [Misurare stato e costo](refactor-20-misurare-stato-e-costo.md).

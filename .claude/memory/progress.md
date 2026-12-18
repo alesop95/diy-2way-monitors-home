@@ -2191,3 +2191,15 @@ Il proprietario esegue il comando preparato: archivio finale verificato di 59.01
 **Didattica:** approfondimento 19, il controllo finale deve seguire l’ultimo produttore.
 
 **Template:** sviluppo L-027 trasferito alla norma canonica; ricevuta esistente conservata, pubblicazione manuale del template ancora da eseguire.
+
+## 2026-12-18 - Pacchetti pertinenti e token economy, MS-418
+
+Il proprietario delega la scelta dei pacchetti, inclusi quelli di economia, e richiede parità e idempotenza Codex. Corrette le due sonde nei modelli: otto fallimenti su dieci casi iniziali, quindici prove finali verdi. Baseline reale Codex offline di sei giornate con ccusage 20.1.3; somma precedente corretta sui dati validi. I problemi erano errori scambiati per zero e cache scambiata per installazione. Il tentativo di elenco sul profilo acceso resta non qualificato dopo l’interruzione; il lettore nuovo è limitato nel tempo. Account reali e credenziali non modificati dalle prove. Zero subagent.
+
+Scelto l’uso della misura già nella catena di macchina e RTK come primo candidato a un pilota. I quattro motivi di rinvio sono aggiornati per distinguere installazione locale, capacità già disponibile e supporto Codex dichiarato. Nessun tool esterno è promosso come attivo dal solo testo del catalogo. Il backup privato e il suo recupero locale sono il prossimo fronte consigliato; Agenda guidata è una funzione nuova facoltativa. Nessun tutor o collaudo fisico riaperto.
+
+**File:** frontend Consumo-Agenti e Installa-Plugin, codex-plugin-stato.py, test_token_economy.py, matrice e prova di parità, README del pacchetto, registro delle scelte, procedura e approfondimento 20, memoria e derivati. Le prove e la baseline sono private.
+
+**Didattica:** approfondimento 20.
+
+**Template:** L-028 e correzioni trasferite alla fonte con la riga economia-token, preservando gli altri lavori. Pubblicazione manuale separata.
