@@ -285,3 +285,7 @@ Dal 16 dicembre 2026 la pratica già adottata ha tre strumenti nativi: `tools/li
 MS-416 riceve le consegne persistenti e il controllo Craft dal template pubblicato db8c4ce; il nuovo modello documento-stampa è disponibile nel catalogo. La chiusura integrale richiesta usa una procedura privata verificata prima dell’uscita dal launcher; istruzioni pubbliche in docs/10-ambiente/chiusura-e-ripresa-sessione.md. Nessun nuovo servizio o libreria installato.
 
 MS-418 qualifica i frontend Consumo-Agenti.ps1 e Installa-Plugin.ps1 e aggiunge codex-plugin-stato.py al pacchetto condiviso. La suite test_token_economy.py passa con quindici casi isolati, compresa cache orfana e timeout con figlio. Versione ccusage 20.1.3 fissata; nessun programma o hook installato negli account reali. Ambiti e limiti in docs/10-ambiente/pacchetti-e-token-economy.md.
+
+## Copia dei dati privati, MS-419
+
+tools/backup_ricerca.py accetta piani v1 e v2, gruppi ricorsivi con minimo e gruppi di file esatti. config/backup-privati.json nomina il perimetro privato. tools/test_backup_ricerca.py contiene quattordici prove CLI, eseguite su dati fittizi; tre mutazioni isolate producono quattro fallimenti attesi. Nessuna nuova libreria. La copia reale e il recupero locale sono verificati in MS-419.

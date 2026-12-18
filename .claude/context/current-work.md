@@ -6,10 +6,15 @@ covers-paths:
   - docs/**
   - tools/**
   - .claude/**
-last-verified-commit: ff2786ac575f38d5490d38bc76df56b3a720b957
+last-verified-commit: 01feb583eb4c84f10b6a92acb7202670ce65b66f
 ---
 
 # Lavoro corrente
+
+
+## Backup privati e recupero locale, MS-419
+
+MS-419 estende il motore esistente al piano privato: sette configurazioni nominate e quattro archivi con ricevute, quindici file e 104.084.881 byte. ZIP di 104.000.832 byte, recupero indipendente dagli originali verificato; quattordici prove e quattro fallimenti attesi su tre mutazioni isolate. Procedura in docs/10-ambiente/backup-privati-e-recupero.md. Il deposito su supporto distinto e l’audit storico restano PA-042. Nessun tutor, collaudo fisico, rilascio o trasferimento esterno. Le sezioni sotto sono cronologia.
 
 ## Pacchetti pertinenti e token economy, MS-418
 

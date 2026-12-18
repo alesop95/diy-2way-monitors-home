@@ -1911,5 +1911,21 @@
     "data": "2026-12-18",
     "dove": ".claude/templates/agenti-terminale/README.md",
     "parita": "economia-token"
+  },
+  {
+    "progetto": "941bd9d8c31a",
+    "id": "L-029",
+    "commit": "",
+    "data": "2026-12-18",
+    "dove": ".claude/skills/prove-che-misurano/FONTI-E-ARTEFATTI.md",
+    "parita": "istruzioni"
+  },
+  {
+    "progetto": "941bd9d8c31a",
+    "id": "L-030",
+    "commit": "",
+    "data": "2026-12-18",
+    "dove": ".claude/rules/artefatti-temporanei.md",
+    "parita": "istruzioni"
   }
 ]

@@ -2,7 +2,7 @@
   "schema": "fonti-usi-audio-1",
   "data": "2026-12-18",
   "perimetro": {
-    "file": 180,
+    "file": 183,
     "radici": [
       "docs",
       ".claude/context",
@@ -923,7 +923,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 470,
+          "riga": 472,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -3488,7 +3488,7 @@
       "usi": [
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 67,
+          "riga": 71,
           "sezione": "Che cosa si può recuperare",
           "contesto": "Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux"
         }
@@ -5222,7 +5222,7 @@
         },
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 84,
+          "riga": 88,
           "sezione": "Come procedere",
           "contesto": "- **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la [procedura già provata](10-ambiente/veeam-agent-linux.md). Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restor"
         }
@@ -7538,7 +7538,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 470,
+          "riga": 472,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -8073,7 +8073,7 @@
       "usi": [
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 67,
+          "riga": 71,
           "sezione": "Che cosa si può recuperare",
           "contesto": "Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux"
         }
@@ -10593,7 +10593,7 @@
         },
         {
           "file": "docs/STATO-PROGETTO.md",
-          "riga": 148,
+          "riga": 152,
           "sezione": "Componenti, mobile e schermo: che cosa è una proposta",
           "contesto": "L'obiettivo storico del diffusore montato è 60 Hz-20 kHz entro ±2 dB, con verifica in asse e a ±10° nei due piani. Il confronto alla scrivania usa misure per canale e un bersaglio in ambiente dichiarato. I risultati restano da misurare sul prototipo. [Criterio di collaudo](70-realizzazione/70-realizzazione-e-verifica.m"
         }

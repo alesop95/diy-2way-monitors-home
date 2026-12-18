@@ -6881,3 +6881,13 @@ Riprodotti due difetti: Consumo-Agenti può trasformare un errore o uno schema i
 La documentazione chiarisce la separazione fra compatibilità, idempotenza ed efficacia nella sessione accesa. La riga economia-token porta le prove dei due client; non è una certificazione di tutti i plugin esterni. Le correzioni e L-028 sono trasferite alla fonte canonica preservando bozze, stage e slot globali altrui. La prossima capacità progettuale consigliata è conservazione e recupero dei dati privati esclusi dai sei gruppi del backup, collaudabile localmente senza TrueNAS. L’evoluzione di Agenda è facoltativa; la base per il primo collegamento LAN resta consegnata. Commit, push e deploy manuali.
 
 **Didattica:** approfondimento 20, stato misurato e fallimenti che sembrano zeri.
+
+## MS-419 - 2026-12-18 - Copia dei dati privati e recupero locale verificato
+
+Il proprietario conferma la prosecuzione dopo la chiusura 01feb58, sceglie la cartella privata del progetto dopo la misura dell’ingombro e autorizza copia e recupero locali. Il piano v2 nomina sette configurazioni e richiede un gruppo non vuoto di archivi e ricevute. La CLI mantiene il lettore v1 e verifica lo stesso perimetro nel manifesto recuperato.
+
+Quattordici prove passano. Tre mutazioni isolate rendono rosse quattro prove pertinenti, senza toccare il sorgente consegnato. Il lotto reale conserva quindici file e 104.084.881 byte in uno ZIP di 104.000.832 byte. Il recupero parte dal solo archivio con CLI isolata, sorgente e piano esterno inesistenti; quindici confronti di byte e SHA-256 coincidono. Le quattro fotografie della conversazione, due preliminari e due dopo il messaggio finale, coincidono anche con le ricevute originarie fino ai byte decompressi e al numero di record.
+
+La copia e il recupero sono sotto il livello privato ignorato scelto; nessun originale reale modificato, nessun accesso agli store degli account e nessun trasferimento esterno. PA-042 mantiene deposito distinto e storia Git. Procedura in docs/10-ambiente/backup-privati-e-recupero.md, approfondimento 21; evidenze private in _notes/backup-privati-20261218. L-029 e L-030 alla fonte canonica, pubblicazione manuale separata.
+
+Qualifica del PDF di riepilogo: il primo preflight ha rilevato la sorgente STATO-PROGETTO cambiata e tre controlli dipendenti si sono fermati. Rigenerato recap-progetto.pdf con WordCraft 0.21.0 e PdfCraft 0.23.2, stile confrontato con il deposito privato di macchina senza differenze nei campi di presentazione. Ispezionate le pagine 1, 2, 3 e 11; manifesto e consegna aggiornati. I cinque test del fascicolo A24 tornano verdi. Si applica la lezione già recepita L-012 sulla rigenerazione degli artefatti.

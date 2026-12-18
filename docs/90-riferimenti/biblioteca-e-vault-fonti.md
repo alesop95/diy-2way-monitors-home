@@ -182,3 +182,7 @@ python -B ".\_notes\biblioteca\gpu-biblioteca.py" --stato
 Il primo comando chiede una sola autenticazione Linux nel terminale. Lo spoglio salva ogni esito in SQLite con l’impronta dell’estratto. Lo stesso comando riparte dagli elementi mancanti o da ripetere. Al termine controlla la chiusura del listener, la rimozione della cartella in RAM e il rilascio del blocco della sospensione. Coda, ricevute e dati di ripresa vivono in `_notes/biblioteca` e rientrano nel backup privato. La copertura delle fonti riportata nella tesi richiede il riscontro dei singoli passaggi sul testo o sul facsimile.
 
 L’esecuzione del 2 dicembre ha completato tutte le 3.763 richieste in 6.208,6 secondi. I 1.208 campioni hanno rilevato picchi di 71 °C sulla GPU e 77 °C sulla CPU, senza pause termiche. L’arresto ha rimosso la cartella in RAM e rilasciato il blocco della sospensione. Quattro classificazioni con campi difformi sono state rilette dai mirror e registrate in `revisioni_locali` nello stesso database privato. La tabella `esiti` conserva le risposte originali, ricercabili per SHA-256 nel campo `id` per le classificazioni di primo spoglio.
+
+## Configurazioni private e conversazioni conservate
+
+Dal 18 dicembre 2026 il [piano dei privati](../../config/backup-privati.json) affianca quello della ricerca. Copia sette configurazioni nominate e gli archivi delle sessioni già conservati con ricevute. Il [recupero locale MS-419](../10-ambiente/backup-privati-e-recupero.md) verifica quindici file senza leggere le sorgenti originali; la copia esterna rimane distinta.

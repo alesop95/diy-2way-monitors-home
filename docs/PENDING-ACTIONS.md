@@ -461,6 +461,8 @@ Condizione di sblocco. Decisione esplicita sull'ambito storico, sui cloni e sull
 
 Criterio di completamento. Ambito delle revisioni e delle copie verificato, decisione sulla storia e procedura di conservazione privata documentate con riscontri. La scansione verde dell'albero corrente copre soltanto i testi e i pattern dichiarati; non certifica binari o storia.
 
+Aggiornamento locale del 18 dicembre 2026, MS-419. Completata la conservazione locale verificata delle sette configurazioni private nominate nel nuovo piano e delle quattro fotografie della conversazione con ricevute: quindici file e 104.084.881 byte. Recupero dal solo archivio verificato, originali reali conservati al loro posto. [Procedura e limiti](10-ambiente/backup-privati-e-recupero.md). Restano il trasferimento su deposito distinto e la valutazione della storia Git; la voce rimane aperta.
+
 ## PA-043 - Analizzatore di spettro con Raspberry Pi Pico
 
 Origine: PA-004 del precedente progetto home recording, importata in MS-339.
@@ -926,4 +928,3 @@ Data di apertura: 2026-11-19. Compiuta il 2026-11-19, MS-270/273. Causa riprodot
 Sono rinunciate due restrizioni supplementari della sola unità, senza attribuire al workaround equivalenza con tutte le protezioni originali. Restano avviso UTS e avvisi GLib non bloccanti, prestazioni sotto DAW e periferiche fisiche da qualificare nei relativi collaudi. Non è necessario un altro riavvio per chiudere questa azione.
 
 Criterio di completamento soddisfatto: avvio corretto con motivo documentato, prova funzionale MIDI pertinente e verifica alla nuova sessione utente. Dettaglio, comandi, limiti e ripristino in `docs/10-ambiente/fluidsynth-diagnosi-e-collaudo.md`; evidenze private e copia persistente sulla macchina. La diagnosi iniziale rimane nel collaudo dopo riavvio, come stato precedente alla correzione.
-

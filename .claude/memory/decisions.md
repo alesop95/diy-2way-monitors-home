@@ -829,3 +829,9 @@ La conversazione disponibile è copiata integralmente nel livello privato ignora
 Data: 2026-12-18. Stato: accettata sulla delega esplicita del proprietario.
 
 L’agente sceglie i pacchetti pertinenti al lavoro, includendo token economy, e documenta motivo, ambito e prova per client. La scelta distingue l’uso della catena di macchina da una nuova installazione nel progetto. La compatibilità dichiarata dal produttore non basta per attivare hook, proxy o memorie ulteriori; idempotenza e stato in esercizio hanno prove separate. Prima misura con ccusage esistente, poi pilota RTK; metodi e diagrammi sul requisito concreto. Nessun nuovo provider a consumo o store nascosto introdotto per deduzione. Commit, push e deploy restano manuali; tutor e prove fisiche sospesi. La delega non modifica le regole sulle credenziali. Riscontri in MS-418 e nella procedura dei pacchetti.
+
+## ADR-074 - Piano distinto e selezione nominativa per i dati privati
+
+Data: 2026-12-18. Stato: accettata nella prosecuzione autorizzata dal proprietario, MS-419.
+
+Riutilizzare il motore ZIP/manifesto con un piano v2 distinto: sette configurazioni nominate, tutte richieste, e archivi con ricevute nella cartella dedicata, con minimo esplicito. Comunicare peso e spazio di recupero prima di scegliere la destinazione. Il proprietario sceglie il livello privato del progetto dopo la misura di 104,08 MB. Il recupero si prova in una cartella nuova dal solo archivio. La copia locale non chiude il trasferimento su deposito distinto di PA-042 e non aggiunge cifratura o conservazione automatica delle nuove conversazioni.

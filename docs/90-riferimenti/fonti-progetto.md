@@ -2,7 +2,7 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-18. La mappa contiene 362 identità e 587 punti d’uso nei 180 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-18. La mappa contiene 362 identità e 587 punti d’uso nei 183 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
 Letture documentate: 158 (1 a copertura integrale, 157 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
@@ -1016,7 +1016,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 470.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 472.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -2882,7 +2882,7 @@ Lettura: parziale. Prerequisito del backup a livello di volume per recuperare un
 
 Usi progettuali dichiarati: MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 67.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 71.
 
 Contesto locale: Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux
 
@@ -4145,7 +4145,7 @@ Uso in [docs/10-ambiente/backup-finale-setup-2026-11.md](../../docs/10-ambiente/
 
 Contesto locale: Il risultato JSON riporta dimensione, impronta e permessi per ruolo. Conservare il risultato accanto alla ricevuta del punto. Il campione dimostra la copia di quei file e il comando non li esegue. La ricostruzione dell'intero sistema su un disco vuoto richiede l'installazione di Ubuntu, il recupero dei file e una prova
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Come procedere», riga 84.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Come procedere», riga 88.
 
 Contesto locale: - **Per recuperare un file.** Dopo la verifica della ricevuta, monta il punto seguendo la procedura già provata. Recupera in una cartella separata e confronta il file prima di sostituirlo. [Ripristino di file con Veeam](https://helpcenter.veeam.com/docs/agentforlinux/userguide/restor
 
@@ -5857,7 +5857,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 470.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 472.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -6256,7 +6256,7 @@ Lettura: parziale. Perimetro dei file, directory incluse ed esclusioni.
 
 Usi progettuali dichiarati: MS-332, stato macchina, backup e ripristino. Versione del software installato verificata separatamente via SSH.
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 67.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Che cosa si può recuperare», riga 71.
 
 Contesto locale: Veeam Agent 6.3.2.1405 in variante veeam-nosnap salva i file di / e /home. Il deposito locale, le directory di sistema virtuali, /tmp, /snap e i mount di /mnt e /media sono esclusi. Lo stesso SSD contiene il sistema e il deposito locale. La [guida Veeam al backup di file](https://helpcenter.veeam.com/docs/agentforlinux
 
@@ -8213,7 +8213,7 @@ Uso in [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-real
 
 Contesto locale: Per la verifica alla scrivania, conservare le misure di sinistra e destra, la posizione nominale della testa e almeno due posizioni vicine dichiarate. Registrare la ripetibilità dei picchi e delle valli nel basso e lo scostamento dal bersaglio in ambiente scelto prima del confronto. Usare il target storico come riferim
 
-Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Componenti, mobile e schermo: che cosa è una proposta», riga 148.
+Uso in [docs/STATO-PROGETTO.md](../../docs/STATO-PROGETTO.md), sezione «Componenti, mobile e schermo: che cosa è una proposta», riga 152.
 
 Contesto locale: L'obiettivo storico del diffusore montato è 60 Hz-20 kHz entro ±2 dB, con verifica in asse e a ±10° nei due piani. Il confronto alla scrivania usa misure per canale e un bersaglio in ambiente dichiarato. I risultati restano da misurare sul prototipo. [Criterio di collaudo](70-realizzazione/70-realizzazione-e-verifica.m
 

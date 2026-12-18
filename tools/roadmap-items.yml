@@ -250,8 +250,8 @@ voci:
     livello: 2
     dove: "revisioni Git e pubblicazione del progetto"
     titolo: "PA-042, riferimenti identificanti nella storia precedente"
-    stato: "MS-405 estende la correzione corrente agli identificativi locali rilevati da anonymization. Storia non riscritta; conservazione separata dei pattern e della mappa da verificare. Nessuna dipendenza da hardware."
-    passo: "Con l'utente definire ambito e copie prima di preparare l'eventuale bonifica delle revisioni e del remoto; operazioni Git manuali."
+    stato: "MS-419 verifica copia e recupero locali di quindici file privati, inclusi pattern e mappa; deposito su supporto distinto ancora da verificare. MS-405 corregge il contenuto corrente; storia Git non riscritta."
+    passo: "Trasferire e verificare il lotto privato su supporto distinto. Con l'utente definire ambito e copie prima dell'eventuale bonifica della storia Git; operazioni manuali."
     fonte: "docs/PENDING-ACTIONS.md"
   - id: 43
     livello: 2

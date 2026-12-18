@@ -1,5 +1,10 @@
 # Snapshot di sincronizzazione
 
+
+## Backup privati e recupero locale, MS-419
+
+MS-419 estende il motore esistente al piano privato: sette configurazioni nominate e quattro archivi con ricevute, quindici file e 104.084.881 byte. ZIP di 104.000.832 byte, recupero indipendente dagli originali verificato; quattordici prove e quattro fallimenti attesi su tre mutazioni isolate. Procedura in docs/10-ambiente/backup-privati-e-recupero.md. Il deposito su supporto distinto e l’audit storico restano PA-042. Nessun tutor, collaudo fisico, rilascio o trasferimento esterno. Le sezioni sotto sono cronologia.
+
 ## Pacchetti pertinenti e token economy, MS-418
 
 Il proprietario delega la selezione e chiede compatibilità e idempotenza anche per Codex. La misura resta nella catena di macchina già disponibile; RTK è il primo candidato a un pilota, senza hook attivati. I due frontend sono corretti e quindici prove isolate passano. Il registro distingue errori da zero e plugin attivo, disabilitato, assente o non verificabile. L-028, codice e prove sono alla fonte canonica, con pubblicazione manuale separata e lavori concorrenti preservati. La parità del sistema non certifica ogni plugin esterno o un hook non osservato in esercizio.

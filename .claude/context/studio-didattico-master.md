@@ -217,3 +217,7 @@ Com’era e perché era fragile. Un errore del lettore poteva restare zero; una 
 Il salto di qualità. Validare il report, distinguere stato indeterminato e disabilitato, riparare una cache orfana e provare il vero frontend su profili isolati. Quindici prove misurano il contratto senza attribuirgli l’efficacia di un hook non osservato nella sessione reale.
 
 Dove leggere il dettaglio: [Misurare stato e costo](refactor-20-misurare-stato-e-costo.md).
+
+## 21 - Il perimetro del backup e la prova del recupero
+
+Un filtro per estensione non descrive le configurazioni private disperse fra file estranei. Il piano v2 nomina i file e mantiene lo stesso confine nel manifesto recuperato. La prova scollega gli originali fittizi; il collaudo reale usa una CLI isolata e riscontra anche gli archivi delle conversazioni. Il deposito su supporto distinto resta un risultato separato. [Approfondimento 21](refactor-21-perimetro-backup-e-recupero.md).

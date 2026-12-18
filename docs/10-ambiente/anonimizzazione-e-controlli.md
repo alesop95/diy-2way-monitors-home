@@ -36,7 +36,7 @@ python -B -X utf8 tools/Test-Anonymization.py --quiet
 
 I primi due comandi devono terminare con zero errori. La scansione restituisce 0 in assenza di riscontri bloccanti, 1 se ne trova e 2 se manca la configurazione necessaria. `--quiet` conserva i conteggi; per leggere i dettagli ometterlo. I rapporti con contesti reali si conservano soltanto nel livello privato. I due richiami del riconoscitore erano già previsti nelle chiusure Windows e Unix: l'installazione li rende attivi. La nuova suite locale è dichiarata in `tools/controlli-progetto.txt`.
 
-PDF, immagini e archivi esclusi dal riconoscitore richiedono un controllo distinto prima della consegna. Neppure uno zero sulle categorie bloccanti certifica la storia Git, i binari o dati mai aggiunti agli elenchi. I quattro file privati citati non sono inclusi automaticamente nel piano corrente di `backup_ricerca`: la loro conservazione separata va verificata in PA-042. In questa passata non è stato creato un backup esterno.
+PDF, immagini e archivi esclusi dal riconoscitore richiedono un controllo distinto prima della consegna. Neppure uno zero sulle categorie bloccanti certifica la storia Git, i binari o dati mai aggiunti agli elenchi. Il piano della ricerca non comprende i quattro file privati citati. Dal 18 dicembre 2026 il piano distinto dei privati li conserva insieme ad altre tre configurazioni e agli archivi delle conversazioni: [copia e recupero locale MS-419](backup-privati-e-recupero.md). PA-042 mantiene il trasferimento su deposito distinto e la valutazione della storia Git. Nessun backup esterno creato in queste passate.
 
 ## Troubleshooting osservato
 

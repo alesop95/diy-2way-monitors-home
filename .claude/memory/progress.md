@@ -2203,3 +2203,19 @@ Scelto l’uso della misura già nella catena di macchina e RTK come primo candi
 **Didattica:** approfondimento 20.
 
 **Template:** L-028 e correzioni trasferite alla fonte con la riga economia-token, preservando gli altri lavori. Pubblicazione manuale separata.
+
+## 2026-12-18 - Copia dei dati privati e recupero verificato, MS-419
+
+Il proprietario conferma la prosecuzione dopo la chiusura 01feb58, sceglie la cartella privata del progetto dopo la misura dell’ingombro e autorizza copia e recupero locali. Il piano v2 nomina sette configurazioni e richiede un gruppo non vuoto di archivi e ricevute. La CLI mantiene il lettore v1 e verifica lo stesso perimetro nel manifesto recuperato.
+
+Quattordici prove passano. Tre mutazioni isolate rendono rosse quattro prove pertinenti, senza toccare il sorgente consegnato. Il lotto reale conserva quindici file e 104.084.881 byte in uno ZIP di 104.000.832 byte. Il recupero parte dal solo archivio con CLI isolata, sorgente e piano esterno inesistenti; quindici confronti di byte e SHA-256 coincidono. Le quattro fotografie della conversazione, due preliminari e due dopo il messaggio finale, coincidono anche con le ricevute originarie fino ai byte decompressi e al numero di record.
+
+La copia e il recupero sono sotto il livello privato ignorato scelto; nessun originale reale modificato, nessun accesso agli store degli account e nessun trasferimento esterno. PA-042 mantiene deposito distinto e storia Git. Procedura in docs/10-ambiente/backup-privati-e-recupero.md, approfondimento 21; evidenze private in _notes/backup-privati-20261218. L-029 e L-030 alla fonte canonica, pubblicazione manuale separata.
+
+**File:** tools/backup_ricerca.py, tools/test_backup_ricerca.py, config/backup-privati.json, procedura, approfondimento 21, PA-042, registro, memoria e derivati. Nessun commit, push o deploy dell’agente; zero subagent.
+
+**Didattica:** approfondimento 21.
+
+**Template:** L-029 e L-030 generalizzate nei riferimenti delle prove e nella regola degli artefatti; fonte aggiornata preservando lo stage e gli altri lavori.
+
+Qualifica del PDF di riepilogo: il primo preflight ha rilevato la sorgente STATO-PROGETTO cambiata e tre controlli dipendenti si sono fermati. Rigenerato recap-progetto.pdf con WordCraft 0.21.0 e PdfCraft 0.23.2, stile confrontato con il deposito privato di macchina senza differenze nei campi di presentazione. Ispezionate le pagine 1, 2, 3 e 11; manifesto e consegna aggiornati. I cinque test del fascicolo A24 tornano verdi. Si applica la lezione già recepita L-012 sulla rigenerazione degli artefatti.

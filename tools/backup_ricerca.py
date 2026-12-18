@@ -18,6 +18,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 PLAN = ROOT / "config/backup-ricerca.json"
 PLAN_SCHEMA = "backup-ricerca-piano-1"
+PLAN_SCHEMA_V2 = "backup-ricerca-piano-2"
 SCHEMA = "backup-ricerca-1"
 MANIFEST = "_manifesto-ricerca.json"
 RESTORE_PENDING = "_ripristino-in-corso"
@@ -49,30 +50,51 @@ class Group:
     root: PurePosixPath
     extensions: tuple[str, ...]
     required: tuple[PurePosixPath, ...]
+    exact: bool = False
+    minimum: int = 0
 
     def contains(self, path):
-        return path.is_relative_to(self.root) and path.suffix.lower() in self.extensions
+        if not path.is_relative_to(self.root):
+            return False
+        if self.exact:
+            return path.relative_to(self.root) in self.required
+        return path.suffix.lower() in self.extensions
 
 
 def groups(plan):
-    if not isinstance(plan, dict) or set(plan) != {"schema", "gruppi"} or plan["schema"] != PLAN_SCHEMA:
+    if (not isinstance(plan, dict) or set(plan) != {"schema", "gruppi"}
+            or plan["schema"] not in (PLAN_SCHEMA, PLAN_SCHEMA_V2)):
         raise ValueError("Piano di ricerca non supportato")
     if not isinstance(plan["gruppi"], list) or not plan["gruppi"]:
         raise ValueError("Il piano richiede almeno un gruppo")
     result = {}
     for row in plan["gruppi"]:
-        if not isinstance(row, dict) or set(row) != {"id", "radice", "estensioni", "richiesti"}:
+        if not isinstance(row, dict) or "id" not in row:
             raise ValueError("Gruppo con campi mancanti o sconosciuti")
         label = row["id"]
         if not isinstance(label, str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", label) or label in result:
             raise ValueError("Identificativo di gruppo non valido o duplicato")
+        if plan["schema"] == PLAN_SCHEMA_V2 and set(row) == {"id", "radice", "file"}:
+            if not isinstance(row["file"], list) or not row["file"]:
+                raise ValueError(f"{label}: elenco dei file vuoto o non valido")
+            names = tuple(portable_name(name) for name in row["file"])
+            if len({name.as_posix().casefold() for name in names}) != len(names):
+                raise ValueError(f"{label}: file duplicati")
+            result[label] = Group(label, portable_name(row["radice"]), (), names, True, len(names))
+            continue
+        fields = {"id", "radice", "estensioni", "richiesti"}
+        if set(row) != fields and not (plan["schema"] == PLAN_SCHEMA_V2 and set(row) == fields | {"minimo_file"}):
+            raise ValueError("Gruppo con campi mancanti o sconosciuti")
+        minimum = row.get("minimo_file", 0)
+        if type(minimum) is not int or minimum < 0 or ("minimo_file" in row and minimum == 0):
+            raise ValueError(f"{label}: minimo_file deve essere un intero positivo")
         extensions, required = row["estensioni"], row["richiesti"]
         if (not isinstance(extensions, list) or not extensions
                 or any(not isinstance(ext, str) or not re.fullmatch(r"\.[a-z0-9]+", ext) for ext in extensions)
-                or not isinstance(required, list) or not required):
+                or not isinstance(required, list) or (not required and not minimum)):
             raise ValueError(f"{label}: estensioni o file richiesti mancanti")
         result[label] = Group(label, portable_name(row["radice"]), tuple(extensions),
-                              tuple(portable_name(name) for name in required))
+                              tuple(portable_name(name) for name in required), minimum=minimum)
     return result
 
 
@@ -98,6 +120,8 @@ def identity(state):
 
 def require_inputs(entries, selection):
     for group in selection.values():
+        if sum(row["gruppo"] == group.id for row in entries.values()) < group.minimum:
+            raise ValueError(f"Gruppo sotto il minimo di {group.minimum} file: {group.id}")
         for needed in group.required:
             relative = (group.root / needed).as_posix()
             if relative not in entries or entries[relative]["gruppo"] != group.id:
@@ -109,24 +133,36 @@ def scan(root, selection):
         raise error
 
     entries, folded = {}, set()
+
+    def add(path, group):
+        relative = path.relative_to(root).as_posix()
+        portable_name(relative)
+        state = checked_stat(path)
+        if not stat.S_ISREG(state.st_mode) or relative.casefold() in folded:
+            raise ValueError(f"File non regolare o duplicato: {relative}")
+        folded.add(relative.casefold())
+        entries[relative] = {"gruppo": group.id, "stato": identity(state)}
+
     for group in selection.values():
         folder = local_path(root, group.root)
         if not folder.is_dir():
             raise ValueError(f"Radice del gruppo non valida: {group.id}")
+        if group.exact:
+            for name in group.required:
+                try:
+                    path = local_path(root, group.root / name)
+                except FileNotFoundError as error:
+                    raise ValueError(f"File richiesto assente: {(group.root / name).as_posix()}") from error
+                add(path, group)
+            continue
         for directory, subfolders, filenames in os.walk(folder, onerror=raise_error, followlinks=False):
             for name in subfolders:
                 checked_stat(Path(directory) / name)
             for name in filenames:
                 path = Path(directory) / name
-                relative = path.relative_to(root).as_posix()
                 if path.suffix.lower() not in group.extensions:
                     continue
-                portable_name(relative)
-                state = checked_stat(path)
-                if not stat.S_ISREG(state.st_mode) or relative.casefold() in folded:
-                    raise ValueError(f"File non regolare o duplicato: {relative}")
-                folded.add(relative.casefold())
-                entries[relative] = {"gruppo": group.id, "stato": identity(state)}
+                add(path, group)
     require_inputs(entries, selection)
     return dict(sorted(entries.items()))
 
@@ -221,8 +257,13 @@ def write_zip(root, plan, output):
     output = output.absolute()
     if output.exists():
         raise FileExistsError(f"Archivio già presente: {output}")
-    if any(output.resolve().is_relative_to(root / group.root) for group in groups(plan).values()):
-        raise ValueError("Scegliere una destinazione fuori dalle cartelle archiviate")
+    for group in groups(plan).values():
+        if group.exact:
+            conflict = any(output.resolve() == root / group.root / name for name in group.required)
+        else:
+            conflict = output.resolve().is_relative_to(root / group.root)
+        if conflict:
+            raise ValueError("Scegliere una destinazione fuori dai percorsi archiviati")
     output.parent.mkdir(exist_ok=True, parents=True)
     with tempfile.TemporaryDirectory(prefix=".ricerca-", dir=output.parent) as scratch:
         temporary = Path(scratch) / "ricerca.zip"

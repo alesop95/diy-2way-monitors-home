@@ -1,0 +1,25 @@
+{
+  "schema": "backup-ricerca-piano-2",
+  "gruppi": [
+    {
+      "id": "configurazione-privata",
+      "radice": "_notes",
+      "file": [
+        ".anonymization-patterns.json",
+        ".anonymization-map.md",
+        ".anonymization-replacements.txt",
+        "studio-macchina.json",
+        "sicurezza/segreti-eccezioni.txt",
+        "sicurezza/gitleaksignore",
+        "fonti/link-non-fonti.json"
+      ]
+    },
+    {
+      "id": "archivi-sessioni",
+      "radice": "_notes/archivio-sessioni",
+      "estensioni": [".gz", ".json"],
+      "richiesti": [],
+      "minimo_file": 1
+    }
+  ]
+}
