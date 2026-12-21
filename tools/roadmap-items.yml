@@ -144,7 +144,7 @@ voci:
     livello: 1
     dove: "questo repository e J:"
     titolo: PA-027, completare biblioteca e vault delle fonti
-    stato: "OCR storico concluso. Il lotto GPU ha completato 3.763 richieste. Quattro passaggi EEASE II e cinque pagine di Small sono stati riscontrati sugli originali e collegati agli usi."
+    stato: "OCR e primo spoglio storici conclusi. MS-420 completa il lotto locale sul campo vicino: tre PDF, passaggi e formule verificati, protocollo A24 precisato. J assente; manutenzione del vault e ulteriori letture ancora aperte."
     passo: "Procedere per tema con gli esiti in SQLite. Collegare l’impronta al mirror, rileggere il passaggio utile e registrare la copertura. I 13 PDF protetti restano esclusi su richiesta."
     fonte: "docs/PENDING-ACTIONS.md"
   - id: 23

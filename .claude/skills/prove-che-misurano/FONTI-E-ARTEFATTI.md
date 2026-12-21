@@ -28,6 +28,8 @@ La ricevuta di uno spoglio conserva impronta dell'esemplare, posizione del passa
 
 Se formula e decimale stampato divergono, controllare indipendentemente il calcolo e l'effetto delle interpretazioni. Un'estrazione fedele può riprodurre un errore dell'originale. Conservare posizione, forma stampata e motivazione della correzione; la controprova reinserisce il valore divergente e verifica che il confronto lo respinga.
 
+Un'estrazione PDF può perdere radici, esponenti, segni o barre di frazione lasciando un'espressione plausibile e dimensionalmente corretta. Prima di trasferire una formula operativa, confrontare la pagina originale, annotare simboli e ipotesi e verificare un caso indipendente che distingua le interpretazioni. Una somma deve includere anche un caso di cancellazione con riferimenti coerenti; una prova su soli moduli positivi può nascondere la perdita della fase. Conservare separatamente il testo estratto difettoso e il riscontro sull'immagine. Caso MS-420: AN 38 p. 2 perde la radice del rapporto di superfici; con raggi in rapporto 2:1 e pressioni 1 e -2, il peso corretto annulla la somma mentre il rapporto di aree lascia 0,5. Le copie di una stessa opera con impronte diverse mantengono ricevute di lettura distinte.
+
 ## Riferimenti comuni e date del controllo
 
 Prima di aggregare esiti, confrontare unità e riferimenti dichiarati e conservarli nel rapporto comune. La controprova mantiene i singoli risultati entro soglia e altera soltanto il riferimento della coppia. Ripetere il confronto anche rileggendo un archivio già prodotto.

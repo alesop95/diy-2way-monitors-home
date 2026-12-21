@@ -221,3 +221,13 @@ Dove leggere il dettaglio: [Misurare stato e costo](refactor-20-misurare-stato-e
 ## 21 - Il perimetro del backup e la prova del recupero
 
 Un filtro per estensione non descrive le configurazioni private disperse fra file estranei. Il piano v2 nomina i file e mantiene lo stesso confine nel manifesto recuperato. La prova scollega gli originali fittizi; il collaudo reale usa una CLI isolata e riscontra anche gli archivi delle conversazioni. Il deposito su supporto distinto resta un risultato separato. [Approfondimento 21](refactor-21-perimetro-backup-e-recupero.md).
+
+## 22. Gli operatori e la fase nelle formule estratte
+
+Contesto. MS-420 prepara il futuro protocollo del basso A24 dalle fonti originali.
+
+Com'era e perché era fragile. L'estrazione di AN 38 perdeva una radice; il rapporto semplice restava dimensionalmente plausibile. Una somma priva di fase avrebbe nascosto anche la cancellazione delle sorgenti.
+
+Il salto di qualità. Pagina originale, derivazione per portata e controprova con sorgenti opposte distinguono le forme. La ricevuta nomina l'esemplare letto e la scheda di acquisizione conserva superfici, fase, geometria e banda comune. Le misure del prototipo restano da eseguire.
+
+Dove leggere il dettaglio: [Operatori e fase nelle fonti](refactor-22-operatori-e-fase-nelle-fonti.md).

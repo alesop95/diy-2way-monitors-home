@@ -1,8 +1,8 @@
 {
   "schema": "fonti-usi-audio-1",
-  "data": "2026-12-18",
+  "data": "2026-12-21",
   "perimetro": {
-    "file": 183,
+    "file": 184,
     "radici": [
       "docs",
       ".claude/context",
@@ -8356,6 +8356,91 @@
       ]
     },
     {
+      "id": "SRC-KEELE1974-AES",
+      "url": "https://aes.org/publications/elibrary-page/?id=2774",
+      "aliases": [],
+      "titolo": "Keele 1974: metadati AES",
+      "ente": "AES",
+      "tipo": "metadati_bibliografici_istituzionali",
+      "versione": "Articolo JAES 22(3), 154-162, aprile 1974",
+      "spiegazione": "MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-21",
+        "nota": "Titolo, autore, fascicolo e pagine; non il PDF riservato."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Titolo, autore, fascicolo e pagine; non il PDF riservato."
+      },
+      "usi_progettuali": "MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.",
+      "usi": []
+    },
+    {
+      "id": "SRC-KEELE1974-AUTORE",
+      "url": "https://dbkeele.com/assessing-low-frequency-loudspeakers-nearfield-measurements/",
+      "aliases": [],
+      "titolo": "Keele 1974: pagina dell’autore",
+      "ente": "D. B. Keele Jr.",
+      "tipo": "metadati_bibliografici_autore",
+      "versione": "Pagina pubblica consultata il 2026-12-21",
+      "spiegazione": "MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-21",
+        "nota": "Presentazione e dati bibliografici; nessun PDF ottenuto da questa pagina."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Presentazione e dati bibliografici; nessun PDF ottenuto da questa pagina."
+      },
+      "usi_progettuali": "MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.",
+      "usi": []
+    },
+    {
+      "id": "SRC-KEELE1974-FACSIMILE",
+      "url": "https://pearl-hifi.com/06_Lit_Archive/14_Books_Tech_Papers/Keele_D_B/LF_Near-field_Measurement.pdf",
+      "aliases": [],
+      "titolo": "Low-Frequency Loudspeaker Assessment by Nearfield Sound-Pressure Measurement",
+      "ente": "D. B. Keele Jr.; copia in archivio Pearl-Hifi",
+      "tipo": "paper",
+      "versione": "Articolo pubblicato 1974; nuovo facsimile di nove pagine",
+      "spiegazione": "MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-21",
+        "nota": "Lettura parziale pp. 154-156 e 160-161 del fascicolo; immagini verificate."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Lettura parziale pp. 154-156 e 160-161 del fascicolo; immagini verificate."
+      },
+      "usi_progettuali": "MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.",
+      "sha256": "0f1c8ecc3c5aeb08343dd9111ad679fcba1b46671e2ff00157e13b2324e31f36",
+      "usi": []
+    },
+    {
+      "id": "SRC-KEELE1974-OPENALEX",
+      "url": "https://openalex.org/W1523515104",
+      "aliases": [],
+      "titolo": "OpenAlex W1523515104",
+      "ente": "OpenAlex",
+      "tipo": "metadati_bibliografici",
+      "versione": "Record controllato il 2026-12-21",
+      "spiegazione": "MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-21",
+        "nota": "Titolo, anno, biblio, DOI nullo e is_retracted=false; non contenuto tecnico."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Titolo, anno, biblio, DOI nullo e is_retracted=false; non contenuto tecnico."
+      },
+      "usi_progettuali": "MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.",
+      "usi": []
+    },
+    {
       "id": "SRC-KERNEL-ALSA-PROC",
       "url": "https://docs.kernel.org/sound/designs/procfile.html",
       "aliases": [],
@@ -8478,6 +8563,50 @@
           "contesto": "- SRC-KERNEL-USB-SYSFS-7: [sorgente sysfs USB](https://github.com/torvalds/linux/blob/v7.0/drivers/usb/core/sysfs.c), attributi VID/PID/seriale e assenza del seriale se non fornito. La [pagina ABI stabile](https://github.com/torvalds/linux/blob/v7.0/Documentation/ABI/stable/sysfs-bus-usb), SRC-KERNEL-USB-ABI-7, è stata"
         }
       ]
+    },
+    {
+      "id": "SRC-KLIPPEL-AN38",
+      "url": "https://www.klippel.de/wp-content/uploads/2012/12/AN_38_Nearfield_Measurement_with_Multiple_Drivers_-and_Ports2.pdf",
+      "aliases": [],
+      "titolo": "Near Field Measurement of Systems with Multiple Drivers and Ports",
+      "ente": "Klippel",
+      "tipo": "nota_applicativa",
+      "versione": "AN 38, rev. 1.1, 2012-11-30",
+      "spiegazione": "MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-21",
+        "nota": "Testo pp. 1-3; formula p. 2 riscontrata sull’immagine. Non esercitato il software Klippel."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Testo pp. 1-3; formula p. 2 riscontrata sull’immagine. Non esercitato il software Klippel."
+      },
+      "usi_progettuali": "MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.",
+      "sha256": "092924af044cba5fbba0b41d9c6589a975728c9aa88ecc2f8d99eb47d774e00c",
+      "usi": []
+    },
+    {
+      "id": "SRC-KLIPPEL-AN39",
+      "url": "https://www.klippel.de/wp-content/uploads/2014/01/AN_39_Merging_Near_and_Farfield_Measurements.pdf",
+      "aliases": [],
+      "titolo": "Merging Near and Far Field Measurements",
+      "ente": "Klippel",
+      "tipo": "nota_applicativa",
+      "versione": "AN 39, rev. 1.0, ultimo aggiornamento 2022-12-19",
+      "spiegazione": "MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.",
+      "verifica": {
+        "stato": "verificata",
+        "data": "2026-12-21",
+        "nota": "Lettura mirata pp. 1-4, §4 p. 6 e dati editoriali p. 7; immagini pp. 2 e 7. LPM non qualificato."
+      },
+      "lettura": {
+        "stato": "parziale",
+        "copertura": "Lettura mirata pp. 1-4, §4 p. 6 e dati editoriali p. 7; immagini pp. 2 e 7. LPM non qualificato."
+      },
+      "usi_progettuali": "MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.",
+      "sha256": "d9693b90644edeb320a97c422a4314e4aec226708e8132c45c0f149c694dcebc",
+      "usi": []
     },
     {
       "id": "SRC-LINUX-FLOCK",

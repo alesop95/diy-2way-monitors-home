@@ -4,7 +4,7 @@
 
 Radice di questa postazione: `E:\diy-2way-monitors-home`. Ogni percorso relativo delle tabelle va aggiunto a questa radice. Il [CSV completo](../../data/catalogo-documentazione.csv) include anche il percorso assoluto Windows. L’elenco censisce i file pubblicabili presenti, compresi quelli ancora da aggiungere manualmente a git; esclude template, binari, appunti privati e fonti della biblioteca esterna.
 
-238 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
+247 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
 
 Per le prove binarie correnti, i manuali privati, i modelli CAD e gli archivi dei tentativi precedenti consultare la [mappa degli artefatti](artefatti-e-prove.md). Per fonti e punti d’uso consultare la [mappa del pedigree](fonti-progetto.md).
 
@@ -159,6 +159,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [.claude/context/refactor-19-copia-prima-del-wipe.md](../../.claude/context/refactor-19-copia-prima-del-wipe.md) |
 | [.claude/context/refactor-20-misurare-stato-e-costo.md](../../.claude/context/refactor-20-misurare-stato-e-costo.md) |
 | [.claude/context/refactor-21-perimetro-backup-e-recupero.md](../../.claude/context/refactor-21-perimetro-backup-e-recupero.md) |
+| [.claude/context/refactor-22-operatori-e-fase-nelle-fonti.md](../../.claude/context/refactor-22-operatori-e-fase-nelle-fonti.md) |
 | [.claude/context/refactor-indice.md](../../.claude/context/refactor-indice.md) |
 | [.claude/context/roadmap.md](../../.claude/context/roadmap.md) |
 | [.claude/context/studio-didattico-master.md](../../.claude/context/studio-didattico-master.md) |
@@ -214,13 +215,21 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [research-vault/fonti-proposte.json](../../research-vault/fonti-proposte.json) |
 | [research-vault/fonti.json](../../research-vault/fonti.json) |
 | [research-vault/letture-mixing-pa033.json](../../research-vault/letture-mixing-pa033.json) |
+| [research-vault/nearfield-raccordo/brief.md](../../research-vault/nearfield-raccordo/brief.md) |
+| [research-vault/nearfield-raccordo/calcoli.json](../../research-vault/nearfield-raccordo/calcoli.json) |
+| [research-vault/nearfield-raccordo/lettura.json](../../research-vault/nearfield-raccordo/lettura.json) |
+| [research-vault/nearfield-raccordo/scope.md](../../research-vault/nearfield-raccordo/scope.md) |
+| [research-vault/nearfield-raccordo/sources.md](../../research-vault/nearfield-raccordo/sources.md) |
 | [research-vault/paper/allen1979image.md](../../research-vault/paper/allen1979image.md) |
 | [research-vault/paper/bank2008parallel.md](../../research-vault/paper/bank2008parallel.md) |
 | [research-vault/paper/blauert1978groupdelay.md](../../research-vault/paper/blauert1978groupdelay.md) |
 | [research-vault/paper/cecchi2018review.md](../../research-vault/paper/cecchi2018review.md) |
 | [research-vault/paper/dappolito1983lobing.md](../../research-vault/paper/dappolito1983lobing.md) |
 | [research-vault/paper/hatziantoniou2000smoothing.md](../../research-vault/paper/hatziantoniou2000smoothing.md) |
+| [research-vault/paper/keele1974low.md](../../research-vault/paper/keele1974low.md) |
 | [research-vault/paper/kirkeby1999inversion.md](../../research-vault/paper/kirkeby1999inversion.md) |
+| [research-vault/paper/klippelan38.md](../../research-vault/paper/klippelan38.md) |
+| [research-vault/paper/klippelan39.md](../../research-vault/paper/klippelan39.md) |
 | [research-vault/paper/leach2002inductance.md](../../research-vault/paper/leach2002inductance.md) |
 | [research-vault/paper/lipshitz1982audibility.md](../../research-vault/paper/lipshitz1982audibility.md) |
 | [research-vault/paper/mueller2001sweeps.md](../../research-vault/paper/mueller2001sweeps.md) |

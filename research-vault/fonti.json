@@ -38153,23 +38153,45 @@
  {
   "citekey": "keele1974low",
   "titolo": "Low-Frequency Loudspeaker Assessment by Nearfield Sound-Pressure Measurement",
-  "autori": "D. B. Keele, J.",
-  "anno": "1974",
-  "sede": "J. Audio Eng. Soc.",
-  "doi": "",
+  "autori": "Keele, Jr., D. B.",
+  "anno": 1974,
   "tipo": "article",
+  "sede": "Journal of the Audio Engineering Society",
+  "volume": "22",
+  "numero": "3",
+  "pagine": "154-162",
+  "doi": "",
+  "elib": 2774,
+  "dove": "AES",
+  "riferimento": "D. B. Keele Jr., Low-Frequency Loudspeaker Assessment by Nearfield Sound-Pressure Measurement, JAES 22(3), pp. 154-162, aprile 1974",
+  "url": [
+   "https://aes.org/publications/elibrary-page/?id=2774",
+   "https://dbkeele.com/assessing-low-frequency-loudspeakers-nearfield-measurements/",
+   "https://openalex.org/W1523515104"
+  ],
+  "copia_libera": [
+   "https://pearl-hifi.com/06_Lit_Archive/14_Books_Tech_Papers/Keele_D_B/LF_Near-field_Measurement.pdf"
+  ],
+  "riscontro_link": "AES, autore, OpenAlex W1523515104 e facsimile; DOI nullo in OpenAlex; is_retracted=false al 2026-12-21.",
+  "filone": "5 misura",
+  "proposta": "MS-420",
+  "riscontro": "MS-420",
+  "stato_verifica": "verificata",
+  "data_verifica": "2026-12-21",
+  "provenienze": [
+   "libreria",
+   "proposta",
+   "scaricata",
+   "tesi2020"
+  ],
   "gruppi_libreria": [
    "Loudspeakers"
   ],
-  "provenienze": [
-   "libreria",
-   "tesi2020"
-  ],
-  "riferimento": "J. D. B. Keele, \"Low-Frequency Loudspeaker Assessment by Nearfield Sound-Pressure Measurement,\" Engineering, 1974.",
   "chiavi_alternative": [
    "tesi2020-009"
   ],
-  "stato_pdf": "assente"
+  "pdf": "keele1974low.pdf",
+  "stato_pdf": "scaricato"
  },
  {
   "citekey": "keele1975new",
@@ -40775,6 +40797,66 @@
    "libreria"
   ],
   "stato_pdf": "assente"
+ },
+ {
+  "citekey": "klippelan38",
+  "titolo": "Near Field Measurement of Systems with Multiple Drivers and Ports",
+  "autori": "{Klippel}",
+  "anno": 2012,
+  "tipo": "manual",
+  "sede": "Klippel Application Note AN 38",
+  "doi": "",
+  "riferimento": "Klippel, AN 38, Near Field Measurement of Systems with Multiple Drivers and Ports, rev. 1.1, 30 novembre 2012",
+  "url": [
+   "https://www.klippel.de/wp-content/uploads/2012/12/AN_38_Nearfield_Measurement_with_Multiple_Drivers_-and_Ports2.pdf"
+  ],
+  "copia_libera": [
+   "https://www.klippel.de/wp-content/uploads/2012/12/AN_38_Nearfield_Measurement_with_Multiple_Drivers_-and_Ports2.pdf"
+  ],
+  "riscontro_link": "PDF del produttore: revisione 1.1 e aggiornamento dichiarato, tre pagine.",
+  "filone": "5 misura",
+  "proposta": "MS-420",
+  "riscontro": "MS-420",
+  "stato_verifica": "verificata",
+  "data_verifica": "2026-12-21",
+  "provenienze": [
+   "proposta",
+   "scaricata"
+  ],
+  "pdf": "klippelan38.pdf",
+  "stato_pdf": "scaricato"
+ },
+ {
+  "citekey": "klippelan39",
+  "titolo": "Merging Near and Far Field Measurements",
+  "autori": "{Klippel}",
+  "anno": 2022,
+  "tipo": "manual",
+  "sede": "Klippel Application Note AN 39",
+  "doi": "",
+  "riferimento": "Klippel, AN 39, Merging Near and Far Field Measurements, rev. 1.0, ultimo aggiornamento 19 dicembre 2022",
+  "url": [
+   "https://www.klippel.de/wp-content/uploads/2014/01/AN_39_Merging_Near_and_Farfield_Measurements.pdf"
+  ],
+  "copia_libera": [
+   "https://www.klippel.de/wp-content/uploads/2014/01/AN_39_Merging_Near_and_Farfield_Measurements.pdf"
+  ],
+  "riscontro_link": "PDF del produttore: revisione 1.0, ultimo aggiornamento 2022-12-19 verificato visivamente a p. 7; anno riferito a questo aggiornamento.",
+  "filone": "5 misura",
+  "proposta": "MS-420",
+  "riscontro": "MS-420",
+  "stato_verifica": "verificata",
+  "data_verifica": "2026-12-21",
+  "provenienze": [
+   "proposta",
+   "scaricata",
+   "tesi2020"
+  ],
+  "chiavi_alternative": [
+   "tesi2020-077"
+  ],
+  "pdf": "klippelan39.pdf",
+  "stato_pdf": "scaricato"
  },
  {
   "citekey": "klipsch1943improved",
@@ -47855,7 +47937,7 @@
  {
   "citekey": "mancinelli2003manuale",
   "titolo": "Manuale di illuminotecnica teatrale",
-  "autori": "S. Referente-Fornitore-1",
+  "autori": "S. Mancinelli",
   "anno": "2003",
   "sede": "",
   "doi": "",
@@ -73084,16 +73166,6 @@
   "titolo": "Working In Tandem: Combining Near And Far Field Measurements - ProSoundWeb",
   "riferimento": "J. Begin, \"Working In Tandem: Combining Near And Far Field Measurements - ProSoundWeb,\" 2019. [Online]. Available: https://www.prosoundweb.com/working-in-tandem- combining-near-and-far-field-measurements/. [Accessed: 19-Apr-2020].",
   "anno": "2020",
-  "provenienze": [
-   "tesi2020"
-  ],
-  "stato_pdf": "assente"
- },
- {
-  "citekey": "tesi2020-077",
-  "titolo": "Merging Near and Far Field Measurements",
-  "riferimento": "W. Klippel, \"Merging Near and Far Field Measurements,\" Appl. Note to KLIPPEL R&D Syst., 2014.",
-  "anno": "2014",
   "provenienze": [
    "tesi2020"
   ],

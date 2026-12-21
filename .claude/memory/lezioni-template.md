@@ -131,3 +131,7 @@ La copia delle configurazioni private richiede nomi esatti; un filtro di estensi
 ## L-030 - 2026-12-18 - Il peso precede la scelta della destinazione di una copia
 
 Alla domanda sulla cartella del backup il proprietario risponde che dipende dal peso. La ricognizione per metadati misura quindici file e 104,08 MB; copia e recupero richiedono circa il doppio e viene comunicato un margine complessivo. Con questi dati il proprietario sceglie la cartella privata del progetto. La norma degli artefatti ora richiede questa informazione prima della domanda sulla destinazione, distinguendo stima e misura. La prova locale resta distinta dal deposito esterno. Evidenza MS-419.
+
+## L-031 - 2026-12-21 - Una formula estratta richiede il controllo degli operatori e un caso discriminante
+
+L'estrazione testuale di AN 38 perde la radice del rapporto delle superfici. Entrambe le forme sono adimensionali. La pagina originale e Keele p. 161 confermano la radice; la relazione indipendente fra portata e pressione, con due sorgenti in opposizione, dà zero col peso corretto e 0,5 con quello alterato. La fase omessa produce invece 2. Conservare pagina, impronta dell'esemplare, ipotesi e controprova prima dell'uso operativo. Evidenza MS-420, dossier nearfield-raccordo; il nuovo facsimile di Keele mantiene una ricevuta distinta dall'esemplare su J. Norma condivisa aggiornata alla fonte canonica; pubblicazione manuale separata.

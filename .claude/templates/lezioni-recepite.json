@@ -1927,5 +1927,13 @@
     "data": "2026-12-18",
     "dove": ".claude/rules/artefatti-temporanei.md",
     "parita": "istruzioni"
+  },
+  {
+    "progetto": "941bd9d8c31a",
+    "id": "L-031",
+    "commit": "",
+    "data": "2026-12-21",
+    "dove": ".claude/skills/prove-che-misurano/FONTI-E-ARTEFATTI.md",
+    "parita": "istruzioni"
   }
 ]

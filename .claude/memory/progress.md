@@ -10,6 +10,18 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-21 - Lotto fonti del campo vicino, MS-420
+
+Il primo preflight completo si ferma sul solo fix-dashes: diciassette trattini en in cinque Markdown. La prima correzione dei quattro documenti sulle fonti lascia un intervallo nella scheda A24; il controllo globale lo rileva. Normalizzati tutti con lo strumento canonico, senza alterare formule o riferimenti; il produttore privato conserva la stessa normalizzazione. Log precedenti preservati. La qualifica finale segue questa correzione e tutti i file privati di consegna, come richiesto da L-027.
+
+Base c596851, chiusura MS-419 verificata. Tre PDF registrati, letture mirate con impronte e pagine; nuovo facsimile Keele distinto da J e preprint. Derivazione del peso per raggio, cancellazione e due forme alterate nel dossier; scheda A24 precisata. AN 39 datata dall'aggiornamento interno 2022-12-19. PA-027 mantiene altre letture e vault su J assente; tutor e prove fisiche sospesi.
+
+**Didattica:** approfondimento 22, operatori e fase nelle formule estratte.
+
+**Template:** L-031 recepita alla fonte; stage, HEAD e 46 altri file locali preservati. Pubblicazione manuale separata. Il controllo della ricevuta ha fermato la prima esecuzione per un nome di progetto passato come percorso: rimosso soltanto quel record creato dal lotto e riusato il nome canonico. Corretto prima della consegna anche il rapporto dei raggi nell'esempio, ora 2:1. Nessuna risoluzione o modifica estranea sovrascritta.
+
+File scritti: dossier, proposte e registri delle fonti, tre schede, scheda di acquisizione, biblioteca e pendenze, roadmap, memoria e didattica, timeline e indici derivati. Calcoli ripetibili e ricevute in _notes/pa027-nearfield-20261218. Zero subagent; Git mutante e rilascio manuali.
+
 ## 2026-12-16 - Sviluppo fino alla consegna sulla rete di casa, MS-413, avvio del piano
 
 **Didattica:** voce 17 e refactor-17-lavoro-chiusura-e-residuo.md; risultato, chiusura e residuo hanno riscontri distinti.

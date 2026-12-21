@@ -2,9 +2,9 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-18. La mappa contiene 362 identità e 587 punti d’uso nei 183 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-21. La mappa contiene 368 identità e 587 punti d’uso nei 184 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
-Letture documentate: 158 (1 a copertura integrale, 157 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
+Letture documentate: 164 (1 a copertura integrale, 163 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
 Le chiavi bibliografiche preesistenti restano nel registro canonico del vault. Questa mappa descrive gli usi, non sostituisce la biblioteca. Registrata, letta e verificata sono proprietà distinte: le fonti storiche da riconciliare non diventano lette perché censite. Le letture parziali restano parziali.
 
@@ -306,9 +306,15 @@ Il perimetro esclude template, guide ereditate, testi privati, appunti, altri re
 | [SRC-FOSI-V3-MANUAL](#src-fosi-v3-manual) | Fosi Audio V3 Product User Instruction | manuale_produttore | verificata | 3 |
 | [SRC-HIFIBERRY-DAC8X](#src-hifiberry-dac8x) | HiFiBerry DAC8x datasheet | datasheet_convertitore | verificata | 4 |
 | [SRC-JENSEN-AN003](#src-jensen-an003) | Interconnection of Balanced and Unbalanced Equipment | nota_tecnica | verificata | 1 |
+| [SRC-KEELE1974-AES](#src-keele1974-aes) | Keele 1974: metadati AES | metadati_bibliografici_istituzionali | verificata | 0 |
+| [SRC-KEELE1974-AUTORE](#src-keele1974-autore) | Keele 1974: pagina dell’autore | metadati_bibliografici_autore | verificata | 0 |
+| [SRC-KEELE1974-FACSIMILE](#src-keele1974-facsimile) | Low-Frequency Loudspeaker Assessment by Nearfield Sound-Pressure Measurement | paper | verificata | 0 |
+| [SRC-KEELE1974-OPENALEX](#src-keele1974-openalex) | OpenAlex W1523515104 | metadati_bibliografici | verificata | 0 |
 | [SRC-KERNEL-ALSA-PROC](#src-kernel-alsa-proc) | Proc Files of ALSA Drivers | documentazione_software_primaria | verificata | 2 |
 | [SRC-KERNEL-USB-ABI-7](#src-kernel-usb-abi-7) | USB stable sysfs ABI | documentazione_software_primaria | verificata | 2 |
 | [SRC-KERNEL-USB-SYSFS-7](#src-kernel-usb-sysfs-7) | USB sysfs attributes | documentazione_software_primaria | verificata | 2 |
+| [SRC-KLIPPEL-AN38](#src-klippel-an38) | Near Field Measurement of Systems with Multiple Drivers and Ports | nota_applicativa | verificata | 0 |
+| [SRC-KLIPPEL-AN39](#src-klippel-an39) | Merging Near and Far Field Measurements | nota_applicativa | verificata | 0 |
 | [SRC-LINUX-FLOCK](#src-linux-flock) | flock(2) - Linux manual page | documentazione_ufficiale | verificata | 2 |
 | [SRC-LOC-2006032818](#src-loc-2006032818) | Library of Congress, record MARC 2006032818: Understanding and crafting the mix: the art of recording | metadati_bibliografici_istituzionali | verificata | 2 |
 | [SRC-LOC-2010045009](#src-loc-2010045009) | Library of Congress, record MARC 2010045009: Mixing secrets for the small studio | metadati_bibliografici_istituzionali | verificata | 2 |
@@ -6477,6 +6483,92 @@ Uso in [docs/70-realizzazione/68-cablaggio-quattro-vie.md](../../docs/70-realizz
 Contesto locale: Behringer dichiara TRS bilanciato e massimo +16 dBu. Il resoconto su un esemplare con solo tip pilotato rende il diretto plausibile. Va ancora accertato il comportamento delle uscite effettive fra tip, ring e sleeve sotto carico di linea. Un'uscita flottante può richiedere un ricevitore differenziale per chiudere il pe
 
 
+## SRC-KEELE1974-AES
+
+Keele 1974: metadati AES
+
+MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.
+
+Fonte canonica: [https://aes.org/publications/elibrary-page/?id=2774](https://aes.org/publications/elibrary-page/?id=2774).
+
+Responsabile: AES.
+
+Versione: Articolo JAES 22(3), 154-162, aprile 1974.
+
+Verifica: verificata, data 2026-12-21. Titolo, autore, fascicolo e pagine; non il PDF riservato.
+
+Lettura: parziale. Titolo, autore, fascicolo e pagine; non il PDF riservato.
+
+Usi progettuali dichiarati: MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
+## SRC-KEELE1974-AUTORE
+
+Keele 1974: pagina dell’autore
+
+MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.
+
+Fonte canonica: [https://dbkeele.com/assessing-low-frequency-loudspeakers-nearfield-measurements/](https://dbkeele.com/assessing-low-frequency-loudspeakers-nearfield-measurements/).
+
+Responsabile: D. B. Keele Jr..
+
+Versione: Pagina pubblica consultata il 2026-12-21.
+
+Verifica: verificata, data 2026-12-21. Presentazione e dati bibliografici; nessun PDF ottenuto da questa pagina.
+
+Lettura: parziale. Presentazione e dati bibliografici; nessun PDF ottenuto da questa pagina.
+
+Usi progettuali dichiarati: MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
+## SRC-KEELE1974-FACSIMILE
+
+Low-Frequency Loudspeaker Assessment by Nearfield Sound-Pressure Measurement
+
+MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.
+
+Fonte canonica: [https://pearl-hifi.com/06_Lit_Archive/14_Books_Tech_Papers/Keele_D_B/LF_Near-field_Measurement.pdf](https://pearl-hifi.com/06_Lit_Archive/14_Books_Tech_Papers/Keele_D_B/LF_Near-field_Measurement.pdf).
+
+Impronta SHA-256: `0f1c8ecc3c5aeb08343dd9111ad679fcba1b46671e2ff00157e13b2324e31f36`.
+
+Responsabile: D. B. Keele Jr.; copia in archivio Pearl-Hifi.
+
+Versione: Articolo pubblicato 1974; nuovo facsimile di nove pagine.
+
+Verifica: verificata, data 2026-12-21. Lettura parziale pp. 154-156 e 160-161 del fascicolo; immagini verificate.
+
+Lettura: parziale. Lettura parziale pp. 154-156 e 160-161 del fascicolo; immagini verificate.
+
+Usi progettuali dichiarati: MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
+## SRC-KEELE1974-OPENALEX
+
+OpenAlex W1523515104
+
+MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.
+
+Fonte canonica: [https://openalex.org/W1523515104](https://openalex.org/W1523515104).
+
+Responsabile: OpenAlex.
+
+Versione: Record controllato il 2026-12-21.
+
+Verifica: verificata, data 2026-12-21. Titolo, anno, biblio, DOI nullo e is_retracted=false; non contenuto tecnico.
+
+Lettura: parziale. Titolo, anno, biblio, DOI nullo e is_retracted=false; non contenuto tecnico.
+
+Usi progettuali dichiarati: MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
 ## SRC-KERNEL-ALSA-PROC
 
 Proc Files of ALSA Drivers
@@ -6554,6 +6646,52 @@ Uso in [tools/ascolto_alsa.py](../../tools/ascolto_alsa.py), sezione «def linux
 Uso in [docs/60-dsp/61-camilladsp-manuale-tecnico.md](../../docs/60-dsp/61-camilladsp-manuale-tecnico.md), sezione «Provenienza, backup e riferimenti», riga 168.
 
 Contesto locale: - SRC-KERNEL-USB-SYSFS-7: sorgente sysfs USB, attributi VID/PID/seriale e assenza del seriale se non fornito. La pagina ABI stabile, SRC-KERNEL-USB-ABI-7, è stata
+
+
+## SRC-KLIPPEL-AN38
+
+Near Field Measurement of Systems with Multiple Drivers and Ports
+
+MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.
+
+Fonte canonica: [https://www.klippel.de/wp-content/uploads/2012/12/AN_38_Nearfield_Measurement_with_Multiple_Drivers_-and_Ports2.pdf](https://www.klippel.de/wp-content/uploads/2012/12/AN_38_Nearfield_Measurement_with_Multiple_Drivers_-and_Ports2.pdf).
+
+Impronta SHA-256: `092924af044cba5fbba0b41d9c6589a975728c9aa88ecc2f8d99eb47d774e00c`.
+
+Responsabile: Klippel.
+
+Versione: AN 38, rev. 1.1, 2012-11-30.
+
+Verifica: verificata, data 2026-12-21. Testo pp. 1-3; formula p. 2 riscontrata sull’immagine. Non esercitato il software Klippel.
+
+Lettura: parziale. Testo pp. 1-3; formula p. 2 riscontrata sull’immagine. Non esercitato il software Klippel.
+
+Usi progettuali dichiarati: MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
+
+
+## SRC-KLIPPEL-AN39
+
+Merging Near and Far Field Measurements
+
+MS-420: passaggi e condizioni del futuro protocollo A24; identità, lettura e uso distinti.
+
+Fonte canonica: [https://www.klippel.de/wp-content/uploads/2014/01/AN_39_Merging_Near_and_Farfield_Measurements.pdf](https://www.klippel.de/wp-content/uploads/2014/01/AN_39_Merging_Near_and_Farfield_Measurements.pdf).
+
+Impronta SHA-256: `d9693b90644edeb320a97c422a4314e4aec226708e8132c45c0f149c694dcebc`.
+
+Responsabile: Klippel.
+
+Versione: AN 39, rev. 1.0, ultimo aggiornamento 2022-12-19.
+
+Verifica: verificata, data 2026-12-21. Lettura mirata pp. 1-4, §4 p. 6 e dati editoriali p. 7; immagini pp. 2 e 7. LPM non qualificato.
+
+Lettura: parziale. Lettura mirata pp. 1-4, §4 p. 6 e dati editoriali p. 7; immagini pp. 2 e 7. LPM non qualificato.
+
+Usi progettuali dichiarati: MS-420, research-vault/nearfield-raccordo e scheda collaudo A24.
+
+Registrata come fonte locale o riferimento esplicito; uso documentato nella scheda collegata ai metadati.
 
 
 ## SRC-LINUX-FLOCK

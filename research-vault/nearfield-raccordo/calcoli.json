@@ -1,0 +1,43 @@
+{
+ "schema": "nearfield-ms420-1",
+ "data": "2026-12-21",
+ "natura": "Esempi sintetici; nessuna misura A24",
+ "ipotesi": "Pistoni circolari rigidi, basso ka, stessa origine temporale e riferimento lontano; portata proporzionale ad a*p_N.",
+ "cancellazione": {
+  "raggi_m": [
+   0.1,
+   0.05
+  ],
+  "pressioni_normalizzate": [
+   1.0,
+   -2.0
+  ],
+  "somma_portate_proporzionale": 0.0,
+  "rapporto_superfici": 0.25,
+  "peso_corretto": 0.5,
+  "somma_corretta": 0.0,
+  "controprova_radice_omessa": 0.5,
+  "controprova_fase_omessa": 2.0
+ },
+ "distanza": {
+  "z_su_a": 0.11,
+  "pressione_relativa": 0.8960318086422517,
+  "differenza_db": -0.9535314569225971,
+  "fonte": "Keele p. 156 eq. 7"
+ },
+ "rapporto_stampato": {
+  "superfici": [
+   133,
+   75
+  ],
+  "rapporto_raggi": 1.3316656236958786,
+  "differenza_db": 2.4879037757538573,
+  "fonte": "Keele p. 161"
+ },
+ "limite_dimostrativo": {
+  "c_m_s": 343,
+  "raggio_m": 0.1,
+  "f_ka_uno_hz": 545.9014548052011
+ },
+ "esito": "Relazione per portata e somma corretta concordano; le due forme alterate non cancellano."
+}

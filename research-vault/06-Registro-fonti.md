@@ -1,6 +1,6 @@
 ---
 tipo: registro
-aggiornato: 2026-12-03
+aggiornato: 2026-12-21
 generato-da: tools/registro-fonti.py
 ---
 # Registro delle fonti
@@ -11,14 +11,14 @@ generato-da: tools/registro-fonti.py
 
 | Provenienza | Voci |
 |---|---|
-| proposta | 29 |
+| proposta | 32 |
 | libreria | 4986 |
 | tesi2020 | 119 |
 | locale | 3281 |
-| scaricata | 23 |
-| totale dopo l'unione | 8177 |
+| scaricata | 26 |
+| totale dopo l'unione | 8178 |
 
-Voci lette per provenienza prima dell'unione: proposte 29, libreria nei gruppi pertinenti 5124, bibliografia della tesi 119, copie locali 3319, PDF scaricati 23.
+Voci lette per provenienza prima dell'unione: proposte 32, libreria nei gruppi pertinenti 5124, bibliografia della tesi 119, copie locali 3319, PDF scaricati 26.
 
 ## Fonti selezionate per la tesi
 
@@ -32,7 +32,10 @@ Sono le proposte dell'agente e i PDF scaricati. Da scaricare: 8.
 | [[cecchi2018review]] | 3 correzione | libreria, proposta, scaricata | scaricato |
 | [[dappolito1983lobing]] | 2 crossover | proposta, scaricata | scaricato |
 | [[hatziantoniou2000smoothing]] | 3 correzione | libreria, proposta | assente |
+| [[keele1974low]] | 5 misura | libreria, proposta, scaricata, tesi2020 | scaricato |
 | [[kirkeby1999inversion]] | 3 correzione | proposta | assente |
+| [[klippelan38]] | 5 misura | proposta, scaricata | scaricato |
+| [[klippelan39]] | 5 misura | proposta, scaricata, tesi2020 | scaricato |
 | [[leach2002inductance]] | 1 modello | libreria, proposta, scaricata | scaricato |
 | [[lipshitz1982audibility]] | 4 percezione | proposta | assente |
 | [[mueller2001sweeps]] | 5 misura | libreria, proposta, scaricata | scaricato |

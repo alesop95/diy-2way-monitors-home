@@ -30,6 +30,24 @@
   "byte": 518113
  },
  {
+  "file": "keele1974low.pdf",
+  "citekey": "keele1974low",
+  "sha256": "0f1c8ecc3c5aeb08343dd9111ad679fcba1b46671e2ff00157e13b2324e31f36",
+  "byte": 833892
+ },
+ {
+  "file": "klippelan38.pdf",
+  "citekey": "klippelan38",
+  "sha256": "092924af044cba5fbba0b41d9c6589a975728c9aa88ecc2f8d99eb47d774e00c",
+  "byte": 87713
+ },
+ {
+  "file": "klippelan39.pdf",
+  "citekey": "klippelan39",
+  "sha256": "d9693b90644edeb320a97c422a4314e4aec226708e8132c45c0f149c694dcebc",
+  "byte": 729104
+ },
+ {
   "file": "leach2002inductance.pdf",
   "citekey": "leach2002inductance",
   "sha256": "5b22ecca7b7d5ce669cb5afaffe1ca80ff569e51cc34b75b4edded9a41ff8e3c",

@@ -186,3 +186,9 @@ L’esecuzione del 2 dicembre ha completato tutte le 3.763 richieste in 6.208,6 
 ## Configurazioni private e conversazioni conservate
 
 Dal 18 dicembre 2026 il [piano dei privati](../../config/backup-privati.json) affianca quello della ricerca. Copia sette configurazioni nominate e gli archivi delle sessioni già conservati con ricevute. Il [recupero locale MS-419](../10-ambiente/backup-privati-e-recupero.md) verifica quindici file senza leggere le sorgenti originali; la copia esterna rimane distinta.
+
+## Lotto locale del campo vicino, MS-420
+
+Il 21 dicembre 2026 conclude la ricognizione iniziata il 18 sul tema woofer, condotto e raccordo. Tre PDF locali sono registrati nel manifesto; [coperture e metadati](../../research-vault/nearfield-raccordo/sources.md) distinguono i passaggi letti e gli esemplari. Il facsimile di Keele recuperato dall'archivio pubblico riproduce l'articolo del 1974, ma differisce nei byte da quello storico su J: la lettura rimane legata alla nuova impronta. Il preprint 1973 resta distinto. Nessun aggiornamento dello spoglio storico o del vault su disco assente.
+
+Il [risultato](../../research-vault/nearfield-raccordo/brief.md) deriva il peso per raggio dalla relazione fra portata e pressione, verifica un caso di cancellazione e documenta la radice persa nell'estrazione di AN 38. La scheda A24 ora richiede superfici, geometria, risposte complesse, banda valida e dati del raccordo. Sono condizioni per la futura acquisizione, senza una misura del prototipo o una nuova lezione del tutor. PA-027 conserva il residuo su J e le altre letture tematiche.

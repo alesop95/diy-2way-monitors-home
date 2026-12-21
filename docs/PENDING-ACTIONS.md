@@ -342,7 +342,7 @@ Condizione di sblocco. Il disco `J:` collegato, la conferma dell'utente su quali
 
 Criterio di completamento. Ogni cartella pertinente indicizzata e convertita. La biblioteca generata da uno strumento, con ogni fonte in almeno un gruppo. Il vault su `J:` aperto in Obsidian, con le note delle fonti e i collegamenti ai capitoli della tesi.
 
-Al 3 dicembre il perimetro storico è indicizzato e il primo spoglio GPU è concluso. Il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato) collega i materiali locali alla lettura nel progetto. Restano la verifica dei passaggi richiesti dalle nuove sezioni e la manutenzione del vault su disco.
+Al 3 dicembre il perimetro storico è indicizzato e il primo spoglio GPU è concluso. Il [metodo offline](90-riferimenti/biblioteca-e-vault-fonti.md#lavorare-anche-con-j-scollegato) collega i materiali locali alla lettura nel progetto. Restano la verifica dei passaggi richiesti dalle nuove sezioni e la manutenzione del vault su disco. MS-420 del 21 dicembre conclude un lotto locale sul campo vicino: tre esemplari, lettura mirata, controllo delle formule e aggiornamento della scheda A24. [Risultato e copertura](../research-vault/nearfield-raccordo/brief.md). J assente; tredici PDF protetti esclusi; voce ancora aperta.
 
 ## PA-029 - Portare nei progetti di acustica il rimando al vault delle fonti
 

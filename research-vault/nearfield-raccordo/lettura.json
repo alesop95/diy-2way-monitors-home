@@ -1,0 +1,43 @@
+{
+  "schema": "lettura-fonti-ms420-1",
+  "data": "2026-12-21",
+  "copertura_integrale_non_dichiarata": true,
+  "esemplari": [
+    {
+      "citekey": "keele1974low",
+      "pagine": "154-156,160-161 del fascicolo",
+      "controllo_immagini": [
+        1,
+        2,
+        3,
+        7,
+        8
+      ],
+      "file": "keele1974low.pdf",
+      "sha256": "0f1c8ecc3c5aeb08343dd9111ad679fcba1b46671e2ff00157e13b2324e31f36",
+      "byte": 833892
+    },
+    {
+      "citekey": "klippelan38",
+      "pagine": "1-3",
+      "controllo_immagini": [
+        2
+      ],
+      "file": "klippelan38.pdf",
+      "sha256": "092924af044cba5fbba0b41d9c6589a975728c9aa88ecc2f8d99eb47d774e00c",
+      "byte": 87713
+    },
+    {
+      "citekey": "klippelan39",
+      "pagine": "1-4; sezione 4 a p.6; dati editoriali p.7",
+      "controllo_immagini": [
+        2,
+        7
+      ],
+      "file": "klippelan39.pdf",
+      "sha256": "d9693b90644edeb320a97c422a4314e4aec226708e8132c45c0f149c694dcebc",
+      "byte": 729104
+    }
+  ],
+  "limiti": "Keele distinto dal PDF su J e dal preprint; AN39 LPM non qualificato; nessun collaudo fisico."
+}

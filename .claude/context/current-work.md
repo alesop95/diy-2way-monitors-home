@@ -6,11 +6,14 @@ covers-paths:
   - docs/**
   - tools/**
   - .claude/**
-last-verified-commit: 01feb583eb4c84f10b6a92acb7202670ce65b66f
+last-verified-commit: c59685177f4178437c8f037d37f14b270c6a6b80
 ---
 
 # Lavoro corrente
 
+## PA-027: lotto campo vicino concluso, MS-420
+
+Lotto locale PA-027 concluso sul perimetro di MS-420: tre PDF acquisiti con impronte e metadati, lettura mirata e protocollo A24 precisato. AN 38 p. 2 perde la radice nel testo estratto; immagine, Keele e controprova per portata confermano il peso sqrt(S_i/S_1). La cancellazione sintetica restituisce zero col peso corretto, 0,5 senza radice e 2 senza fase. Il nuovo facsimile Keele ha byte diversi dall'esemplare J e mantiene la propria ricevuta; coperture parziali esplicite. AN 39 dichiara ultimo aggiornamento 2022-12-19, verificato a p. 7. L-031 trasferita al template con ricevuta; altri lavori, stage e HEAD preservati. Dossier research-vault/nearfield-raccordo, scheda acquisizione A24 e approfondimento 22. PA-027 resta aperta per altre letture e vault su J, ora assente. Tutor e prove fisiche sospesi. Le sezioni sotto sono cronologia.
 
 ## Backup privati e recupero locale, MS-419
 

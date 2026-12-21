@@ -4,10 +4,14 @@ generated-from-branch: main
 generated-date: 2026-09-04
 covers-paths:
   - docs/**
-last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
+last-verified-commit: c59685177f4178437c8f037d37f14b270c6a6b80
 ---
 
 # Roadmap
+
+## Lotto fonti del 21 dicembre, MS-420
+
+Completato il lotto locale sul campo vicino: tre facsimili, letture mirate, somma complessa e raccordo documentati nel protocollo A24. PA-027 rimane aperta per ulteriori temi e manutenzione del vault su J; il disco è assente. La copia locale MS-419 dei privati è già verificata; PA-042 mantiene deposito esterno e audit della storia. La procedura per la prima LAN è consegnata, senza riaprire tutor o collaudi fisici. [Risultato e limiti del lotto](../../research-vault/nearfield-raccordo/brief.md).
 
 ## Consegna fino alla rete di casa, MS-413/415
 

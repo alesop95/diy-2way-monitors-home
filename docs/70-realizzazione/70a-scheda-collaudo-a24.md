@@ -70,6 +70,26 @@ Collegare lo [ZIP di collaudo del profilo](70-realizzazione-e-verifica.md#rappor
 | Estensione nel basso, se necessaria | Banda comune e frequenza di raccordo | Livello e ritardo applicati | Banda coperta dopo il raccordo | Sorgenti e curva composta |
 | Punto di ascolto, canale e posizione del microfono | | | | |
 
+### Campo vicino e raccordo nel basso
+
+Preparazione documentale MS-420 del 21 dicembre 2026; acquisizioni non eseguite. Il [lotto sulle fonti](../../research-vault/nearfield-raccordo/brief.md) deriva il peso per raggio e ne dichiara i limiti. Per ogni woofer e condotto conservare una riga separata e le risposte complesse originali. Nel modello a basso ka di AN 38 il peso è la radice del rapporto delle superfici efficaci; sommare i soli livelli o riallineare indipendentemente i picchi degli impulsi perde la fase necessaria alla ricostruzione.
+
+| Dato da conservare | Valore ed evidenza |
+|---|---|
+| Radiatore, superficie efficace e fonte del valore; raggio equivalente e unità | |
+| Microfono: asse, distanza dalla superficie, escursione e margine meccanico verificati | |
+| Eccitazione e guadagni comuni, filtri presenti, riferimento temporale preservato | |
+| Risposta complessa di ciascuna sorgente, cammini fino al punto comune e correzioni applicate | |
+| Banda valida per ciascuna misura: ka, rumore, flusso al condotto e ripetibilità | |
+| Geometria e convenzione di radiazione; distanza della risposta lontana | |
+| Finestra prima delle riflessioni e banda valida della misura lontana | |
+| Sovrapposizione valida, livello e ritardo del raccordo, residuo fra le curve | |
+| File grezzi, somma, curva composta e impronte; esito del confronto indipendente | |
+
+Il limite ideale $ka=1$ è un controllo preliminare, non certifica la banda reale. Se non esiste una sovrapposizione valida fra le due acquisizioni, fermare il raccordo e rivedere la misura. Il valore predefinito 400-500 Hz di AN 39 non fissa quello di A24. Sorgenti lontane fra loro o su facce diverse richiedono un modello geometrico appropriato; la conversione ideale semispazio/spazio intero non sostituisce la diffrazione del mobile. [Fonti e pagine verificate](../../research-vault/nearfield-raccordo/sources.md).
+
+### Consegna finale
+
 | Voce finale | Dato o prova |
 |---|---|
 | File di calibrazione individuale EMM-6, corrispondenza con lo strumento e caricamento verificato | |
