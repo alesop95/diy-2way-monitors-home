@@ -105,7 +105,7 @@ voci:
     livello: 3
     dove: template-claude-developing
     titolo: PA-003, residui storici del template e distribuzione
-    stato: "Ventidue lezioni ricevute e versionate nel template, MS-412. Restano i requisiti generici storici distinti dalla consegna dei monitor."
+    stato: "MS-421 porta a 32 le lezioni ricevute per questo progetto. Pulizia Windows e prova per entrambi i client corrette alla fonte canonica locale; pubblicazione e distribuzione manuali ancora separate. Restano i requisiti generici storici di PA-003."
     passo: "Verificare i residui generici elencati in PA-003 e la distribuzione manuale; le ventidue lezioni ricevute non sono da ripetere."
     fonte: "docs/PENDING-ACTIONS.md"
 

@@ -6,10 +6,14 @@ covers-paths:
   - docs/**
   - tools/**
   - .claude/**
-last-verified-commit: c59685177f4178437c8f037d37f14b270c6a6b80
+last-verified-commit: 3db57975776103f6f5e76d79a18951d452bb6bbe
 ---
 
 # Lavoro corrente
+
+## Pulizia Windows e parità, MS-421
+
+MS-420 chiusa dal proprietario in 3db5797: trentatré file, albero pulito e remoto verificato. MS-421 corregge il pulitore Windows sui file temporanei ReadOnly: diciannove prove, CLI su tre oggetti Git reali e sentinella conservata. Nessuna modifica degli attributi per hard link o target esterni; altri errori propagati. La riga Codex della parità ora esegue anche la pulizia; il guasto iniettato viene rilevato da entrambi i client. L-032 e codice alla fonte canonica, con 55 altri file locali e stage preservati; pubblicazione e distribuzione separate. Controllo aggiunto alla chiusura del progetto. Dettaglio didattico 23 e ricevute in _notes/pulizia-scratchpad-20261221. Preparazione fino alla LAN già consegnata; tutor, TrueNAS e verifiche fisiche mantengono le dipendenze precedenti. Le sezioni sotto sono cronologia.
 
 ## PA-027: lotto campo vicino concluso, MS-420
 

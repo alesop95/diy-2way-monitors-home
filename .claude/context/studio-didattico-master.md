@@ -231,3 +231,13 @@ Com'era e perché era fragile. L'estrazione di AN 38 perdeva una radice; il rapp
 Il salto di qualità. Pagina originale, derivazione per portata e controprova con sorgenti opposte distinguono le forme. La ricevuta nomina l'esemplare letto e la scheda di acquisizione conserva superfici, fase, geometria e banda comune. Le misure del prototipo restano da eseguire.
 
 Dove leggere il dettaglio: [Operatori e fase nelle fonti](refactor-22-operatori-e-fase-nelle-fonti.md).
+
+## 23. La pulizia e gli oggetti condivisi
+
+Contesto. MS-421 riproduce il blocco del pulitore sui temporanei Git di Windows.
+
+Com'era e perché era fragile. Le prove con file ordinari lasciavano invisibile ReadOnly. Una correzione generale degli attributi avrebbe cambiato anche una copia esterna collegata allo stesso oggetto. La riga Codex della parità non esercitava il pulitore.
+
+Il salto di qualità. Recupero limitato al file regolare con collegamento unico nel target validato, errori conservati e prova condivisa per i due client. Diciannove casi e la CLI su oggetti Git reali misurano il comportamento; il caso con hard link distingue la guardia necessaria.
+
+Dove leggere il dettaglio: [Pulizia, attributi e parità](refactor-23-pulizia-attributi-e-parita.md).

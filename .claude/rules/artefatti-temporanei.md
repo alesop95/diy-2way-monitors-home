@@ -9,3 +9,7 @@ Lo stesso vale per lo scratchpad che il client assegna alla sessione: script, us
 ## Ingombro prima della destinazione per una copia
 
 Per archivi e copie di dati, misura prima il perimetro dai metadati e comunica il peso dei sorgenti e lo spazio per copia, verifica e recupero. Distingui dimensione misurata e stima della compressione. Chiedi poi la destinazione con questi elementi; una prova sullo stesso volume conserva distinto il deposito su un supporto separato.
+
+## File temporanei ReadOnly su Windows
+
+Il pulitore può togliere il solo attributo ReadOnly da file regolari con un unico collegamento, nel target già validato. Gli oggetti condivisi tramite hard link restano un errore, per non cambiare gli attributi di altre copie. ACL e altri errori di accesso non si aggirano. Il modo a vuoto conserva file e attributi; l'elenco completo dei target viene validato prima di qualsiasi modifica. La prova della pulizia viene eseguita per entrambi i client, oltre alla verifica di assegnazione e permessi dello scratchpad.

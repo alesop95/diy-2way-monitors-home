@@ -6901,3 +6901,13 @@ Tre esemplari acquisiti: articolo Keele 1974 da archivio pubblico e note Klippel
 Il testo estratto di AN 38 perde la radice del rapporto di superfici. La pagina originale e Keele p. 161 la confermano; la derivazione dalla portata produce il peso per raggio. Controprova sintetica: portate uguali e opposte, somma corretta zero, 0,5 senza radice, 2 senza fase. Verificati anche rapporto stampato, distanza relativa 0,11 e limite ka=1 su quote dimostrative. Scheda A24 estesa a superfici, geometria, riferimento temporale, curve complesse, bande valide e raccordo; nessuna frequenza predefinita trasferita automaticamente.
 
 Didattica: approfondimento 22 e dossier research-vault/nearfield-raccordo. Template: L-031 recepita nella norma condivisa alla fonte canonica; altri lavori locali, stage e HEAD preservati. Nessun subagent, commit, push o deploy eseguito. PA-027 resta aperta per vault e ulteriori temi. Controlli finali e perimetro della chiusura nelle ricevute private del lotto.
+
+## MS-421 - 2026-12-21 - Pulizia dei temporanei ReadOnly e verifica per entrambi i client
+
+Fase servita: manutenzione locale per proseguire lo sviluppo, dopo la chiusura MS-420 in 3db5797. Il proprietario autorizza a continuare. Nell'ultima pulizia il tool si era fermato su oggetti Git ReadOnly; il ricorso manuale aveva normalizzato 292 file delle sole fixture prima del secondo tentativo. La preparazione software fino alla LAN è già consegnata; tutor e verifiche fisiche sospesi.
+
+Due prove riproducono il difetto precedente. Il pulitore ora gestisce il solo attributo ReadOnly di file regolari, con collegamento unico e risolti dentro il target già validato. Non modifica ACL, non normalizza hard link e conserva gli altri errori. Un caso reale con hard link rivela il cambiamento della copia esterna e fa introdurre la guardia prima della promozione. Diciannove casi verdi su Windows e Python 3.13.14; CLI su repository Git reale con tre oggetti ReadOnly, modo a vuoto e sentinella esterna al target riscontrati.
+
+L'iniezione di un errore nel pulitore faceva cadere Claude e lasciava verde Codex: la riga scratchpad di Codex esercitava solo il ponte. Il controllo condiviso ora esegue la pulizia per entrambi; le due prove di parità passano sia qui sia nella fonte e rilevano il guasto iniettato. Controllo del pulitore aggiunto alla chiusura ordinaria del progetto.
+
+Template: L-032, codice e norma trasferiti con ricevuta; stage, HEAD e 55 altri file locali a monte preservati. La pubblicazione e l'allineamento degli altri progetti restano manuali. Didattica: approfondimento 23. Ricevute private in _notes/pulizia-scratchpad-20261221; nessun subagent, commit, push o deploy eseguito dall'agente.

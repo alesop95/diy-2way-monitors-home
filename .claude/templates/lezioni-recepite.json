@@ -1935,5 +1935,13 @@
     "data": "2026-12-21",
     "dove": ".claude/skills/prove-che-misurano/FONTI-E-ARTEFATTI.md",
     "parita": "istruzioni"
+  },
+  {
+    "progetto": "941bd9d8c31a",
+    "id": "L-032",
+    "commit": "",
+    "data": "2026-12-21",
+    "dove": ".claude/templates/tools/pulisci-scratchpad.py",
+    "parita": "scratchpad"
   }
 ]

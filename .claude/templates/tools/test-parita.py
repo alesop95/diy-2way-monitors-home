@@ -177,13 +177,13 @@ def divieti(client):
 
 
 def scratchpad(client):
+    pulito, pulizia = esegui([sys.executable, str(QUI / "pulisci-scratchpad.py"), "--autotest"])
     if client == "claude":
-        ok, ultima = esegui([sys.executable, str(QUI / "pulisci-scratchpad.py"), "--autotest"])
         permesso = "pulisci-scratchpad" in (AGENTI / "tools" / "merge-claude-settings.js").read_text(encoding="utf-8")
-        return ok and permesso, ultima
-    ok, ultima = esegui([sys.executable, str(QUI / "codex-ponte.py"), "--autotest"])
+        return pulito and permesso, pulizia
+    ponte, dettaglio = esegui([sys.executable, str(QUI / "codex-ponte.py"), "--autotest"])
     regole = "pulisci-scratchpad.py" in (AGENTI / "tools" / "codex-account.py").read_text(encoding="utf-8")
-    return ok and regole, ultima
+    return pulito and ponte and regole, f"pulizia: {pulizia}; ponte: {dettaglio}"
 
 
 def wipe(client):

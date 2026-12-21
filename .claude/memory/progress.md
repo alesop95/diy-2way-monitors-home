@@ -10,6 +10,14 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-21 - Pulizia ReadOnly e prova per entrambi i client, MS-421
+
+Base 3db5797, chiusura precedente verificata con albero pulito e lettura diretta del remoto. Riprodotti due fallimenti su file e albero ReadOnly; diciannove prove verdi dopo la correzione. Un hard link reale smentisce il primo tentativo: aggiunta la condizione di collegamento unico. La CLI elimina tre oggetti Git realmente ReadOnly e conserva il file sentinella fuori target. La prova Codex precedente ignorava il guasto del pulitore; la nuova verifica condivisa lo rileva per entrambi i client. Misure su Windows con Python 3.13.14; nessuna attestazione di esecuzione su altri sistemi.
+
+**Template:** L-032 trasferita con codice, prove, norma e ricevuta scratchpad. Preservati stage, HEAD e 55 altri file locali; handoff proprio in _notes/lezioni-diy-20261221-pulizia. Pubblicazione manuale separata.
+
+**Didattica:** approfondimento 23, file, attributi e oggetti condivisi nella pulizia. File scritti: strumenti condivisi e norma, controllo ordinario, memoria, capitolo didattico, roadmap e indici derivati, registro operativo e timeline. Nessun tutor, hardware o runtime audio modificato; zero subagent e nessun commit, push o deploy dell'agente.
+
 ## 2026-12-21 - Lotto fonti del campo vicino, MS-420
 
 Il primo preflight completo si ferma sul solo fix-dashes: diciassette trattini en in cinque Markdown. La prima correzione dei quattro documenti sulle fonti lascia un intervallo nella scheda A24; il controllo globale lo rileva. Normalizzati tutti con lo strumento canonico, senza alterare formule o riferimenti; il produttore privato conserva la stessa normalizzazione. Log precedenti preservati. La qualifica finale segue questa correzione e tutti i file privati di consegna, come richiesto da L-027.
