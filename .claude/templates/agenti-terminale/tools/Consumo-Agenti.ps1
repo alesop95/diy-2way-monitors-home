@@ -9,9 +9,9 @@
   e' precisamente lo spreco che il setup multi-account esiste per evitare.
 
   Legge i contatori locali tramite una versione fissata di ccusage, senza
-  inviare sessioni o contatori altrove. Il primo avvio di npx puo' scaricare
+  inviare sessioni o contatori altrove. Il primo avvio di npx, se manca la versione fissata, scarica
   il programma; --offline evita il recupero dei prezzi. Prima di costruire
-  strumentazione si guarda che cosa il sistema produce gia'.
+  strumentazione si guarda che cosa il sistema produce da solo.
 
   ATTENZIONE alla lettura del risultato, perche' e' il punto in cui si sbaglia:
   la colonna in valuta e' NOZIONALE, cioe' quanto quei token costerebbero a
@@ -23,7 +23,7 @@
   Finestra in giorni. Default 1, cioe' oggi.
 
 .PARAMETER Dettaglio
-  Mostra anche i JSON completi gia' letti, uno per radice, senza nuove richieste.
+  Mostra anche i JSON completi letti in precedenza, uno per radice, senza nuove richieste.
 
 .PARAMETER Json
   Emette il riepilogo come JSON, per usarlo da un altro strumento.
@@ -48,6 +48,10 @@ param(
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
+# In modalita JSON l'uscita e' letta da un programma come UTF-8: Windows PowerShell 5.1 scrive
+# con la codifica della console, e un messaggio d'errore con un carattere fuori da ASCII rendeva
+# il JSON illeggibile (prova test_schema_sconosciuto_non_diventa_consumo_zero, 2026-12-21).
+if ($Json) { [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding $false }
 
 function Trova($prefisso) {
   @(Get-ChildItem -LiteralPath $env:USERPROFILE -Directory -Filter "$prefisso*" -ErrorAction SilentlyContinue |
@@ -102,7 +106,7 @@ foreach ($r in $radici) {
   try {
     $argomentiCcusage = @('--yes', $pacchettoCcusage, $sorgente, 'daily', '--since', $da, '--json', '--offline')
     if ($sorgente -eq 'codex') { $argomentiCcusage += '--no-cost' }
-    $out = & npx @argomentiCcusage 2>$null | Out-String
+    $out = & 'npx' @argomentiCcusage 2>$null | Out-String
     if ($LASTEXITCODE -ne 0) { throw ('ccusage ha restituito codice {0}' -f $LASTEXITCODE) }
     $j = $out | ConvertFrom-Json -ErrorAction Stop
     if ($null -eq $j -or $j.PSObject.Properties.Name -notcontains 'daily' -or $j.daily -isnot [array]) {

@@ -38,6 +38,19 @@
           }
         ]
       }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 .claude/templates/tools/codex-ponte.py Stop",
+            "commandWindows": "python .claude/templates/tools/codex-ponte.py Stop",
+            "timeout": 60,
+            "statusMessage": "Hook di progetto da .claude/settings.json"
+          }
+        ]
+      }
     ]
   }
 }
