@@ -10,6 +10,18 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-22 - Controllo dell'interfaccia dalla console Studio, MS-425
+
+Chiusura MS-424 riscontrata in 484dd2e. Preparato tools/osserva_lan_studio.py per la console di PA-022. I comandi ip di sola lettura restituiscono indirizzo, MAC e gateway per l'interfaccia dichiarata. Il risultato distingue dati coerenti, incompleti e non leggibili. La prenotazione DHCP, l'impronta SSH e la connessione dal client di casa restano passaggi distinti. Ricerca nel catalogo e nei filoni senza un pacchetto applicabile a questo controllo.
+
+Sette prove rosse prima del modulo e verdi dopo. Due controprove su copie causano due fallimenti quando il filtro dell'interfaccia viene tolto e un fallimento quando si ignora il collegamento. Il banco Linux isolato con dati sintetici riscontra i codici 0, 1 e 2. Il mock iniziale delle mutazioni dava un KeyError quando mancava il campo del rifiuto. Usare get per confrontare l'esito ha reso esplicito il comportamento che manca. Produttore e ricevute in _notes/lan-studio-20261222.
+
+**Didattica:** voce 27 del master e refactor-27-scheda-lan-dalla-console.md sulla corrispondenza tra dichiarazioni della stessa interfaccia.
+
+**Template:** applicati il riscontro dal detentore del dato e il confine delle prove di integrazione già in prove-che-misurano. Il caso resta un'applicazione specifica di PA-022. Al runbook si aggiunge il recupero privato MS-419 già verificato, con deposito esterno ancora in PA-042.
+
+File toccati: CLI e test della prima LAN, elenco dei controlli, runbook, memoria, didattica, deployment, roadmap, pendenze, registro e timeline.
+
 ## 2026-12-22 - Recupero delle due campagne A24, MS-424
 
 Chiusura MS-423 riscontrata in e1e31b8. Esteso il banco A24 a due campagne con cinque direzioni ciascuna. Le CLI eseguono somma vicina, raccordo e collaudo; dopo lo spostamento della cartella originale, il banco ripete il collaudo e ricostruisce le curve dirette dagli allegati ripristinati dallo ZIP. Entrambi i dataset e le dieci curve coincidono byte per byte, con risposte distinte per esemplare. La suite A24 passa 15 prove.

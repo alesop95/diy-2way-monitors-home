@@ -10,6 +10,10 @@ last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 
 # Stack del progetto
 
+## Riscontro da console per la prima LAN, MS-425 del 22 dicembre 2026
+
+tools/osserva_lan_studio.py legge il JSON di iproute2 con la libreria standard Python. Abbina un indirizzo IPv4, il MAC e il gateway all'interfaccia scelta sulla console e distingue stato incompleto da comando fallito. tools/test_osserva_lan_studio.py verifica errori, ambiguità e due interfacce con route distinte. La prova della CLI usa dati sintetici in Linux isolato. [Procedura da console](../../docs/10-ambiente/arrivo-sulla-rete-di-casa.md#riscontro-di-indirizzo-mac-e-gateway).
+
 ## Banco completo delle campagne A24, MS-424 del 22 dicembre 2026
 
 tools/test_collaudo_a24.py esercita anche somma vicina e raccordo per entrambe le casse. Il collaudo archivia i dati diretti e gli allegati dichiarati. Il banco ricalcola dallo ZIP e verifica separatamente che gli allegati permettano di rifare somma e raccordo. Dieci curve rigenerate coincidono con quelle usate dal collaudo e mantengono livello e fase attesi per ciascuna cassa. Il codice di produzione conserva i formati e le CLI esistenti. [Consegna e recupero](../../docs/70-realizzazione/70c-somma-campo-vicino.md#consegna-delle-due-casse-e-recupero-dallo-zip-a24).

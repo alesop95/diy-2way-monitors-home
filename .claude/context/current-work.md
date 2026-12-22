@@ -11,6 +11,12 @@ last-verified-commit: 0e6b126c6661b7ebe6eb7e7554dbd38ccd8b1b2d
 
 # Lavoro corrente
 
+## Prima LAN Studio, MS-425 del 22 dicembre 2026
+
+MS-424 chiusa in 484dd2e. MS-425 aggiunge tools/osserva_lan_studio.py come riscontro da console per PA-022. Legge IPv4 con prefisso, MAC e gateway della stessa interfaccia e marca preparazione coerente, dati incompleti o errore di lettura. Sette prove e tre esiti della CLI in Linux isolato. Due mutazioni rilevano la route attribuita all'interfaccia sbagliata e il collegamento inattivo. Il runbook mantiene i comandi manuali e registra il recupero dei privati concluso in MS-419. Sullo Studio reale restano da osservare lease, impronta host e autenticazione dal client domestico.
+
+Le sezioni sotto sono cronologia.
+
 ## Recupero delle campagne A24, MS-424 del 22 dicembre 2026
 
 MS-423 chiusa in e1e31b8. MS-424 verifica il percorso sintetico A24 per entrambe le casse, da woofer e condotto separati al raccordo nelle cinque direzioni, al collaudo e al recupero dallo ZIP. I due dataset e le dieci curve dirette rigenerate coincidono con le copie archiviate. Quindici prove A24 verdi. Due controprove mostrano che il ricalcolo finale può riuscire anche con canali duplicati o un ingresso grezzo omesso, difetti intercettati ripetendo le derivazioni a monte. La guida 70c indica gli allegati da conservare. PA-014 attende la catena reale e il prototipo. Preparazione fino alla rete di casa già consegnata.

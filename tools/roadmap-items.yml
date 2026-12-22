@@ -215,7 +215,7 @@ voci:
     livello: 4
     dove: "macchina Ubuntu e rete di casa"
     titolo: "Arrivo sulla rete domestica e deposito TrueNAS"
-    stato: "MS-415 consegna la procedura: console, DHCP, client reale, identità SSH, Agenda; prima LAN distinta dal futuro deposito TrueNAS. Nessuna prova domestica eseguita."
+    stato: "MS-415 consegna la procedura per console, DHCP, client reale, identità SSH e Agenda. MS-425 aggiunge il riscontro da console di indirizzo, MAC e gateway con prova isolata. La prima LAN precede il futuro deposito TrueNAS. Il riscontro domestico resta da eseguire."
     passo: "Quando Studio sarà a casa, partire dalla console con ip -4 -br address e seguire docs/10-ambiente/arrivo-sulla-rete-di-casa.md. TrueNAS resta nel proprio progetto."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35

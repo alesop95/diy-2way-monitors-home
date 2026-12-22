@@ -23,7 +23,7 @@ TrueNAS può essere ancora in preparazione quando Studio viene collegato alla LA
 
 Chiudere questa milestone sulla postazione con `chiudi`, dopo il riscontro dei controlli. Tenere disponibili progetto e ripresa privata. I backup Veeam esterni del 19 novembre e del 7 dicembre hanno ricevute distinte: individuare il supporto prima di contarli come disponibili al nuovo posto. Non cancellare i punti precedenti e non avviare un nuovo Full per il solo trasferimento. Sul deposito locale erano presenti cinque punti; prima di una nuova corsa vanno riesaminati conservazione e spazio.
 
-Veeam conserva Studio. La copia permanente dei dati privati della postazione è distinta: mirror, SQLite, fonti locali e tesi seguono [il piano di ricerca](../90-riferimenti/biblioteca-e-vault-fonti.md#copia-e-recupero-dei-dati-della-ricerca). Pattern, mappa e sostituzioni di anonimizzazione e configurazioni private non sono inclusi nei sei gruppi del piano corrente. La conservazione separata resta in PA-042: non formattare o dismettere la postazione contando sul solo repository pubblico. Nessun nuovo backup esterno è stato creato durante questa consegna.
+Veeam conserva Studio. Per la postazione, mirror, SQLite, fonti locali e tesi seguono [il piano di ricerca](../90-riferimenti/biblioteca-e-vault-fonti.md#copia-e-recupero-dei-dati-della-ricerca). Pattern, mappa, sostituzioni di anonimizzazione e altre configurazioni nominate sono nella [copia privata separata di MS-419](backup-privati-e-recupero.md), insieme alle quattro fotografie della conversazione e alle rispettive ricevute. Il recupero dei quindici file è stato verificato sullo stesso volume. Il deposito su un supporto distinto e l'audit della storia rimangono in PA-042.
 
 Arrestare normalmente Ubuntu prima di togliere alimentazione. Tenere monitor e tastiera disponibili per il primo avvio: SSH non è ancora una via di recupero finché non è verificato sulla nuova rete.
 
@@ -37,7 +37,27 @@ ip -4 -br address
 
 Serve un’interfaccia attiva con un indirizzo della LAN, oltre al loopback. Se manca, fermarsi e verificare cavo, porta e DHCP del router dalla console. Cambiare l’alias sul client non risolve l’assenza del lease.
 
-Dopo aver letto l’esito, i passi successivi di sola lettura sono:
+### Riscontro di indirizzo, MAC e gateway
+
+Se sulla console è già presente `tools/osserva_lan_studio.py`, dal clone di Studio usare il controllo aggiunto in MS-425. Indicare il nome dell'interfaccia collegata al router, letto dall'uscita precedente o da `ip -br link`.
+
+```bash
+cd "$HOME/diy-2way-monitors-home"
+read -r -p "Interfaccia collegata al router: " interfaccia_lan
+python3 -B tools/osserva_lan_studio.py --interfaccia "$interfaccia_lan"
+```
+
+Il controllo legge la configurazione IPv4 locale con `iproute2`. Per l'interfaccia scelta riporta MAC corrente, indirizzo con prefisso e gateway sulla stessa sottorete. Serve una sola scelta per indirizzo e gateway. Il risultato ha ora UTC e va conservato in privato.
+
+| Uscita | Risultato | Passo |
+|---|---|---|
+| 0 | `dati_coerenti` | Annotare i valori e confrontarli con il lease sul router. |
+| 1 | `dati_incompleti` | Leggere `motivo`: interfaccia o collegamento, IPv4 o gateway assenti, ambigui o incoerenti. |
+| 2 | `lettura_non_riuscita` | Controllare il comando `ip` sulla console o usare la lettura manuale. |
+
+`connessione_provata` resta falso. Il riscontro riguarda configurazione e stato locale del collegamento. Il lease stabile richiede una nuova lettura dopo la prenotazione e il rinnovo, e l'accesso remoto si prova dal PC effettivo al passo 2.
+
+Per una copia di Studio precedente a MS-425, usare i comandi di sola lettura già disponibili. `hostname` e l'impronta pubblica servono anche dopo il riscontro automatico.
 
 ```bash
 ip -4 route

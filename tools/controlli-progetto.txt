@@ -77,3 +77,4 @@ lint-didattica.py --self-test
 ../.claude/templates/tools/pulisci-scratchpad.py --autotest
 
 test_campo_vicino.py
+test_osserva_lan_studio.py

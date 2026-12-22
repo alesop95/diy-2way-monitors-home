@@ -10,6 +10,10 @@ last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 
 # Deployment
 
+## Riscontro locale della prima LAN, MS-425
+
+La [procedura da console](../../docs/10-ambiente/arrivo-sulla-rete-di-casa.md#riscontro-di-indirizzo-mac-e-gateway) riporta il comando di sola lettura per l'interfaccia collegata. La CLI è qualificata su dati fittizi, con comandi manuali disponibili per la copia già installata su Studio. PA-022 richiede ancora il riscontro reale a casa, compresi identità dell'host e PC client. Il recupero del backup privato della postazione è verificato in MS-419 sullo stesso volume, il deposito distinto resta PA-042.
+
 ## Consegna della prima LAN, MS-415
 
 La procedura è in docs/10-ambiente/arrivo-sulla-rete-di-casa.md: console, indirizzo stabile, identità dell’host, client effettivo e stato utente. Nessun rilascio o intervento remoto eseguito in questa passata. Ultima ricevuta installata MS-397, clone 7915d59; le modifiche locali successive richiedono un rilascio esplicito solo quando pertinente. TrueNAS è una dipendenza del deposito definitivo, non del primo accesso LAN.

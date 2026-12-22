@@ -6941,3 +6941,11 @@ Dopo e1e31b8 viene collaudato il percorso completo di PA-014 con due campagne si
 Quindici prove A24 verdi. Le due controprove su copie della fixture sostituiscono il dataset destro con quello sinistro oppure omettono la curva sorgente del condotto destro. Il ricalcolo del rapporto finale continua a passare. Il confronto delle curve recuperate rileva la sostituzione e la ripresa del bundle rileva il file mancante. Prove e produttore in _notes/banco-coppia-20261222.
 
 La guida 70c elenca gli allegati necessari. Approfondimento 26, memoria, roadmap e pendenze riportano la distinzione tra recupero del collaudo e delle campagne. L-029 e la prova di integrazione sono già recepite nel template. Acquisizione fisica e qualifica del prototipo restano le dipendenze di PA-014.
+
+## MS-425 - 2026-12-22 - Riscontro dalla console per la prima LAN
+
+Dopo 484dd2e viene preparato un controllo locale per PA-022. tools/osserva_lan_studio.py legge le uscite JSON di ip per indirizzi e route. Il MAC corrente, l'indirizzo IPv4 col prefisso e il gateway appartengono all'interfaccia dichiarata. I codici distinguono dati coerenti, dati incompleti e lettura fallita. Il controllo misura lo stato locale, prima del rinnovo del lease e della prova dal client domestico.
+
+Sette prove inizialmente rosse, poi verdi. Rimuovere il filtro sul nome dell'interfaccia produce due fallimenti, togliere il riscontro del collegamento attivo ne produce uno. Le prove agiscono su copie. La CLI in un container Linux isolato restituisce 0, 1 e 2: i primi due esiti usano risposte strutturate fittizie, il terzo usa un comando ip incompatibile. Riscontri in _notes/lan-studio-20261222.
+
+Il runbook conserva la lettura manuale per il clone già installato su Studio e aggiorna la conservazione dei privati con il recupero MS-419. L'approfondimento 27 e le schede descrivono il confine del controllo. La prova di integrazione applica la norma già recepita nel template. PA-022 resta aperta fino al collegamento dalla rete di casa. Nessun aggiornamento di Studio o TrueNAS in questo lotto.

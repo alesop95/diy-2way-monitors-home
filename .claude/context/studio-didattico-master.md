@@ -271,3 +271,13 @@ Com'era e perché era fragile. Il ricalcolo del rapporto poteva riuscire anche s
 Il salto di qualità. Il banco parte dalle sorgenti separate, costruisce entrambe le campagne e ripete somma e raccordo dagli allegati archiviati. Le dieci curve riprodotte vengono confrontate con quelle effettivamente lette dal collaudo e con le risposte attese, distinte per cassa.
 
 Dove leggere il dettaglio: [Recupero delle campagne A24](refactor-26-recupero-delle-campagne-a24.md).
+
+## 27. Collegare il gateway all'interfaccia osservata
+
+Contesto. Il primo accesso a Studio sulla rete di casa richiede l'indirizzo e il MAC della scheda in uso.
+
+Com'era e perché era fragile. L'indirizzo e la route letti in due liste potevano provenire da Ethernet e Wi-Fi diversi. Un indirizzo residuo poteva anche restare visibile dopo la perdita del collegamento.
+
+Il salto di qualità. Il riscontro parte dall'interfaccia dichiarata, lega indirizzo e gateway e distingue una lettura fallita da un dato assente. Le prove alterano il filtro sull'interfaccia e lo stato del collegamento. Il risultato prepara i passaggi successivi del runbook.
+
+Dove leggere il dettaglio: [Scheda LAN dalla console](refactor-27-scheda-lan-dalla-console.md).

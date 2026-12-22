@@ -295,6 +295,8 @@ Criterio di completamento. Compilazione LaTeX verificata. Per chiudere la qualif
 
 Procedura di consegna MS-415: [arrivo sulla rete di casa](10-ambiente/arrivo-sulla-rete-di-casa.md). La prima connessione LAN precede la qualifica del deposito TrueNAS. Indirizzo reale, interfaccia e PC client si riscontrano a casa, conservando i valori nel livello privato.
 
+MS-425 prepara il [riscontro da console](10-ambiente/arrivo-sulla-rete-di-casa.md#riscontro-di-indirizzo-mac-e-gateway) di IPv4, MAC e gateway dell'interfaccia scelta. Sette prove e banco isolato con tre esiti. Lease stabile, identità dell'host e collegamento dal PC effettivo si verificano durante il trasferimento.
+
 Data di apertura: 2026-10-01, da una precisazione dell'utente. Stato: aperta, bloccata dal trasloco della macchina.
 
 Che cosa va fatto. Quando la macchina Ubuntu sarà nella rete di casa, dove vivrà, dare all'indirizzo una forma stabile e rifare il collegamento per nome dalla postazione da cui la si raggiungerà.
