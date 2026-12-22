@@ -10,6 +10,12 @@ last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 
 # Stack del progetto
 
+## Curva vicina equivalente, MS-422 del 21 dicembre 2026
+
+`tools/campo_vicino.py` ricostruisce la risposta vicina equivalente da sorgenti separate, usando Python e NumPy già presenti. Riusa Curve e il parser di caratterizzazione e il manifesto del raccordo. Le superfici danno pesi per raggio; riferimento, posizioni, banda, griglia e coerenza disponibile sono espliciti. Il bundle conserva originali, impronte, contributi e fase indefinita nelle cancellazioni; l'esportazione per il raccordo è disponibile soltanto con fase definita.
+
+`tools/test_campo_vicino.py` verifica il nucleo matematico, il manifesto e la CLI con ventisette casi, compreso il demo versionato. Due mutazioni isolate distinguono peso per area e perdita della fase. Il banco CLI è concatenato al raccordo esistente su dati sintetici, senza qualifica hardware. [Guida 70c](../../docs/70-realizzazione/70c-somma-campo-vicino.md). Questo aggiornamento riguarda i due moduli nuovi; le voci precedenti mantengono il proprio riscontro storico.
+
 ## Consegna applicativa del 16 dicembre 2026
 
 Il progetto sviluppa runtime Python, pannello, Agenda e strumenti di collaudo: le descrizioni del solo progetto documentale più sotto conservano l’ambito iniziale. MS-413 istanzia i tre controlli didattici e la CLI del vault; l’indice generato ora rispetta anche la tipografia del progetto. MS-414 conclude il lotto di fonti del banco; MS-415 consegna la procedura fino alla LAN. Nessuna nuova libreria o installazione remota in questa passata.

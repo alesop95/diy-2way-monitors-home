@@ -90,6 +90,8 @@ Il limite ideale $ka=1$ è un controllo preliminare, non certifica la banda real
 
 ### Consegna finale
 
+Dal 21 dicembre, MS-422, la [somma in campo vicino su file](70c-somma-campo-vicino.md) prepara la curva equivalente da sorgenti separate. Conservare il suo bundle prima di usarne l'esportazione nel raccordo e riportare esito, banda effettiva, pesi e riferimento. La disponibilità del programma non cambia gli esiti delle acquisizioni non eseguite.
+
 | Voce finale | Dato o prova |
 |---|---|
 | File di calibrazione individuale EMM-6, corrispondenza con lo strumento e caricamento verificato | |

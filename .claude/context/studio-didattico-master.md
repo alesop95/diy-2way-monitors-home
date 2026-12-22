@@ -241,3 +241,13 @@ Com'era e perché era fragile. Le prove con file ordinari lasciavano invisibile 
 Il salto di qualità. Recupero limitato al file regolare con collegamento unico nel target validato, errori conservati e prova condivisa per i due client. Diciannove casi e la CLI su oggetti Git reali misurano il comportamento; il caso con hard link distingue la guardia necessaria.
 
 Dove leggere il dettaglio: [Pulizia, attributi e parità](refactor-23-pulizia-attributi-e-parita.md).
+
+## 24. La curva vicina e la fase esportabile
+
+Contesto. Dopo la verifica delle fonti, la curva vicina equivalente rimaneva un ingresso da costruire manualmente per il raccordo.
+
+Com'era e perché era fragile. Peso per area, perdita della fase o cambio implicito del riferimento potevano alterare la ricostruzione pur lasciando un file leggibile. Una cancellazione numerica poteva ricevere una fase senza significato.
+
+Il salto di qualità. Pesi per raggio e riferimento esplicito, schema con condizioni del modello, originali e impronte e maschera delle cancellazioni. Le controprove alterano peso e fase; il banco concatena due CLI esistenti senza trasformare il risultato sintetico in una misura.
+
+Dove leggere il dettaglio: [Somma vicina e fase esportabile](refactor-24-somma-vicina-e-fase-esportabile.md).

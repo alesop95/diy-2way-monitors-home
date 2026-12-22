@@ -1,5 +1,9 @@
 # Snapshot di sincronizzazione
 
+## Somma in campo vicino su file, MS-422
+
+MS-421 chiusa in 5fe07a2 con diciannove file, albero pulito e remoto verificato. Il proprietario affida la pubblicazione del template alla sessione claude-account3 di my-cv e autorizza la prosecuzione locale. MS-422 implementa tools/campo_vicino.py: ricostruzione numerica da sorgenti separate, peso per raggio, fase conservata, schema e riferimenti espliciti, geometria e banda dichiarate, controlli di griglia e coerenza disponibile. Originali e impronte nel bundle; nessuna esportazione per il raccordo se la fase è indefinita. Ventisette prove verdi; due mutazioni isolate causano cinque e due fallimenti attesi. Banco CLI sintetico concatenato al raccordo esistente: dataset disponibile, scarti di 0 dB e 0 gradi sui due campioni comuni. Demo e guida 70c, approfondimento 24. Non sono misure A24. Tutor e verifiche fisiche restano sospesi; pubblicazione del template assegnata all'altra sessione. Le sezioni sotto sono cronologia.
+
 ## Pulizia Windows e parità, MS-421
 
 MS-420 chiusa dal proprietario in 3db5797: trentatré file, albero pulito e remoto verificato. MS-421 corregge il pulitore Windows sui file temporanei ReadOnly: diciannove prove, CLI su tre oggetti Git reali e sentinella conservata. Nessuna modifica degli attributi per hard link o target esterni; altri errori propagati. La riga Codex della parità ora esegue anche la pulizia; il guasto iniettato viene rilevato da entrambi i client. L-032 e codice alla fonte canonica, con 55 altri file locali e stage preservati; pubblicazione e distribuzione separate. Controllo aggiunto alla chiusura del progetto. Dettaglio didattico 23 e ricevute in _notes/pulizia-scratchpad-20261221. Preparazione fino alla LAN già consegnata; tutor, TrueNAS e verifiche fisiche mantengono le dipendenze precedenti. Le sezioni sotto sono cronologia.

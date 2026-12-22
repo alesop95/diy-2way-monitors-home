@@ -4,7 +4,7 @@
 
 Radice di questa postazione: `E:\diy-2way-monitors-home`. Ogni percorso relativo delle tabelle va aggiunto a questa radice. Il [CSV completo](../../data/catalogo-documentazione.csv) include anche il percorso assoluto Windows. L’elenco censisce i file pubblicabili presenti, compresi quelli ancora da aggiungere manualmente a git; esclude template, binari, appunti privati e fonti della biblioteca esterna.
 
-248 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
+251 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
 
 Per le prove binarie correnti, i manuali privati, i modelli CAD e gli archivi dei tentativi precedenti consultare la [mappa degli artefatti](artefatti-e-prove.md). Per fonti e punti d’uso consultare la [mappa del pedigree](fonti-progetto.md).
 
@@ -71,6 +71,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [docs/70-realizzazione/70-realizzazione-e-verifica.md](../../docs/70-realizzazione/70-realizzazione-e-verifica.md) |
 | [docs/70-realizzazione/70a-scheda-collaudo-a24.md](../../docs/70-realizzazione/70a-scheda-collaudo-a24.md) |
 | [docs/70-realizzazione/70b-fascicolo-a24.md](../../docs/70-realizzazione/70b-fascicolo-a24.md) |
+| [docs/70-realizzazione/70c-somma-campo-vicino.md](../../docs/70-realizzazione/70c-somma-campo-vicino.md) |
 | [docs/80-strumenti-posseduti/README.md](../../docs/80-strumenti-posseduti/README.md) |
 | [docs/80-strumenti-posseduti/eko-basso.md](../../docs/80-strumenti-posseduti/eko-basso.md) |
 | [docs/80-strumenti-posseduti/fender-frontman-65r.md](../../docs/80-strumenti-posseduti/fender-frontman-65r.md) |
@@ -129,6 +130,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [docs/separazione-ambienti/GUIDA.md](../../docs/separazione-ambienti/GUIDA.md) |
 | [docs/superpowers/plans/2026-12-14-verifica-link.md](../../docs/superpowers/plans/2026-12-14-verifica-link.md) |
 | [docs/superpowers/plans/2026-12-16-consegna-prima-della-rete-di-casa.md](../../docs/superpowers/plans/2026-12-16-consegna-prima-della-rete-di-casa.md) |
+| [docs/superpowers/plans/2026-12-21-somma-campo-vicino.md](../../docs/superpowers/plans/2026-12-21-somma-campo-vicino.md) |
 
 ## Contesto e didattica
 
@@ -161,6 +163,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [.claude/context/refactor-21-perimetro-backup-e-recupero.md](../../.claude/context/refactor-21-perimetro-backup-e-recupero.md) |
 | [.claude/context/refactor-22-operatori-e-fase-nelle-fonti.md](../../.claude/context/refactor-22-operatori-e-fase-nelle-fonti.md) |
 | [.claude/context/refactor-23-pulizia-attributi-e-parita.md](../../.claude/context/refactor-23-pulizia-attributi-e-parita.md) |
+| [.claude/context/refactor-24-somma-vicina-e-fase-esportabile.md](../../.claude/context/refactor-24-somma-vicina-e-fase-esportabile.md) |
 | [.claude/context/refactor-indice.md](../../.claude/context/refactor-indice.md) |
 | [.claude/context/roadmap.md](../../.claude/context/roadmap.md) |
 | [.claude/context/studio-didattico-master.md](../../.claude/context/studio-didattico-master.md) |

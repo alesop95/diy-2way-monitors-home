@@ -31,3 +31,5 @@ AN 39, pp. 3-4 e 6, descrive anche una misura singola presso il punto di cancell
 Keele, pp. 155-156, distingue semispazio e spazio intero, con denominatori $2r$ e $4r$. I circa 6 dB di differenza appartengono a queste idealizzazioni; non correggono la diffrazione del mobile in tutta la banda. La misura vicina del basso non qualifica direttività, incrocio con il tweeter o risposta in ambiente.
 
 Tre esemplari acquisiti, metadati e passaggi utili controllati. Nessuna lettura integrale dichiarata per Keele o AN 39. La lettura del nuovo facsimile di Keele resta legata ai nuovi byte, distinti dall'esemplare storico su J. Manutenzione del vault e ulteriori letture restano PA-027; tredici PDF protetti esclusi.
+
+Sviluppo MS-422 del 21 dicembre: il [sommatore su file](../../docs/70-realizzazione/70c-somma-campo-vicino.md) applica questo metodo a sorgenti separate e conserva la fase indefinita nelle cancellazioni. Le controprove alterano peso e fase su copie; il banco sintetico concatena la CLI al raccordo esistente. Copertura delle letture e limiti fisici rimangono quelli dichiarati sopra.

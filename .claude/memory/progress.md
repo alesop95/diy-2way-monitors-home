@@ -10,6 +10,22 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-22 - Riscontro della qualifica MS-422
+
+Il lavoro è iniziato il 21 dicembre; il 22 dicembre alle 08:07 UTC sono riscontrati HEAD 5fe07a2, i soli file della milestone e nessun messaggio nella cassetta. Il primo preflight aveva rilevato i due script non censiti in STACK; l'invariante è ora superato. Ventisette prove e banco sintetico rimangono riferiti ai propri log; la qualifica completa prosegue oggi. Il perimetro è di ventisei file. Pubblicazione del template ancora assegnata alla sessione claude-account3 di my-cv, senza interventi di questa sessione sulla fonte.
+
+**Didattica:** approfondimento 24 già scritto. **Template:** applicazione di L-002 e L-031 già trasferite; nessuna nuova pubblicazione richiesta qui. L'ultima ricevuta privata deve confermare esito e data effettivi dei controlli, senza sostituire le osservazioni del giorno precedente.
+
+## 2026-12-21 - Curva vicina equivalente e raccordo, MS-422
+
+Il primo preflight completo si ferma sul solo invariante dell'inventario: campo_vicino.py e test_campo_vicino.py non erano ancora citati in STACK.md. Aggiunta la sezione dei due moduli, senza modificare il controllo o rinfrescare in blocco gli ancoraggi storici. Il log iniziale è conservato; perimetro e qualifica finale seguono questo aggiornamento.
+
+Base 5fe07a2, chiusura MS-421 riscontrata e template affidato alla sessione claude-account3 di my-cv. Individuato il passaggio manuale fra curve di woofer/condotto e ingresso vicino del raccordo. Implementato un modulo del progetto riusando Curve, parser, confini dei percorsi e manifesto del bundle esistenti. Formula e ipotesi sono quelle lette in MS-420; nessuna nuova lettura attribuita alle fonti.
+
+Prove: nove casi del nucleo e quattordici del manifesto inizialmente rossi; ventisette casi finali verdi, inclusi coerenza, demo e metadati dei link simbolici. Due mutazioni su copie causano cinque e due fallimenti, mantenendo integro l'originale. CLI concatenata al raccordo esistente su dati sintetici, con verifica dei due bundle e scarti di 0 dB e 0 gradi sui due campioni comuni. Le ricevute sono in _notes/campo-vicino-20261221.
+
+**Didattica:** approfondimento 24, dai fasori al dato esportabile. **Template:** applicate L-002 e L-031 già trasferite; nessuna nuova norma generica introdotta. La fonte canonica assegnata all'altra sessione non è stata modificata. File scritti: modulo e prove, demo sintetico, guida e scheda A24, piano, dossier e pendenze, roadmap, memoria, didattica e indici derivati. Nessun tutor, hardware o runtime audio in esercizio modificato; zero subagent e nessun commit, push o deploy dell'agente.
+
 ## 2026-12-21 - Pulizia ReadOnly e prova per entrambi i client, MS-421
 
 Base 3db5797, chiusura precedente verificata con albero pulito e lettura diretta del remoto. Riprodotti due fallimenti su file e albero ReadOnly; diciannove prove verdi dopo la correzione. Un hard link reale smentisce il primo tentativo: aggiunta la condizione di collegamento unico. La CLI elimina tre oggetti Git realmente ReadOnly e conserva il file sentinella fuori target. La prova Codex precedente ignorava il guasto del pulitore; la nuova verifica condivisa lo rileva per entrambi i client. Misure su Windows con Python 3.13.14; nessuna attestazione di esecuzione su altri sistemi.

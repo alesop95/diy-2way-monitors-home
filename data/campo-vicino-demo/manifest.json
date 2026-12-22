@@ -1,0 +1,37 @@
+{
+  "schema": "speaker-nearfield-sum-1",
+  "data_kind": "synthetic",
+  "level_unit": "dB_relative",
+  "references": {
+    "level": "same_excitation_voltage",
+    "time": "common_time_origin",
+    "geometry": "compact_sources_common_reference"
+  },
+  "reference_source": "woofer",
+  "c_m_s": 343.0,
+  "analysis_band_hz": [50.0, 200.0],
+  "max_gap_octaves": 1.0,
+  "minimum_coherence": 0.9,
+  "sources": [
+    {
+      "id": "woofer",
+      "path": "woofer.frd",
+      "format": "frd",
+      "surface_m2": 0.031415926535897934,
+      "surface_basis": "Pistone sintetico circolare di raggio 0,10 m",
+      "microphone_distance_m": 0.005,
+      "position_basis": "Posizione assiale sintetica",
+      "valid_range_hz": [20.0, 2000.0]
+    },
+    {
+      "id": "port",
+      "path": "port.frd",
+      "format": "frd",
+      "surface_m2": 0.007853981633974483,
+      "surface_basis": "Pistone sintetico circolare di raggio 0,05 m",
+      "microphone_distance_m": 0.003,
+      "position_basis": "Posizione assiale sintetica",
+      "valid_range_hz": [20.0, 2000.0]
+    }
+  ]
+}

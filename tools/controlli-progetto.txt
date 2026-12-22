@@ -75,3 +75,5 @@ lint-didattica.py --self-test
 
 # Pulitore condiviso: Windows ReadOnly, confini e rifiuto degli hard link.
 ../.claude/templates/tools/pulisci-scratchpad.py --autotest
+
+test_campo_vicino.py

@@ -6911,3 +6911,15 @@ Due prove riproducono il difetto precedente. Il pulitore ora gestisce il solo at
 L'iniezione di un errore nel pulitore faceva cadere Claude e lasciava verde Codex: la riga scratchpad di Codex esercitava solo il ponte. Il controllo condiviso ora esegue la pulizia per entrambi; le due prove di parità passano sia qui sia nella fonte e rilevano il guasto iniettato. Controllo del pulitore aggiunto alla chiusura ordinaria del progetto.
 
 Template: L-032, codice e norma trasferiti con ricevuta; stage, HEAD e 55 altri file locali a monte preservati. La pubblicazione e l'allineamento degli altri progetti restano manuali. Didattica: approfondimento 23. Ricevute private in _notes/pulizia-scratchpad-20261221; nessun subagent, commit, push o deploy eseguito dall'agente.
+
+## MS-422 - 2026-12-21 - Ricostruzione della curva vicina da woofer e condotto
+
+Avvio del lavoro il 21 dicembre; verifiche finali riprese il 22 dicembre. Il primo preflight ha segnalato il mancato censimento dei due moduli in STACK.md; la sezione è stata aggiunta e l'invariante è superato. I log conservano i due tentativi e le date effettive, senza attribuire una prova fisica al nuovo giorno.
+
+Fase servita: preparazione del trattamento dati A24, PA-014 e applicazione del lotto PA-027. Il proprietario autorizza a proseguire dopo 5fe07a2 e affida la pubblicazione del template alla sessione claude-account3 di my-cv. La preparazione software fino alla LAN è già consegnata. Si completa un passaggio ancora manuale: il raccordo accettava una curva vicina, senza costruirla dalle sorgenti separate. Nessun tutor o collaudo fisico riaperto.
+
+tools/campo_vicino.py riusa il lettore delle curve e il manifesto del progetto. Somma fasori con peso per raggio equivalente e riferimento nominato; conserva originali, geometria, riferimenti dichiarati e impronte. Respinge duplicati, ingressi esterni, griglie incompatibili, bande o posizioni fuori dal modello e coerenza disponibile insufficiente. La fase resta indefinita nelle cancellazioni: il rapporto e il CSV sopravvivono, il file per il raccordo viene esportato solo con fase definita. La ricostruzione resta numerica, con origine degli ingressi distinta e hardware non qualificato.
+
+Nove prove del nucleo e quattordici del manifesto sono inizialmente rosse; il totale finale è ventisette. Il controllo dei link simbolici usa metadati simulati, senza richiedere privilegi Windows per crearli. Due copie con peso per area o fase rimossa causano cinque e due fallimenti attesi. L'originale rimane invariato. Il banco CLI concatenato al raccordo esistente produce il dataset sintetico, con scarti massimi di 0 dB e 0 gradi sui due campioni di sovrapposizione. Nessuna equivalenza con una misura del prototipo.
+
+Guida 70c, demo versionato e approfondimento 24 conservano procedura, matematica e limiti. Il controllo del modulo entra nella chiusura ordinaria. Template: si applicano L-002 e L-031 già recepite; nessuna modifica a monte durante il lavoro dell'altra sessione. Ricevute e produttori in _notes/campo-vicino-20261221. Nessun subagent, commit, push o deploy dell'agente.

@@ -6,10 +6,14 @@ covers-paths:
   - docs/**
   - tools/**
   - .claude/**
-last-verified-commit: 3db57975776103f6f5e76d79a18951d452bb6bbe
+last-verified-commit: 5fe07a22f936d6d5ad4a5f38d545afd54f725688
 ---
 
 # Lavoro corrente
+
+## Somma in campo vicino su file, MS-422
+
+MS-421 chiusa in 5fe07a2 con diciannove file, albero pulito e remoto verificato. Il proprietario affida la pubblicazione del template alla sessione claude-account3 di my-cv e autorizza la prosecuzione locale. MS-422 implementa tools/campo_vicino.py: ricostruzione numerica da sorgenti separate, peso per raggio, fase conservata, schema e riferimenti espliciti, geometria e banda dichiarate, controlli di griglia e coerenza disponibile. Originali e impronte nel bundle; nessuna esportazione per il raccordo se la fase è indefinita. Ventisette prove verdi; due mutazioni isolate causano cinque e due fallimenti attesi. Banco CLI sintetico concatenato al raccordo esistente: dataset disponibile, scarti di 0 dB e 0 gradi sui due campioni comuni. Demo e guida 70c, approfondimento 24. Non sono misure A24. Tutor e verifiche fisiche restano sospesi; pubblicazione del template assegnata all'altra sessione. Le sezioni sotto sono cronologia.
 
 ## Pulizia Windows e parità, MS-421
 
