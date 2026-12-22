@@ -76,3 +76,20 @@ Il [demo](../../data/campo-vicino-demo/README.md) usa raggi 0,10 e 0,05 m e pres
 Il banco CLI concatenato al raccordo usa una curva lontana sintetica coerente, una normalizzazione nota e due campioni di sovrapposizione. Registra scarti massimi di 0 dB e 0 gradi e produce il dataset del raccordo. È un riscontro sul caso sintetico, senza estensione alla stanza o al prototipo. Le ricevute e il banco ripetibile sono nel livello privato del lotto MS-422.
 
 MS-423 porta le prove a 41, mantenendo le 27 precedenti senza duplicarle. Il banco CLI verifica e ricalcola un bundle dopo aver rimosso i soli originali fittizi, confrontando le impronte prima e dopo. Due mutazioni su copie, ricalcolo omesso e impronta ignorata, producono rispettivamente due e un fallimento attesi. Il controllo dei collegamenti usa metadati simulati; nessuna creazione di link Windows è dedotta dalle prove. Ricevute e produttore in `_notes/ripresa-campo-20261222`.
+
+## Consegna delle due casse e recupero dallo ZIP A24
+
+Per poter ripetere il trattamento dopo aver archiviato la campagna, tenere sotto la cartella di `collaudo.json` un ramo per esemplare. In `direct.left` e `direct.right` indicare i due `dataset.json` prodotti dalle campagne. In `evidence` elencare, con percorsi relativi, tutti i file dei bundle del campo vicino e tutti i manifesti di campagna, i manifesti dei singoli raccordi e le curve lontane che questi usano. Ogni manifesto di raccordo punta al `near-equivalent.frd` del bundle relativo alla propria acquisizione. Conservare anche i riferimenti di livello e le correzioni impiegate.
+
+Il [ricalcolo A24](70-realizzazione-e-verifica.md#rapporto-acustico-e-archivio-di-un-profilo) ripete il collaudo a partire dai dataset diretti e dalle misure alla scrivania. Gli allegati sono conservati come evidenze. Per verificare anche la produzione delle curve dirette, ripristinare i file di `inputs/` in una cartella separata, ricalcolare i bundle vicini con `--replay` e ripetere i raccordi in destinazioni nuove. Confrontare i dataset e le curve rigenerate con quelli archiviati nello ZIP.
+
+MS-424 esercita entrambe le campagne con cinque direzioni per cassa. La fixture usa 0 dB e 0 gradi a sinistra, 1 dB e 20 gradi a destra, con riferimento comune di 0 dB relativo. Parte da pressioni separate di woofer e condotto, applica il raccordo fra 250 e 400 Hz e confronta i file rigenerati dallo ZIP, oltre ai livelli e alle fasi attese. Il banco usa dati sintetici per verificare la procedura di consegna.
+
+Per ripetere soltanto il banco, dalla radice del progetto:
+
+```powershell
+cd (git rev-parse --show-toplevel)
+python -B tools/test_collaudo_a24.py CollaudoA24Tests.test_recovers_both_complete_measurement_chains_from_the_a24_archive -v
+```
+
+Il test usa una cartella temporanea e la rimuove al termine. Nelle controprove la sostituzione del dataset destro con quello sinistro viene rilevata confrontando le curve dopo il recupero. L'assenza del file grezzo di un condotto viene rilevata nel ricalcolo del bundle vicino. I due casi conservavano un esito valido nel ricalcolo finale A24.

@@ -16,6 +16,8 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 CLI = ROOT / "tools/collaudo_a24.py"
+NEARFIELD = ROOT / "tools/campo_vicino.py"
+SPLICE = ROOT / "tools/raccordo_acustico.py"
 DIRECTIONS = [
     {"plane": plane, "angle_deg": angle}
     for plane, angle in (("axial", 0), ("horizontal", -10), ("horizontal", 10),
@@ -25,9 +27,7 @@ DIRECTIONS = [
 
 class CollaudoA24Tests(unittest.TestCase):
     def setUp(self):
-        build = ROOT / "build"
-        build.mkdir(exist_ok=True)
-        space = tempfile.TemporaryDirectory(dir=build, prefix="collaudo-a24-")
+        space = tempfile.TemporaryDirectory(prefix="collaudo-a24-")
         self.addCleanup(space.cleanup)
         self.work = Path(space.name)
         self.inputs = self.work / "misure"
@@ -318,7 +318,7 @@ class CollaudoA24Tests(unittest.TestCase):
         })
         dataset = self.inputs / "left/raccordo"
         stitched = self.run_tool(
-            ROOT / "tools/raccordo_acustico.py", "--manifest", self.inputs / "left/campagna.json",
+            SPLICE, "--manifest", self.inputs / "left/campagna.json",
             "--out", dataset,
         )
         self.assertEqual(stitched.returncode, 0, stitched.stderr)
@@ -330,6 +330,101 @@ class CollaudoA24Tests(unittest.TestCase):
         self.inputs.rename(self.work / "originali-spostati")
         repeated = self.run_tool(CLI, "--replay", self.output)
         self.assertEqual(repeated.returncode, 0, repeated.stderr)
+
+    def build_direct_chain(self, side, level_db, phase_deg):
+        source = self.inputs / side / "near-input"
+        source.mkdir()
+        declaration = json.loads((ROOT / "data/campo-vicino-demo/manifest.json").read_bytes())
+        declaration["analysis_band_hz"] = [60, 480]
+        declaration["max_gap_octaves"] = 0.1
+        near_grid = np.geomspace(60, 480, 93)
+        # Le pressioni relative sono 1/2 e 1 prima del peso 1/2 del condotto.
+        self.curve(f"{side}/near-input/woofer.frd", near_grid, level_db - 6 - 20*np.log10(2), phase=phase_deg)
+        self.curve(f"{side}/near-input/port.frd", near_grid, level_db - 6, phase=phase_deg)
+        self.write_json(f"{side}/near-input/manifest.json", declaration)
+        near_bundle = self.inputs / side / "near"
+        run = self.run_tool(NEARFIELD, "--manifest", source / "manifest.json", "--out", near_bundle)
+        self.assertEqual(run.returncode, 0, run.stderr)
+        self.assertTrue(json.loads(run.stdout)["exports_for_splice"])
+        near_export = np.loadtxt(near_bundle / "near-equivalent.frd")
+        np.testing.assert_allclose(near_export[:, 1], level_db - 6, atol=1e-10)
+        np.testing.assert_allclose(near_export[:, 2], phase_deg, atol=1e-10)
+        evidence = [f"{side}/near/{name}" for name in (
+            "manifest.json", "report.json", "sum.csv", "near-equivalent.frd",
+            "inputs/manifest.json", "inputs/woofer.frd", "inputs/port.frd",
+        )]
+        far_grid = np.geomspace(200, 20000, 221)
+        splices = []
+        for i, direction in enumerate(DIRECTIONS):
+            name, far = f"splice-{i}.json", f"far-{i}.frd"
+            self.curve(f"{side}/{far}", far_grid, level_db, phase=phase_deg)
+            self.write_json(f"{side}/{name}", {
+                "schema": "speaker-response-splice-1",
+                "data_kind": "synthetic", "level_unit": "dB_relative",
+                "direction": direction, "target": self.target,
+                "transition_hz": [250, 400],
+                "near_alignment": {"gain_db": 6, "delay_ms": 0, "basis": "Guadagno noto della fixture"},
+                "agreement": {"maximum_level_difference_db": 0.3, "maximum_phase_difference_deg": 10},
+                "near": {"path": "near/near-equivalent.frd", "format": "frd", "valid_range_hz": [60, 480]},
+                "gated": {"path": far, "format": "frd", "valid_range_hz": [200, 20000]},
+            })
+            splices.append(name)
+            evidence.extend((f"{side}/{name}", f"{side}/{far}"))
+        campaign = f"{side}/campagna.json"
+        self.write_json(campaign, {
+            "schema": "speaker-response-splice-campaign-1",
+            "data_kind": "synthetic", "level_unit": "dB_relative", "target": self.target,
+            "reference_basis": "Riferimento comune della fixture", "required_directions": DIRECTIONS,
+            "splices": splices,
+        })
+        dataset = self.inputs / side / "raccordo"
+        run = self.run_tool(SPLICE, "--manifest", self.inputs / campaign, "--out", dataset)
+        self.assertEqual(run.returncode, 0, run.stderr)
+        self.assertEqual(json.loads((dataset / "report.json").read_bytes())["status"], "within_bounds")
+        self.configuration["direct"][side] = f"{side}/raccordo/dataset.json"
+        self.configuration["evidence"].extend((*evidence, campaign))
+
+    def test_recovers_both_complete_measurement_chains_from_the_a24_archive(self):
+        channels = {"left": (0, 0), "right": (1, 20)}
+        for side, (level, phase) in channels.items():
+            self.build_direct_chain(side, level, phase)
+        report = self.build()
+        self.assertEqual(report["status"], "within_bounds")
+        self.assertEqual(report["data_kind"], "synthetic")
+        self.assertEqual(report["direct_reference"], {"level_unit": "dB_relative", "reference_db": 0.0})
+        original_zip = self.output.read_bytes()
+        self.inputs.rename(self.work / "originali-spostati")
+        self.assertFalse(self.inputs.exists())
+        repeated = self.run_tool(CLI, "--replay", self.output)
+        self.assertEqual(repeated.returncode, 0, repeated.stderr)
+        recovered = self.work / "recupero"
+        with zipfile.ZipFile(self.output) as archive:
+            for name in self.configuration["evidence"]:
+                # I nomi sono dichiarati dalla fixture, mai ricavati dai percorsi dello ZIP.
+                destination = recovered / name
+                destination.parent.mkdir(exist_ok=True, parents=True)
+                destination.write_bytes(archive.read("inputs/" + name))
+            for side, (level, phase) in channels.items():
+                with self.subTest(side=side):
+                    near = self.run_tool(NEARFIELD, "--replay", recovered / side / "near")
+                    self.assertEqual(near.returncode, 0, near.stderr)
+                    self.assertTrue(json.loads(near.stdout)["replayed"])
+                    dataset = recovered / side / "raccordo"
+                    run = self.run_tool(SPLICE, "--manifest", recovered / side / "campagna.json", "--out", dataset)
+                    self.assertEqual(run.returncode, 0, run.stderr)
+                    base = f"inputs/{side}/raccordo/"
+                    self.assertEqual((dataset / "dataset.json").read_bytes(), archive.read(base + "dataset.json"))
+                    manifest = json.loads((dataset / "dataset.json").read_bytes())
+                    self.assertEqual(len(manifest["curves"]), 5)
+                    for direction, row in zip(DIRECTIONS, manifest["curves"], strict=True):
+                        self.assertEqual({key: row[key] for key in direction}, direction)
+                        blob = (dataset / row["path"]).read_bytes()
+                        self.assertEqual(blob, archive.read(base + row["path"]))
+                        curve = np.loadtxt(io.BytesIO(blob))
+                        np.testing.assert_allclose(curve[[0, -1], 0], [60, 20000])
+                        np.testing.assert_allclose(curve[:, 1], level, atol=1e-10)
+                        np.testing.assert_allclose(curve[:, 2], phase, atol=1e-10)
+        self.assertEqual(self.output.read_bytes(), original_zip)
 
 
 if __name__ == "__main__":

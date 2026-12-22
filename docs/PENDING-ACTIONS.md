@@ -233,6 +233,8 @@ Aggiornamento locale del 21 dicembre 2026, MS-422. Implementata la [somma in cam
 
 Aggiornamento locale del 22 dicembre 2026, MS-423. Il bundle vicino si verifica e si ricalcola senza gli originali, con identità esplicita del manifesto archiviato e compatibilità per i bundle precedenti. Quarantuno prove e banco CLI con originali fittizi assenti; consegna invariata. Integrità e derivazione numerica hanno esiti separati. La qualifica fisica e PA-014 restano aperte.
 
+MS-424 completa il banco sintetico delle due campagne dal campo vicino allo ZIP A24. Ricostruiti entrambi i dataset e dieci curve dirette dalle evidenze archiviate. La [procedura di recupero](70-realizzazione/70c-somma-campo-vicino.md#consegna-delle-due-casse-e-recupero-dallo-zip-a24) elenca gli allegati necessari. Il passo residuo di PA-014 è la scelta e qualifica della catena di acquisizione, seguite dalla verifica sul prototipo.
+
 ## PA-020 - Scegliere come rilevare la geometria della stanza, e rilevarla
 
 Data di apertura: 2026-09-21, da una domanda dell'utente. Stato: aperta, con una condizione di sblocco che dipende da un dato non ancora noto. Dal 2026-10-01 il metro laser si compera alla fine insieme agli altri acquisti, per ADR-027; le tabelle B, C, D ed E del protocollo, che chiedono un metro a nastro, restano eseguibili adesso.

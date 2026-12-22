@@ -1,5 +1,11 @@
 # Snapshot di sincronizzazione
 
+## Recupero delle campagne A24, MS-424 del 22 dicembre 2026
+
+MS-423 chiusa in e1e31b8. MS-424 verifica il percorso sintetico A24 per entrambe le casse, da woofer e condotto separati al raccordo nelle cinque direzioni, al collaudo e al recupero dallo ZIP. I due dataset e le dieci curve dirette rigenerate coincidono con le copie archiviate. Quindici prove A24 verdi. Due controprove mostrano che il ricalcolo finale può riuscire anche con canali duplicati o un ingresso grezzo omesso, difetti intercettati ripetendo le derivazioni a monte. La guida 70c indica gli allegati da conservare. PA-014 attende la catena reale e il prototipo. Preparazione fino alla rete di casa già consegnata.
+
+Le sezioni sotto sono cronologia.
+
 ## Bundle vicino autonomo, MS-423 del 22 dicembre 2026
 
 MS-422 chiusa e riscontrata in 0e6b126, ventisei file, albero pulito e remoto coincidente. MS-423 aggiunge --verify e --replay a tools/campo_vicino.py: integrità del bundle e ricalcolo dai soli ingressi archiviati, con identità esplicita del manifesto sorgente. I precedenti bundle senza tale identità restano verificabili; il ricalcolo viene rifiutato senza deduzioni. Il banco CLI funziona con gli originali fittizi assenti e conserva tutti i byte della consegna. Quarantuno prove; le mutazioni ricalcolo omesso e impronta ignorata causano due e un fallimento attesi. Guida 70c e approfondimento 25 documentano compatibilità e confronto esatto legato alle versioni. PA-014 rimane aperta per la catena reale; preparazione LAN già consegnata, tutor e prove fisiche sospesi. La pubblicazione del template resta assegnata alla sessione claude-account3 di my-cv. Le sezioni sotto sono cronologia.

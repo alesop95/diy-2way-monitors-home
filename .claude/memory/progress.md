@@ -10,13 +10,25 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-22 - Recupero delle due campagne A24, MS-424
+
+Chiusura MS-423 riscontrata in e1e31b8. Esteso il banco A24 a due campagne con cinque direzioni ciascuna. Le CLI eseguono somma vicina, raccordo e collaudo; dopo lo spostamento della cartella originale, il banco ripete il collaudo e ricostruisce le curve dirette dagli allegati ripristinati dallo ZIP. Entrambi i dataset e le dieci curve coincidono byte per byte, con risposte distinte per esemplare. La suite A24 passa 15 prove.
+
+Su copie della fixture, la sostituzione del dataset destro con quello sinistro è rilevata dal confronto delle curve. L'omissione della curva originale del condotto destro fa fallire la ripresa del relativo bundle. Il ricalcolo finale A24 passa in entrambi i casi. La guida 70c indica il perimetro degli allegati. L'approfondimento 26 spiega perché ripetere le derivazioni a monte. La qualifica del prototipo resta in PA-014.
+
+**Didattica:** voce 26 del master e approfondimento refactor-26-recupero-delle-campagne-a24.md. La guida 70c riporta gli allegati e la procedura di recupero.
+
+**Template:** applicati L-029 e il controllo della consegna fra componenti già previsto da prove-che-misurano. La fixture usa TEMP/TMP espliciti nello scratchpad durante la qualifica, come già documentato nella norma sul runner Windows. Ricevute e produttore in _notes/banco-coppia-20261222.
+
+File toccati: test A24, guida 70c, approfondimento e indice didattico, memoria e schede, roadmap, pendenze, registro e timeline.
+
 ## 2026-12-22 - Verifica e ricalcolo autonomi del bundle vicino, MS-423
 
 Il proprietario chiede di proseguire dopo la chiusura MS-422 riscontrata in 0e6b126. Estesi tools/campo_vicino.py e test esistenti: lettore autonomo, identità esplicita del manifesto archiviato, ricalcolo senza originali e compatibilità di sola verifica per i bundle precedenti. Il verificatore non calcola e non crea temporanei; il ricalcolo riproduce esattamente i file, con codice e NumPy corrispondenti. Nessuna modifica alla consegna controllata.
 
 Undici prove nuove inizialmente rosse, poi tre casi ulteriori: 41 prove finali, mantenute le 27 precedenti una sola volta. Il caso con ingresso e impronte aggiornati conserva una somma vecchia: integrità riuscita, derivazione respinta. Il banco CLI rimuove soltanto gli originali fittizi; inventario e impronte del bundle restano identici. Le mutazioni isolate ricalcolo omesso e impronta ignorata causano rispettivamente due e un fallimento attesi. Prima e dopo viene confrontata l'impronta del codice reale.
 
-**Didattica:** approfondimento 25, master e guida 70c spiegano contratto, controprova indipendente, versioni e limiti. **Template:** applicate L-002 e L-012 e la verifica di non vacuità già prescritta da prove-che-misurano; nessuna nuova capacità generica o modifica alla fonte assegnata all'altra sessione. L'allineamento nel frattempo consegnato resta fuori dal perimetro del lotto. Ricevute e produttori in _notes/ripresa-campo-20261222. File scritti: due moduli, piano e guida, memoria e contesto, didattica, pendenze e roadmap, registro operazioni e indici derivati. Nessun tutor, misura fisica, subagent, commit, push o deploy.
+**Didattica:** approfondimento 25, master e guida 70c spiegano contratto, controprova indipendente, versioni e limiti. **Template:** applicate L-002 e L-012 e la verifica di non vacuità già prescritta da prove-che-misurano; nessuna nuova capacità generica o modifica alla fonte assegnata all'altra sessione. L'allineamento nel frattempo consegnato resta fuori dal perimetro del lotto. Ricevute e produttori in _notes/ripresa-campo-20261222. File toccati: due moduli, piano e guida, memoria e contesto, didattica, pendenze e roadmap, registro operazioni e indici derivati. Nessun tutor, misura fisica, subagent, commit, push o deploy.
 
 ## 2026-12-22 - Riscontro della qualifica MS-422
 

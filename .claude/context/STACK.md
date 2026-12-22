@@ -10,6 +10,10 @@ last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 
 # Stack del progetto
 
+## Banco completo delle campagne A24, MS-424 del 22 dicembre 2026
+
+tools/test_collaudo_a24.py esercita anche somma vicina e raccordo per entrambe le casse. Il collaudo archivia i dati diretti e gli allegati dichiarati. Il banco ricalcola dallo ZIP e verifica separatamente che gli allegati permettano di rifare somma e raccordo. Dieci curve rigenerate coincidono con quelle usate dal collaudo e mantengono livello e fase attesi per ciascuna cassa. Il codice di produzione conserva i formati e le CLI esistenti. [Consegna e recupero](../../docs/70-realizzazione/70c-somma-campo-vicino.md#consegna-delle-due-casse-e-recupero-dallo-zip-a24).
+
 ## Verifica e ricalcolo del bundle vicino, MS-423 del 22 dicembre 2026
 
 tools/campo_vicino.py aggiunge --verify e --replay sul bundle esistente. Il lettore controlla inventario, nomi, collegamenti simbolici e reparse point, impronte e metadati decisivi prima del ripristino. Il ricalcolo usa soltanto inputs/ in una cartella temporanea e confronta tutti i file derivati, senza modificare la consegna. source_manifest è un campo additivo: i bundle precedenti conservano la sola verifica, senza scelta implicita del manifesto. Il confronto esatto include codice e NumPy registrati.

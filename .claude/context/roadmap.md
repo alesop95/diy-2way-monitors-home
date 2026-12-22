@@ -9,6 +9,10 @@ last-verified-commit: c59685177f4178437c8f037d37f14b270c6a6b80
 
 # Roadmap
 
+## Banco completo A24, MS-424 del 22 dicembre 2026
+
+Provato il recupero dei due percorsi sintetici di misura dal solo ZIP. La guida 70c indica cosa includere per ripetere somma e raccordo, oltre al ricalcolo del collaudo. Il prossimo lavoro di PA-014 dipende dalla catena di acquisizione reale e dalla riapertura delle prove fisiche. Il primo collegamento in casa segue la procedura MS-415 già consegnata.
+
 ## Recupero del trattamento vicino, MS-423 del 22 dicembre 2026
 
 La somma vicina MS-422 è chiusa in 0e6b126. Il bundle ora si verifica e si ricalcola dai soli ingressi archiviati: quarantuno prove, banco CLI senza originali fittizi e consegna invariata. PA-014 mantiene la qualifica della catena di acquisizione e del prototipo; il risultato locale resta numerico. La procedura fino alla LAN è già consegnata, tutor e prove fisiche sospesi. PA-027 e PA-042 conservano i propri residui; nessun trasferimento esterno eseguito. [Guida del bundle](../../docs/70-realizzazione/70c-somma-campo-vicino.md).

@@ -261,3 +261,13 @@ Com'era e perché era fragile. Dopo una copia o un recupero, la presenza di tutt
 Il salto di qualità. Identità esplicita del manifesto, verifica dell'inventario prima delle letture e ricalcolo isolato dai soli ingressi archiviati. La controprova aggiorna ingresso e impronte mantenendo il risultato vecchio; il banco CLI funziona senza gli originali fittizi e conserva la consegna. Compatibilità e dipendenza dalle versioni restano dichiarate.
 
 Dove leggere il dettaglio: [Integrità e ricalcolo del bundle](refactor-25-integrita-e-ricalcolo-del-bundle.md).
+
+## 26. Ripetere le campagne dalle evidenze del collaudo A24
+
+Contesto. Il collaudo della coppia archivia e ricalcola i risultati usando i dataset diretti. Una prova precedente portava al collaudo una singola campagna con la curva vicina già pronta.
+
+Com'era e perché era fragile. Il ricalcolo del rapporto poteva riuscire anche se gli allegati avevano perso una sorgente o se entrambe le casse ricevevano la stessa risposta diretta.
+
+Il salto di qualità. Il banco parte dalle sorgenti separate, costruisce entrambe le campagne e ripete somma e raccordo dagli allegati archiviati. Le dieci curve riprodotte vengono confrontate con quelle effettivamente lette dal collaudo e con le risposte attese, distinte per cassa.
+
+Dove leggere il dettaglio: [Recupero delle campagne A24](refactor-26-recupero-delle-campagne-a24.md).

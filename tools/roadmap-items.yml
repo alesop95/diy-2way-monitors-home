@@ -81,7 +81,7 @@ voci:
     livello: 2
     dove: questo repository
     titolo: PA-014, dati di caratterizzazione aperti e via GLL
-    stato: "Caratterizzazione, somma e raccordo FRD/OSM provati. MS-353 integra il collaudo della coppia e della scrivania. MS-359 verifica la somma con CamillaDSP e MS-391 il riferimento di livello comune alle due casse. MS-422 aggiunge la curva vicina equivalente da sorgenti separate, con demo e raccordo sintetici verificati. MS-423 verifica e ricalcola il bundle senza originali, con 41 prove e banco CLI autonomo; qualifica fisica ancora sospesa."
+    stato: "Caratterizzazione, somma e raccordo FRD/OSM provati. MS-353 integra il collaudo della coppia e della scrivania. MS-359 verifica la somma con CamillaDSP e MS-391 il riferimento di livello comune alle due casse. MS-422 aggiunge la curva vicina equivalente da sorgenti separate. MS-423 verifica e ricalcola il bundle senza originali. MS-424 ripete entrambe le campagne sintetiche dallo ZIP A24 e confronta i dataset e dieci curve dirette. Qualifica fisica ancora sospesa."
     passo: "Dati aperti già elaborabili e verificabili; scegliere e qualificare l’acquisizione sul prototipo soltanto alla riapertura delle verifiche. Nessun acquisto o installazione adesso."
     fonte: "docs/PENDING-ACTIONS.md"
 
