@@ -231,6 +231,8 @@ Che cosa non va fatto adesso. Comprare la licenza in anticipo perché sembra la 
 
 Aggiornamento locale del 21 dicembre 2026, MS-422. Implementata la [somma in campo vicino](70-realizzazione/70c-somma-campo-vicino.md) da sorgenti separate, con riferimenti e geometria dichiarati, fase delle cancellazioni non inventata e banco sintetico concatenato al raccordo. Le ventisette prove e le controprove numeriche qualificano il trattamento su file; acquisizioni e qualifica del prototipo restano sospese. La voce rimane aperta.
 
+Aggiornamento locale del 22 dicembre 2026, MS-423. Il bundle vicino si verifica e si ricalcola senza gli originali, con identità esplicita del manifesto archiviato e compatibilità per i bundle precedenti. Quarantuno prove e banco CLI con originali fittizi assenti; consegna invariata. Integrità e derivazione numerica hanno esiti separati. La qualifica fisica e PA-014 restano aperte.
+
 ## PA-020 - Scegliere come rilevare la geometria della stanza, e rilevarla
 
 Data di apertura: 2026-09-21, da una domanda dell'utente. Stato: aperta, con una condizione di sblocco che dipende da un dato non ancora noto. Dal 2026-10-01 il metro laser si compera alla fine insieme agli altri acquisti, per ADR-027; le tabelle B, C, D ed E del protocollo, che chiedono un metro a nastro, restano eseguibili adesso.

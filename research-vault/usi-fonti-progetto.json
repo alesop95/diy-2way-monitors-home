@@ -2,7 +2,7 @@
   "schema": "fonti-usi-audio-1",
   "data": "2026-12-21",
   "perimetro": {
-    "file": 190,
+    "file": 192,
     "radici": [
       "docs",
       ".claude/context",
@@ -923,7 +923,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 474,
+          "riga": 476,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }
@@ -3575,7 +3575,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 320,
+          "riga": 322,
           "sezione": "PA-025 - Scaricare i PDF delle fonti selezionate per la tesi",
           "contesto": "Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato "
         },
@@ -7538,7 +7538,7 @@
         },
         {
           "file": "docs/PENDING-ACTIONS.md",
-          "riga": 474,
+          "riga": 476,
           "sezione": "PA-043 - Analizzatore di spettro con Raspberry Pi Pico",
           "contesto": "Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress"
         }

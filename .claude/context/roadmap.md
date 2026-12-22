@@ -9,6 +9,10 @@ last-verified-commit: c59685177f4178437c8f037d37f14b270c6a6b80
 
 # Roadmap
 
+## Recupero del trattamento vicino, MS-423 del 22 dicembre 2026
+
+La somma vicina MS-422 è chiusa in 0e6b126. Il bundle ora si verifica e si ricalcola dai soli ingressi archiviati: quarantuno prove, banco CLI senza originali fittizi e consegna invariata. PA-014 mantiene la qualifica della catena di acquisizione e del prototipo; il risultato locale resta numerico. La procedura fino alla LAN è già consegnata, tutor e prove fisiche sospesi. PA-027 e PA-042 conservano i propri residui; nessun trasferimento esterno eseguito. [Guida del bundle](../../docs/70-realizzazione/70c-somma-campo-vicino.md).
+
 ## Lotto fonti del 21 dicembre, MS-420
 
 Completato il lotto locale sul campo vicino: tre facsimili, letture mirate, somma complessa e raccordo documentati nel protocollo A24. PA-027 rimane aperta per ulteriori temi e manutenzione del vault su J; il disco è assente. La copia locale MS-419 dei privati è già verificata; PA-042 mantiene deposito esterno e audit della storia. La procedura per la prima LAN è consegnata, senza riaprire tutor o collaudi fisici. [Risultato e limiti del lotto](../../research-vault/nearfield-raccordo/brief.md).

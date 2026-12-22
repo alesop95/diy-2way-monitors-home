@@ -10,6 +10,14 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-22 - Verifica e ricalcolo autonomi del bundle vicino, MS-423
+
+Il proprietario chiede di proseguire dopo la chiusura MS-422 riscontrata in 0e6b126. Estesi tools/campo_vicino.py e test esistenti: lettore autonomo, identità esplicita del manifesto archiviato, ricalcolo senza originali e compatibilità di sola verifica per i bundle precedenti. Il verificatore non calcola e non crea temporanei; il ricalcolo riproduce esattamente i file, con codice e NumPy corrispondenti. Nessuna modifica alla consegna controllata.
+
+Undici prove nuove inizialmente rosse, poi tre casi ulteriori: 41 prove finali, mantenute le 27 precedenti una sola volta. Il caso con ingresso e impronte aggiornati conserva una somma vecchia: integrità riuscita, derivazione respinta. Il banco CLI rimuove soltanto gli originali fittizi; inventario e impronte del bundle restano identici. Le mutazioni isolate ricalcolo omesso e impronta ignorata causano rispettivamente due e un fallimento attesi. Prima e dopo viene confrontata l'impronta del codice reale.
+
+**Didattica:** approfondimento 25, master e guida 70c spiegano contratto, controprova indipendente, versioni e limiti. **Template:** applicate L-002 e L-012 e la verifica di non vacuità già prescritta da prove-che-misurano; nessuna nuova capacità generica o modifica alla fonte assegnata all'altra sessione. L'allineamento nel frattempo consegnato resta fuori dal perimetro del lotto. Ricevute e produttori in _notes/ripresa-campo-20261222. File scritti: due moduli, piano e guida, memoria e contesto, didattica, pendenze e roadmap, registro operazioni e indici derivati. Nessun tutor, misura fisica, subagent, commit, push o deploy.
+
 ## 2026-12-22 - Riscontro della qualifica MS-422
 
 Il lavoro è iniziato il 21 dicembre; il 22 dicembre alle 08:07 UTC sono riscontrati HEAD 5fe07a2, i soli file della milestone e nessun messaggio nella cassetta. Il primo preflight aveva rilevato i due script non censiti in STACK; l'invariante è ora superato. Ventisette prove e banco sintetico rimangono riferiti ai propri log; la qualifica completa prosegue oggi. Il perimetro è di ventisei file. Pubblicazione del template ancora assegnata alla sessione claude-account3 di my-cv, senza interventi di questa sessione sulla fonte.

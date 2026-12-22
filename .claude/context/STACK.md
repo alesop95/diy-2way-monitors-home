@@ -10,6 +10,12 @@ last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 
 # Stack del progetto
 
+## Verifica e ricalcolo del bundle vicino, MS-423 del 22 dicembre 2026
+
+tools/campo_vicino.py aggiunge --verify e --replay sul bundle esistente. Il lettore controlla inventario, nomi, collegamenti simbolici e reparse point, impronte e metadati decisivi prima del ripristino. Il ricalcolo usa soltanto inputs/ in una cartella temporanea e confronta tutti i file derivati, senza modificare la consegna. source_manifest è un campo additivo: i bundle precedenti conservano la sola verifica, senza scelta implicita del manifesto. Il confronto esatto include codice e NumPy registrati.
+
+tools/test_campo_vicino.py passa da 27 a 41 prove senza duplicare i casi esistenti. Controprova con ingresso e impronte aggiornati ma somma vecchia; due mutazioni isolate causano due e un fallimento. Il banco CLI verifica gli originali fittizi assenti e il bundle invariato. Si aggiorna soltanto questa capacità dei due moduli; l'ancora generale e i riscontri storici sotto non vengono promossi a una revisione completa. [Procedura e limiti](../../docs/70-realizzazione/70c-somma-campo-vicino.md).
+
 ## Curva vicina equivalente, MS-422 del 21 dicembre 2026
 
 `tools/campo_vicino.py` ricostruisce la risposta vicina equivalente da sorgenti separate, usando Python e NumPy già presenti. Riusa Curve e il parser di caratterizzazione e il manifesto del raccordo. Le superfici danno pesi per raggio; riferimento, posizioni, banda, griglia e coerenza disponibile sono espliciti. Il bundle conserva originali, impronte, contributi e fase indefinita nelle cancellazioni; l'esportazione per il raccordo è disponibile soltanto con fase definita.

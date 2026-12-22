@@ -41,11 +41,31 @@ Una destinazione esistente viene rifiutata. I percorsi di ingresso rimangono nel
 
 Il bundle conserva manifesto e curve originali sotto `inputs/`, pesi e geometria nel rapporto, impronte degli ingressi e del codice e versione di NumPy. `sum.csv` contiene contributi complessi, somma, modulo e fase. Il rapporto distingue l'origine degli ingressi dalla ricostruzione numerica, marcata `simulated`; `hardware_qualified` e `physical_validity_verified` restano falsi.
 
+## Verifica e ricalcolo dal solo bundle
+
+Dal 22 dicembre 2026, MS-423, il rapporto identifica il manifesto sorgente nel campo `source_manifest`, relativo a `inputs/`. Lo schema resta `speaker-nearfield-sum-bundle-1`; il campo è additivo. Dopo aver copiato la cartella completa del bundle, questi comandi funzionano anche senza la cartella di acquisizione:
+
+```powershell
+cd (git rev-parse --show-toplevel)
+$bundle = Read-Host 'Cartella del bundle da controllare'
+python -B -X utf8 tools/campo_vicino.py --verify $bundle
+if ($LASTEXITCODE -ne 0) { throw 'Integrità non verificata: leggere il motivo' }
+python -B -X utf8 tools/campo_vicino.py --replay $bundle
+```
+
+`--verify` controlla schema, inventario completo, impronte degli ingressi e degli output e coerenza dei metadati che determinano stato ed esportazione. Rifiuta nomi esterni o ambigui, duplicati JSON, collegamenti simbolici e reparse point. Legge soltanto il bundle e non crea temporanei. `integrity_verified` descrive questi controlli; lo stato `data_status` rimane quello conservato nel rapporto.
+
+`--replay` esegue prima la stessa verifica, ripristina in una cartella temporanea soltanto gli ingressi archiviati e ripete il calcolo dal manifesto nominato. Confronta esattamente ogni file rigenerato; del manifesto delle impronte ignora solo la formattazione. Il bundle rimane invariato. Il confronto esatto richiede lo stesso codice e la stessa versione di NumPy, registrati nel rapporto: un cambiamento può causare un rifiuto anche senza una differenza numerica. `replayed: true` conferma che il ricalcolo ha riprodotto i file.
+
+I bundle precedenti, privi di `source_manifest`, conservano la verifica di integrità con `replay_available: false`. Il programma rifiuta il ricalcolo prima di creare temporanei e non sceglie un manifesto per nome o posizione. I nuovi modi non accettano `--out` o `--check`; entrambi restituiscono 2 in caso di rifiuto e 0 se il proprio controllo passa. Il precedente `--manifest ... --out ... --check` continua a ricostruire dagli originali, con codice 1 in caso di differenze.
+
+La controprova modifica una curva archiviata e aggiorna tutte le impronte, lasciando vecchia la somma. L'integrità passa, il ricalcolo fallisce. Le impronte interne attestano coerenza dei byte; riferimenti fisici, origine dichiarata e qualifica hardware mantengono i limiti precedenti.
+
 ## Cancellazioni e raccordo
 
 Se il modulo della somma non supera 1e-12 della somma dei moduli dei contributi, la fase di quel campione è indefinita. Il CSV lascia vuota la cella della fase; il limite di visualizzazione del modulo è -300 dB. La soglia è numerica e non rappresenta il rumore del microfono o l'incertezza della misura.
 
-`near-equivalent.frd` viene esportato solo se la fase è definita in tutti i campioni usati. L'esito `undefined_phase` conserva il rapporto e i contributi, senza fornire al raccordo una fase inventata. Un'elaborazione o verifica integra può terminare con codice zero anche quando `exports_for_splice` è falso: il riepilogo distingue integrità ed esportabilità. Errori di ingresso o scrittura restituiscono 2; una verifica con differenze restituisce 1.
+`near-equivalent.frd` viene esportato solo se la fase è definita in tutti i campioni usati. L'esito `undefined_phase` conserva il rapporto e i contributi, senza fornire al raccordo una fase inventata. Un'elaborazione o verifica integra può terminare con codice zero anche quando `exports_for_splice` è falso: il riepilogo distingue integrità ed esportabilità. Errori di ingresso o scrittura restituiscono 2; il precedente `--check` con differenze restituisce 1.
 
 Per il [raccordo esistente](../../tools/raccordo_acustico.py), usare il file esportato nel campo `near.path` e la banda effettiva in `near.valid_range_hz`. Livello, ritardo e motivazione di `near_alignment` rimangono espliciti. La misura lontana deve condividere una banda valida, come richiesto dalla [scheda di acquisizione](70a-scheda-collaudo-a24.md#campo-vicino-e-raccordo-nel-basso).
 
@@ -54,3 +74,5 @@ Per il [raccordo esistente](../../tools/raccordo_acustico.py), usare il file esp
 Il [demo](../../data/campo-vicino-demo/README.md) usa raggi 0,10 e 0,05 m e pressioni vicine 1 e 2 in fase: peso 0,5 e somma 2, circa 6,0206 dB. Il caso indipendente con pressioni 1 e -2 verifica la cancellazione. Le copie alterate con peso per area o fase rimossa fanno fallire rispettivamente cinque e due prove del nucleo; l'originale resta invariato.
 
 Il banco CLI concatenato al raccordo usa una curva lontana sintetica coerente, una normalizzazione nota e due campioni di sovrapposizione. Registra scarti massimi di 0 dB e 0 gradi e produce il dataset del raccordo. È un riscontro sul caso sintetico, senza estensione alla stanza o al prototipo. Le ricevute e il banco ripetibile sono nel livello privato del lotto MS-422.
+
+MS-423 porta le prove a 41, mantenendo le 27 precedenti senza duplicarle. Il banco CLI verifica e ricalcola un bundle dopo aver rimosso i soli originali fittizi, confrontando le impronte prima e dopo. Due mutazioni su copie, ricalcolo omesso e impronta ignorata, producono rispettivamente due e un fallimento attesi. Il controllo dei collegamenti usa metadati simulati; nessuna creazione di link Windows è dedotta dalle prove. Ricevute e produttore in `_notes/ripresa-campo-20261222`.

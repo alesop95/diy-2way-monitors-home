@@ -3,9 +3,12 @@ import argparse
 import csv
 import io
 import json
+import os
 from pathlib import Path, PurePosixPath
 import re
+import stat
 import sys
+import tempfile
 
 import numpy as np
 
@@ -176,6 +179,7 @@ def _analyse_manifest(manifest_path):
               'undefined_phase_bins': int(np.count_nonzero(~defined)), 'cancellation_ratio': CANCELLATION_RATIO,
               'magnitude_floor_db': MAGNITUDE_FLOOR_DB, 'exports_for_splice': exportable,
               'status': 'ready_for_splice' if exportable else 'undefined_phase', 'hardware_qualified': False,
+              'source_manifest': 'inputs/'+path.name,
               'input_sha256': {name: source.sha(blob) for name, blob in sorted(files.items())},
               'code_sha256': {p.name: source.sha(p.read_bytes()) for p in
                               (Path(__file__), Path(source.__file__), Path(raccordo.__file__))},
@@ -233,13 +237,131 @@ def check_bundle(path, output):
     return sorted(errors)
 
 
+def _member_name(name):
+    if (not isinstance(name, str) or not name or '\\' in name or ':' in name or '\x00' in name
+            or PurePosixPath(name).is_absolute() or '..' in PurePosixPath(name).parts
+            or PurePosixPath(name).as_posix() != name):
+        raise ValueError('Nome di membro non valido: '+repr(name))
+    return name
+
+
+def _regular_path(path, *, directory=False):
+    metadata = path.lstat()
+    reparse = getattr(metadata, 'st_file_attributes', 0) & getattr(stat, 'FILE_ATTRIBUTE_REPARSE_POINT', 0)
+    regular = stat.S_ISDIR(metadata.st_mode) if directory else stat.S_ISREG(metadata.st_mode)
+    if path.is_symlink() or reparse or not regular:
+        raise ValueError('Il bundle contiene un collegamento o un membro speciale: '+path.name)
+
+
+def _verified_bundle(directory):
+    root = Path(directory).resolve(strict=True)
+    if not root.is_dir():
+        raise ValueError('Il bundle deve essere una cartella')
+    manifest_path = root/'manifest.json'
+    _regular_path(manifest_path)
+    manifest = json.loads(manifest_path.read_bytes(), object_pairs_hook=unique_object)
+    raccordo.fields(manifest, {'schema', 'files'}, 'Manifesto del bundle')
+    if manifest['schema'] != 'speaker-nearfield-sum-bundle-1' or not isinstance(manifest['files'], dict):
+        raise ValueError('Schema del bundle non valido')
+    declared = manifest['files']
+    folded = set()
+    for name, digest in declared.items():
+        _member_name(name)
+        if (name.casefold() in folded or name not in ('report.json', 'sum.csv', 'near-equivalent.frd')
+                and not name.startswith('inputs/') or not isinstance(digest, str)
+                or not re.fullmatch('[a-f0-9]{64}', digest)):
+            raise ValueError('Nome duplicato, inatteso o impronta non valida: '+name)
+        folded.add(name.casefold())
+    if not {'report.json', 'sum.csv'} <= declared.keys():
+        raise ValueError('Rapporto o somma assenti dal manifesto')
+
+    actual = {}
+    def walk_error(error):
+        raise error
+    for parent, directories, filenames in os.walk(root, followlinks=False, onerror=walk_error):
+        for name in directories:
+            _regular_path(Path(parent)/name, directory=True)
+        for name in filenames:
+            path = Path(parent)/name
+            _regular_path(path)
+            actual[path.relative_to(root).as_posix()] = path
+    if actual.keys() != declared.keys() | {'manifest.json'}:
+        raise ValueError('Inventario del bundle diverso dal manifesto: file assenti o inattesi')
+    files = {}
+    for name, digest in declared.items():
+        blob = actual[name].read_bytes()
+        if source.sha(blob) != digest:
+            raise ValueError('Impronta diversa: '+name)
+        files[name] = blob
+    report = json.loads(files['report.json'], object_pairs_hook=unique_object)
+    if (not isinstance(report, dict) or report.get('schema') != 'speaker-nearfield-sum-report-1'
+            or report.get('data_kind') != 'simulated' or report.get('input_data_kind') not in ('synthetic', 'simulated', 'measured')
+            or report.get('quantity') != 'nearfield_equivalent' or report.get('hardware_qualified') is not False
+            or report.get('physical_validity_verified') is not False):
+        raise ValueError('Schema, origine o qualificazione del rapporto non validi')
+    count = report.get('undefined_phase_bins')
+    if type(count) is not int or count < 0:
+        raise ValueError('Numero di campioni con fase indefinita non valido')
+    exportable = count == 0
+    if (report.get('exports_for_splice') is not exportable
+            or report.get('status') != ('ready_for_splice' if exportable else 'undefined_phase')
+            or ('near-equivalent.frd' in files) != exportable):
+        raise ValueError('Fase, stato ed esportazione del rapporto incoerenti')
+    inputs = {name: digest for name, digest in declared.items() if name.startswith('inputs/')}
+    if len(inputs) < 3 or report.get('input_sha256') != inputs:
+        raise ValueError('Impronte degli ingressi diverse dal manifesto')
+    if 'source_manifest' in report:
+        identity = _member_name(report['source_manifest'])
+        if identity not in inputs:
+            raise ValueError('Identità del manifesto sorgente assente dagli ingressi')
+    return report, files
+
+
+def verify_bundle(directory):
+    """Verifica file e metadati archiviati, senza ricostruire la derivazione."""
+    return _verified_bundle(directory)[0]
+
+
+def replay_bundle(directory):
+    """Ricalcola dai soli ingressi archiviati e confronta ogni file derivato."""
+    report, files = _verified_bundle(directory)
+    if 'source_manifest' not in report:
+        raise ValueError('Bundle precedente senza identità del manifesto sorgente: solo verifica disponibile')
+    with tempfile.TemporaryDirectory(prefix='campo-vicino-ripresa-') as temporary:
+        root = Path(temporary)
+        for name in report['input_sha256']:
+            path = root/name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with path.open('xb') as stream:
+                stream.write(files[name])
+        expected = build_bundle(root/report['source_manifest'])
+    del expected['manifest.json']
+    if expected != files:
+        changed = sorted(name for name in expected.keys() | files.keys() if expected.get(name) != files.get(name))
+        raise ValueError('Ricalcolo diverso dai file archiviati: '+', '.join(changed))
+    return report
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--manifest', required=True, type=Path)
-    parser.add_argument('--out', required=True, type=Path)
+    modes = parser.add_mutually_exclusive_group(required=True)
+    modes.add_argument('--manifest', type=Path)
+    modes.add_argument('--verify', type=Path)
+    modes.add_argument('--replay', type=Path)
+    parser.add_argument('--out', type=Path)
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args(argv)
+    if args.manifest is not None and args.out is None:
+        parser.error('--manifest richiede --out')
+    if args.manifest is None and (args.out is not None or args.check):
+        parser.error('--verify e --replay non accettano --out o --check')
     try:
+        if args.manifest is None:
+            report = replay_bundle(args.replay) if args.replay is not None else verify_bundle(args.verify)
+            print(json.dumps({'integrity_verified': True, 'replay_available': 'source_manifest' in report,
+                              'replayed': args.replay is not None, 'data_status': report['status'],
+                              'exports_for_splice': report['exports_for_splice'], 'hardware_qualified': False}))
+            return 0
         errors = check_bundle(args.manifest, args.out) if args.check else []
         if args.check:
             report = None if errors else json.loads((args.out/'report.json').read_bytes())

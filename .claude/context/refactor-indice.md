@@ -4,7 +4,7 @@
 
 Questo indice risponde alla domanda **"dov'è la scheda su X"**. La domanda diversa, **"come si è evoluto il progetto"**, ha un altro proprietario ed è il racconto in `studio-didattico-master.md`, che collega le stesse schede in ordine narrativo invece che per argomento. Nessuno dei due sostituisce l'altro: un indice non racconta niente, e un racconto non si consulta.
 
-Schede presenti: **24**.
+Schede presenti: **25**.
 
 | N | Argomento | Scheda | Percorsi coperti |
 |---|---|---|---|
@@ -32,5 +32,6 @@ Schede presenti: **24**.
 | 22 | Una formula plausibile può avere perso un operatore | [refactor-22-operatori-e-fase-nelle-fonti.md](refactor-22-operatori-e-fase-nelle-fonti.md) | `- research-vault/nearfield-raccordo/**` |
 | 23 | Rimuovere una copia senza cambiare un oggetto condiviso | [refactor-23-pulizia-attributi-e-parita.md](refactor-23-pulizia-attributi-e-parita.md) | `- .claude/templates/tools/pulisci-scratchpad.py` |
 | 24 | Dai contributi vicini alla fase esportabile | [refactor-24-somma-vicina-e-fase-esportabile.md](refactor-24-somma-vicina-e-fase-esportabile.md) | `- tools/campo_vicino.py` |
+| 25 | Conservare gli ingressi e poter ripetere la derivazione | [refactor-25-integrita-e-ricalcolo-del-bundle.md](refactor-25-integrita-e-ricalcolo-del-bundle.md) | `- tools/campo_vicino.py` |
 
 **Schede senza `covers-paths` dichiarati: 16** (numeri 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16). La colonna vuota non è un difetto dell'indice ma una sua uscita: dice quali schede non sono agganciate a nessun file, quindi quali non verranno mai segnalate come da riverificare quando quel file cambia.

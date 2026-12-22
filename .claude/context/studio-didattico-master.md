@@ -251,3 +251,13 @@ Com'era e perché era fragile. Peso per area, perdita della fase o cambio implic
 Il salto di qualità. Pesi per raggio e riferimento esplicito, schema con condizioni del modello, originali e impronte e maschera delle cancellazioni. Le controprove alterano peso e fase; il banco concatena due CLI esistenti senza trasformare il risultato sintetico in una misura.
 
 Dove leggere il dettaglio: [Somma vicina e fase esportabile](refactor-24-somma-vicina-e-fase-esportabile.md).
+
+## 25. Conservare gli ingressi e poter ripetere la derivazione
+
+Contesto. Il bundle vicino archiviava gli originali, mentre il controllo ordinario li cercava ancora nella cartella di acquisizione.
+
+Com'era e perché era fragile. Dopo una copia o un recupero, la presenza di tutti i file e delle impronte non provava che la somma conservata derivasse da quegli ingressi. Scegliere automaticamente un manifesto avrebbe aggiunto una convenzione non registrata.
+
+Il salto di qualità. Identità esplicita del manifesto, verifica dell'inventario prima delle letture e ricalcolo isolato dai soli ingressi archiviati. La controprova aggiorna ingresso e impronte mantenendo il risultato vecchio; il banco CLI funziona senza gli originali fittizi e conserva la consegna. Compatibilità e dipendenza dalle versioni restano dichiarate.
+
+Dove leggere il dettaglio: [Integrità e ricalcolo del bundle](refactor-25-integrita-e-ricalcolo-del-bundle.md).

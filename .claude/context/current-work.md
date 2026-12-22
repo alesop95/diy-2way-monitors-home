@@ -6,10 +6,14 @@ covers-paths:
   - docs/**
   - tools/**
   - .claude/**
-last-verified-commit: 5fe07a22f936d6d5ad4a5f38d545afd54f725688
+last-verified-commit: 0e6b126c6661b7ebe6eb7e7554dbd38ccd8b1b2d
 ---
 
 # Lavoro corrente
+
+## Bundle vicino autonomo, MS-423 del 22 dicembre 2026
+
+MS-422 chiusa e riscontrata in 0e6b126, ventisei file, albero pulito e remoto coincidente. MS-423 aggiunge --verify e --replay a tools/campo_vicino.py: integrità del bundle e ricalcolo dai soli ingressi archiviati, con identità esplicita del manifesto sorgente. I precedenti bundle senza tale identità restano verificabili; il ricalcolo viene rifiutato senza deduzioni. Il banco CLI funziona con gli originali fittizi assenti e conserva tutti i byte della consegna. Quarantuno prove; le mutazioni ricalcolo omesso e impronta ignorata causano due e un fallimento attesi. Guida 70c e approfondimento 25 documentano compatibilità e confronto esatto legato alle versioni. PA-014 rimane aperta per la catena reale; preparazione LAN già consegnata, tutor e prove fisiche sospesi. La pubblicazione del template resta assegnata alla sessione claude-account3 di my-cv. Le sezioni sotto sono cronologia.
 
 ## Somma in campo vicino su file, MS-422
 

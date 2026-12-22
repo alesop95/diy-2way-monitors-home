@@ -1,5 +1,9 @@
 # Snapshot di sincronizzazione
 
+## Bundle vicino autonomo, MS-423 del 22 dicembre 2026
+
+MS-422 chiusa e riscontrata in 0e6b126, ventisei file, albero pulito e remoto coincidente. MS-423 aggiunge --verify e --replay a tools/campo_vicino.py: integrità del bundle e ricalcolo dai soli ingressi archiviati, con identità esplicita del manifesto sorgente. I precedenti bundle senza tale identità restano verificabili; il ricalcolo viene rifiutato senza deduzioni. Il banco CLI funziona con gli originali fittizi assenti e conserva tutti i byte della consegna. Quarantuno prove; le mutazioni ricalcolo omesso e impronta ignorata causano due e un fallimento attesi. Guida 70c e approfondimento 25 documentano compatibilità e confronto esatto legato alle versioni. PA-014 rimane aperta per la catena reale; preparazione LAN già consegnata, tutor e prove fisiche sospesi. La pubblicazione del template resta assegnata alla sessione claude-account3 di my-cv. Le sezioni sotto sono cronologia.
+
 ## Somma in campo vicino su file, MS-422
 
 MS-421 chiusa in 5fe07a2 con diciannove file, albero pulito e remoto verificato. Il proprietario affida la pubblicazione del template alla sessione claude-account3 di my-cv e autorizza la prosecuzione locale. MS-422 implementa tools/campo_vicino.py: ricostruzione numerica da sorgenti separate, peso per raggio, fase conservata, schema e riferimenti espliciti, geometria e banda dichiarate, controlli di griglia e coerenza disponibile. Originali e impronte nel bundle; nessuna esportazione per il raccordo se la fase è indefinita. Ventisette prove verdi; due mutazioni isolate causano cinque e due fallimenti attesi. Banco CLI sintetico concatenato al raccordo esistente: dataset disponibile, scarti di 0 dB e 0 gradi sui due campioni comuni. Demo e guida 70c, approfondimento 24. Non sono misure A24. Tutor e verifiche fisiche restano sospesi; pubblicazione del template assegnata all'altra sessione. Le sezioni sotto sono cronologia.

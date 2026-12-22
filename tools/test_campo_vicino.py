@@ -88,7 +88,7 @@ class SumTests(unittest.TestCase):
             cv.combine_nearfield(dict(self.curves, port=bad), self.areas, 'woofer')
 
 
-class ManifestTests(unittest.TestCase):
+class ManifestFixture(unittest.TestCase):
     def setUp(self):
         self.assertIsNotNone(cv)
         self.assertTrue(hasattr(cv, 'analyse_manifest'), 'Lettore del manifesto non ancora implementato')
@@ -124,6 +124,8 @@ class ManifestTests(unittest.TestCase):
         self.path.write_text(json.dumps(self.data), encoding='utf-8')
         return self.path
 
+
+class ManifestTests(ManifestFixture):
     def test_valid_sum_exports_phase_originals_and_provenance(self):
         report, files = cv.analyse_manifest(self.path)
         self.assertEqual(report['status'], 'ready_for_splice')
@@ -255,6 +257,199 @@ class ManifestTests(unittest.TestCase):
                              capture_output=True)
         self.assertEqual(run.returncode, 2)
         self.assertFalse(output.exists())
+
+
+class BundleReplayTests(ManifestFixture):
+    def setUp(self):
+        super().setUp()
+        self.assertTrue(hasattr(cv, 'verify_bundle'), 'Verifica autonoma non ancora implementata')
+        self.assertTrue(hasattr(cv, 'replay_bundle'), 'Ricalcolo autonomo non ancora implementato')
+        self.output = self.root/'bundle'
+        cv.write_bundle(self.path, self.output)
+
+    def snapshot(self):
+        return {p.relative_to(self.output).as_posix(): p.read_bytes()
+                for p in self.output.rglob('*') if p.is_file()}
+
+    def reseal(self, report=None):
+        # Oracolo indipendente: aggiorna le impronte senza chiamare il sigillatore di produzione.
+        if report is not None:
+            blob = (json.dumps(report, ensure_ascii=False, indent=2, allow_nan=False)+'\n').encode('utf-8')
+            (self.output/'report.json').write_bytes(blob)
+        files = self.snapshot()
+        manifest = {'schema': 'speaker-nearfield-sum-bundle-1', 'files': {
+            name: hashlib.sha256(blob).hexdigest() for name, blob in files.items() if name != 'manifest.json'}}
+        (self.output/'manifest.json').write_text(json.dumps(manifest), encoding='utf-8')
+
+    def test_source_manifest_is_explicit_and_archived(self):
+        report = cv.verify_bundle(self.output)
+        self.assertEqual(report['source_manifest'], 'inputs/manifest.json')
+        self.assertIn(report['source_manifest'], report['input_sha256'])
+
+    def test_hash_manifest_formatting_does_not_change_the_derivation(self):
+        report = json.loads((self.output/'report.json').read_bytes())
+        before = (self.output/'report.json').read_bytes()
+        self.reseal(report)
+        self.assertEqual((self.output/'report.json').read_bytes(), before)
+        self.assertEqual(cv.replay_bundle(self.output), report)
+
+    def test_verify_never_recomputes_or_creates_temporary_files(self):
+        with patch.object(cv, 'build_bundle', side_effect=AssertionError('Calcolo durante verifica')), \
+                patch.object(cv.tempfile, 'TemporaryDirectory', side_effect=AssertionError('Temporaneo durante verifica')):
+            self.assertEqual(cv.verify_bundle(self.output)['status'], 'ready_for_splice')
+
+    def test_named_manifest_and_nested_inputs_replay_without_guessing(self):
+        self.path = self.root/'acquisition.json'
+        nested = self.root/'curves'
+        nested.mkdir()
+        for row in self.data['sources']:
+            (self.root/row['path']).rename(nested/(row['id']+'.json'))
+            row['path'] = 'curves/'+row['id']+'.json'
+        output = self.root/'nested-bundle'
+        cv.write_bundle(self.save(), output)
+        self.assertEqual(cv.replay_bundle(output)['source_manifest'], 'inputs/acquisition.json')
+
+    def test_verify_and_replay_work_without_originals_and_preserve_bundle(self):
+        for name in ('manifest.json', 'woofer.frd', 'port.frd'):
+            (self.root/name).unlink()  # Soltanto i tre originali fittizi creati dalla fixture.
+        before = self.snapshot()
+        self.assertEqual(cv.verify_bundle(self.output)['status'], 'ready_for_splice')
+        self.assertEqual(cv.replay_bundle(self.output)['status'], 'ready_for_splice')
+        self.assertEqual(self.snapshot(), before)
+
+    def test_corrupt_missing_and_extra_members_are_rejected(self):
+        original = (self.output/'sum.csv').read_bytes()
+        for mode in ('corrupt', 'missing', 'extra'):
+            with self.subTest(mode=mode):
+                if mode == 'corrupt':
+                    (self.output/'sum.csv').write_bytes(original+b'alterato')
+                elif mode == 'missing':
+                    (self.output/'sum.csv').unlink()
+                else:
+                    (self.output/'extra.txt').write_text('inatteso')
+                with self.assertRaises(ValueError):
+                    cv.verify_bundle(self.output)
+                (self.output/'sum.csv').write_bytes(original)
+                if mode == 'extra':
+                    (self.output/'extra.txt').unlink()
+
+    def test_link_metadata_is_rejected_before_reading_members(self):
+        # Si simula il metadato, senza affermare di aver creato link Windows reali.
+        original = Path.is_symlink
+        for name in ('manifest.json', 'report.json', 'inputs'):
+            with self.subTest(name=name), patch.object(Path, 'is_symlink',
+                    lambda p: p == self.output/name or original(p)):
+                with self.assertRaises(ValueError):
+                    cv.verify_bundle(self.output)
+
+    def test_unsafe_names_are_rejected_before_external_read_or_temporary_output(self):
+        outside = self.root/'outside.txt'
+        outside.write_bytes(b'fuori dal bundle')
+        original = Path.read_bytes
+        for name in ('../outside.txt', '/outside.txt', 'inputs/../outside.txt',
+                     'inputs\\outside.txt', 'inputs/a:stream', 'inputs//x', 'inputs/./x'):
+            with self.subTest(name=name):
+                manifest = json.loads((self.output/'manifest.json').read_bytes())
+                manifest['files'][name] = hashlib.sha256(b'fuori dal bundle').hexdigest()
+                (self.output/'manifest.json').write_text(json.dumps(manifest), encoding='utf-8')
+                def guarded_read(path):
+                    if path.resolve() == outside.resolve():
+                        raise AssertionError('Letto il file esterno')
+                    return original(path)
+                with patch.object(Path, 'read_bytes', guarded_read), patch.object(cv.tempfile, 'TemporaryDirectory',
+                        side_effect=AssertionError('Temporaneo creato prima della validazione')):
+                    with self.assertRaises(ValueError):
+                        cv.replay_bundle(self.output)
+                self.reseal()
+
+    def test_duplicate_json_names_and_case_collisions_are_rejected(self):
+        original = (self.output/'manifest.json').read_bytes()
+        (self.output/'manifest.json').write_bytes(original[:-1]+b',"files":{}}')
+        with self.assertRaises(ValueError):
+            cv.verify_bundle(self.output)
+        (self.output/'manifest.json').write_bytes(original)
+        manifest = json.loads(original)
+        manifest['files']['SUM.csv'] = manifest['files']['sum.csv']
+        (self.output/'manifest.json').write_text(json.dumps(manifest), encoding='utf-8')
+        with self.assertRaises(ValueError):
+            cv.verify_bundle(self.output)
+        (self.output/'manifest.json').write_bytes(original)
+        report = (self.output/'report.json').read_bytes()
+        (self.output/'report.json').write_bytes(report.rstrip()[:-1]+b',"status":"ready_for_splice"}')
+        self.reseal()
+        with self.assertRaises(ValueError):
+            cv.verify_bundle(self.output)
+
+    def test_report_and_manifest_metadata_must_be_consistent(self):
+        baseline = json.loads((self.output/'report.json').read_bytes())
+        for key, value in (('hardware_qualified', True), ('physical_validity_verified', True),
+                           ('undefined_phase_bins', True), ('undefined_phase_bins', -1),
+                           ('exports_for_splice', False), ('status', 'undefined_phase'),
+                           ('input_sha256', {}), ('source_manifest', 'report.json'),
+                           ('source_manifest', 'inputs/missing.json'), ('source_manifest', None)):
+            with self.subTest(key=key, value=value):
+                self.reseal(dict(baseline, **{key: value}))
+                with self.assertRaises(ValueError):
+                    cv.verify_bundle(self.output)
+        self.reseal(baseline)
+        manifest = json.loads((self.output/'manifest.json').read_bytes())
+        manifest['schema'] = 'unknown'
+        (self.output/'manifest.json').write_text(json.dumps(manifest), encoding='utf-8')
+        with self.assertRaises(ValueError):
+            cv.verify_bundle(self.output)
+
+    def test_updated_input_hashes_do_not_prove_the_old_derivation(self):
+        name = 'inputs/woofer.frd'
+        blob = b'50 -6.020599913279624 0\n100 -6.020599913279624 0\n200 -6.020599913279624 0\n'
+        (self.output/name).write_bytes(blob)
+        report = json.loads((self.output/'report.json').read_bytes())
+        report['input_sha256'][name] = hashlib.sha256(blob).hexdigest()
+        self.reseal(report)
+        before = self.snapshot()
+        self.assertEqual(cv.verify_bundle(self.output)['status'], 'ready_for_splice')
+        with self.assertRaises(ValueError):
+            cv.replay_bundle(self.output)
+        self.assertEqual(self.snapshot(), before)
+
+    def test_legacy_bundle_verifies_but_cannot_guess_a_source_manifest(self):
+        report = json.loads((self.output/'report.json').read_bytes())
+        del report['source_manifest']
+        self.reseal(report)
+        self.assertNotIn('source_manifest', cv.verify_bundle(self.output))
+        with patch.object(cv.tempfile, 'TemporaryDirectory', side_effect=AssertionError('Nessuna identità sorgente')):
+            with self.assertRaises(ValueError):
+                cv.replay_bundle(self.output)
+
+    def test_cancellation_integrity_and_replay_do_not_claim_exportability(self):
+        self.write_curve('port', 20*np.log10(2), [180., 180., 180.])
+        output = self.root/'cancelled'
+        cv.write_bundle(self.path, output)
+        for action in (cv.verify_bundle, cv.replay_bundle):
+            report = action(output)
+            self.assertEqual(report['status'], 'undefined_phase')
+            self.assertFalse(report['exports_for_splice'])
+
+    def test_cli_standalone_modes_and_invalid_combinations(self):
+        command = [sys.executable, '-B', '-X', 'utf8', cv.__file__]
+        self.path.unlink()
+        for mode in ('--verify', '--replay'):
+            run = subprocess.run(command+[mode, str(self.output)], capture_output=True)
+            self.assertEqual(run.returncode, 0, run.stderr.decode())
+            summary = json.loads(run.stdout)
+            self.assertTrue(summary['integrity_verified'])
+            self.assertTrue(summary['replay_available'])
+            self.assertEqual(summary['replayed'], mode == '--replay')
+            self.assertFalse(summary['hardware_qualified'])
+            for extra in (['--out', str(self.root/'new')], ['--check'], ['--manifest', str(self.path)]):
+                with self.subTest(mode=mode, extra=extra):
+                    run = subprocess.run(command+[mode, str(self.output)]+extra, capture_output=True)
+                    self.assertEqual(run.returncode, 2)
+        report = json.loads((self.output/'report.json').read_bytes())
+        del report['source_manifest']
+        self.reseal(report)
+        run = subprocess.run(command+['--verify', str(self.output)], capture_output=True)
+        self.assertEqual(run.returncode, 0, run.stderr.decode())
+        self.assertFalse(json.loads(run.stdout)['replay_available'])
 
 
 class ProjectDemoTests(unittest.TestCase):
