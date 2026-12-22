@@ -297,6 +297,8 @@ Procedura di consegna MS-415: [arrivo sulla rete di casa](10-ambiente/arrivo-sul
 
 MS-425 prepara il [riscontro da console](10-ambiente/arrivo-sulla-rete-di-casa.md#riscontro-di-indirizzo-mac-e-gateway) di IPv4, MAC e gateway dell'interfaccia scelta. Sette prove e banco isolato con tre esiti. Lease stabile, identità dell'host e collegamento dal PC effettivo si verificano durante il trasferimento.
 
+MS-426 verifica lo stesso comando con iproute2 reale e corregge la lettura del MAC. Otto prove, inclusa un'interfaccia con solo IPv6. Per il trasferimento seguire la procedura con la CLI corretta o con i comandi manuali.
+
 Data di apertura: 2026-10-01, da una precisazione dell'utente. Stato: aperta, bloccata dal trasloco della macchina.
 
 Che cosa va fatto. Quando la macchina Ubuntu sarà nella rete di casa, dove vivrà, dare all'indirizzo una forma stabile e rifare il collegamento per nome dalla postazione da cui la si raggiungerà.
@@ -490,6 +492,21 @@ Due avvertenze prima di collegarlo a una catena audio. La prima riguarda il live
 Condizione di sblocco. La decisione dell'utente di aprirlo. Il primo passo è leggere la pagina Elektor del software, per licenza, linguaggio e formato dei dati.
 
 Criterio di completamento. Il sottoprogetto aperto con il proprio perimetro, cioè strumento da banco per la pedaliera, didattica o display da studio, oppure la decisione motivata di non farlo.
+
+## PA-044 - Revisione retroattiva del codice
+
+Consegna del 22 dicembre 2026. Si esamina una coppia di moduli o un'area omogenea per giro. L'ordine parte da dati, accessi e rilascio, poi passa ai flussi su file. Ogni lotto registra i percorsi effettivamente letti, i rilievi da verificare o risolti e le prove.
+
+- [x] Console prima LAN. `osserva_lan_studio.py` e prove in MS-426.
+- [ ] Conservazione dati privati e ricerca. `backup_ricerca.py`, piani e ripristino.
+- [ ] Full Veeam, prova di recupero e deposito. `consegna_full_studio.py`, `prova_recupero_ubuntu.py` e registrazione della coppia.
+- [ ] Rilascio Studio. `rilascia-agenda-studio.sh`, `aggiorna_pannello_studio.py` e trasferimenti.
+- [ ] Stato utente e manutenzione. `interventi_studio.py`, `manutenzione_studio.py`, `agenda_studio.py`.
+- [ ] Controllo audio, volume e sessione. Adattatori ALSA/PipeWire, pannello e flussi DAW per moduli.
+- [ ] Elaborazione acustica e fascicoli. Somma, raccordo, caratterizzazione, collaudo e consegne per modulo.
+- [ ] Fonti, documenti e strumenti propri del progetto. Inventario finale dei percorsi ancora scoperti.
+
+La ricevuta della consegna aggregata si registra al completamento dei lotti. I modelli copiati dal template seguono l'allineamento a monte.
 
 ## Archivio delle azioni compiute
 

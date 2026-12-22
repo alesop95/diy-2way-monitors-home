@@ -19,7 +19,7 @@ def elenco_oggetti(value):
 
 
 def leggi_ip(*args):
-    result = subprocess.run(["ip", "-j", "-4", *args], check=True,
+    result = subprocess.run(["ip", "-j", *args], check=True,
                             capture_output=True, encoding="utf-8", timeout=5)
     return elenco_oggetti(json.loads(result.stdout))
 
@@ -95,8 +95,9 @@ def main(argv=None):
     report = {"schema": "diy-studio-lan-1", "osservato_utc": datetime.now(timezone.utc).isoformat(),
               "interfaccia": args.interfaccia, "connessione_provata": False}
     try:
+        # Conserva i metadati di link e le interfacce che attendono ancora un IPv4.
         address, mac = interfaccia_e_indirizzo(leggi_ip("address", "show"), args.interfaccia)
-        gateway = gateway_interfaccia(leggi_ip("route", "show", "default"), args.interfaccia, address)
+        gateway = gateway_interfaccia(leggi_ip("-4", "route", "show", "default"), args.interfaccia, address)
     except OsservazioneIncompleta as error:
         report.update(stato="dati_incompleti", motivo=str(error))
         code = 1

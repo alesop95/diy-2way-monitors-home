@@ -11,6 +11,12 @@ last-verified-commit: 0e6b126c6661b7ebe6eb7e7554dbd38ccd8b1b2d
 
 # Lavoro corrente
 
+## Revisione del controllo LAN, MS-426 del 22 dicembre 2026
+
+MS-425 chiusa in 7bb7034 con ventuno file e remoto verificato. MS-426 apre PA-044 e revisiona il controllo da console Studio. Il filtro IPv4 faceva omettere il MAC dalla risposta di iproute2 e poteva far sparire un'interfaccia senza IPv4. La CLI conserva i dati di collegamento scegliendo gli IPv4 nel parser. Otto prove verdi. Su iproute2 6.1.0 reale in un container, la versione consegnata usciva 1 e quella corretta 0 sulla stessa interfaccia. La prima LAN reale resta PA-022.
+
+Le sezioni sotto sono cronologia.
+
 ## Prima LAN Studio, MS-425 del 22 dicembre 2026
 
 MS-424 chiusa in 484dd2e. MS-425 aggiunge tools/osserva_lan_studio.py come riscontro da console per PA-022. Legge IPv4 con prefisso, MAC e gateway della stessa interfaccia e marca preparazione coerente, dati incompleti o errore di lettura. Sette prove e tre esiti della CLI in Linux isolato. Due mutazioni rilevano la route attribuita all'interfaccia sbagliata e il collegamento inattivo. Il runbook mantiene i comandi manuali e registra il recupero dei privati concluso in MS-419. Sullo Studio reale restano da osservare lease, impronta host e autenticazione dal client domestico.

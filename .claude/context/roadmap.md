@@ -9,6 +9,10 @@ last-verified-commit: c59685177f4178437c8f037d37f14b270c6a6b80
 
 # Roadmap
 
+## Revisione a lotti, PA-044
+
+MS-426 conclude il primo lotto sul lettore della LAN. Rilevata e corretta l'omissione del MAC con gli argomenti precedenti di iproute2, con esecuzione prima e dopo sullo stesso sistema di prova. Il prossimo lotto riguarda la conservazione dei dati locali e il ripristino. L'elenco delle aree residue vive in PA-044. La qualifica domestica rimane in PA-022.
+
 ## Prima LAN, MS-425 del 22 dicembre 2026
 
 Preparato il riscontro di IPv4, MAC e gateway dell'interfaccia scelta. I tre esiti della CLI sono stati collaudati con dati fittizi. PA-022 procede dalla console al lease stabile e alla connessione dal client effettivo. TrueNAS resta una dipendenza del deposito definitivo. La copia privata MS-419 è verificata localmente e il suo trasferimento distinto resta PA-042.

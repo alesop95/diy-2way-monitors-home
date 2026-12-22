@@ -6949,3 +6949,13 @@ Dopo 484dd2e viene preparato un controllo locale per PA-022. tools/osserva_lan_s
 Sette prove inizialmente rosse, poi verdi. Rimuovere il filtro sul nome dell'interfaccia produce due fallimenti, togliere il riscontro del collegamento attivo ne produce uno. Le prove agiscono su copie. La CLI in un container Linux isolato restituisce 0, 1 e 2: i primi due esiti usano risposte strutturate fittizie, il terzo usa un comando ip incompatibile. Riscontri in _notes/lan-studio-20261222.
 
 Il runbook conserva la lettura manuale per il clone già installato su Studio e aggiorna la conservazione dei privati con il recupero MS-419. L'approfondimento 27 e le schede descrivono il confine del controllo. La prova di integrazione applica la norma già recepita nel template. PA-022 resta aperta fino al collegamento dalla rete di casa. Nessun aggiornamento di Studio o TrueNAS in questo lotto.
+
+## MS-426 - 2026-12-22 - Revisione del controllo da console Studio
+
+MS-425 riscontrata in 7bb7034. Primo lotto della revisione retroattiva, con aree residue in PA-044. Il filtro IPv4 di iproute2 omette il MAC e il tipo di link dal JSON. La fixture di MS-425 riportava quei campi, quindi il caso normale poteva fallire sulla console a fronte di un banco verde.
+
+La lettura indirizzi ora conserva le interfacce e i campi di link. La scelta IPv4 rimane nel parser e il filtro delle route resta invariato. Il banco reale con iproute2 6.1.0 usa la stessa interfaccia del container prima e dopo: 1 per MAC non utilizzabile prima, 0 e corrispondenza con i dati di rete dopo. Otto prove verdi, cinque fallimenti con il vecchio comando e il contratto corretto. Ricevute in _notes/revisione-lan-20261222.
+
+Runbook e approfondimento 27 aggiornati. Si applica la lezione già recepita sulla verifica del confine reale con il produttore. PA-022 conserva la qualifica domestica.
+
+Revisione Codex dei due moduli conclusa con esito zero. Nessuna regressione concreta segnalata. PA-044 passa poi al perimetro dei backup privati e della ricerca.

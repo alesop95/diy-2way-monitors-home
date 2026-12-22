@@ -1,0 +1,16 @@
+{
+  "schema": "project-handoff-1",
+  "tipo": "incarico",
+  "id": "61f83db3b0994beca1dc96416c7f0622",
+  "creato_utc": "2026-12-22T13:27:38.444712+00:00",
+  "attivita": "Revisione retroattiva, primo lotto console Studio",
+  "operatore": "codex",
+  "percorsi": [
+    "tools/osserva_lan_studio.py",
+    "tools/test_osserva_lan_studio.py"
+  ],
+  "origine": {
+    "branch": "main",
+    "commit": "7bb7034f7fb58c05468ffe8a4bacccc77d98723f"
+  }
+}

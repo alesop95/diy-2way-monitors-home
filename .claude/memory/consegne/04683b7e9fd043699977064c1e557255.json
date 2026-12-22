@@ -1,0 +1,24 @@
+{
+  "schema": "project-handoff-1",
+  "tipo": "consegna",
+  "id": "04683b7e9fd043699977064c1e557255",
+  "creato_utc": "2026-12-22T12:41:34.295436+00:00",
+  "titolo": "Revisione retroattiva del codice esistente, a lotti per area",
+  "sintesi": "Decisione del proprietario del 2026-12-22, regola .claude/rules/revisione-del-codice.md: il codice si revisiona prima di ogni chiudi, e quello entrato nel progetto prima della regola si revisiona a ritroso. Il progetto dichiara i plugin superpowers, code-simplifier, ponytail e andrej-karpathy-skills, per Claude in .claude/settings.json e per Codex in .codex/config.toml. La revisione retroattiva si fa un'area per giro (una cartella o un modulo), mai l'intero repository in una volta: in Claude Code /code-review sull'area e l'agente di code-simplifier sulle parti complesse, in Codex /review; i rilievi confermati si correggono con prove, gli altri diventano pendenze; ogni lotto ha la sua voce di work-log e la sua revisione registrata con revisione-registro.py. La regola e lo strumento arrivano in questo progetto con la prossima passata di allineamento; fino ad allora si leggono in E:/template-claude-developing/.claude/rules/revisione-del-codice.md.",
+  "origine": {
+    "branch": "main",
+    "commit": "484dd2eff8bcbb55e2359a708c712ddbed1b9898"
+  },
+  "file": [
+    {
+      "percorso": "CLAUDE.md",
+      "sha256": "3d5e19c1d512eebe48eadc0bc12ae36a8c73bc50d7433110a1e0c4a5d0740352"
+    }
+  ],
+  "prossimi_passi": [
+    "Prendere in carico la consegna e verificare che i plugin dichiarati siano installati sull'account della sessione; se mancano, dirlo al proprietario con il comando che l'apertura di sessione stampa.",
+    "Elencare le aree di codice del progetto in ordine di rischio (quelle che toccano dati, sicurezza, rilascio prima) e scrivere l'elenco come pendenza, con una casella per area.",
+    "Revisionare un'area per giro, correggere con prove i rilievi confermati, registrare la revisione e aggiornare il work-log; i file della passata di allineamento non sono lavoro della sessione e non si committano con chiudi.",
+    "Chiudere la consegna con la ricevuta quando tutte le aree sono state revisionate."
+  ]
+}

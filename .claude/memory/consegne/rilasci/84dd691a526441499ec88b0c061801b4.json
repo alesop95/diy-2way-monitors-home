@@ -1,0 +1,12 @@
+{
+  "schema": "project-handoff-1",
+  "tipo": "rilascio",
+  "id": "84dd691a526441499ec88b0c061801b4",
+  "creato_utc": "2026-12-22T13:35:47.934788+00:00",
+  "incarico_id": "61f83db3b0994beca1dc96416c7f0622",
+  "incarico_sha256": "b68cffbe368550c13e851dfa5e3cac57f61a7c1b1e9ae1d34f96911c3f253307",
+  "precedente_operatore": "codex",
+  "operatore": "codex",
+  "nota": "_notes/revisione-lan-20261222/riscontro-revisione.txt",
+  "nota_sha256": "fcb0eb0e3893b5f74e592b92258c79d1146f3fe9f5238baf00160506a961bf1a"
+}

@@ -39,7 +39,7 @@ Serve un’interfaccia attiva con un indirizzo della LAN, oltre al loopback. Se 
 
 ### Riscontro di indirizzo, MAC e gateway
 
-Se sulla console è già presente `tools/osserva_lan_studio.py`, dal clone di Studio usare il controllo aggiunto in MS-425. Indicare il nome dell'interfaccia collegata al router, letto dall'uscita precedente o da `ip -br link`.
+Se sulla console è già presente `tools/osserva_lan_studio.py` con la correzione MS-426, dal clone di Studio usare il controllo. Indicare il nome dell'interfaccia collegata al router, letto dall'uscita precedente o da `ip -br link`.
 
 ```bash
 cd "$HOME/diy-2way-monitors-home"
@@ -57,7 +57,7 @@ Il controllo legge la configurazione IPv4 locale con `iproute2`. Per l'interfacc
 
 `connessione_provata` resta falso. Il riscontro riguarda configurazione e stato locale del collegamento. Il lease stabile richiede una nuova lettura dopo la prenotazione e il rinnovo, e l'accesso remoto si prova dal PC effettivo al passo 2.
 
-Per una copia di Studio precedente a MS-425, usare i comandi di sola lettura già disponibili. `hostname` e l'impronta pubblica servono anche dopo il riscontro automatico.
+Per una copia di Studio precedente a MS-426, usare i comandi di sola lettura già disponibili. `hostname` e l'impronta pubblica servono anche dopo il riscontro automatico.
 
 ```bash
 ip -4 route

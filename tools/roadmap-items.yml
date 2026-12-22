@@ -215,7 +215,7 @@ voci:
     livello: 4
     dove: "macchina Ubuntu e rete di casa"
     titolo: "Arrivo sulla rete domestica e deposito TrueNAS"
-    stato: "MS-415 consegna la procedura per console, DHCP, client reale, identità SSH e Agenda. MS-425 aggiunge il riscontro da console di indirizzo, MAC e gateway con prova isolata. La prima LAN precede il futuro deposito TrueNAS. Il riscontro domestico resta da eseguire."
+    stato: "MS-415 consegna la procedura per console, DHCP, client reale, identità SSH e Agenda. MS-425 aggiunge il riscontro da console, corretto e verificato su iproute2 reale in MS-426. La prima LAN precede il futuro deposito TrueNAS. Il riscontro domestico resta da eseguire."
     passo: "Quando Studio sarà a casa, partire dalla console con ip -4 -br address e seguire docs/10-ambiente/arrivo-sulla-rete-di-casa.md. TrueNAS resta nel proprio progetto."
     fonte: "docs/10-ambiente/verifica-prima-del-trasferimento.md"
   - id: 35
@@ -267,3 +267,10 @@ voci:
     stato: "MS-355 verifica copia locale, lettura delle impronte, recupero di 4.979 file, riapertura di SQLite e ricompilazione della tesi con J scollegato."
     passo: "Usare la procedura verificata sul supporto separato scelto per la conservazione."
     fonte: "docs/90-riferimenti/biblioteca-e-vault-fonti.md"
+  - id: 47
+    livello: 1
+    dove: questo repository
+    titolo: PA-044, revisione retroattiva per area
+    stato: "Consegna acquisita. MS-426 verifica e corregge la lettura da console per la prima LAN."
+    passo: "Rivedere il motore di backup privato e della ricerca, poi proseguire con le aree ordinate in PA-044."
+    fonte: "docs/PENDING-ACTIONS.md"

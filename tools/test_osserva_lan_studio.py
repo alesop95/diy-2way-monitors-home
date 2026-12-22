@@ -18,7 +18,8 @@ except ModuleNotFoundError as error:
 IP = str(IPv4Address(0xc0000214))  # Blocco riservato alla documentazione.
 GATEWAY = str(IPv4Address(0xc0000201))
 MAC = bytes([2, 0, 0, 0, 0, 1]).hex(":")
-ADDRESS_COMMAND = ["ip", "-j", "-4", "address", "show"]
+ADDRESS_COMMAND = ["ip", "-j", "address", "show"]
+FILTERED_ADDRESS_COMMAND = ["ip", "-j", "-4", "address", "show"]
 ROUTE_COMMAND = ["ip", "-j", "-4", "route", "show", "default"]
 
 
@@ -34,6 +35,11 @@ class OsservaLanStudioTests(unittest.TestCase):
 
     def run_console(self, side_effect=None):
         def fake_run(command, **kwargs):
+            if command == FILTERED_ADDRESS_COMMAND:
+                # iproute2 limita l'elenco alla famiglia IPv4 e omette i dati di livello link.
+                filtered = [{key: value for key, value in row.items() if key not in ("address", "link_type")}
+                            for row in self.addresses if any(addr["family"] == "inet" for addr in row["addr_info"])]
+                return subprocess.CompletedProcess(command, 0, json.dumps(filtered), "")
             payload = {tuple(ADDRESS_COMMAND): self.addresses, tuple(ROUTE_COMMAND): self.routes}
             return subprocess.CompletedProcess(command, 0, json.dumps(payload[tuple(command)]), "")
 
@@ -83,6 +89,13 @@ class OsservaLanStudioTests(unittest.TestCase):
         self.route["dev"] = "wlan0"
         code, report, _, _ = self.run_console()
         self.assertEqual((code, report.get("motivo")), (1, "gateway_assente"))
+
+    def test_interface_with_only_ipv6_is_found_without_a_usable_ipv4(self):
+        self.interface["addr_info"] = [{"family": "inet6", "scope": "link", "prefixlen": 64,
+                                         "local": "::1"}]
+        code, report, _, calls = self.run_console()
+        self.assertEqual((code, report.get("motivo")), (1, "ipv4_assente"))
+        self.assertEqual(len(calls), 1)
 
     def test_gateway_must_be_unique_and_on_the_same_subnet(self):
         self.routes.append(dict(self.route, gateway=str(IPv4Address(0xc0000202)), metric=200))

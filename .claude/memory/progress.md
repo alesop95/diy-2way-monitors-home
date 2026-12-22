@@ -10,6 +10,20 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-22 - Prima revisione retroattiva, controllo LAN Studio, MS-426
+
+MS-425 chiusa in 7bb7034 con ventuno file e impronte riscontrate, remoto coincidente. Presa in carico la consegna di revisione retroattiva. PA-044 ordina le aree residue per rischio. Primo lotto sui due moduli della prima LAN. Il comando indirizzi con filtro IPv4 ometteva address e link_type nel JSON reale; la fixture precedente includeva i campi e il test restava verde.
+
+Su iproute2 6.1.0, stessa interfaccia del container per entrambe le versioni: codice 1 per MAC non utilizzabile prima, codice 0 con valori coincidenti col kernel dopo. La correzione legge la lista senza filtro di famiglia e sceglie IPv4 nel parser. Il comando di lettura delle route conserva il filtro IPv4. Cinque prove rosse con il contratto corretto prima dell'intervento. Otto prove verdi dopo, incluso il caso solo IPv6. Ricevute in _notes/revisione-lan-20261222.
+
+Revisione nativa Codex circoscritta a CLI e test, conclusa con esito zero e senza regressioni concrete segnalate. Il revisore ha verificato anche le due controprove sul codice di HEAD. I quattro identificativi di plugin dichiarati dal template risultano assenti sulla CLI dell'account. Superpowers è disponibile in sessione dal catalogo OpenAI.
+
+**Didattica:** nota MS-426 nella voce 27, refactor-27-scheda-lan-dalla-console.md. Concretezza del contratto con il comando esterno.
+
+**Template:** già attuato in prove-che-misurano, sezione «Uno stub sul confine che si vuole provare rende le prove cieche proprio lì». Il banco attraversa il confine reale per la lettura normale. Pubblicazione del template assegnata alla sessione che la gestisce; nessuna modifica al modello in questo lotto.
+
+File toccati: CLI e test LAN, runbook e didattica, registri di progetto, pendenze e roadmap, timeline e registro consegne.
+
 ## 2026-12-22 - Controllo dell'interfaccia dalla console Studio, MS-425
 
 Chiusura MS-424 riscontrata in 484dd2e. Preparato tools/osserva_lan_studio.py per la console di PA-022. I comandi ip di sola lettura restituiscono indirizzo, MAC e gateway per l'interfaccia dichiarata. Il risultato distingue dati coerenti, incompleti e non leggibili. La prenotazione DHCP, l'impronta SSH e la connessione dal client di casa restano passaggi distinti. Ricerca nel catalogo e nei filoni senza un pacchetto applicabile a questo controllo.

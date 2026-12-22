@@ -10,6 +10,10 @@ last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 
 # Stack del progetto
 
+## Revisione del lettore da console, MS-426 del 22 dicembre 2026
+
+tools/osserva_lan_studio.py legge gli indirizzi senza filtro di famiglia in iproute2; seleziona IPv4 nel parser e conserva il filtro IPv4 per le sole route. Su iproute2 6.1.0 in un container la lettura filtrata perdeva i campi address e link_type. La correzione è verificata confrontando il risultato con i dati letti dal kernel nella stessa esecuzione. Otto prove sotto tools/test_osserva_lan_studio.py, inclusa la distinzione tra interfaccia assente e interfaccia con solo IPv6.
+
 ## Riscontro da console per la prima LAN, MS-425 del 22 dicembre 2026
 
 tools/osserva_lan_studio.py legge il JSON di iproute2 con la libreria standard Python. Abbina un indirizzo IPv4, il MAC e il gateway all'interfaccia scelta sulla console e distingue stato incompleto da comando fallito. tools/test_osserva_lan_studio.py verifica errori, ambiguità e due interfacce con route distinte. La prova della CLI usa dati sintetici in Linux isolato. [Procedura da console](../../docs/10-ambiente/arrivo-sulla-rete-di-casa.md#riscontro-di-indirizzo-mac-e-gateway).
