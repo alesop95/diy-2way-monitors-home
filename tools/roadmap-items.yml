@@ -271,6 +271,6 @@ voci:
     livello: 1
     dove: questo repository
     titolo: PA-044, revisione retroattiva per area
-    stato: "Consegna acquisita. MS-426 verifica e corregge la lettura da console per la prima LAN."
-    passo: "Rivedere il motore di backup privato e della ricerca, poi proseguire con le aree ordinate in PA-044."
+    stato: "MS-426 chiude la revisione da console. MS-427 chiude la revisione dei backup della postazione, con piano atteso verificato e recupero provato sui due piani versionati."
+    passo: "Rivedere Full Veeam, prova di recupero e deposito, poi seguire le aree ordinate in PA-044."
     fonte: "docs/PENDING-ACTIONS.md"

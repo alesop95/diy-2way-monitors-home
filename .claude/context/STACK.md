@@ -10,6 +10,10 @@ last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 
 # Stack del progetto
 
+## Piano atteso e destinazione dei backup, MS-427 del 22 dicembre 2026
+
+tools/backup_ricerca.py confronta il piano esterno esplicito nelle operazioni verifica e ripristina. Se manca l'opzione, usa il piano incorporato nello ZIP. L'inventario con ricevuta rifiuta i percorsi selezionati dal piano. Per la creazione dello ZIP la guardia copre l'intera directory ricorsiva, dati i temporanei di scrittura. tools/test_backup_ricerca.py ha ventidue prove, inclusi percorsi Windows equivalenti. Entrambi i piani versionati sono stati usati in un banco con sorgenti fittizie, più il recupero dei due database SQLite del caso ricerca. [Contratto e recupero isolato](../../docs/10-ambiente/backup-privati-e-recupero.md).
+
 ## Revisione del lettore da console, MS-426 del 22 dicembre 2026
 
 tools/osserva_lan_studio.py legge gli indirizzi senza filtro di famiglia in iproute2; seleziona IPv4 nel parser e conserva il filtro IPv4 per le sole route. Su iproute2 6.1.0 in un container la lettura filtrata perdeva i campi address e link_type. La correzione è verificata confrontando il risultato con i dati letti dal kernel nella stessa esecuzione. Otto prove sotto tools/test_osserva_lan_studio.py, inclusa la distinzione tra interfaccia assente e interfaccia con solo IPv6.

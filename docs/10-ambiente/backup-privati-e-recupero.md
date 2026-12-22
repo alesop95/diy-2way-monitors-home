@@ -36,16 +36,18 @@ New-Item -ItemType Directory -Path $lotto | Out-Null
 $archivio = Join-Path $lotto 'privati.zip'
 python -B -X utf8 tools/backup_ricerca.py --piano config/backup-privati.json crea $archivio
 if ($LASTEXITCODE -ne 0) { throw 'Copia non creata: leggere il motivo' }
-python -B -X utf8 tools/backup_ricerca.py verifica $archivio
+python -B -X utf8 tools/backup_ricerca.py --piano config/backup-privati.json verifica $archivio
 if ($LASTEXITCODE -ne 0) { throw 'Archivio non verificato' }
-python -B -X utf8 tools/backup_ricerca.py ripristina $archivio (Join-Path $lotto 'recupero')
+python -B -X utf8 tools/backup_ricerca.py --piano config/backup-privati.json ripristina $archivio (Join-Path $lotto 'recupero')
 if ($LASTEXITCODE -ne 0) { throw 'Recupero non verificato' }
 ```
 
 Il recupero richiede una cartella nuova. I comandi terminano con un riepilogo JSON; un errore restituisce uscita 2. Un file di configurazione mancante o un gruppo di archivi vuoto interrompono la copia. Un membro con impronta diversa o fuori piano viene respinto prima di creare la destinazione del recupero. La verifica della CLI riguarda i membri del backup; la verifica interna delle conversazioni aggiunge il riscontro con le ricevute originarie, come fatto nel collaudo privato di questa passata.
 
+Da MS-427, `--piano` in verifica e ripristino confronta il piano esterno con quello registrato nello ZIP. Se differiscono, il comando si ferma prima di creare la cartella di ripristino, anche quando lo ZIP è integro. Per recuperare su una macchina che dispone solo dello ZIP e della CLI, omettere `--piano`: il comando applica il piano incorporato. `inventario --out` rifiuta una ricevuta che sarebbe selezionata dal piano e accetta un'estensione esclusa. Lo ZIP va collocato fuori dalle cartelle selezionate ricorsivamente perché durante la creazione compaiono anche dei temporanei.
+
 ## Prove automatiche e limiti
 
-`tools/test_backup_ricerca.py` esegue quattordici prove con file fittizi: compatibilità v1, recupero senza originali, SQLite, corruzione a parità di dimensione, selezione nominativa, file senza estensione, file richiesto mancante, gruppo vuoto, membro estraneo con hash corretto, manifesto senza un intero gruppo e destinazioni protette. Tre mutazioni su copie del programma fanno fallire quattro prove pertinenti; il sorgente consegnato rimane invariato.
+MS-419 qualificava quattordici casi con file fittizi. MS-427 porta `tools/test_backup_ricerca.py` a ventidue prove. I nuovi casi verificano il rifiuto di un archivio integro quando è richiesto l'altro piano, il recupero senza sorgenti col piano corrispondente e la selezione delle ricevute. Le prove del percorso coprono gli errori di risoluzione e l'equivalenza delle forme Windows utilizzate nel confronto. Il banco locale ripete il recupero con entrambi i piani versionati e dati generati per la prova.
 
 Queste prove qualificano la copia dei file dichiarati e la loro rilettura. Il backup della ricerca, gli originali sul disco separato e il Full di Studio seguono i rispettivi piani. Il trasferimento su un supporto distinto e l’audit delle revisioni Git precedenti restano attività aperte di PA-042.

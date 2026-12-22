@@ -29,3 +29,16 @@ La copia reale comprende quindici file e 104.084.881 byte. I quindici recuperati
 ## Che cosa rimane da ottenere
 
 Una copia e il recupero sullo stesso volume provano il procedimento, ma la perdita di quel volume colpirebbe entrambi. PA-042 conserva il trasferimento su deposito distinto e l’audit storico Git. Il proprietario ha potuto scegliere la destinazione dopo avere saputo il peso: circa 104 MB per lo ZIP e altri 104 MB per i file recuperati, con margine per i temporanei. L-029 porta al template il contratto della selezione; L-030 anticipa la misura del peso alla scelta della cartella.
+
+## MS-427. Il piano atteso deve arrivare alla verifica
+
+Prima della revisione, la CLI accettava `--piano` in tutti i modi, mentre solo inventario e creazione lo leggevano. Uno ZIP integro della ricerca passava anche quando l'operatore indicava il piano dei privati. La verifica confronta ora i due piani dopo aver validato il manifesto:
+
+```python
+if expected_plan is not None and groups(manifest["piano"]) != expected_plan:
+    raise ValueError("Il piano nell'archivio è diverso dal piano atteso")
+```
+
+Il test usa due ZIP validi, quindi il rifiuto non dipende da file corrotti. La controprova lascia l'archivio identico e cambia il solo piano atteso. Il confronto usa i gruppi validati, con gli elenchi ordinati per rendere equivalenti due dichiarazioni che selezionano gli stessi file. Per un recupero senza il piano esterno la CLI continua a leggere il piano registrato nello ZIP.
+
+`inventario --out` condivide la funzione che verifica le destinazioni. Scrivere la ricevuta JSON nella raccolta degli archivi avrebbe aggiunto al backup successivo un file che l'inventario iniziale non contava. La revisione ha fatto emergere il caso di una ricevuta con estensione esclusa dal gruppo. La prova la salva nella raccolta e verifica che la quantità archiviata resti uguale. Per la creazione dello ZIP il divieto copre l'intera cartella selezionata, dato che vi finirebbero anche i temporanei. La CLI trasforma un errore di risoluzione del percorso in un rifiuto leggibile e uniforma le forme equivalenti di percorso Windows prima del confronto. Ventidue prove e banco con entrambi i piani versionati e sorgenti fittizie.

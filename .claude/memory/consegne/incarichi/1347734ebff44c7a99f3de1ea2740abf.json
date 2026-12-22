@@ -1,0 +1,18 @@
+{
+  "schema": "project-handoff-1",
+  "tipo": "incarico",
+  "id": "1347734ebff44c7a99f3de1ea2740abf",
+  "creato_utc": "2026-12-22T14:43:18.017236+00:00",
+  "attivita": "Revisione retroattiva, backup della postazione e recupero",
+  "operatore": "codex",
+  "percorsi": [
+    "tools/backup_ricerca.py",
+    "tools/test_backup_ricerca.py",
+    "config/backup-ricerca.json",
+    "config/backup-privati.json"
+  ],
+  "origine": {
+    "branch": "main",
+    "commit": "b2dde8fb31e80d810be20d28239b05dd61fc2761"
+  }
+}

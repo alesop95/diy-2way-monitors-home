@@ -6959,3 +6959,11 @@ La lettura indirizzi ora conserva le interfacce e i campi di link. La scelta IPv
 Runbook e approfondimento 27 aggiornati. Si applica la lezione già recepita sulla verifica del confine reale con il produttore. PA-022 conserva la qualifica domestica.
 
 Revisione Codex dei due moduli conclusa con esito zero. Nessuna regressione concreta segnalata. PA-044 passa poi al perimetro dei backup privati e della ricerca.
+
+## MS-427 - 2026-12-22 - Revisione dei backup dei privati e della ricerca
+
+Secondo lotto PA-044, su b2dde8f. Verificati motore di copia, test, piano v1 della ricerca e piano v2 dei privati. Il parametro esplicito piano veniva letto soltanto da inventario e creazione. Verifica e ripristino lo confrontano ora col piano archiviato. Senza parametro esterno resta possibile il recupero dal solo ZIP. La guardia del perimetro di copia viene usata anche per l'inventario scritto su file.
+
+Ventidue prove. Prima della correzione verifica e ripristino accettavano il piano sbagliato e inventario scriveva una ricevuta che entrava nella copia successiva. La revisione ha fatto emergere le estensioni escluse, gli errori di risoluzione, le forme equivalenti dei percorsi Windows e l'import della suite come modulo. Ripristinare un difetto alla volta su copie causa due e un fallimento. Con i due piani versionati e dati fittizi, recuperati otto e dodici file con gli originali della prova assenti. Due database SQLite riletti, impronte coincidenti e piani incrociati respinti prima di creare la destinazione. Ricevute in _notes/revisione-backup-20261222.
+
+Guide dei due piani e approfondimento 21 aggiornati. L-033 porta alla fonte canonica la verifica del piano atteso con due archivi entrambi validi. Ricevuta senza pubblicazione. Il deposito su supporto distinto resta PA-042. Il prossimo lotto PA-044 riguarda Full Veeam, recupero e deposito.

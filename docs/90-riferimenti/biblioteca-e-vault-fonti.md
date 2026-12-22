@@ -104,14 +104,16 @@ cd "E:/diy-2way-monitors-home"
 python -B tools/backup_ricerca.py inventario
 $archivio = Read-Host "Percorso completo di un nuovo ZIP sul supporto scelto"
 python -B tools/backup_ricerca.py crea "$archivio"
-python -B tools/backup_ricerca.py verifica "$archivio"
+python -B tools/backup_ricerca.py --piano config/backup-ricerca.json verifica "$archivio"
 $recupero = Read-Host "Percorso di una nuova cartella di ripristino"
-python -B tools/backup_ricerca.py ripristina "$archivio" "$recupero"
+python -B tools/backup_ricerca.py --piano config/backup-ricerca.json ripristina "$archivio" "$recupero"
 ```
 
-Il comando di copia verifica l'archivio e riapre i database copiati prima di pubblicare lo ZIP con il nome scelto. `verifica` rilegge lo ZIP senza accedere ai sorgenti. `ripristina` verifica prima lo ZIP e poi rilegge i file nella nuova cartella. In entrambi i punti la riapertura di SQLite usa `quick_check` sulla copia. Il marcatore `_ripristino-in-corso` viene rimosso al termine dei controlli. Conservarlo se l'operazione si interrompe e usare una cartella nuova al tentativo successivo. Lo ZIP contiene il materiale privato e si conserva su un supporto con accesso appropriato. [SQLite, PRAGMA quick_check](https://sqlite.org/pragma.html#pragma_quick_check).
+Il comando di copia verifica l'archivio e riapre i database copiati prima di pubblicare lo ZIP con il nome scelto. `verifica` rilegge lo ZIP e confronta le impronte dei membri. `ripristina` verifica prima lo ZIP e poi rilegge i file nella nuova cartella. Creazione e ripristino eseguono `quick_check` sui database SQLite materializzati. Il marcatore `_ripristino-in-corso` viene rimosso al termine dei controlli. Conservarlo se l'operazione si interrompe e usare una cartella nuova al tentativo successivo. Lo ZIP contiene il materiale privato e si conserva su un supporto con accesso appropriato. [SQLite, PRAGMA quick_check](https://sqlite.org/pragma.html#pragma_quick_check).
 
 La prova del 4 dicembre ha recuperato 4.979 file, pari a 724.555.199 byte prima della compressione, con J scollegato. Nella cartella recuperata coincidono le impronte dei 23 facsimili. Sono presenti tutti i 4.279 mirror con voce attiva e coincidono le 152 impronte di testo già registrate. Il database dello spoglio conserva 3.763 esiti e quattro revisioni. La tesi si ricompila in 18 pagine con pdfLaTeX e Biber e il suo testo coincide con quello della copia recuperata. La prova è stata locale e i temporanei sono stati rimossi. La ricevuta aggregata si trova in `_notes/backup-ricerca/prova-ms355.json`.
+
+Da MS-427, indicare il piano in verifica o recupero vincola lo ZIP al piano atteso. In un recupero isolato si può ometterlo e usare il piano incorporato nell'archivio. `inventario --out` controlla se la ricevuta entrerebbe nelle copie successive e rifiuta una destinazione selezionata dal piano.
 
 ### Fonti in comune con harmony-book
 

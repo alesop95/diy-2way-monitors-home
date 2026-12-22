@@ -10,6 +10,18 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-22 - Seconda revisione retroattiva, backup della postazione, MS-427
+
+MS-426 chiusa e riscontrata in b2dde8f. Secondo lotto PA-044 su backup_ricerca.py, prove e due piani versionati. Il parametro piano era accettato e ignorato in verifica e ripristino. Le due operazioni ora lo confrontano con il piano dello ZIP prima del recupero. Il recupero autonomo senza parametro conserva il comportamento precedente. La guardia sulle destinazioni copre anche la scrittura dell'inventario.
+
+Tre fallimenti prima delle correzioni. La revisione Codex ha fatto emergere le estensioni escluse, gli errori di risoluzione, il confronto di due forme dello stesso percorso Windows e l'import come modulo. Ventidue prove finali, compresi piani equivalenti, destinazioni Windows e file ausiliari SQLite. Mutazioni isolate con due fallimenti quando il piano torna ignorato e uno quando si ripristina la scrittura dell'inventario che entrerebbe nel backup. Banco sui piani versionati con sorgenti fittizie: otto file per i privati e dodici per la ricerca, due SQLite riaperti, tutte le impronte coincidenti. I piani incrociati si fermano prima di creare la destinazione. Ricevute e produttori in _notes/revisione-backup-20261222.
+
+**Didattica:** nota MS-427 nella voce 21, refactor-21-perimetro-backup-e-recupero.md. Guide dei privati e della ricerca aggiornate.
+
+**Template:** L-033 completa il caso di L-029 con la prova di due archivi validi e un piano atteso diverso. Ricevuta nella fonte canonica di prove-che-misurano/FONTI-E-ARTEFATTI.md. Stage, HEAD e lavoro circostante preservati. La pubblicazione resta assegnata all'altra sessione. La guardia delle destinazioni è già prevista dal riferimento sulle prove.
+
+File toccati: motore e prove di backup, guide, registri di progetto, didattica 21, PA-044, timeline, roadmap e registro consegne. Il deposito distinto resta PA-042.
+
 ## 2026-12-22 - Prima revisione retroattiva, controllo LAN Studio, MS-426
 
 MS-425 chiusa in 7bb7034 con ventuno file e impronte riscontrate, remoto coincidente. Presa in carico la consegna di revisione retroattiva. PA-044 ordina le aree residue per rischio. Primo lotto sui due moduli della prima LAN. Il comando indirizzi con filtro IPv4 ometteva address e link_type nel JSON reale; la fixture precedente includeva i campi e il test restava verde.

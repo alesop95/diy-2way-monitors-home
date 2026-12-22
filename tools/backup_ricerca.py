@@ -6,7 +6,7 @@ from dataclasses import dataclass
 import hashlib
 import json
 import os
-from pathlib import Path, PurePosixPath
+from pathlib import Path, PurePosixPath, PureWindowsPath
 import re
 import sqlite3
 import stat
@@ -23,6 +23,7 @@ SCHEMA = "backup-ricerca-1"
 MANIFEST = "_manifesto-ricerca.json"
 RESTORE_PENDING = "_ripristino-in-corso"
 SQLITE = {".sqlite", ".sqlite3"}
+SQLITE_JOURNALS = ("-wal", "-journal")
 
 
 def json_bytes(data):
@@ -77,7 +78,7 @@ def groups(plan):
         if plan["schema"] == PLAN_SCHEMA_V2 and set(row) == {"id", "radice", "file"}:
             if not isinstance(row["file"], list) or not row["file"]:
                 raise ValueError(f"{label}: elenco dei file vuoto o non valido")
-            names = tuple(portable_name(name) for name in row["file"])
+            names = tuple(sorted(portable_name(name) for name in row["file"]))
             if len({name.as_posix().casefold() for name in names}) != len(names):
                 raise ValueError(f"{label}: file duplicati")
             result[label] = Group(label, portable_name(row["radice"]), (), names, True, len(names))
@@ -93,8 +94,8 @@ def groups(plan):
                 or any(not isinstance(ext, str) or not re.fullmatch(r"\.[a-z0-9]+", ext) for ext in extensions)
                 or not isinstance(required, list) or (not required and not minimum)):
             raise ValueError(f"{label}: estensioni o file richiesti mancanti")
-        result[label] = Group(label, portable_name(row["radice"]), tuple(extensions),
-                              tuple(portable_name(name) for name in required), minimum=minimum)
+        result[label] = Group(label, portable_name(row["radice"]), tuple(sorted(set(extensions))),
+                              tuple(sorted({portable_name(name) for name in required})), minimum=minimum)
     return result
 
 
@@ -170,7 +171,7 @@ def scan(root, selection):
 def check_journal(path):
     if path.suffix.lower() not in SQLITE:
         return
-    for suffix in ("-wal", "-journal"):
+    for suffix in SQLITE_JOURNALS:
         journal = path.with_name(path.name + suffix)
         try:
             state = checked_stat(journal)
@@ -234,7 +235,7 @@ def check_record(manifest):
     return entries
 
 
-def verify(archive):
+def verify(archive, expected_plan=None):
     for member in archive.infolist():
         portable_name(member.filename)
         if member.orig_filename != member.filename or stat.S_ISLNK(member.external_attr >> 16):
@@ -244,6 +245,8 @@ def verify(archive):
         raise ValueError("Percorsi duplicati nell'archivio")
     manifest = json.loads(archive.read(MANIFEST))
     entries = check_record(manifest)
+    if expected_plan is not None and groups(manifest["piano"]) != expected_plan:
+        raise ValueError("Il piano nell'archivio è diverso dal piano atteso")
     if set(names) != set(entries) | {MANIFEST}:
         raise ValueError("File mancanti o inattesi rispetto al manifesto")
     for name, row in entries.items():
@@ -253,17 +256,68 @@ def verify(archive):
     return manifest
 
 
-def write_zip(root, plan, output):
+def comparable_path(path):
+    """Uniforma la sintassi dei percorsi Windows solo per i confronti."""
+    if not isinstance(path, PureWindowsPath):
+        return path
+    if path.drive.startswith("\\\\?\\"):
+        unprefixed = str(path)[4:]
+        if unprefixed[:4].casefold() == "unc\\":
+            path = PureWindowsPath("\\\\" + unprefixed[4:])
+        elif re.match(r"[a-zA-Z]:\\", unprefixed):
+            path = PureWindowsPath(unprefixed)
+    parts = [part.rstrip(" .") for part in path.parts[1:]]
+    if not all(parts):
+        raise ValueError(f"Percorso Windows non confrontabile: {path}")
+    return PureWindowsPath(path.anchor, *parts)
+
+
+def relative_destination(path, group_root):
+    if path.is_relative_to(group_root):
+        return path.relative_to(group_root)
+    if isinstance(path, PureWindowsPath) and path.anchor.casefold() != group_root.anchor.casefold():
+        # Un GUID di volume e una lettera possono indicare la stessa directory.
+        for parent in path.parents:
+            try:
+                if os.path.samefile(parent, group_root):
+                    return path.relative_to(parent)
+            except FileNotFoundError:
+                continue
+    return None
+
+
+def output_outside_inputs(root, plan, output, *, creates_temporary_tree=False):
     output = output.absolute()
     if output.exists():
-        raise FileExistsError(f"Archivio già presente: {output}")
+        raise FileExistsError(f"Destinazione già presente: {output}")
+    try:
+        resolved = comparable_path(output.resolve())
+    except RuntimeError as error:
+        raise ValueError(f"Destinazione non risolvibile: {output}") from error
     for group in groups(plan).values():
+        group_root = comparable_path(root / group.root)
+        relative = relative_destination(resolved, group_root)
+        if relative is None:
+            continue
+        candidates = [relative]
+        filename = relative.name.lower() if isinstance(relative, PureWindowsPath) else relative.name
+        for suffix in (*SQLITE_JOURNALS, "-shm"):
+            if filename.endswith(suffix):
+                sibling = relative.with_name(relative.name[:-len(suffix)])
+                if sibling.suffix.lower() in SQLITE:
+                    candidates.append(sibling)
         if group.exact:
-            conflict = any(output.resolve() == root / group.root / name for name in group.required)
+            conflict = any(type(relative)(name) in candidates for name in group.required)
         else:
-            conflict = output.resolve().is_relative_to(root / group.root)
+            # Lo ZIP usa anche file temporanei accanto alla destinazione.
+            conflict = creates_temporary_tree or any(name.suffix.lower() in group.extensions for name in candidates)
         if conflict:
             raise ValueError("Scegliere una destinazione fuori dai percorsi archiviati")
+    return output
+
+
+def write_zip(root, plan, output):
+    output = output_outside_inputs(root, plan, output, creates_temporary_tree=True)
     output.parent.mkdir(exist_ok=True, parents=True)
     with tempfile.TemporaryDirectory(prefix=".ricerca-", dir=output.parent) as scratch:
         temporary = Path(scratch) / "ricerca.zip"
@@ -334,7 +388,7 @@ def summary(manifest):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--radice", type=Path, default=ROOT)
-    parser.add_argument("--piano", type=Path, default=PLAN)
+    parser.add_argument("--piano", type=Path, help="Piano di copia o piano atteso in verifica e ripristino")
     commands = parser.add_subparsers(dest="command", required=True)
     inventory = commands.add_parser("inventario", help="Legge gli input e misura perimetro e impronte")
     inventory.add_argument("--out", type=Path)
@@ -347,18 +401,22 @@ def main():
     try:
         if args.command in ("inventario", "crea"):
             root = args.radice.resolve(strict=True)
-            plan = json.loads(args.piano.read_bytes())
+            plan = json.loads((args.piano or PLAN).read_bytes())
             if args.command == "crea":
                 stats = summary(write_zip(root, plan, args.archivio))
             else:
+                output = output_outside_inputs(root, plan, args.out) if args.out is not None else None
                 manifest = measure(root, plan)
-                if args.out:
-                    with args.out.open("xb") as target:
+                if output is not None:
+                    with output.open("xb") as target:
                         target.write(json_bytes(manifest))
                 stats = summary(manifest)
         else:
+            expected_plan = None
+            if args.piano is not None:
+                expected_plan = groups(json.loads(args.piano.read_bytes()))
             with zipfile.ZipFile(args.archivio) as archive:
-                manifest = verify(archive)
+                manifest = verify(archive, expected_plan)
                 stats = summary(manifest)
                 if args.command == "ripristina":
                     stats["sqlite_verificati"] = restore(archive, manifest, args.destinazione)

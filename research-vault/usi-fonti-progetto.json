@@ -4887,7 +4887,7 @@
       "usi": [
         {
           "file": "docs/90-riferimenti/biblioteca-e-vault-fonti.md",
-          "riga": 160,
+          "riga": 162,
           "sezione": "Recupero degli estratti storici",
           "contesto": "**Estensione PDF con firma AppleDouble.** Otto file `._`, per sei impronte distinte, avevano intestazione AppleDouble, record Finder e resource fork vuoto. Il contenuto stava in otto PDF distinti, verificati nello ZIP insieme alle copie identiche dei metadati. I file ausiliari estratti sono stati rimossi e l’inventario"
         }
@@ -10333,7 +10333,7 @@
           "file": "docs/90-riferimenti/biblioteca-e-vault-fonti.md",
           "riga": 112,
           "sezione": "Copia e recupero dei dati della ricerca",
-          "contesto": "Il comando di copia verifica l'archivio e riapre i database copiati prima di pubblicare lo ZIP con il nome scelto. `verifica` rilegge lo ZIP senza accedere ai sorgenti. `ripristina` verifica prima lo ZIP e poi rilegge i file nella nuova cartella. In entrambi i punti la riapertura di SQLite usa `quick_check` sulla copia"
+          "contesto": "Il comando di copia verifica l'archivio e riapre i database copiati prima di pubblicare lo ZIP con il nome scelto. `verifica` rilegge lo ZIP e confronta le impronte dei membri. `ripristina` verifica prima lo ZIP e poi rilegge i file nella nuova cartella. Creazione e ripristino eseguono `quick_check` sui database SQLite"
         }
       ]
     },

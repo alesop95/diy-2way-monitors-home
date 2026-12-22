@@ -9,6 +9,10 @@ last-verified-commit: c59685177f4178437c8f037d37f14b270c6a6b80
 
 # Roadmap
 
+## Lotto backup della postazione, MS-427
+
+PA-044 verifica e corregge il piano atteso in verifica e ripristino, più la destinazione degli inventari. Banco concluso per i piani dei privati e della ricerca con dati fittizi. Prossima area: Full Veeam, prova di recupero e deposito. Il trasferimento dei backup privati su supporto distinto resta PA-042.
+
 ## Revisione a lotti, PA-044
 
 MS-426 conclude il primo lotto sul lettore della LAN. Rilevata e corretta l'omissione del MAC con gli argomenti precedenti di iproute2, con esecuzione prima e dopo sullo stesso sistema di prova. Il prossimo lotto riguarda la conservazione dei dati locali e il ripristino. L'elenco delle aree residue vive in PA-044. La qualifica domestica rimane in PA-022.

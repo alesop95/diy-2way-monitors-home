@@ -3915,7 +3915,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/90-riferimenti/biblioteca-e-vault-fonti.md](../../docs/90-riferimenti/biblioteca-e-vault-fonti.md), sezione «Recupero degli estratti storici», riga 160.
+Uso in [docs/90-riferimenti/biblioteca-e-vault-fonti.md](../../docs/90-riferimenti/biblioteca-e-vault-fonti.md), sezione «Recupero degli estratti storici», riga 162.
 
 Contesto locale: **Estensione PDF con firma AppleDouble.** Otto file `._`, per sei impronte distinte, avevano intestazione AppleDouble, record Finder e resource fork vuoto. Il contenuto stava in otto PDF distinti, verificati nello ZIP insieme alle copie identiche dei metadati. I file ausiliari estratti sono stati rimossi e l’inventario
 
@@ -8036,7 +8036,7 @@ Usi progettuali dichiarati: Controllo dei database isolati nell'archivio e nella
 
 Uso in [docs/90-riferimenti/biblioteca-e-vault-fonti.md](../../docs/90-riferimenti/biblioteca-e-vault-fonti.md), sezione «Copia e recupero dei dati della ricerca», riga 112.
 
-Contesto locale: Il comando di copia verifica l'archivio e riapre i database copiati prima di pubblicare lo ZIP con il nome scelto. `verifica` rilegge lo ZIP senza accedere ai sorgenti. `ripristina` verifica prima lo ZIP e poi rilegge i file nella nuova cartella. In entrambi i punti la riapertura di SQLite usa `quick_check` sulla copia
+Contesto locale: Il comando di copia verifica l'archivio e riapre i database copiati prima di pubblicare lo ZIP con il nome scelto. `verifica` rilegge lo ZIP e confronta le impronte dei membri. `ripristina` verifica prima lo ZIP e poi rilegge i file nella nuova cartella. Creazione e ripristino eseguono `quick_check` sui database SQLite
 
 
 ## SRC-SQLITE-WAL

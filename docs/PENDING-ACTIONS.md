@@ -498,7 +498,7 @@ Criterio di completamento. Il sottoprogetto aperto con il proprio perimetro, cio
 Consegna del 22 dicembre 2026. Si esamina una coppia di moduli o un'area omogenea per giro. L'ordine parte da dati, accessi e rilascio, poi passa ai flussi su file. Ogni lotto registra i percorsi effettivamente letti, i rilievi da verificare o risolti e le prove.
 
 - [x] Console prima LAN. `osserva_lan_studio.py` e prove in MS-426.
-- [ ] Conservazione dati privati e ricerca. `backup_ricerca.py`, piani e ripristino.
+- [x] Conservazione dati privati e ricerca. `backup_ricerca.py`, piani e ripristino in MS-427.
 - [ ] Full Veeam, prova di recupero e deposito. `consegna_full_studio.py`, `prova_recupero_ubuntu.py` e registrazione della coppia.
 - [ ] Rilascio Studio. `rilascia-agenda-studio.sh`, `aggiorna_pannello_studio.py` e trasferimenti.
 - [ ] Stato utente e manutenzione. `interventi_studio.py`, `manutenzione_studio.py`, `agenda_studio.py`.

@@ -11,6 +11,12 @@ last-verified-commit: 0e6b126c6661b7ebe6eb7e7554dbd38ccd8b1b2d
 
 # Lavoro corrente
 
+## Revisione dei backup della postazione, MS-427 del 22 dicembre 2026
+
+MS-426 chiusa in b2dde8f. MS-427 revisiona backup_ricerca.py e prova i piani della postazione in PA-044. L'opzione --piano confronta ora il piano atteso in verifica e ripristino. Senza l'opzione vale il piano dello ZIP. L'inventario rifiuta una ricevuta selezionata dal piano e riporta gli errori di risoluzione. Ventidue prove, incluse forme equivalenti dei percorsi Windows e nomi dei file ausiliari SQLite. Banco locale sui piani versionati: recuperati otto file fittizi dei privati e dodici della ricerca con due SQLite verificati. Il deposito su supporto distinto resta PA-042.
+
+Le sezioni sotto sono cronologia.
+
 ## Revisione del controllo LAN, MS-426 del 22 dicembre 2026
 
 MS-425 chiusa in 7bb7034 con ventuno file e remoto verificato. MS-426 apre PA-044 e revisiona il controllo da console Studio. Il filtro IPv4 faceva omettere il MAC dalla risposta di iproute2 e poteva far sparire un'interfaccia senza IPv4. La CLI conserva i dati di collegamento scegliendo gli IPv4 nel parser. Otto prove verdi. Su iproute2 6.1.0 reale in un container, la versione consegnata usciva 1 e quella corretta 0 sulla stessa interfaccia. La prima LAN reale resta PA-022.
