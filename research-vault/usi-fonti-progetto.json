@@ -2,7 +2,7 @@
   "schema": "fonti-usi-audio-1",
   "data": "2026-12-21",
   "perimetro": {
-    "file": 195,
+    "file": 196,
     "radici": [
       "docs",
       ".claude/context",
@@ -183,13 +183,13 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 414,
+          "riga": 415,
           "sezione": "Documento",
           "contesto": "<div class=\"why\"><b>Perché così:</b> serve PA-025, lo scaricamento dei PDF da parte dell'utente. *La richiesta dell'utente.* Confermati i dodici filoni del piano della ricerca online, l'utente ha chiesto di ricevere i 28 paper ancora da scaricare con un collegamento univoco e preciso, e poi tutti i DOI. *Un formato rit"
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 428,
+          "riga": 429,
           "sezione": "Documento",
           "contesto": "<div class=\"why\"><b>Perché così:</b> serve PA-025. Da questo microstep dipende lo scaricamento dei 20 lavori AES rimasti. *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato "
         }
@@ -249,7 +249,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 428,
+          "riga": 429,
           "sezione": "Documento",
           "contesto": "<div class=\"why\"><b>Perché così:</b> serve PA-025. Da questo microstep dipende lo scaricamento dei 20 lavori AES rimasti. *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato "
         }
@@ -625,7 +625,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 428,
+          "riga": 429,
           "sezione": "Documento",
           "contesto": "<div class=\"why\"><b>Perché così:</b> serve PA-025. Da questo microstep dipende lo scaricamento dei 20 lavori AES rimasti. *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato "
         }
@@ -1389,7 +1389,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 421,
+          "riga": 422,
           "sezione": "Documento",
           "contesto": "<div class=\"why\"><b>Perché così:</b> serve PA-025 e quindi tutti i capitoli della tesi che citano quei lavori. Da questo microstep dipende la lettura dei paper e la loro promozione a verificati. *La ripresa.* Il computer si è spento a metà della sessione. La verifica di ripresa ha trovato 19 file modificati e 18 non tr"
         }
@@ -1875,7 +1875,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 421,
+          "riga": 422,
           "sezione": "Documento",
           "contesto": "<div class=\"why\"><b>Perché così:</b> serve PA-025 e quindi tutti i capitoli della tesi che citano quei lavori. Da questo microstep dipende la lettura dei paper e la loro promozione a verificati. *La ripresa.* Il computer si è spento a metà della sessione. La verifica di ripresa ha trovato 19 file modificati e 18 non tr"
         }
@@ -2325,7 +2325,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 428,
+          "riga": 429,
           "sezione": "Documento",
           "contesto": "<div class=\"why\"><b>Perché così:</b> serve PA-025. Da questo microstep dipende lo scaricamento dei 20 lavori AES rimasti. *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato "
         }
@@ -3581,13 +3581,13 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 421,
+          "riga": 422,
           "sezione": "Documento",
           "contesto": "<div class=\"why\"><b>Perché così:</b> serve PA-025 e quindi tutti i capitoli della tesi che citano quei lavori. Da questo microstep dipende la lettura dei paper e la loro promozione a verificati. *La ripresa.* Il computer si è spento a metà della sessione. La verifica di ripresa ha trovato 19 file modificati e 18 non tr"
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 428,
+          "riga": 429,
           "sezione": "Documento",
           "contesto": "<div class=\"why\"><b>Perché così:</b> serve PA-025. Da questo microstep dipende lo scaricamento dei 20 lavori AES rimasti. *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato "
         }
@@ -4249,7 +4249,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 421,
+          "riga": 422,
           "sezione": "Documento",
           "contesto": "<div class=\"why\"><b>Perché così:</b> serve PA-025 e quindi tutti i capitoli della tesi che citano quei lavori. Da questo microstep dipende la lettura dei paper e la loro promozione a verificati. *La ripresa.* Il computer si è spento a metà della sessione. La verifica di ripresa ha trovato 19 file modificati e 18 non tr"
         }
@@ -5523,7 +5523,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 1974,
+          "riga": 1975,
           "sezione": "Documento",
           "contesto": "<div class=\"meta\">motivo: Perimetro: prova su file per PA-021. Copiata in un albero temporaneo la sessione standard A24. Ogni playlist legge il proprio WAV PCM24 da `interchange`. L'esportatore Ardour installato su Studio ha prodotto 48.000 frame stereo PCM24 senza normalizzazione. &middot; file: prova su file per PA-0"
         }
@@ -5557,7 +5557,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 1967,
+          "riga": 1968,
           "sezione": "Documento",
           "contesto": "<div class=\"meta\">motivo: Perimetro: prova software PA-021 su sorgenti sintetiche. Base `b2184dc` allineata al riferimento locale di `origin/main`. L'impronta di ripresa coincide e gli otto file del template hanno l'apposito marcatore. &middot; file: prova software PA-021 su sorgenti sintetiche. Base `b2184dc` allineat"
         }
@@ -5597,7 +5597,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 1946,
+          "riga": 1947,
           "sezione": "Documento",
           "contesto": "<div class=\"meta\">motivo: 1. Il marcatore dopo `load_session` è comparso anche nelle esecuzioni terminate con segnale 11. Il backtrace ha localizzato l'arresto in `libardour.so.3`. La prova di avvio grafico su Xvfb non ha prodotto una sessione operativa entro il tempo del banco. 2. Nel [sorgente Ardour 9.0](https://raw"
         }
@@ -5637,7 +5637,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 1946,
+          "riga": 1947,
           "sezione": "Documento",
           "contesto": "<div class=\"meta\">motivo: 1. Il marcatore dopo `load_session` è comparso anche nelle esecuzioni terminate con segnale 11. Il backtrace ha localizzato l'arresto in `libardour.so.3`. La prova di avvio grafico su Xvfb non ha prodotto una sessione operativa entro il tempo del banco. 2. Nel [sorgente Ardour 9.0](https://raw"
         }
@@ -5677,7 +5677,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 1974,
+          "riga": 1975,
           "sezione": "Documento",
           "contesto": "<div class=\"meta\">motivo: Perimetro: prova su file per PA-021. Copiata in un albero temporaneo la sessione standard A24. Ogni playlist legge il proprio WAV PCM24 da `interchange`. L'esportatore Ardour installato su Studio ha prodotto 48.000 frame stereo PCM24 senza normalizzazione. &middot; file: prova su file per PA-0"
         }
@@ -9217,7 +9217,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 2184,
+          "riga": 2185,
           "sezione": "Documento",
           "contesto": "<div class=\"meta\">motivo: Manutenzione del flusso di lavoro. Codex TUI 0.169.0 mostrava lo storico in cache e la bozza, con invio sospeso. Il log locale registra `thread/read`, `thread not loaded` e codice `-32600` per l'identificativo dell'errore. `/status` mostrava il profilo `Workspace` con richiesta di approvazione"
         }
@@ -10762,7 +10762,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 2114,
+          "riga": 2115,
           "sezione": "Documento",
           "contesto": "<div class=\"meta\">motivo: Fase di manutenzione Ubuntu Studio. Il proprietario ha delegato la scelta del deposito. Il catalogo interrogato su Studio riporta cinque punti su cinque, zero punti segnalati e ultimo Full del 7 dicembre. `findmnt` non rileva filesystem esterni in `/mnt` o `/media`. L'home lab documenta TrueNA"
         }
@@ -10796,7 +10796,7 @@
         },
         {
           "file": "docs/TIMELINE.html",
-          "riga": 1932,
+          "riga": 1933,
           "sezione": "Documento",
           "contesto": "<div class=\"meta\">motivo: Perimetro: ricognizione in sola lettura e processo temporaneo su Ubuntu Studio. Serve la preparazione automatica della sessione di registrazione. &middot; file: ricognizione in sola lettura e processo temporaneo su Ubuntu Studio. Serve la preparazione automatica della sessione di registrazione"
         }

@@ -10,6 +10,18 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-23 - Allineamento e preparazione della nuova sessione, MS-430
+
+MS-429 chiusa in fc724c5 e verifica della ripresa coerente. La passata candidata 4964ff7 ha selezionato insieme lint-memoria.py e la sua firma, esercitando L-037. Il preflight ha trovato due opzioni di chiusura prive dei rispettivi strumenti pubblicati, verifica-schede.py --stage e vault-progetto.py --avviso. I 65 file della passata candidata sono conservati nel livello privato con impronte. L'anteprima a 3fb9e4d si arresta su una firma incompatibile del gate. Il successivo 8039b76 pubblica la firma del gate e le opzioni di chiusura. La sua anteprima richiede ancora di risolvere lint-memoria.py e il registro operativo. La chiusura usa gli strumenti già consegnati in MS-429. Le prove e le anteprime restano sotto _notes/chiusura-dopo-ms429.
+
+Il carico iniziale ha raggiunto 100.735 caratteri con l'allineamento. Tre sezioni di CLAUDE.md sono spostate intere nella scheda istruzioni-operative.md. I byte dei tre blocchi coincidono e i rimandi restano nell'indice. Il carico risultante è 88.806 caratteri.
+
+**Didattica:** la scheda delle istruzioni conserva il percorso storico e i comandi verificati, con rimandi da CLAUDE.md per i momenti in cui servono.
+
+**Template:** L-038 sulla verifica separata del budget e dell'identità dei blocchi spostati è recepita nella guida canonica. L-039 conserva i tre rilievi confermati sul lint della memoria con la relativa correzione alla fonte. L-040 registra la qualifica del contratto tra chiamanti e strumenti nello stesso commit pubblicato.
+
+File toccati: istruzioni di progetto e relativa scheda, memoria, registro operativo, Timeline, derivati e consegna del template. La ripresa mantiene il banco offline del recupero Ubuntu e il piano ArtCraft/Blender.
+
 ## 2026-12-23 - Preparazione di PC-06 e consegna fra progetti, MS-429
 
 MS-428 chiusa in 14981ce e riscontrata sul remoto. Il proprietario chiede di completare le attività preliminari al trasloco di Ubuntu Studio come PC-06. Il riferimento locale del progetto di rete è e116eef. Vi è depositata la consegna e6748d9f90dc4d8aae65952f620bc6d2, con esito di riconciliazione atteso. Chi riprende legge di nuovo lo stato di rete prima delle attività dipendenti. Il piano dei monitor parte dal recupero Ubuntu e dalla registrazione della coppia, poi consolida copie di cautela, prerequisiti e rilascio. TrueNAS e prima LAN distinguono dipendenze operative.

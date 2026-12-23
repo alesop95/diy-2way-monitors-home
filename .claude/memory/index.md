@@ -1,5 +1,11 @@
 # Snapshot di sincronizzazione
 
+## Preparazione della nuova sessione, MS-430 del 23 dicembre 2026
+
+MS-429 chiusa in fc724c5 con i due perimetri e l'archivio finale riscontrati. MS-430 prepara la ripresa sulla base già verificata. La prova a 4964ff7 è archiviata e l'anteprima a 8039b76 segnala due fusioni da qualificare. Tre sezioni di CLAUDE.md vivono nella scheda istruzioni-operative.md con identità byte per byte. Il lavoro da riprendere resta PA-044, recupero Ubuntu e registrazione VBK/VBM. Conservati il raccordo di PC-06 col progetto di rete e il piano ArtCraft/Blender.
+
+Le sezioni sotto sono cronologia.
+
 ## Preparazione di PC-06 per la rete di casa, 23 dicembre 2026
 
 MS-428 chiusa in 14981ce. Il proprietario chiede di completare tutte le attività preliminari al trasloco di Ubuntu Studio come PC-06 nel progetto home-lab-cybersec-networking. Rileggere lo stato di rete e riconciliare il relativo registro a ogni lavoro che dipende dalla LAN. Prima della prima connessione si possono completare recupero Ubuntu, registrazione VBK/VBM, copie di cautela e preparazione del rilascio. Il progetto di rete deve ancora confermare il raccordo tra il primo collegamento e quello definitivo. Il deposito reale resta successivo alla preparazione di TrueNAS.

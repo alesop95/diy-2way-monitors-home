@@ -4,7 +4,7 @@
 
 Radice di questa postazione: `E:\diy-2way-monitors-home`. Ogni percorso relativo delle tabelle va aggiunto a questa radice. Il [CSV completo](../../data/catalogo-documentazione.csv) include anche il percorso assoluto Windows. L’elenco censisce i file pubblicabili presenti, compresi quelli ancora da aggiungere manualmente a git; esclude template, binari, appunti privati e fonti della biblioteca esterna.
 
-256 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
+257 file documentali, bibliografici e di ricerca. Il [percorso di lettura](../STATO-PROGETTO.md) spiega cosa leggere; questo catalogo risponde a dove si trova ogni file. Lo stato operativo resta nella memoria canonica.
 
 Per le prove binarie correnti, i manuali privati, i modelli CAD e gli archivi dei tentativi precedenti consultare la [mappa degli artefatti](artefatti-e-prove.md). Per fonti e punti d’uso consultare la [mappa del pedigree](fonti-progetto.md).
 
@@ -140,6 +140,7 @@ Rigenerazione eseguita con `python tools/catalogo_documentazione.py`; verifica c
 | [.claude/context/STACK.md](../../.claude/context/STACK.md) |
 | [.claude/context/current-work.md](../../.claude/context/current-work.md) |
 | [.claude/context/deployment.md](../../.claude/context/deployment.md) |
+| [.claude/context/istruzioni-operative.md](../../.claude/context/istruzioni-operative.md) |
 | [.claude/context/learning-agent-reference.md](../../.claude/context/learning-agent-reference.md) |
 | [.claude/context/refactor-01-wine-32-bit-su-ubuntu.md](../../.claude/context/refactor-01-wine-32-bit-su-ubuntu.md) |
 | [.claude/context/refactor-02-il-prefix-non-e-una-cartella.md](../../.claude/context/refactor-02-il-prefix-non-e-una-cartella.md) |

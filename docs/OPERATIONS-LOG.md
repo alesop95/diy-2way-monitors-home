@@ -6995,3 +6995,15 @@ Area: infrastruttura
 Ratio: Preparare il PC come dispositivo della rete di casa e raccogliere le scelte di rete nel progetto che le governa.
 
 Esito: Consegna al progetto di rete depositata, in attesa di riconciliazione. SolidCraft 0.67.1 rilegge i due STEP A24 da otto corpi e presenta dieci strumenti su MCP in locale. Nella guida all'arrivo sono raccolte la sequenza preliminare e la prova successiva con ArtCraft e Blender.
+
+## MS-430 - 2026-12-23 - Allineamento e nuova sessione
+
+MS-429 riscontrata in fc724c5. Il preflight della passata candidata 4964ff7 ha trovato due argomenti nuovi nella procedura di chiusura che i rispettivi strumenti pubblicati ancora rifiutavano. La copia verificata dei 65 file candidati resta nel livello privato. La prova a 3fb9e4d si è fermata sulla chiamata del gate. Il template 8039b76 ha pubblicato i contratti mancanti e l'anteprima ha evidenziato due conflitti nei file adattati. La chiusura usa la base già verificata di MS-429.
+
+Verificato il carico delle istruzioni durante la prova di allineamento. Tre sezioni di CLAUDE.md vivono ora nella scheda istruzioni-operative.md, con rimandi dall'indice e confronto byte per byte. Sul candidato il carico passa da 100.735 a 88.806 caratteri.
+
+Area: documentazione
+
+Ratio: Preparare la nuova sessione mantenendo disponibili lo stato e le istruzioni nel momento in cui servono.
+
+Esito: Sezioni conservate integralmente. La ripresa mantiene il banco offline del recupero Ubuntu, il raccordo di PC-06 alla rete domestica e il piano ArtCraft/Blender.

@@ -2,7 +2,7 @@
 
 <!-- Generato da tools/mappa_fonti_progetto.py; dati autorati in research-vault/anagrafiche-fonti-web.json. -->
 
-Ultima data di verifica registrata: 2026-12-21. La mappa contiene 368 identità e 587 punti d’uso nei 195 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
+Ultima data di verifica registrata: 2026-12-21. La mappa contiene 368 identità e 587 punti d’uso nei 196 file del perimetro. Il [JSON completo](../../research-vault/usi-fonti-progetto.json) conserva tutti i punti d'uso con riga e sezione.
 
 Letture documentate: 164 (1 a copertura integrale, 163 a copertura parziale). Fonti con stato non letto: 30. Riferimenti da ricondurre alle evidenze storiche: 160.
 
@@ -502,11 +502,11 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 414.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 415.
 
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025, lo scaricamento dei PDF da parte dell'utente. *La richiesta dell'utente.* Confermati i dodici filoni del piano della ricerca online, l'utente ha chiesto di ricevere i 28 paper ancora da scaricare con un collegamento univoco e preciso, e poi tutti i DOI. *Un formato rit
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 428.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 429.
 
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025. Da questo microstep dipende lo scaricamento dei 20 lavori AES rimasti. *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato
 
@@ -548,7 +548,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 
 
 Contesto locale: *Leach.* La copia dell'autore è ora un PDF, `https://leachlegacy.ece.gatech.edu/papers/vcinduc.pdf`, e non la pagina HTML registrata in MS-193. L'utente l'ha scaricata. La prima pagina porta l'intestazione JAES vol. 50, n. 6, giugno 2002, a partire da pagina 442, con titolo e autore coincidenti. Sono 8 pagine. Il file
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 428.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 429.
 
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025. Da questo microstep dipende lo scaricamento dei 20 lavori AES rimasti. *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato
 
@@ -818,7 +818,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 428.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 429.
 
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025. Da questo microstep dipende lo scaricamento dei 20 lavori AES rimasti. *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato
 
@@ -1377,7 +1377,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 
 
 Contesto locale: *Un formato ritirato per la seconda volta.* L'utente riporta che `https://www.aes.org/e-lib/browse.cfm?elib=2173`, il formato prescritto da MS-193, nel suo browser risponde con la pagina "404 Error Sorry we couldn't seem to connect you to where you wanted to go", e lo stesso per 2163, 1967 e 1959. MS-193 aveva ritirato
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 421.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 422.
 
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025 e quindi tutti i capitoli della tesi che citano quei lavori. Da questo microstep dipende la lettura dei paper e la loro promozione a verificati. *La ripresa.* Il computer si è spento a metà della sessione. La verifica di ripresa ha trovato 19 file modificati e 18 non tr
 
@@ -1725,7 +1725,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 
 
 Contesto locale: *Un formato ritirato per la seconda volta.* L'utente riporta che `https://www.aes.org/e-lib/browse.cfm?elib=2173`, il formato prescritto da MS-193, nel suo browser risponde con la pagina "404 Error Sorry we couldn't seem to connect you to where you wanted to go", e lo stesso per 2163, 1967 e 1959. MS-193 aveva ritirato
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 421.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 422.
 
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025 e quindi tutti i capitoli della tesi che citano quei lavori. Da questo microstep dipende la lettura dei paper e la loro promozione a verificati. *La ripresa.* Il computer si è spento a metà della sessione. La verifica di ripresa ha trovato 19 file modificati e 18 non tr
 
@@ -2047,7 +2047,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 
 
 Contesto locale: *Thiele, dalle copie di diyAudioProjects.* Subito dopo l'utente ha scaricato le due parti di Thiele da `https://diyaudioprojects.com/Technical/Papers/Loudspeakers-in-Vented-Boxes-Part-I.pdf` e `...-Part-II.pdf`. I metadati portano titolo e autore A. N. Thiele. Le pagine sono 11 e 13, e coincidono con gli intervalli di
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 428.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 429.
 
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025. Da questo microstep dipende lo scaricamento dei 20 lavori AES rimasti. *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato
 
@@ -2961,11 +2961,11 @@ Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-02
 
 Contesto locale: Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 421.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 422.
 
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025 e quindi tutti i capitoli della tesi che citano quei lavori. Da questo microstep dipende la lettura dei paper e la loro promozione a verificati. *La ripresa.* Il computer si è spento a metà della sessione. La verifica di ripresa ha trovato 19 file modificati e 18 non tr
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 428.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 429.
 
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025. Da questo microstep dipende lo scaricamento dei 20 lavori AES rimasti. *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato
 
@@ -3455,7 +3455,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 
 
 Contesto locale: *Un formato ritirato per la seconda volta.* L'utente riporta che `https://www.aes.org/e-lib/browse.cfm?elib=2173`, il formato prescritto da MS-193, nel suo browser risponde con la pagina "404 Error Sorry we couldn't seem to connect you to where you wanted to go", e lo stesso per 2163, 1967 e 1959. MS-193 aveva ritirato
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 421.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 422.
 
 Contesto locale: <div class="why"><b>Perché così:</b> serve PA-025 e quindi tutti i capitoli della tesi che citano quei lavori. Da questo microstep dipende la lettura dei paper e la loro promozione a verificati. *La ripresa.* Il computer si è spento a metà della sessione. La verifica di ripresa ha trovato 19 file modificati e 18 non tr
 
@@ -4386,7 +4386,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-369 
 
 Contesto locale: Il prodotto scalare fra ciascun riferimento e le due uscite dà [1, 0] per la batteria sinistra e [0, 1] per la destra. Chitarra, basso e voce danno 0,70794575 su entrambi i lati. Il primo confronto con 1/√2 lascia un residuo di picco 1,06 × 10⁻⁴ del fondo scala. Il sorgente del panner dichiara -3 dB, da cui 10^(-3/20).
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1974.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1975.
 
 Contesto locale: <div class="meta">motivo: Perimetro: prova su file per PA-021. Copiata in un albero temporaneo la sessione standard A24. Ogni playlist legge il proprio WAV PCM24 da `interchange`. L'esportatore Ardour installato su Studio ha prodotto 48.000 frame stereo PCM24 senza normalizzazione. &middot; file: prova su file per PA-0
 
@@ -4413,7 +4413,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-368 
 
 Contesto locale: Su Studio l'eseguibile `ardour9-export --help` conferma l'esportazione stereo dal master sull'intervallo di sessione e la scelta della profondità. Il banco userà i cinque WAV di riferimento già disponibili per misurare il passaggio dalle playlist al PCM. Il lato previsto dei due marcatori batteria e i tre livelli centr
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1967.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1968.
 
 Contesto locale: <div class="meta">motivo: Perimetro: prova software PA-021 su sorgenti sintetiche. Base `b2184dc` allineata al riferimento locale di `origin/main`. L'impronta di ripresa coincide e gli otto file del template hanno l'apposito marcatore. &middot; file: prova software PA-021 su sorgenti sintetiche. Base `b2184dc` allineat
 
@@ -4444,7 +4444,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-365 
 
 Contesto locale: 2. Nel sorgente Ardour 9.0 `new_audio_track` prende due booleani, per connessione automatica in ingresso e visibilità dei trigger. Lo [stesso rilascio](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L71
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1946.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1947.
 
 Contesto locale: <div class="meta">motivo: 1. Il marcatore dopo `load_session` è comparso anche nelle esecuzioni terminate con segnale 11. Il backtrace ha localizzato l'arresto in `libardour.so.3`. La prova di avvio grafico su Xvfb non ha prodotto una sessione operativa entro il tempo del banco. 2. Nel [sorgente Ardour 9.0](https://raw
 
@@ -4475,7 +4475,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-365 
 
 Contesto locale: 2. Nel sorgente Ardour 9.0 `new_audio_track` prende due booleani, per connessione automatica in ingresso e visibilità dei trigger. Lo [stesso rilascio](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L71
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1946.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1947.
 
 Contesto locale: <div class="meta">motivo: 1. Il marcatore dopo `load_session` è comparso anche nelle esecuzioni terminate con segnale 11. Il backtrace ha localizzato l'arresto in `libardour.so.3`. La prova di avvio grafico su Xvfb non ha prodotto una sessione operativa entro il tempo del banco. 2. Nel [sorgente Ardour 9.0](https://raw
 
@@ -4506,7 +4506,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-369 
 
 Contesto locale: Il prodotto scalare fra ciascun riferimento e le due uscite dà [1, 0] per la batteria sinistra e [0, 1] per la destra. Chitarra, basso e voce danno 0,70794575 su entrambi i lati. Il primo confronto con 1/√2 lascia un residuo di picco 1,06 × 10⁻⁴ del fondo scala. Il sorgente del panner dichiara -3 dB, da cui 10^(-3/20).
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1974.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1975.
 
 Contesto locale: <div class="meta">motivo: Perimetro: prova su file per PA-021. Copiata in un albero temporaneo la sessione standard A24. Ogni playlist legge il proprio WAV PCM24 da `interchange`. L'esportatore Ardour installato su Studio ha prodotto 48.000 frame stereo PCM24 senza normalizzazione. &middot; file: prova su file per PA-0
 
@@ -7187,7 +7187,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-399 
 
 Contesto locale: Manutenzione del flusso di lavoro. Codex TUI 0.169.0 mostrava lo storico in cache e la bozza, con invio sospeso. Il log locale registra `thread/read`, `thread not loaded` e codice `-32600` per l'identificativo dell'errore. `/status` mostrava il profilo `Workspace` con richiesta di approvazione. Nei registri consultati
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 2184.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 2185.
 
 Contesto locale: <div class="meta">motivo: Manutenzione del flusso di lavoro. Codex TUI 0.169.0 mostrava lo storico in cache e la bozza, con invio sospeso. Il log locale registra `thread/read`, `thread not loaded` e codice `-32600` per l'identificativo dell'errore. `/status` mostrava il profilo `Workspace` con richiesta di approvazione
 
@@ -8382,7 +8382,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-389 
 
 Contesto locale: Fase di manutenzione Ubuntu Studio. Il proprietario ha delegato la scelta del deposito. Il catalogo interrogato su Studio riporta cinque punti su cinque, zero punti segnalati e ultimo Full del 7 dicembre. `findmnt` non rileva filesystem esterni in `/mnt` o `/media`. L'home lab documenta TrueNAS installato al banco e le
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 2114.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 2115.
 
 Contesto locale: <div class="meta">motivo: Fase di manutenzione Ubuntu Studio. Il proprietario ha delegato la scelta del deposito. Il catalogo interrogato su Studio riporta cinque punti su cinque, zero punti segnalati e ultimo Full del 7 dicembre. `findmnt` non rileva filesystem esterni in `/mnt` o `/media`. L'home lab documenta TrueNA
 
@@ -8409,7 +8409,7 @@ Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-363 
 
 Contesto locale: Il binario installato è Ardour 9.0.0 della distribuzione. Letti gli help delle utility e rilevato il build ID di `libardour.so.3`. Il download dei simboli Ubuntu si è interrotto dopo 327.792 byte. Il caricamento Lua minimale sotto GDB ha comunque aperto la sessione vuota a 48 kHz con backend Dummy e cartella di lavoro
 
-Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1932.
+Uso in [docs/TIMELINE.html](../../docs/TIMELINE.html), sezione «Documento», riga 1933.
 
 Contesto locale: <div class="meta">motivo: Perimetro: ricognizione in sola lettura e processo temporaneo su Ubuntu Studio. Serve la preparazione automatica della sessione di registrazione. &middot; file: ricognizione in sola lettura e processo temporaneo su Ubuntu Studio. Serve la preparazione automatica della sessione di registrazione
 

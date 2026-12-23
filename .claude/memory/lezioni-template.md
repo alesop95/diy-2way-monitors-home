@@ -159,3 +159,15 @@ Per integrare CAD e scene 3D fra strumenti pilotati da agenti, separare il file 
 ## L-037 - 2026-12-23 - Consegnare insieme la risoluzione firmata e il suo contenuto
 
 La chiusura dell'allineamento MS-429 ha ricevuto il registro delle risoluzioni senza il file firmato. Una seconda scansione aveva classificato il file come ADATTATO benché la firma fosse ancora da committare. Verificare in indici separati i percorsi effettivamente scelti per allineamento e progetto. Il rapporto segnala la firma pendente, così la chiusura seleziona insieme il registro e il file già risolto. Il riscontro dell'allineamento continua a trattare il file come ADATTATO. La prova unita dei 56 file passava; la prova selettiva riproduce il rifiuto e accetta la coppia dopo la correzione.
+
+## L-038 - 2026-12-23 - Verificare il budget e i byte delle istruzioni spostate
+
+La passata di MS-430 ha portato il carico iniziale da sotto soglia a 100.735 caratteri senza modificare il CLAUDE.md del progetto. Tre sezioni sono state spostate integralmente in una scheda richiamata da quel file. Il carico è sceso a 88.806 caratteri. Qualificare separatamente il budget e la conservazione del contenuto. Verificare che ogni blocco spostato coincida byte per byte e che l'indice mantenga il rimando nel punto in cui vale la regola.
+
+## L-039 - 2026-12-23 - Qualificare il lint della memoria sui confini del progetto
+
+La revisione della fusione MS-430 ha riprodotto tre esiti del lint della memoria. Un dispatcher hook di progetto rientrava nell'esenzione generica della manutenzione, le date dei commit esenti entravano nel suggerimento di una voce mancante e la citazione di un campo nella prosa veniva contata come campo compilato. Preservare i percorsi locali di codice, usare soltanto le date dei commit soggetti al controllo e cercare la nuova forma del campo a inizio riga. Verificare insieme il campo valido, i tre casi negativi e il registro delle pendenze in prosa.
+
+## L-040 - 2026-12-23 - Pubblicare insieme il preflight e gli strumenti che invoca
+
+Il commit pubblicato 4964ff7 ha introdotto due opzioni nei comandi di chiusura prima che i corrispondenti strumenti pubblicati le supportassero. La copia di progetto ha riprodotto i rifiuti di verifica-schede.py --stage e vault-progetto.py --avviso. I due strumenti completi erano ancora in lavorazione alla fonte. Provare il preflight con il solo contenuto pubblicato e includere ogni nuovo argomento insieme al suo produttore. Conservare la passata incompatibile e usare il riferimento pubblicato coerente più recente fino alla qualifica successiva.
