@@ -237,6 +237,8 @@ MS-424 completa il banco sintetico delle due campagne dal campo vicino allo ZIP 
 
 ## PA-020 - Scegliere come rilevare la geometria della stanza, e rilevarla
 
+Aggiornamento del 23 dicembre 2026: il proprietario include ArtCraft e Blender nel lavoro 3D. Si può preparare un banco con quote nominali e stanza fittizia prima del trasloco. SolidCraft su Windows ha già riletto i due STEP A24 e risposto a una prova MCP locale. Il banco successivo deve verificare unità, orientamento e ingombri fino a Blender, poi qualificare l'applicazione ArtCraft necessaria su Ubuntu Studio. Le misure della stanza reale restano da raccogliere. [Preparazione della catena 3D](10-ambiente/arrivo-sulla-rete-di-casa.md#preparare-la-catena-3d).
+
 Data di apertura: 2026-09-21, da una domanda dell'utente. Stato: aperta, con una condizione di sblocco che dipende da un dato non ancora noto. Dal 2026-10-01 il metro laser si compera alla fine insieme agli altri acquisti, per ADR-027; le tabelle B, C, D ed E del protocollo, che chiedono un metro a nastro, restano eseguibili adesso.
 
 Che cosa va fatto. Scegliere fra le quattro vie descritte in `docs/30-stanza/30-modellazione-e-simulazione.md`, eseguire il rilievo della stanza, verificarne la scala con il metro laser, e ricalcare in Blender il modello pulito a poche facce che la fase 2 richiede, con pareti, soffitto spiovente, mobili, schermo, scrivania, seduta e le posizioni candidate dei monitor.

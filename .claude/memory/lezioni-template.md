@@ -147,3 +147,15 @@ La CLI di backup accettava in verifica e ripristino il piano dichiarato dall'ope
 ## L-034 - 2026-12-23 - La consegna conserva la propria identità al cambio di canale
 
 La consegna dei Full usava la sola data dalla postazione e data con orario su Ubuntu. Due corse della stessa giornata si contendevano la cartella e un tentativo da un altro canale poteva lasciare indietro la copia parziale. Derivare il nome dal punto sorgente e conservare la stessa provenienza nei due canali. Riutilizzare i nomi precedenti con una provenienza corrispondente. Una consegna completa verificata ha precedenza su una parziale, e un errore di lettura deve fermare il tentativo. Il banco MS-428 distingue due Full della stessa giornata, ripete un tentativo da entrambi i canali e simula una ricevuta illeggibile.
+
+## L-035 - 2026-12-23 - Allineare il modello del registro senza importare voci di esempio
+
+L'anteprima MS-429 segnala conflitto fra il modello operations-log e il registro in uso. Il modello include una voce di esempio, mentre il progetto possiede già la propria MS-001. In un registro operativo avviato, aggiornare le convenzioni applicabili prima delle voci e conservare la cronologia e l'indice dei ritiri. Verificare che il prefisso storico delle voci effettive resti uguale byte per byte e che la Timeline contenga soltanto il microstep nuovo. Se il modello contiene un esempio numerato, mantenerlo nel modello.
+
+## L-036 - 2026-12-23 - Qualificare separatamente il solido, lo scambio delle mesh e il collegamento agente
+
+Per integrare CAD e scene 3D fra strumenti pilotati da agenti, separare il file autorevole del solido dalla sua rappresentazione per scene e materiali. Prima di dichiarare interoperabilità, rileggere lo stesso STEP con l'altro motore e confrontare corpi e quote con un riferimento. Per il collegamento MCP provare inizializzazione e scoperta in locale senza installazione persistente, contare gli strumenti e i byte del catalogo, poi decidere se serva un collegamento o basti la CLI. Il banco MS-429 usa SolidCraft 0.67.1 con due assiemi A24 da otto solidi ciascuno, verifica le quote di un fianco e misura separatamente il catalogo MCP.
+
+## L-037 - 2026-12-23 - Consegnare insieme la risoluzione firmata e il suo contenuto
+
+La chiusura dell'allineamento MS-429 ha ricevuto il registro delle risoluzioni senza il file firmato. Una seconda scansione aveva classificato il file come ADATTATO benché la firma fosse ancora da committare. Verificare in indici separati i percorsi effettivamente scelti per allineamento e progetto. Il rapporto segnala la firma pendente, così la chiusura seleziona insieme il registro e il file già risolto. Il riscontro dell'allineamento continua a trattare il file come ADATTATO. La prova unita dei 56 file passava; la prova selettiva riproduce il rifiuto e accetta la coppia dopo la correzione.

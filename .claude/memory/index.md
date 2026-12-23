@@ -1,5 +1,13 @@
 # Snapshot di sincronizzazione
 
+## Preparazione di PC-06 per la rete di casa, 23 dicembre 2026
+
+MS-428 chiusa in 14981ce. Il proprietario chiede di completare tutte le attività preliminari al trasloco di Ubuntu Studio come PC-06 nel progetto home-lab-cybersec-networking. Rileggere lo stato di rete e riconciliare il relativo registro a ogni lavoro che dipende dalla LAN. Prima della prima connessione si possono completare recupero Ubuntu, registrazione VBK/VBM, copie di cautela e preparazione del rilascio. Il progetto di rete deve ancora confermare il raccordo tra il primo collegamento e quello definitivo. Il deposito reale resta successivo alla preparazione di TrueNAS.
+
+Il proprietario chiede di integrare ArtCraft con Blender e con i CAD esistenti. SolidCraft 0.67.1 ha riletto su Windows otto corpi in ciascuno STEP A24 e ha esposto dieci strumenti in MCP locale. Il banco prosegue con mesh ed unità fino a Blender, senza attendere le misure fisiche della stanza.
+
+Le sezioni sotto sono cronologia.
+
 ## Consegna del Full Veeam, MS-428 del 23 dicembre 2026
 
 MS-427 chiusa in 3f0ff95 con diciannove file e remoto coincidente. MS-428 revisiona la consegna VBK/VBM. I nuovi Full usano data e orario da postazione e Ubuntu. Una vecchia cartella con la sola data può essere ripresa con la stessa provenienza. Una coppia completa precede un parziale già avviato e viene riverificata. Ventidue prove passate su Windows e diciannove del percorso Veeam su Linux isolato. PA-044 prosegue con il recupero Ubuntu e la registrazione. TrueNAS e prima LAN restano dipendenze del collaudo reale.

@@ -10,6 +10,20 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-23 - Preparazione di PC-06 e consegna fra progetti, MS-429
+
+MS-428 chiusa in 14981ce e riscontrata sul remoto. Il proprietario chiede di completare le attività preliminari al trasloco di Ubuntu Studio come PC-06. Il riferimento locale del progetto di rete è e116eef. Vi è depositata la consegna e6748d9f90dc4d8aae65952f620bc6d2, con esito di riconciliazione atteso. Chi riprende legge di nuovo lo stato di rete prima delle attività dipendenti. Il piano dei monitor parte dal recupero Ubuntu e dalla registrazione della coppia, poi consolida copie di cautela, prerequisiti e rilascio. TrueNAS e prima LAN distinguono dipendenze operative.
+
+Il proprietario chiede di integrare ArtCraft e Blender nel lavoro 3D. Su Windows SolidCraft 0.67.1 rilegge due STEP A24, otto corpi per lato, con il primo fianco di 220 × 18 × 430 mm entro 0,001 mm. Il suo MCP su stdio risponde a inizializzazione e lista con dieci strumenti, 26.662 byte nella riga JSON del catalogo. L'uso di Blender e di una applicazione ArtCraft su Ubuntu verrà verificato in un banco nominale. Ricevute in _notes/chiusura-sessione-20261223.
+
+**Didattica:** la sezione sulla catena 3D della guida all'arrivo spiega il confine fra solidi quotati, mesh per la scena e prova del collegamento agente.
+
+**Template:** il raccordo fra progetti attua la regola di riprendi/CONSEGNE.md in lavorazione alla fonte. La risoluzione del registro operativo conserva i byte della cronologia e tiene l'esempio numerato nel modello. L-035 è recepita nel README canonico di operations-log e L-036 in craft-apps. La prova in indice isolato applica la regola già presente in verifica-link sulla classificazione di tutti i nuovi file, incluse le origini tecniche dei marketplace Codex. Pubblicazione affidata alla sessione proprietaria.
+
+File toccati: guida all'arrivo, registri operativi, contesto, memoria, Timeline e consegna verso il progetto di rete. La prova dalla LAN e le verifiche fisiche restano da svolgere sul posto.
+
+Ripresa della chiusura MS-429: l'archivio finale contiene 103.399.415 byte e 17.390 record JSONL. La chiusura dei modelli si è fermata senza commit perché il rapporto classificava il registro operativo come ADATTATO e aveva selezionato la sola firma. La prova iniziale usava un indice comune per tutti i file. Il banco separato riproduce il rifiuto e verifica 47 file di allineamento e 9 di progetto dopo aver reintegrato la risoluzione già firmata. L-037 porta il rimedio alla fonte: la passata mantiene insieme il file e la firma fino al commit. L'operatore riprende dalla copia finale già verificata.
+
 ## 2026-12-23 - Consegna del Full Veeam, MS-428
 
 MS-427 riscontrata in 3f0ff95. Il lotto PA-044 rivede la consegna della coppia Veeam. Data e orario del punto governano il nome per i due trasporti. Le vecchie cartelle si riprendono con la stessa provenienza e la coppia già pubblicata viene riletta per dimensioni e SHA-256. Le controprove della revisione coprono copia completa accanto a un parziale, provenienza inaccessibile o invalida e percorso con orario vuoto o occupato da un altro Full. Ventidue prove passate su Windows e diciannove del percorso Veeam in Linux isolato, su file fittizi. Ricevute in _notes/revisione-veeam-20261223.

@@ -11,6 +11,14 @@ last-verified-commit: 0e6b126c6661b7ebe6eb7e7554dbd38ccd8b1b2d
 
 # Lavoro corrente
 
+## Preparazione di PC-06 per la rete di casa, 23 dicembre 2026
+
+MS-428 chiusa in 14981ce con albero pulito e remoto coincidente. Ubuntu Studio entra come PC-06 nel piano di home-lab-cybersec-networking. Per ogni attività che dipende dalla rete si rileggono la topologia e le pendenze nel progetto di rete e si concorda il riscontro tramite il registro delle consegne. Nell'ambiente audio restano recupero Ubuntu, registrazione VBK/VBM, copie di cautela e preparazione del rilascio locale. Prima connessione e deposito reale hanno prerequisiti distinti. La sequenza di preparazione è nella guida all'arrivo sulla rete di casa.
+
+Il banco 3D locale affianca questo lavoro. ArtCraft integra la catena già presente su Ubuntu Studio con Blender e FreeCAD. SolidCraft 0.67.1 su Windows ha riletto gli STEP A24 e risposto a una prova MCP su stdio. Prossimo riscontro: assieme nominale e stanza fittizia, trasferimento delle mesh con unità e orientamento controllati, qualifica della singola applicazione ArtCraft su Ubuntu.
+
+Le sezioni sotto sono cronologia.
+
 ## Consegna del Full Veeam, MS-428 del 23 dicembre 2026
 
 MS-427 chiusa in 3f0ff95 con remoto e perimetro verificati. Il lotto MS-428 di PA-044 uniforma i nomi delle nuove consegne del Full fra postazione e Ubuntu. I nomi datati restano utilizzabili con la stessa provenienza, e la copia completa ha precedenza su una parziale. Ventidue prove passate su Windows e diciannove del percorso Veeam in Linux isolato. Prossimi sottolotti di PA-044 dedicati alla prova di recupero e alla registrazione della coppia. Il deposito fisico attende TrueNAS pronto e PA-022.

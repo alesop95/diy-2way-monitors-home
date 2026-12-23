@@ -19,6 +19,29 @@ L’ultima ricevuta di rilascio su Studio è MS-397: clone a `7915d5942f79f37404
 
 TrueNAS può essere ancora in preparazione quando Studio viene collegato alla LAN. Deve essere pronto prima della qualifica del deposito di backup. Router e NAS non sono il percorso audio locale fra DAW, DSP e interfaccia.
 
+## Raccordo con il progetto di rete
+
+Dal 23 dicembre 2026 la preparazione riguarda anche l'ingresso di **PC-06, Ubuntu Studio**, nella rete di `home-lab-cybersec-networking`. Il progetto di rete governa l'inventario, il collegamento iniziale e la topologia definitiva. Il progetto dei monitor governa ambiente Ubuntu, servizi audio, rilascio, backup e collaudo dalla console. Prima di ogni passo che dipende dalla rete si rileggono il quadro e il piano nel repository di rete, poi si registrano le scelte e i riscontri nei due progetti con una consegna durevole.
+
+Al riferimento di rete `e116eef` i documenti distinguono la zona dei client di casa dalla zona dei servizi e indicano come preferenza il PC OPNsense, soggetto a verifica del BIOS. La vecchia scheda di Studio indicava Wi-Fi USB, mentre la sequenza qui sotto prevede Ethernet. Il primo collegamento e la scelta a regime richiedono un riscontro dal progetto di rete. Il piano descrive la topologia prevista; porta, zona e riserva DHCP effettive si registrano dopo il riscontro sul posto.
+
+Prima di spostare il PC, proseguire in quest'ordine:
+
+1. Completare il banco offline di recupero Ubuntu e della registrazione della coppia VBK/VBM. Verificare anche la disponibilità delle copie di cautela e mantenere aperto il deposito distinto dei backup privati.
+2. Raccordare con il progetto di rete il collegamento iniziale e quello definitivo, indirizzo stabile e accesso dal client domestico previsto. Preparare i comandi e il modo di arrestarsi alla prima verifica incoerente. I valori osservati si conservano nel livello privato.
+3. Raccogliere le correzioni locali da portare su Studio e preparare un unico rilascio con il riferimento di partenza, verifica e procedura di ritorno. L'ultima ricevuta installata resta MS-397.
+4. Preparare la prova dal deposito definitivo e il riscontro dalla console come attività distinte. La rete di casa serve per la prima LAN. Il deposito richiede anche il TrueNAS pronto.
+
+La consegna di coordinamento è nel registro del progetto di rete. Le prove fisiche audio restano successive al trasferimento e alla disponibilità della catena.
+
+## Preparare la catena 3D
+
+Il proprietario indica ArtCraft come riferimento da integrare con Blender e con gli strumenti già presenti su Ubuntu Studio. Per il cabinet i sorgenti parametrici e le tavole nominali restano il riferimento delle quote. SolidCraft è un'altra lettura dei solidi attraverso STEP. Blender serve per la scena della stanza, l'ingombro dei monitor, la presentazione e i materiali. MaterialCraft e TextureCraft possono preparare mappe locali per quella scena.
+
+Il 23 dicembre, sulla postazione Windows, SolidCraft 0.67.1 ha riletto gli STEP sinistro e destro già consegnati. Entrambi restituiscono otto corpi e il primo fianco misura 220 × 18 × 430 mm entro un millesimo di millimetro. La sessione MCP di prova ha risposto su standard input e output, con accesso limitato alla cartella degli assiemi, e ha elencato dieci strumenti. Le ricevute restano nel livello privato. Blender 5.0.1 e FreeCAD 1.1.4 risultano dalle precedenti prove di [Ubuntu Studio](verifica-prima-del-trasferimento.md) e [FreeCAD nativo](freecad-collaudo-native.md).
+
+Il prossimo banco 3D parte da un assieme nominale e una stanza fittizia. Rilegge le quote nel CAD, esporta una mesh con unità e orientamento dichiarati, poi controlla gli ingombri dopo l'importazione in Blender. Le misure reali della stanza arriveranno da PA-020. Su Ubuntu scegliere e verificare la versione Linux della singola applicazione ArtCraft necessaria, partendo dagli strumenti già presenti. Per l'automazione ripetibile partire dalla CLI. Quando serve interazione con la scena, misurare un collegamento agente locale e delimitato sul singolo strumento.
+
 ## 0. Prima del trasferimento
 
 Chiudere questa milestone sulla postazione con `chiudi`, dopo il riscontro dei controlli. Tenere disponibili progetto e ripresa privata. I backup Veeam esterni del 19 novembre e del 7 dicembre hanno ricevute distinte: individuare il supporto prima di contarli come disponibili al nuovo posto. Non cancellare i punti precedenti e non avviare un nuovo Full per il solo trasferimento. Sul deposito locale erano presenti cinque punti; prima di una nuova corsa vanno riesaminati conservazione e spazio.

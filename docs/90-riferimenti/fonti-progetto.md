@@ -494,11 +494,11 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-193 - Un collegamento univoco per ogni paper: sei DOI, ventuno numeri della E-Library, e un formato AES sbagliato ritirato», riga 4262.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-193 - Un collegamento univoco per ogni paper: sei DOI, ventuno numeri della E-Library, e un formato AES sbagliato ritirato», riga 4264.
 
 Contesto locale: *Un formato ritirato.* Una richiesta diretta con `curl` ha mostrato due fatti. `www.aes.org`, in entrambi i formati `e-lib/browse.cfm?elib=N` e `publications/elibrary-page/?id=N`, risponde con un controllo anti-bot, cioè la pagina esiste. Il formato `aes2.org/publications/elibrary-page/?id=N` risponde invece 404. MS-18
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4317.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4319.
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
@@ -544,7 +544,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4319.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4321.
 
 Contesto locale: *Leach.* La copia dell'autore è ora un PDF, `https://leachlegacy.ece.gatech.edu/papers/vcinduc.pdf`, e non la pagina HTML registrata in MS-193. L'utente l'ha scaricata. La prima pagina porta l'intestazione JAES vol. 50, n. 6, giugno 2002, a partire da pagina 442, con titolo e autore coincidenti. Sono 8 pagine. Il file
 
@@ -814,7 +814,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4317.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4319.
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
@@ -1022,7 +1022,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 482.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 484.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -1373,7 +1373,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4301.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4303.
 
 Contesto locale: *Un formato ritirato per la seconda volta.* L'utente riporta che `https://www.aes.org/e-lib/browse.cfm?elib=2173`, il formato prescritto da MS-193, nel suo browser risponde con la pagina "404 Error Sorry we couldn't seem to connect you to where you wanted to go", e lo stesso per 2163, 1967 e 1959. MS-193 aveva ritirato
 
@@ -1721,7 +1721,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4301.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4303.
 
 Contesto locale: *Un formato ritirato per la seconda volta.* L'utente riporta che `https://www.aes.org/e-lib/browse.cfm?elib=2173`, il formato prescritto da MS-193, nel suo browser risponde con la pagina "404 Error Sorry we couldn't seem to connect you to where you wanted to go", e lo stesso per 2163, 1967 e 1959. MS-193 aveva ritirato
 
@@ -2043,7 +2043,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4323.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4325.
 
 Contesto locale: *Thiele, dalle copie di diyAudioProjects.* Subito dopo l'utente ha scaricato le due parti di Thiele da `https://diyaudioprojects.com/Technical/Papers/Loudspeakers-in-Vented-Boxes-Part-I.pdf` e `...-Part-II.pdf`. I metadati portano titolo e autore A. N. Thiele. Le pagine sono 11 e 13, e coincidono con gli intervalli di
 
@@ -2106,7 +2106,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Annuncio del rilascio di Ubuntu Studio 26.04 LTS, letto il 2026-09-30 ed è la fonte del periodo di supporto del flavor, cioè tre anni fino ad aprile 2029, più breve dei cinque della base Ubuntu: `https://ubuntustudio.org/2026/04/ubuntu-studio-26-04-lts-released/`. È la sola voce di questa sezione recuperata e letta, a
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-168 - Il supporto di Ubuntu Studio 26.04 LTS finisce ad aprile 2029, non nel 2031», riga 3594.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-168 - Il supporto di Ubuntu Studio 26.04 LTS finisce ad aprile 2029, non nel 2031», riga 3596.
 
 Contesto locale: Verificato con: ricerca web sul periodo di supporto, e lettura della pagina `https://ubuntustudio.org/2026/04/ubuntu-studio-26-04-lts-released/`, da cui viene la frase citata; `Test-Allineamento.py` dopo la modifica, con la scadenza contata e nessuna voce rotta.
 
@@ -2949,15 +2949,15 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4301.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4303.
 
 Contesto locale: *Un formato ritirato per la seconda volta.* L'utente riporta che `https://www.aes.org/e-lib/browse.cfm?elib=2173`, il formato prescritto da MS-193, nel suo browser risponde con la pagina "404 Error Sorry we couldn't seem to connect you to where you wanted to go", e lo stesso per 2163, 1967 e 1959. MS-193 aveva ritirato
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4317.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-195 - Il formato AES provato nel browser, ventuno collegamenti riscritti, e Leach dalla copia dell'autore», riga 4319.
 
 Contesto locale: *La prova.* L'utente ha aperto nel browser `https://aes.org/publications/elibrary-page/?id=2173` e la pagina mostra Thiele, *Loudspeakers in Vented Boxes: Part 1*. È la prima verifica di un formato AES fatta vedendo la pagina aprirsi con il titolo, come richiede la regola di MS-194. Tutti i collegamenti `https://www.ae
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 328.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-025 - Scaricare i PDF delle fonti selezionate per la tesi», riga 330.
 
 Contesto locale: Data di apertura: 2026-10-02, da MS-186 e MS-188. Stato: aperta, dipende da un'azione dell'utente. Al 2026-10-05 sono scaricati e registrati otto lavori: i sette non AES con MS-194 e Leach dalla copia dell'autore con MS-195. Restano 20 lavori AES. Il formato `https://aes.org/publications/elibrary-page/?id=N` è provato
 
@@ -3451,7 +3451,7 @@ Verifica: da_verificare, data non riconciliata. La ricognizione non promuove i r
 
 Lettura: da_riconciliare. Consultare i microstep e la scheda della fonte per le eventuali letture precedenti.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4301.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-194 - Ripresa dopo lo spegnimento, i primi sette paper registrati, e il formato AES che non apre nemmeno nel browser», riga 4303.
 
 Contesto locale: *Un formato ritirato per la seconda volta.* L'utente riporta che `https://www.aes.org/e-lib/browse.cfm?elib=2173`, il formato prescritto da MS-193, nel suo browser risponde con la pagina "404 Error Sorry we couldn't seem to connect you to where you wanted to go", e lo stesso per 2163, 1967 e 1959. MS-193 aveva ritirato
 
@@ -4382,7 +4382,7 @@ Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sez
 
 Contesto locale: Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-369 - 2026-12-04 - Primo master Ardour misurato sui cinque marcatori», riga 6407.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-369 - 2026-12-04 - Primo master Ardour misurato sui cinque marcatori», riga 6409.
 
 Contesto locale: Il prodotto scalare fra ciascun riferimento e le due uscite dà [1, 0] per la batteria sinistra e [0, 1] per la destra. Chitarra, basso e voce danno 0,70794575 su entrambi i lati. Il primo confronto con 1/√2 lascia un residuo di picco 1,06 × 10⁻⁴ del fondo scala. Il sorgente del panner dichiara -3 dB, da cui 10^(-3/20).
 
@@ -4409,7 +4409,7 @@ Lettura: parziale. Scopo delle utility, dipendenza dal backend Dummy ed entry po
 
 Usi progettuali dichiarati: MS-368: percorso headless dell?esportatore installato su Studio.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-368 - 2026-12-04 - Contratto del banco di esportazione Ardour», riga 6399.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-368 - 2026-12-04 - Contratto del banco di esportazione Ardour», riga 6401.
 
 Contesto locale: Su Studio l'eseguibile `ardour9-export --help` conferma l'esportazione stereo dal master sull'intervallo di sessione e la scelta della profondità. Il banco userà i cinque WAV di riferimento già disponibili per misurare il passaggio dalle playlist al PCM. Il lato previsto dei due marcatori batteria e i tre livelli centr
 
@@ -4440,7 +4440,7 @@ Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sez
 
 Contesto locale: La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-365 - 2026-12-04 - Firma Lua completa e primo salvataggio della traccia», riga 6375.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-365 - 2026-12-04 - Firma Lua completa e primo salvataggio della traccia», riga 6377.
 
 Contesto locale: 2. Nel sorgente Ardour 9.0 `new_audio_track` prende due booleani, per connessione automatica in ingresso e visibilità dei trigger. Lo [stesso rilascio](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L71
 
@@ -4471,7 +4471,7 @@ Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sez
 
 Contesto locale: La diagnosi di MS-360 è stata approfondita fino a isolare la creazione della traccia dalla semplice riapertura. Il generatore chiama le funzioni native con gli argomenti espliciti del rilascio 9.0, ritrova ogni traccia per nome e usa il codice di uscita insieme a un marcatore di salvataggio. [Manuale Lua](https://manua
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-365 - 2026-12-04 - Firma Lua completa e primo salvataggio della traccia», riga 6375.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-365 - 2026-12-04 - Firma Lua completa e primo salvataggio della traccia», riga 6377.
 
 Contesto locale: 2. Nel sorgente Ardour 9.0 `new_audio_track` prende due booleani, per connessione automatica in ingresso e visibilità dei trigger. Lo [stesso rilascio](https://raw.githubusercontent.com/Ardour/ardour/9.0/libs/ardour/session_state.cc#L71
 
@@ -4502,7 +4502,7 @@ Uso in [docs/home-recording/README.md](../../docs/home-recording/README.md), sez
 
 Contesto locale: Il test usa 48.000 frame stereo PCM24. Per ogni campione il lato sinistro è la batteria L più la somma di chitarra, basso e voce moltiplicata per 10^(-3/20). A destra vale la stessa relazione con la batteria R. Il verificatore calcola il residuo su tutti i campioni e la proiezione di ciascun marcatore sui due lati. La
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-369 - 2026-12-04 - Primo master Ardour misurato sui cinque marcatori», riga 6407.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-369 - 2026-12-04 - Primo master Ardour misurato sui cinque marcatori», riga 6409.
 
 Contesto locale: Il prodotto scalare fra ciascun riferimento e le due uscite dà [1, 0] per la batteria sinistra e [0, 1] per la destra. Chitarra, basso e voce danno 0,70794575 su entrambi i lati. Il primo confronto con 1/√2 lascia un residuo di picco 1,06 × 10⁻⁴ del fondo scala. Il sorgente del panner dichiara -3 dB, da cui 10^(-3/20).
 
@@ -5863,7 +5863,7 @@ Uso in [docs/90-riferimenti/fonti.md](../../docs/90-riferimenti/fonti.md), sezio
 
 Contesto locale: Analizzatore di spettro con Raspberry Pi Pico, articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15, letto per intero il 2026-10-26 con `curl` e uno user agent da browser, dopo che il recupero ordinario aveva restituito 403. Usa l'ADC interno dell'RP2040 a 12 bit e 500 kS/s, la finestra di Blackman e la FFT
 
-Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 482.
+Uso in [docs/PENDING-ACTIONS.md](../../docs/PENDING-ACTIONS.md), sezione «PA-043 - Analizzatore di spettro con Raspberry Pi Pico», riga 484.
 
 Contesto locale: Che cosa è. Un articolo di Martin Ossmann pubblicato da Futuranet il 2026-10-15 e letto per intero il 2026-10-26 (`https://futuranet.it/progetti/2026/10/15/raspberry-pi-pico-come-analizzatore-di-spettro/`). Descrive un analizzatore di spettro costruito sull'ADC interno dell'RP2040, a 12 bit e fino a 500 kS/s. L'ingress
 
@@ -6716,7 +6716,7 @@ Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambient
 
 Contesto locale: MS-389 serializza le consegne avviate da Studio tramite un file di blocco nella cartella locale dello stato di Agenda. Il blocco si libera quando il processo chiude il descrittore. La prova della condivisione SMB comprende la pubblicazione dei due file, la rilettura delle impronte, il controllo dei permessi di accesso
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-389 - 2026-12-10 - Scelta del deposito TrueNAS e blocco locale della consegna», riga 6552.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-389 - 2026-12-10 - Scelta del deposito TrueNAS e blocco locale della consegna», riga 6554.
 
 Contesto locale: Il blocco esclusivo della consegna si sposta dal descrittore della directory esterna a un file nello stato locale di Studio. Il comando usa lo stesso blocco per tutte le copie avviate da Studio e serializza la registrazione della ricevuta. La vecchia prova su tmpfs ammetteva il blocco su una directory aperta in sola le
 
@@ -7183,7 +7183,7 @@ Lettura: parziale. Passi su disponibilità del thread, lettura dal server, repla
 
 Usi progettuali dichiarati: MS-399, riscontro di implementazione del comportamento del client.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-399 - 2026-12-11 - Ripresa da una conversazione Codex indisponibile», riga 6650.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-399 - 2026-12-11 - Ripresa da una conversazione Codex indisponibile», riga 6652.
 
 Contesto locale: Manutenzione del flusso di lavoro. Codex TUI 0.169.0 mostrava lo storico in cache e la bozza, con invio sospeso. Il log locale registra `thread/read`, `thread not loaded` e codice `-32600` per l'identificativo dell'errore. `/status` mostrava il profilo `Workspace` con richiesta di approvazione. Nei registri consultati
 
@@ -8378,7 +8378,7 @@ Uso in [docs/10-ambiente/lavoro-remoto-e-tracciabilita.md](../../docs/10-ambient
 
 Contesto locale: Il Full locale e il recupero del campione del 7 dicembre sono già stati provati. Il clone Studio contiene gli strumenti aggiornati a `0225995` dal 10 dicembre. Per la consegna periodica è scelto il TrueNAS domestico, con dataset cifrato, condivisione SMB dedicata e account con accesso limitato alla condivisione. Il pun
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-389 - 2026-12-10 - Scelta del deposito TrueNAS e blocco locale della consegna», riga 6550.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-389 - 2026-12-10 - Scelta del deposito TrueNAS e blocco locale della consegna», riga 6552.
 
 Contesto locale: Fase di manutenzione Ubuntu Studio. Il proprietario ha delegato la scelta del deposito. Il catalogo interrogato su Studio riporta cinque punti su cinque, zero punti segnalati e ultimo Full del 7 dicembre. `findmnt` non rileva filesystem esterni in `/mnt` o `/media`. L'home lab documenta TrueNAS installato al banco e le
 
@@ -8405,7 +8405,7 @@ Lettura: parziale. Scopo del servizio e corrispondenza dei binari tramite build 
 
 Usi progettuali dichiarati: MS-363: recupero tentato dei simboli di libardour, trasferimento interrotto.
 
-Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-363 - 2026-12-04 - Riapertura della sessione Ardour sotto GDB», riga 6365.
+Uso in [docs/OPERATIONS-LOG.md](../../docs/OPERATIONS-LOG.md), sezione «MS-363 - 2026-12-04 - Riapertura della sessione Ardour sotto GDB», riga 6367.
 
 Contesto locale: Il binario installato è Ardour 9.0.0 della distribuzione. Letti gli help delle utility e rilevato il build ID di `libardour.so.3`. Il download dei simboli Ubuntu si è interrotto dopo 327.792 byte. Il caricamento Lua minimale sotto GDB ha comunque aperto la sessione vuota a 48 kHz con backend Dummy e cartella di lavoro
 
