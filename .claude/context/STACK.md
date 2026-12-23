@@ -10,6 +10,10 @@ last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 
 # Stack del progetto
 
+## Consegna della coppia Veeam, MS-428 del 23 dicembre 2026
+
+tools/consegna_full_studio.py usa data e orario del punto per nominare i nuovi Full da entrambi i trasporti. La provenienza autorizza il riuso delle vecchie cartelle datate, compresi i parziali ancora da completare. La rilettura della coppia completa confronta SHA-256 e dimensioni con il Full richiesto. Le prove in tools/test_backup_ubuntu.py esercitano il percorso su Windows e Linux con file fittizi.
+
 ## Piano atteso e destinazione dei backup, MS-427 del 22 dicembre 2026
 
 tools/backup_ricerca.py confronta il piano esterno esplicito nelle operazioni verifica e ripristina. Se manca l'opzione, usa il piano incorporato nello ZIP. L'inventario con ricevuta rifiuta i percorsi selezionati dal piano. Per la creazione dello ZIP la guardia copre l'intera directory ricorsiva, dati i temporanei di scrittura. tools/test_backup_ricerca.py ha ventidue prove, inclusi percorsi Windows equivalenti. Entrambi i piani versionati sono stati usati in un banco con sorgenti fittizie, più il recupero dei due database SQLite del caso ricerca. [Contratto e recupero isolato](../../docs/10-ambiente/backup-privati-e-recupero.md).

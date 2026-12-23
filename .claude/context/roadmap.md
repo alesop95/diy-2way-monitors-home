@@ -9,6 +9,10 @@ last-verified-commit: c59685177f4178437c8f037d37f14b270c6a6b80
 
 # Roadmap
 
+## Pubblicazione Veeam, MS-428
+
+PA-044 ha ora il lotto di consegna Full Veeam rivisto e qualificato su copie fittizie. Il prossimo lavoro locale riguarda la prova di recupero su Ubuntu e la registrazione della coppia. Il deposito effettivo richiede TrueNAS pronto sulla rete di casa.
+
 ## Lotto backup della postazione, MS-427
 
 PA-044 verifica e corregge il piano atteso in verifica e ripristino, più la destinazione degli inventari. Banco concluso per i piani dei privati e della ricerca con dati fittizi. Prossima area: Full Veeam, prova di recupero e deposito. Il trasferimento dei backup privati su supporto distinto resta PA-042.

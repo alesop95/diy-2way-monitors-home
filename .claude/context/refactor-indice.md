@@ -4,7 +4,7 @@
 
 Questo indice risponde alla domanda **"dov'è la scheda su X"**. La domanda diversa, **"come si è evoluto il progetto"**, ha un altro proprietario ed è il racconto in `studio-didattico-master.md`, che collega le stesse schede in ordine narrativo invece che per argomento. Nessuno dei due sostituisce l'altro: un indice non racconta niente, e un racconto non si consulta.
 
-Schede presenti: **27**.
+Schede presenti: **28**.
 
 | N | Argomento | Scheda | Percorsi coperti |
 |---|---|---|---|
@@ -35,5 +35,6 @@ Schede presenti: **27**.
 | 25 | Conservare gli ingressi e poter ripetere la derivazione | [refactor-25-integrita-e-ricalcolo-del-bundle.md](refactor-25-integrita-e-ricalcolo-del-bundle.md) | `- tools/campo_vicino.py` |
 | 26 | Ripetere le campagne dalle evidenze del collaudo A24 | [refactor-26-recupero-delle-campagne-a24.md](refactor-26-recupero-delle-campagne-a24.md) | `- tools/test_collaudo_a24.py` |
 | 27 | Collegare il gateway all'interfaccia osservata | [refactor-27-scheda-lan-dalla-console.md](refactor-27-scheda-lan-dalla-console.md) | `- tools/osserva_lan_studio.py` |
+| 28 | L'identità della copia Full Veeam | [refactor-28-identita-della-copia-veeam.md](refactor-28-identita-della-copia-veeam.md) | `- tools/consegna_full_studio.py` |
 
 **Schede senza `covers-paths` dichiarati: 16** (numeri 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16). La colonna vuota non è un difetto dell'indice ma una sua uscita: dice quali schede non sono agganciate a nessun file, quindi quali non verranno mai segnalate come da riverificare quando quel file cambia.

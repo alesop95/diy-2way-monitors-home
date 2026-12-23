@@ -1,5 +1,11 @@
 # Snapshot di sincronizzazione
 
+## Consegna del Full Veeam, MS-428 del 23 dicembre 2026
+
+MS-427 chiusa in 3f0ff95 con diciannove file e remoto coincidente. MS-428 revisiona la consegna VBK/VBM. I nuovi Full usano data e orario da postazione e Ubuntu. Una vecchia cartella con la sola data può essere ripresa con la stessa provenienza. Una coppia completa precede un parziale già avviato e viene riverificata. Ventidue prove passate su Windows e diciannove del percorso Veeam su Linux isolato. PA-044 prosegue con il recupero Ubuntu e la registrazione. TrueNAS e prima LAN restano dipendenze del collaudo reale.
+
+Le sezioni sotto sono cronologia.
+
 ## Revisione dei backup della postazione, MS-427 del 22 dicembre 2026
 
 MS-426 chiusa in b2dde8f. MS-427 revisiona backup_ricerca.py e prova i piani della postazione in PA-044. L'opzione --piano confronta ora il piano atteso in verifica e ripristino. Senza l'opzione vale il piano dello ZIP. L'inventario rifiuta una ricevuta selezionata dal piano e riporta gli errori di risoluzione. Ventidue prove, incluse forme equivalenti dei percorsi Windows e nomi dei file ausiliari SQLite. Banco locale sui piani versionati: recuperati otto file fittizi dei privati e dodici della ricerca con due SQLite verificati. Il deposito su supporto distinto resta PA-042.

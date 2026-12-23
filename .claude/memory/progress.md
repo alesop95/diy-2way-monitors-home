@@ -10,6 +10,16 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-23 - Consegna del Full Veeam, MS-428
+
+MS-427 riscontrata in 3f0ff95. Il lotto PA-044 rivede la consegna della coppia Veeam. Data e orario del punto governano il nome per i due trasporti. Le vecchie cartelle si riprendono con la stessa provenienza e la coppia già pubblicata viene riletta per dimensioni e SHA-256. Le controprove della revisione coprono copia completa accanto a un parziale, provenienza inaccessibile o invalida e percorso con orario vuoto o occupato da un altro Full. Ventidue prove passate su Windows e diciannove del percorso Veeam in Linux isolato, su file fittizi. Ricevute in _notes/revisione-veeam-20261223.
+
+**Didattica:** approfondimento 28, identità della copia e precedenza delle consegne. Guida operativa e Timeline aggiornate.
+
+**Template:** L-034 riguarda l'identità che il punto sorgente conserva cambiando canale di consegna, con prove dei parziali e della rilettura. Ricevuta nel riferimento prove-che-misurano/FONTI-E-ARTEFATTI.md con parità istruzioni. Pubblicazione assegnata alla sessione proprietaria.
+
+File toccati: consegna Full e prove, didattica 28, guide, contesto e memoria, registri operativi, PA-044, Timeline e roadmap. Il prossimo lotto riguarda la prova di recupero e la registrazione. Il collaudo sul deposito reale segue dopo la preparazione del server e della LAN.
+
 ## 2026-12-22 - Seconda revisione retroattiva, backup della postazione, MS-427
 
 MS-426 chiusa e riscontrata in b2dde8f. Secondo lotto PA-044 su backup_ricerca.py, prove e due piani versionati. Il parametro piano era accettato e ignorato in verifica e ripristino. Le due operazioni ora lo confrontano con il piano dello ZIP prima del recupero. Il recupero autonomo senza parametro conserva il comportamento precedente. La guardia sulle destinazioni copre anche la scrittura dell'inventario.

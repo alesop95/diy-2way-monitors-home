@@ -499,7 +499,7 @@ Consegna del 22 dicembre 2026. Si esamina una coppia di moduli o un'area omogene
 
 - [x] Console prima LAN. `osserva_lan_studio.py` e prove in MS-426.
 - [x] Conservazione dati privati e ricerca. `backup_ricerca.py`, piani e ripristino in MS-427.
-- [ ] Full Veeam, prova di recupero e deposito. `consegna_full_studio.py`, `prova_recupero_ubuntu.py` e registrazione della coppia.
+- [ ] Full Veeam, prova di recupero e deposito. `consegna_full_studio.py` rivisto in MS-428 con banco locale. Restano `prova_recupero_ubuntu.py` e la registrazione della coppia. La verifica del deposito reale richiede TrueNAS pronto e la rete di casa.
 - [ ] Rilascio Studio. `rilascia-agenda-studio.sh`, `aggiorna_pannello_studio.py` e trasferimenti.
 - [ ] Stato utente e manutenzione. `interventi_studio.py`, `manutenzione_studio.py`, `agenda_studio.py`.
 - [ ] Controllo audio, volume e sessione. Adattatori ALSA/PipeWire, pannello e flussi DAW per moduli.

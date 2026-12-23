@@ -6967,3 +6967,17 @@ Secondo lotto PA-044, su b2dde8f. Verificati motore di copia, test, piano v1 del
 Ventidue prove. Prima della correzione verifica e ripristino accettavano il piano sbagliato e inventario scriveva una ricevuta che entrava nella copia successiva. La revisione ha fatto emergere le estensioni escluse, gli errori di risoluzione, le forme equivalenti dei percorsi Windows e l'import della suite come modulo. Ripristinare un difetto alla volta su copie causa due e un fallimento. Con i due piani versionati e dati fittizi, recuperati otto e dodici file con gli originali della prova assenti. Due database SQLite riletti, impronte coincidenti e piani incrociati respinti prima di creare la destinazione. Ricevute in _notes/revisione-backup-20261222.
 
 Guide dei due piani e approfondimento 21 aggiornati. L-033 porta alla fonte canonica la verifica del piano atteso con due archivi entrambi validi. Ricevuta senza pubblicazione. Il deposito su supporto distinto resta PA-042. Il prossimo lotto PA-044 riguarda Full Veeam, recupero e deposito.
+
+## MS-428 - 2026-12-23 - Consegna del Full Veeam
+
+MS-427 chiusa e verificata in 3f0ff95. Riveduta la pubblicazione VBK/VBM di PA-044. Il flusso dalla postazione adotta il nome con l'orario del Full già usato su Ubuntu. La provenienza consente di riusare i vecchi nomi datati, compresi i parziali. La copia completa viene riletta prima di riprendere un vecchio parziale e un errore di accesso alla provenienza ferma il tentativo.
+
+Prima della correzione, due Full della giornata entravano in conflitto dalla postazione e il percorso Ubuntu non riprendeva il parziale datato. Il primo giro di revisione ha fatto emergere due casi che potevano ricopiare la coppia. Riprodotti separatamente con un parziale rimasto accanto alla copia completa e una provenienza illeggibile. Il banco finale passa con ventidue prove su Windows e diciannove del percorso Veeam in Linux isolato. Le coppie fittizie passano dal verificatore SHA-256 delle ricevute.
+
+Guida aggiornata e approfondimento 28 nella documentazione didattica. PA-044 resta aperta per la prova di recupero Ubuntu, la registrazione della coppia e le altre aree elencate. Veeam e TrueNAS reali attendono le proprie condizioni operative. Nessun aggiornamento dello Studio durante il banco.
+
+Area: infrastruttura
+
+Ratio: Lo stesso punto Veeam mantiene un nome e una provenienza tra i due trasporti, può essere riletto e lascia spazio a un secondo Full nella giornata.
+
+Esito: Prove su copie fittizie in Windows e Linux isolato, con riuso dei parziali validi e rilettura della coppia pubblicata. Pratica documentata nell'approfondimento 28.

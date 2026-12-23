@@ -143,3 +143,7 @@ Il pulitore falliva sugli oggetti Git ReadOnly di una fixture Windows. Due prove
 ## L-033 - 2026-12-22 - Un archivio integro deve corrispondere al piano atteso
 
 La CLI di backup accettava in verifica e ripristino il piano dichiarato dall'operatore, mentre controllava soltanto quello incorporato nello ZIP. La validità dei byte e del manifesto non prova la corrispondenza con il piano richiesto. Se il chiamante fornisce un piano atteso, validarlo e confrontarlo prima di creare la destinazione. La controprova usa due archivi integri, destinati a piani diversi. Se l'operatore omette il piano esterno, provare anche il recupero autonomo con il piano incorporato. Evidenza MS-427: due fallimenti quando il vincolo esplicito è ignorato, diciassette prove verdi e banco dei due piani versionati con sorgenti fittizie.
+
+## L-034 - 2026-12-23 - La consegna conserva la propria identità al cambio di canale
+
+La consegna dei Full usava la sola data dalla postazione e data con orario su Ubuntu. Due corse della stessa giornata si contendevano la cartella e un tentativo da un altro canale poteva lasciare indietro la copia parziale. Derivare il nome dal punto sorgente e conservare la stessa provenienza nei due canali. Riutilizzare i nomi precedenti con una provenienza corrispondente. Una consegna completa verificata ha precedenza su una parziale, e un errore di lettura deve fermare il tentativo. Il banco MS-428 distingue due Full della stessa giornata, ripete un tentativo da entrambi i canali e simula una ricevuta illeggibile.

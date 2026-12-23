@@ -281,3 +281,13 @@ Com'era e perché era fragile. L'indirizzo e la route letti in due liste potevan
 Il salto di qualità. Il riscontro parte dall'interfaccia dichiarata, lega indirizzo e gateway e distingue una lettura fallita da un dato assente. Le prove alterano il filtro sull'interfaccia e lo stato del collegamento. Il risultato prepara i passaggi successivi del runbook.
 
 Dove leggere il dettaglio: [Scheda LAN dalla console](refactor-27-scheda-lan-dalla-console.md).
+
+## 28. Conservare l'identità di un Full al cambio di percorso
+
+Contesto. Il Full di Studio si può consegnare sulla macchina oppure dalla postazione.
+
+Com'era e perché era fragile. Dalla postazione la cartella portava solo la data. Il secondo Full della giornata entrava in conflitto con il primo, e un vecchio parziale poteva restare fuori dal percorso usato su Ubuntu.
+
+Il salto di qualità. Entrambi i percorsi usano l'orario del Full. La provenienza permette di riprendere le vecchie cartelle, dando precedenza a una consegna completa. La prova verifica le impronte della coppia e intercetta un tentativo di trasferimento superfluo prima che inizi.
+
+Dove leggere il dettaglio: [L'identità della copia Full Veeam](refactor-28-identita-della-copia-veeam.md).

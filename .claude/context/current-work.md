@@ -11,6 +11,12 @@ last-verified-commit: 0e6b126c6661b7ebe6eb7e7554dbd38ccd8b1b2d
 
 # Lavoro corrente
 
+## Consegna del Full Veeam, MS-428 del 23 dicembre 2026
+
+MS-427 chiusa in 3f0ff95 con remoto e perimetro verificati. Il lotto MS-428 di PA-044 uniforma i nomi delle nuove consegne del Full fra postazione e Ubuntu. I nomi datati restano utilizzabili con la stessa provenienza, e la copia completa ha precedenza su una parziale. Ventidue prove passate su Windows e diciannove del percorso Veeam in Linux isolato. Prossimi sottolotti di PA-044 dedicati alla prova di recupero e alla registrazione della coppia. Il deposito fisico attende TrueNAS pronto e PA-022.
+
+Le sezioni sotto sono cronologia.
+
 ## Revisione dei backup della postazione, MS-427 del 22 dicembre 2026
 
 MS-426 chiusa in b2dde8f. MS-427 revisiona backup_ricerca.py e prova i piani della postazione in PA-044. L'opzione --piano confronta ora il piano atteso in verifica e ripristino. Senza l'opzione vale il piano dello ZIP. L'inventario rifiuta una ricevuta selezionata dal piano e riporta gli errori di risoluzione. Ventidue prove, incluse forme equivalenti dei percorsi Windows e nomi dei file ausiliari SQLite. Banco locale sui piani versionati: recuperati otto file fittizi dei privati e dodici della ricerca con due SQLite verificati. Il deposito su supporto distinto resta PA-042.

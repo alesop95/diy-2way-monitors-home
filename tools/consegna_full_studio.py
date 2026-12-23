@@ -11,7 +11,7 @@ from pathlib import Path, PurePosixPath
 import re
 import runpy
 import shutil
-from stat import S_ISDIR
+from stat import S_ISDIR, S_ISREG
 import subprocess
 import sys
 
@@ -143,13 +143,17 @@ def blocco_consegna(stato_locale=None):
         os.close(lock)
 
 
+def matches_file(target, row):
+    return target.is_file() and target.stat().st_size == row["byte"] and file_hash(target) == row["sha256"]
+
+
 def copy_file(row, folder, local):
     relative = PurePosixPath(row["path"])
     if (relative.parts[:3] != ("/","home","veeam-repo") or ".." in relative.parts
             or relative.name != row["file"] or any(c in row["file"] for c in "/\\:\0")):
         raise ValueError("Percorso remoto del Full inatteso")
     target = folder / relative.name
-    if target.is_file() and target.stat().st_size == row["byte"] and file_hash(target) == row["sha256"]:
+    if matches_file(target, row):
         return
     temporary = target.with_name(target.name + ".part")
     if temporary.is_symlink() or target.exists():
@@ -164,6 +168,57 @@ def copy_file(row, folder, local):
     temporary.rename(target)
 
 
+def staging_path(target):
+    return target.with_name(f".{target.name}.in-corso")
+
+
+def matches_origin(folder, proof):
+    origin = folder / ORIGIN
+    if folder.is_symlink():
+        return False
+    try:
+        if not S_ISREG(origin.stat(follow_symlinks=False).st_mode):
+            return False
+        return json.loads(origin.read_text(encoding="utf-8")) == proof
+    except (FileNotFoundError, NotADirectoryError, UnicodeDecodeError, json.JSONDecodeError):
+        return False
+
+
+def reusable_bytes(staged, rows):
+    """Conta i byte riusabili; un file incompatibile rende il parziale inservibile."""
+    total = 0
+    for row in rows:
+        name = row["file"]
+        if name in {"", ".", ".."} or any(char in name for char in "/\\:\0"):
+            raise ValueError("Nome del file Veeam inatteso")
+        target = staged / name
+        if target.is_symlink():
+            return -1
+        if target.exists():
+            if not matches_file(target, row):
+                return -1
+            total += row["byte"]
+        elif target.with_name(name + ".part").is_symlink():
+            return -1
+    return total
+
+
+def publish_target(daily, timed, proof):
+    if matches_origin(daily, proof):
+        return daily
+    if matches_origin(timed, proof):
+        return timed
+    daily_stage, timed_stage = staging_path(daily), staging_path(timed)
+    if not os.path.lexists(daily) and matches_origin(daily_stage, proof):
+        daily_bytes = reusable_bytes(daily_stage, proof["files"])
+        if daily_bytes >= 0:
+            if os.path.lexists(timed) or not matches_origin(timed_stage, proof):
+                return daily
+            if daily_bytes > reusable_bytes(timed_stage, proof["files"]):
+                return daily
+    return timed
+
+
 def publish(record, session, deposit, local=False):
     deposit = deposit.resolve(strict=True)
     date = datetime.strptime(record["date"], "%Y-%m-%d").date().isoformat()
@@ -171,24 +226,22 @@ def publish(record, session, deposit, local=False):
     proof = {"date":date, "session_id":session, "files":[{k:r[k] for k in ("file","byte","sha256")}
                                                        for r in record["files"]]}
     expected = {row["file"]: (row["byte"], row["sha256"].lower()) for row in proof["files"]}
-    if local and record.get("stamp"):
-        stamp = datetime.strptime(record["stamp"], "%Y-%m-%dT%H%M%S").strftime("%Y-%m-%dT%H%M%S")
-        previous = target / ORIGIN
-        try:
-            same_copy = previous.is_file() and json.loads(previous.read_text(encoding="utf-8")) == proof
-        except ValueError:
-            same_copy = False
-        if not same_copy:
-            target = deposit / stamp
-    staged = deposit / f".{target.name}.in-corso"
+    if record.get("stamp"):
+        stamp = datetime.strptime(record["stamp"], "%Y-%m-%dT%H%M%S")
+        if stamp.date().isoformat() != date:
+            raise ValueError("Data e orario del Full incoerenti")
+        # La modalità di trasferimento non decide l'identità della consegna.
+        timed = deposit / stamp.strftime("%Y-%m-%dT%H%M%S")
+        target = publish_target(target, timed, proof)
+    staged = staging_path(target)
     verify = runpy.run_path(str(Path(__file__).with_name("check-pending-actions.py")))["verifica_copia_veeam"]
-    if target.exists():
-        if target.is_symlink() or json.loads((target / ORIGIN).read_text(encoding="utf-8")) != proof:
+    if os.path.lexists(target):
+        if not matches_origin(target, proof):
             raise ValueError("Cartella finale già presente per un'altra copia")
         verify(target / RECEIPT, impronte=True, attesi=expected)
         return target
     if staged.exists():
-        if staged.is_symlink() or json.loads((staged / ORIGIN).read_text(encoding="utf-8")) != proof:
+        if not matches_origin(staged, proof):
             raise ValueError("Copia parziale di una sessione diversa")
     else:
         if shutil.disk_usage(deposit).free < sum(row["byte"] for row in proof["files"]):

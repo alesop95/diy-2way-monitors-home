@@ -9,10 +9,10 @@ from pathlib import Path
 from runpy import run_path
 import shutil
 import sys
+import tempfile
 from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
-from uuid import uuid4
 from datetime import date, datetime, timezone
 
 from agenda_studio import render
@@ -104,9 +104,9 @@ class ManutenzioneStudio(unittest.TestCase):
 
 class CopiaVeeam(unittest.TestCase):
     def setUp(self):
-        self.root = Path(__file__).resolve().parents[1] / 'build' / ('test-ricevuta-' + uuid4().hex)
-        self.root.mkdir(parents=True)
-        self.addCleanup(self.root.rmdir)
+        space = tempfile.TemporaryDirectory(prefix="test-ricevuta-")
+        self.addCleanup(space.cleanup)
+        self.root = Path(space.name).resolve()
         self.receipt = self.root / 'verifica-copia.json'
         self.addCleanup(self.receipt.unlink, missing_ok=True)
         self.rows = []
@@ -191,8 +191,200 @@ class CopiaVeeam(unittest.TestCase):
         unrelated = [dict(row, sha256=impronta) if row["file"] == "backup.vbm" else row for row in self.rows]
         receipt.write_text(json.dumps(unrelated), encoding="utf-8")
         self.assertEqual(len(verifica(receipt, impronte=True)), 2)
-        with self.assertRaisesRegex(ValueError, "ricevuta.*Full sorgente"):
-            publish(record, session, self.root, local=True)
+        partial = self.root / f".{record['date']}.in-corso"
+        partial.mkdir()
+        (partial / consegna.ORIGIN).write_text(json.dumps(proof), encoding="utf-8")
+        for row in self.rows:
+            shutil.copyfile(self.root / row["file"], partial / row["file"])
+        with patch.object(consegna, "copy_file", side_effect=AssertionError("trasferimento inatteso")):
+            for mode in (False, True):
+                with self.assertRaisesRegex(ValueError, "ricevuta.*Full sorgente"):
+                    publish(record, session, self.root, local=mode)
+        self.assertTrue(partial.is_dir())
+        self.assertFalse((self.root / record["date"]).exists())
+
+    def fake_transfer(self, row, folder, local):
+        shutil.copyfile(self.root / row["file"], folder / row["file"])
+
+    def test_due_full_dello_stesso_giorno_dalla_postazione_restano_distinti(self):
+        first = {"date": "2026-12-07", "stamp": "2026-12-07T100235", "files": self.rows}
+        second = dict(first, stamp="2026-12-07T120200")
+        dated = self.root / first["date"]
+        dated.mkdir()
+        old_proof = json.dumps({"date": first["date"], "session_id": "sessione precedente", "files": self.rows})
+        (dated / consegna.ORIGIN).write_text(old_proof, encoding="utf-8")
+        with patch.object(consegna, "copy_file", side_effect=self.fake_transfer):
+            older = publish(first, "prima sessione", self.root)
+            newer = publish(second, "seconda sessione", self.root)
+        self.assertEqual((older.name, newer.name), (first["stamp"], second["stamp"]))
+        self.assertEqual((dated / consegna.ORIGIN).read_text(encoding="utf-8"), old_proof)
+        for folder, session in ((older, "prima sessione"), (newer, "seconda sessione")):
+            proof = json.loads((folder / consegna.ORIGIN).read_bytes())
+            self.assertEqual(proof["session_id"], session)
+            self.assertEqual(len(verifica(folder / consegna.RECEIPT, impronte=True)), 2)
+
+    def test_riprende_la_stessa_copia_datata_anche_se_era_interrotta(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-07T100235", "files": self.rows}
+        session = "sessione di prova"
+        dated = self.root / record["date"]
+        staged = self.root / f".{dated.name}.in-corso"
+        staged.mkdir()
+        proof = {"date": record["date"], "session_id": session, "files": self.rows}
+        (staged / consegna.ORIGIN).write_text(json.dumps(proof), encoding="utf-8")
+        with patch.object(consegna, "copy_file", side_effect=self.fake_transfer):
+            self.assertEqual(publish(record, session, self.root, local=True), dated)
+        self.assertFalse(staged.exists())
+        with patch.object(consegna, "copy_file", side_effect=AssertionError("trasferimento ripetuto")):
+            for mode in (False, True):
+                self.assertEqual(publish(record, session, self.root, local=mode), dated)
+        self.assertFalse((self.root / record["stamp"]).exists())
+
+    def test_rifiuta_una_data_diversa_da_quella_del_full(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-08T100235", "files": self.rows}
+        with patch.object(consegna, "copy_file", side_effect=AssertionError("trasferimento inatteso")):
+            with self.assertRaisesRegex(ValueError, "Data e orario"):
+                publish(record, "sessione di prova", self.root)
+        self.assertFalse((self.root / record["date"]).exists())
+
+    def test_preferisce_il_full_completo_a_un_vecchio_parziale_dello_stesso_full(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-07T100235", "files": self.rows}
+        session = "sessione di prova"
+        with patch.object(consegna, "copy_file", side_effect=self.fake_transfer):
+            final = publish(record, session, self.root, local=True)
+        partial = self.root / f".{record['date']}.in-corso"
+        partial.mkdir()
+        shutil.copyfile(final / consegna.ORIGIN, partial / consegna.ORIGIN)
+        with patch.object(consegna, "copy_file", side_effect=AssertionError("trasferimento inatteso")):
+            for mode in (False, True):
+                self.assertEqual(publish(record, session, self.root, local=mode), final)
+        self.assertTrue(partial.is_dir())
+        self.assertFalse((self.root / record["date"]).exists())
+
+    def test_provenienza_datata_illeggibile_ferma_la_consegna(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-07T100235", "files": self.rows}
+        dated = self.root / record["date"]
+        dated.mkdir()
+        origin = dated / consegna.ORIGIN
+        origin.write_text("{}", encoding="utf-8")
+        read_text = Path.read_text
+
+        def read_without_permission(path, *args, **kwargs):
+            if path == origin:
+                raise PermissionError("Ricevuta illeggibile")
+            return read_text(path, *args, **kwargs)
+
+        with (
+            patch.object(Path, "read_text", read_without_permission),
+            patch.object(consegna, "copy_file", side_effect=AssertionError("trasferimento inatteso")),
+            self.assertRaisesRegex(PermissionError, "Ricevuta illeggibile"),
+        ):
+            publish(record, "sessione di prova", self.root)
+        self.assertFalse((self.root / record["stamp"]).exists())
+
+    def test_provenienza_datata_invalida_non_blocca_la_rilettura_con_orario(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-07T100235", "files": self.rows}
+        session = "sessione di prova"
+        with patch.object(consegna, "copy_file", side_effect=self.fake_transfer):
+            final = publish(record, session, self.root, local=True)
+        dated = self.root / record["date"]
+        dated.mkdir()
+        origin = dated / consegna.ORIGIN
+        with patch.object(consegna, "copy_file", side_effect=AssertionError("trasferimento inatteso")):
+            with self.subTest(provenienza="JSON malformato"):
+                origin.write_text("{", encoding="utf-8")
+                self.assertEqual(publish(record, session, self.root, local=True), final)
+            origin.unlink()
+            with self.subTest(provenienza="directory"):
+                origin.mkdir()
+                self.assertEqual(publish(record, session, self.root, local=True), final)
+
+    def test_riprende_il_parziale_datato_se_quello_con_orario_non_ha_provenienza(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-07T100235", "files": self.rows}
+        session = "sessione di prova"
+        partial = self.root / f".{record['date']}.in-corso"
+        partial.mkdir()
+        proof = {"date": record["date"], "session_id": session, "files": self.rows}
+        (partial / consegna.ORIGIN).write_text(json.dumps(proof), encoding="utf-8")
+        timed = self.root / f".{record['stamp']}.in-corso"
+        timed.mkdir()
+        with patch.object(consegna, "copy_file", side_effect=self.fake_transfer):
+            final = publish(record, session, self.root)
+        self.assertEqual(final, self.root / record["date"])
+        self.assertEqual(list(timed.iterdir()), [])
+        self.assertFalse(partial.exists())
+
+    def test_riprende_il_parziale_datato_se_la_finale_con_orario_e_di_un_altro_full(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-07T100235", "files": self.rows}
+        session = "sessione di prova"
+        with patch.object(consegna, "copy_file", side_effect=self.fake_transfer):
+            final_other = publish(record, "altra sessione", self.root)
+        other_proof = (final_other / consegna.ORIGIN).read_bytes()
+        partial = self.root / f".{record['date']}.in-corso"
+        partial.mkdir()
+        proof = {"date": record["date"], "session_id": session, "files": self.rows}
+        (partial / consegna.ORIGIN).write_text(json.dumps(proof), encoding="utf-8")
+        with patch.object(consegna, "copy_file", side_effect=self.fake_transfer):
+            final = publish(record, session, self.root)
+        self.assertEqual(final, self.root / record["date"])
+        self.assertEqual((final_other / consegna.ORIGIN).read_bytes(), other_proof)
+        self.assertFalse(partial.exists())
+
+    def test_riprende_il_parziale_con_piu_byte_gia_verificabili(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-07T100235", "files": self.rows}
+        session = "sessione di prova"
+        proof = {"date": record["date"], "session_id": session, "files": self.rows}
+        for winner in ("date", "stamp"):
+            with self.subTest(winner=winner):
+                deposit = self.root / winner
+                deposit.mkdir()
+                for name in ("date", "stamp"):
+                    stage = deposit / f".{record[name]}.in-corso"
+                    stage.mkdir()
+                    (stage / consegna.ORIGIN).write_text(json.dumps(proof), encoding="utf-8")
+                    suffix = ".vbm" if name == winner else ".vbk"
+                    payload = next(row["file"] for row in self.rows if row["file"].endswith(suffix))
+                    shutil.copyfile(self.root / payload, stage / payload)
+                with patch.object(consegna, "copy_file", side_effect=self.fake_transfer):
+                    final = publish(record, session, deposit)
+                self.assertEqual(final.name, record[winner])
+                self.assertEqual(len(verifica(final / consegna.RECEIPT, impronte=True)), 2)
+
+    def test_il_parziale_datato_incompatibile_lascia_usare_il_nome_con_orario_libero(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-07T100235", "files": self.rows}
+        session = "sessione di prova"
+        proof = {"date": record["date"], "session_id": session, "files": self.rows}
+        partial = self.root / f".{record['date']}.in-corso"
+        partial.mkdir()
+        (partial / consegna.ORIGIN).write_text(json.dumps(proof), encoding="utf-8")
+        altered = partial / self.rows[0]["file"]
+        altered.write_bytes(b"fals")
+        with patch.object(consegna, "copy_file", side_effect=self.fake_transfer):
+            final = publish(record, session, self.root, local=True)
+        self.assertEqual(final.name, record["stamp"])
+        self.assertEqual(altered.read_bytes(), b"fals")
+
+    @unittest.skipUnless(sys.platform == "linux", "Collegamenti simbolici su deposito Linux")
+    def test_il_parziale_datato_restera_utilizzabile_se_il_nome_con_orario_e_bloccato(self):
+        record = {"date": "2026-12-07", "stamp": "2026-12-07T100235", "files": self.rows}
+        session = "sessione di prova"
+        proof = {"date": record["date"], "session_id": session, "files": self.rows}
+        for case in ("finale", "temporaneo"):
+            with self.subTest(case=case):
+                deposit = self.root / case
+                deposit.mkdir()
+                dated = deposit / f".{record['date']}.in-corso"
+                timed = deposit / f".{record['stamp']}.in-corso"
+                for stage in (dated, timed):
+                    stage.mkdir()
+                    (stage / consegna.ORIGIN).write_text(json.dumps(proof), encoding="utf-8")
+                archive = self.rows[0]["file"]
+                shutil.copyfile(self.root / archive, timed / archive)
+                link = deposit / record["stamp"] if case == "finale" else timed / f"{self.rows[1]['file']}.part"
+                link.symlink_to(deposit / "assente")
+                with patch.object(consegna, "copy_file", side_effect=self.fake_transfer):
+                    final = publish(record, session, deposit)
+                self.assertEqual(final.name, record["date"])
+                self.assertTrue(link.is_symlink())
 
     def test_il_deposito_scollegato_dopo_la_lettura_sorgente_blocca_la_copia(self):
         mountpoints = ["/mnt/deposito-di-prova\n", "/\n"]

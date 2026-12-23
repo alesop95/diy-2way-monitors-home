@@ -10,6 +10,10 @@ last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 
 # Deployment
 
+## Consegna Full Veeam, MS-428
+
+La revisione locale della coppia VBK/VBM è provata su file fittizi. Il banco Linux senza rete verifica la consegna, incluso il riuso di una copia già pubblicata. L'ultima ricevuta di rilascio su Studio rimane MS-397, clone 7915d59. La copia e il recupero sul TrueNAS seguono la preparazione del server e l'accesso sulla rete di casa.
+
 ## Correzione del riscontro da console, MS-426
 
 Per la prima LAN usare la CLI allineata dopo MS-426 o i comandi manuali. Verificata la lettura effettiva di MAC, IPv4 e gateway su iproute2 6.1.0 in container. La verifica del lease e dell'accesso SSH reale a Studio resta da svolgere durante PA-022.

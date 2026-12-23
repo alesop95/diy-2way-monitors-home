@@ -1,0 +1,16 @@
+{
+  "schema": "project-handoff-1",
+  "tipo": "incarico",
+  "id": "5c65cdf527af47beaf3bd4b684e9e65a",
+  "creato_utc": "2026-12-23T08:13:05.596147+00:00",
+  "attivita": "Revisione retroattiva, pubblicazione coppia Veeam",
+  "operatore": "codex",
+  "percorsi": [
+    "tools/consegna_full_studio.py",
+    "tools/test_backup_ubuntu.py"
+  ],
+  "origine": {
+    "branch": "main",
+    "commit": "3f0ff954ad3dd743074f9e408578b0eb0f2121c5"
+  }
+}

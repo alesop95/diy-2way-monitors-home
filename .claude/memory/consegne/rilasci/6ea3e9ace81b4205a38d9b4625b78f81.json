@@ -1,0 +1,12 @@
+{
+  "schema": "project-handoff-1",
+  "tipo": "rilascio",
+  "id": "6ea3e9ace81b4205a38d9b4625b78f81",
+  "creato_utc": "2026-12-23T10:01:48.619871+00:00",
+  "incarico_id": "5c65cdf527af47beaf3bd4b684e9e65a",
+  "incarico_sha256": "51dc93ab080665fe92f777af8706162a6068cb56af92b6fbef0285463a35ba9a",
+  "precedente_operatore": "codex",
+  "operatore": "codex",
+  "nota": "_notes/revisione-veeam-20261223/riscontro-revisione.txt",
+  "nota_sha256": "ab3d735be68dc50e8f3d0d50f5d6d55b5ebe40ed4202f3aa41eba8f9f934b78e"
+}
