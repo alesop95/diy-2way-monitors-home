@@ -191,6 +191,36 @@ def fondi_agganci(testo):
     return json.dumps(dati, indent=2, ensure_ascii=False) + "\n"
 
 
+def plugin_mancanti(radice):
+    """Plugin che il progetto dichiara attivi e che il client di questa sessione non ha installati.
+
+    Dal 2026-12-22 i plugin del filone qualita' del codice sono del progetto: Claude Code li legge da
+    .claude/settings.json, Codex da .codex/config.toml, e su un account nuovo vanno installati una
+    volta. Sotto Codex (CODEX_PONTE) si guarda la cache dei plugin di CODEX_HOME, altrimenti il
+    registro dei plugin di Claude Code nella cartella dell'account."""
+    try:
+        dati = json.loads((radice / ".claude/settings.json").read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        return [], ""
+    voluti = [k for k, v in (dati.get("enabledPlugins") or {}).items() if v is True and "@" in k]
+    if not voluti:
+        return [], ""
+    if os.environ.get("CODEX_PONTE"):
+        casa = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
+        mancanti = [k for k in voluti if not (casa / "plugins/cache" / k.split("@", 1)[1] / k.split("@", 1)[0]).is_dir()]
+        return mancanti, ("li installa `codex plugin marketplace upgrade`, lanciato una volta dalla cartella del "
+                          "progetto con l'account di questa sessione (CODEX_HOME)")
+    casa = Path(os.environ.get("CLAUDE_CONFIG_DIR") or Path.home() / ".claude")
+    try:
+        installati = set((json.loads((casa / "plugins/installed_plugins.json").read_text(encoding="utf-8"))
+                          .get("plugins") or {}).keys())
+    except (OSError, ValueError):
+        installati = set()
+    return ([k for k in voluti if k not in installati],
+            "in Claude Code si installano con `/plugin install <nome>` per ciascuno, oppure accettando la "
+            "proposta che Claude Code fa all'apertura di un progetto fidato, poi `/reload-plugins`")
+
+
 def contesto(radice, sorgente, budget=TETTO_CONTESTO):
     """Il testo da iniettare: punti fermi per intero, poi la testa del file di ripresa.
 

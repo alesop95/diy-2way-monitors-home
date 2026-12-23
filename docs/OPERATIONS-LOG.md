@@ -8,6 +8,8 @@ Ogni microstep ha un identificativo progressivo nella forma `MS-NNN`, una data, 
 
 Dal 4 dicembre si registrano anche le prove intermedie che cambiano la conclusione. Per ciascuna si indicano l'ingresso, il comando o il metodo, l'esito atteso, l'esito osservato e il percorso della prova. Correzioni, tentativi falliti e limiti restano associati al microstep che li ha prodotti.
 
+Per scrivere una nuova voce si consulta la sezione Forma di una voce del [modello del registro](../.claude/templates/operations-log/OPERATIONS-LOG.md#forma-di-una-voce). Il formato si applica ai nuovi interventi. Gli esempi del modello restano nella fonte e l'indice qui sotto conserva i ritiri effettivi del progetto.
+
 Le voci si aggiungono in ordine cronologico crescente, così che il registro si legga come una storia. Non si riscrive una voce passata: se un intervento successivo la corregge, si aggiunge una voce nuova che dichiara di superarla.
 
 ## La data come campo, obbligatoria dal 2026-09-30
@@ -6981,3 +6983,15 @@ Area: infrastruttura
 Ratio: Lo stesso punto Veeam mantiene un nome e una provenienza tra i due trasporti, può essere riletto e lascia spazio a un secondo Full nella giornata.
 
 Esito: Prove su copie fittizie in Windows e Linux isolato, con riuso dei parziali validi e rilettura della coppia pubblicata. Pratica documentata nell'approfondimento 28.
+
+## MS-429 - 2026-12-23 - Preparazione di PC-06 e consegna al progetto di rete
+
+MS-428 chiusa in 14981ce e riscontrata sul remoto. Il proprietario chiede di completare la preparazione prima del trasferimento fisico di Ubuntu Studio come PC-06. Il piano della rete e le sue pendenze sono nel progetto home-lab-cybersec-networking. La fonte della preparazione Ubuntu, del rilascio, del backup e dell'audio resta nel progetto dei monitor. Deposito durevole verificato nel registro della rete, con il primo collegamento e quello definitivo da riconciliare.
+
+La guida all'arrivo sulla rete di casa ordina recupero Ubuntu, registrazione VBK/VBM, copie di cautela, raccordo della rete e preparazione del rilascio. Il collaudo dalla rete di casa arriva con il PC sul posto. Il deposito richiede inoltre TrueNAS pronto.
+
+Area: infrastruttura
+
+Ratio: Preparare il PC come dispositivo della rete di casa e raccogliere le scelte di rete nel progetto che le governa.
+
+Esito: Consegna al progetto di rete depositata, in attesa di riconciliazione. SolidCraft 0.67.1 rilegge i due STEP A24 da otto corpi e presenta dieci strumenti su MCP in locale. Nella guida all'arrivo sono raccolte la sequenza preliminare e la prova successiva con ArtCraft e Blender.

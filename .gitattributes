@@ -1,2 +1,5 @@
 # I PDF sono artefatti binari: niente diff di testo o conversione dei fine riga.
 *.pdf binary
+
+# Hook git del template: sempre LF, anche su Windows.
+.githooks/** text eol=lf
