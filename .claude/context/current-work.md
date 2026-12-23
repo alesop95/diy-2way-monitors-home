@@ -11,6 +11,10 @@ last-verified-commit: 0e6b126c6661b7ebe6eb7e7554dbd38ccd8b1b2d
 
 # Lavoro corrente
 
+## Aggiornamento dal template, MS-431
+
+Il progetto è al template 11ebe94, senza conflitti residui. Alla prossima apertura restano da vedere le due voci nuove del gate dei pacchetti. Il fronte attivo è PA-044: revisione della prova di recupero Ubuntu e registrazione della coppia VBK/VBM su dati di prova.
+
 ## Preparazione di PC-06 per la rete di casa, 23 dicembre 2026
 
 MS-428 chiusa in 14981ce con albero pulito e remoto coincidente. Ubuntu Studio entra come PC-06 nel piano di home-lab-cybersec-networking. Per ogni attività che dipende dalla rete si rileggono la topologia e le pendenze nel progetto di rete e si concorda il riscontro tramite il registro delle consegne. Nell'ambiente audio restano recupero Ubuntu, registrazione VBK/VBM, copie di cautela e preparazione del rilascio locale. Prima connessione e deposito reale hanno prerequisiti distinti. La sequenza di preparazione è nella guida all'arrivo sulla rete di casa.

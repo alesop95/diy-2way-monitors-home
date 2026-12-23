@@ -46,4 +46,4 @@ Prima di costruire a mano si pesca qui; ciò che manca si cerca con `python .cla
 
 ## Strumenti in tools/ non nominati in CLAUDE.md
 
-`aggiorna-timeline`, `analisi-ssd-esterno`, `arch-dotnet`, `cabinet-cadcraft`, `cabinet-dettagli-cadcraft`, `cabinet-dettagli-freecad`, `cache-storage`, `caratterizzazione`, `censisci-cartelle`, `collauda-cabinet-dettagli`, e altri 34: vanno descritti in tools/README.md
+`aggiorna-timeline`, `analisi-ssd-esterno`, `arch-dotnet`, `cabinet-cadcraft`, `cabinet-dettagli-cadcraft`, `cabinet-dettagli-freecad`, `cache-storage`, `caratterizzazione`, `censisci-cartelle`, `check-catalogo`, e altri 52: vanno descritti in tools/README.md

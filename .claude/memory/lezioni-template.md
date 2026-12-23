@@ -171,3 +171,9 @@ La revisione della fusione MS-430 ha riprodotto tre esiti del lint della memoria
 ## L-040 - 2026-12-23 - Pubblicare insieme il preflight e gli strumenti che invoca
 
 Il commit pubblicato 4964ff7 ha introdotto due opzioni nei comandi di chiusura prima che i corrispondenti strumenti pubblicati le supportassero. La copia di progetto ha riprodotto i rifiuti di verifica-schede.py --stage e vault-progetto.py --avviso. I due strumenti completi erano ancora in lavorazione alla fonte. Provare il preflight con il solo contenuto pubblicato e includere ogni nuovo argomento insieme al suo produttore. Conservare la passata incompatibile e usare il riferimento pubblicato coerente più recente fino alla qualifica successiva.
+
+## L-041 - 2026-12-23 - Riprendere dopo un arresto fra pubblicazione e pulizia
+
+La chiusura MS-430 ha pubblicato gli undici file in `beb372f` e ha registrato l'impronta di ripresa. Dopo il push, `Get-FileHash` ha tentato una nuova apertura della trascrizione ancora in uso da Codex e ha fermato lo script prima della ricevuta. La copia finale già salvata è stata riletta con 107.899.172 byte e 18.781 record JSONL. La prova su un file fittizio con un handle di scrittura riproduce l'errore e verifica che la lettura condivisa restituisca l'impronta attesa e rilevi la crescita del file.
+
+Il recupero con `-RiprendiChiusura` riconosce albero pulito, discendenza del commit, perimetro e byte coincidenti e ramo consegnato a origin. Riprende dalla copia e dalla ricevuta prima di domandare l'uscita dal launcher. Il wipe resta legato alla sessione prevista, all'archivio verificato e alla verifica della sessione chiusa.

@@ -50,8 +50,8 @@
   "docs/OPERATIONS-LOG.md": {
     "testa": "3a717e52a1a64b1e10a749d8b43d62651ee22028",
     "il": "2026-12-23",
-    "locale_sha256_lf": "8ec4597252252a1378e1ab9757117fc8d03c02e8d2e79dc48028115fdc05a44c",
-    "senza_blocco_sha256": "8ffa14b5eb4764cc5f41a6b5b988fe3905db566644c6f5ad1dd0f090683e34f8"
+    "locale_sha256_lf": "38bba2295a5efef750ff409d795e1386f863b97323fcd1abbc11317c85e0793b",
+    "senza_blocco_sha256": "6baf9f7cb1b67031d7475de06875e4bfb260f11862afedba6f480d85dd45cdde"
   },
   "docs/latex/README.md": {
     "testa": "46e25154e899c8e6ae9c5bcb63ea144ed1984bdb",
@@ -61,6 +61,12 @@
   "tools/estratti-lotto.py": {
     "testa": "a7f61f16e6220630f7336aceda43b023814870e0",
     "il": "2026-10-19"
+  },
+  "tools/lint-memoria.py": {
+    "testa": "d7b4eea45419ad08043231a6c622dd8bfd6d867b",
+    "il": "2026-12-23",
+    "locale_sha256_lf": "93d5dfc7fa0f61f6393a811c83971cbab4c57fd405d18c2da707c5c42a1a67bd",
+    "senza_blocco_sha256": "8c3699223ae7408e3122fe7ea39197c6eecabf8740fb038b706a8be262893261"
   },
   "tools/test-tipografia.py": {
     "testa": "c419007261a09eb2c9e64af0e29a048dc45664f3",

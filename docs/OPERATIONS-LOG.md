@@ -7007,3 +7007,17 @@ Area: documentazione
 Ratio: Preparare la nuova sessione mantenendo disponibili lo stato e le istruzioni nel momento in cui servono.
 
 Esito: Sezioni conservate integralmente. La ripresa mantiene il banco offline del recupero Ubuntu, il raccordo di PC-06 alla rete domestica e il piano ArtCraft/Blender.
+
+## MS-431 - 2026-12-23 - Aggiornamento dal template 11ebe94
+
+Data: 2026-12-23
+
+Passata eseguita con allinea-dal-template.py da un clone pulito del template, opzioni --applica, --rimuovi e --innesco, con --risolto per i due file in conflitto. Esito della prima misura: 113 file aggiornati, 28 nuovi, quattro fusioni pulite, due rimossi. La seconda misura non trova altri file da trattare. allinea-tutti.ps1 ha poi scritto il riferimento 11ebe94 in .claude/allineamento-template.json.
+
+tools/lint-memoria.py conserva il registro delle pendenze in prosa, i prefissi di codice del progetto e il gestore degli hook locale, e riceve la definizione comune di manutenzione. I quattro casi della prova mirata passano. docs/OPERATIONS-LOG.md non riceve contenuto: il suo modello è invariato e la firma si rinnova perché il registro è cresciuto.
+
+Area: documentazione
+
+Ratio: L'intervento non serve alcuna fase del progetto acustico. Tiene coerenti ripresa, chiusura e controlli prima di tornare a PA-044.
+
+Esito: fatto. Zero conflitti alla seconda misura. Il gate dei pacchetti ha due voci nuove senza decisione, da attraversare alla prossima apertura.

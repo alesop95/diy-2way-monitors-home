@@ -10,6 +10,28 @@ File toccati: registri pubblici e memoria, stato e pendenze, roadmap, due conseg
 
 # Work-log
 
+## 2026-12-23 - Aggiornamento dal template e chiusura della sessione Codex, MS-431
+
+La sessione Codex di MS-430 si è fermata per esaurimento dei crediti prima della pulizia. La coda della trascrizione è stata archiviata, 18.879 record in tutto, poi il proprietario è uscito dal launcher e la pulizia ordinaria ha tolto le 21 sessioni di quell'account. L'archivio è stato riletto dopo la pulizia.
+
+Il proprietario ha poi chiesto l'aggiornamento del progetto dal template, da f344d5e a 11ebe94. La passata è stata eseguita da un clone pulito, perché la fonte ha modifiche non committate, e senza il marcatore di consegna separata, così che entri in un solo commit. Il lint della memoria unisce il modello, le correzioni di L-039 e gli adattamenti locali; la prova mirata era rossa prima dell'arrivo di manutenzione.py ed è verde dopo. Il registro operativo si riapre come conflitto a ogni voce nuova anche con il modello invariato, quindi si firma dopo l'ultima scrittura.
+
+L'indice della memoria ha preso la forma chiesta dal nuovo controllo delle schede: stato in testa, cronologia sotto, date dei titoli portate nel testo. Nessun contenuto tolto.
+
+Schede coperte dai file di questo giro, rilette contro le modifiche:
+
+- refactor-17-lavoro-chiusura-e-residuo.md: verificata, nessun cambio
+- refactor-18-norme-e-istanze.md: verificata, nessun cambio
+- refactor-19-copia-prima-del-wipe.md: verificata, nessun cambio
+- refactor-23-pulizia-attributi-e-parita.md: verificata, nessun cambio
+- roadmap.md: verificata, nessun cambio
+
+**Didattica:** nessuna scheda nuova; il comportamento della firma è descritto qui e in MS-431.
+
+**Template:** L-041
+
+File toccati: strumenti, norme, skill e modelli arrivati dal template, tools/lint-memoria.py, firme di risoluzione, registro operativo, memoria, registro delle lezioni e derivati.
+
 ## 2026-12-23 - Allineamento e preparazione della nuova sessione, MS-430
 
 MS-429 chiusa in fc724c5 e verifica della ripresa coerente. La passata candidata 4964ff7 ha selezionato insieme lint-memoria.py e la sua firma, esercitando L-037. Il preflight ha trovato due opzioni di chiusura prive dei rispettivi strumenti pubblicati, verifica-schede.py --stage e vault-progetto.py --avviso. I 65 file della passata candidata sono conservati nel livello privato con impronte. L'anteprima a 3fb9e4d si arresta su una firma incompatibile del gate. Il successivo 8039b76 pubblica la firma del gate e le opzioni di chiusura. La sua anteprima richiede ancora di risolvere lint-memoria.py e il registro operativo. La chiusura usa gli strumenti già consegnati in MS-429. Le prove e le anteprime restano sotto _notes/chiusura-dopo-ms429.

@@ -81,6 +81,16 @@
         ]
       },
       {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if python3 -c '' >/dev/null 2>&1; then PY=python3; else PY=python; fi; \"$PY\" \"$CLAUDE_PROJECT_DIR/.claude/templates/tools/verifica-pacchetti.py\" --hook || true",
+            "timeout": 20
+          }
+        ]
+      },
+      {
         "hooks": [
           {
             "type": "command",

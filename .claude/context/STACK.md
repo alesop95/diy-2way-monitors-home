@@ -10,6 +10,10 @@ last-verified-commit: 4f99da9e4e2429428a251a39b05c952215837f35
 
 # Stack del progetto
 
+## Strumenti di progetto dal template 11ebe94, MS-431
+
+tools/verifica-schede.py controlla anche la forma di .claude/memory/index.md e, con --stage, rifiuta un commit che tocca un file coperto da una scheda né aggiornata né dichiarata nel work-log. tools/chiudi-sessione.ps1 esegue questa prova alla fine dei controlli, prima del commit. tools/verifica-ripresa.py segnala un file di ripresa più vecchio dell'ultima voce del work-log. tools/lint-memoria.py usa la definizione comune di manutenzione in .claude/templates/tools/manutenzione.py e conserva gli adattamenti locali.
+
 ## Consegna della coppia Veeam, MS-428 del 23 dicembre 2026
 
 tools/consegna_full_studio.py usa data e orario del punto per nominare i nuovi Full da entrambi i trasporti. La provenienza autorizza il riuso delle vecchie cartelle datate, compresi i parziali ancora da completare. La rilettura della coppia completa confronta SHA-256 e dimensioni con il Full richiesto. Le prove in tools/test_backup_ubuntu.py esercitano il percorso su Windows e Linux con file fittizi.
